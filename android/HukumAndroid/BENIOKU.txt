@@ -1,0 +1,23 @@
+HÜKÜM — Android (APK) projesi
+==============================
+
+Oyunun tamamı tek bir dosyada: app/src/main/assets/index.html
+Bu proje o dosyayı tam ekran bir WebView içinde açan küçük bir Android uygulamasıdır.
+İnternet gerekmez; yazı tipleri ve sesler dosyanın içindedir.
+
+APK nasıl alınır (Android Studio ile, en kolay yol)
+1. Bilgisayarına Android Studio'yu kur (ücretsiz): https://developer.android.com/studio
+2. Android Studio > File > Open > bu "HukumAndroid" klasörünü seç.
+3. İlk açılışta Gradle senkronizasyonu yapılır (bir kereliğine internet gerekir).
+   "Android Gradle Plugin'i güncelle" önerisi gelirse kabul edebilirsin.
+4. Menü: Build > Build App Bundle(s) / APK(s) > Build APK(s)
+5. APK burada oluşur: app/build/outputs/apk/debug/app-debug.apk
+6. Bu dosyayı telefonuna gönder ve aç. Telefon "bilinmeyen kaynaklardan yükleme" izni isteyebilir.
+
+Komut satırından (Android SDK kuruluysa)
+  ./gradlew assembleDebug        (Windows'ta: gradlew.bat assembleDebug)
+
+Oyunu güncellemek
+  Yeni bir index.html aldığında app/src/main/assets/index.html dosyasının yerine koy ve yeniden derle.
+
+Not: Google Play'e yüklemek istersen "Build > Generate Signed App Bundle" ile imzalı bir sürüm üretmen gerekir.

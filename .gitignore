@@ -1,0 +1,7 @@
+kaynak/dist/
+kaynak/shots/
+**/build/
+**/.gradle/
+.DS_Store
+__pycache__/
+local.properties
