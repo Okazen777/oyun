@@ -295,7 +295,7 @@ const CASES = [
   actions: [
     { id: 'tutanak', icon: 'doc', label: 'Arama tutanağını incele', sub: 'Aracın bagajı', exhibit: { t: 'doc', title: 'ARAMA VE EL KOYMA TUTANAĞI', sub: 'İl Emniyet Müdürlüğü · 20.09.2026', lines: ['Şüpheli Haldun SEZER\'e ait 06 HS 2210 plakalı araçta olağan yol kontrolü sırasında arama yapılmıştır.', 'Bagajda bir adet 9 mm tabanca ele geçirilmiştir.', 'Hâkim kararı / yazılı emir: —', 'Gecikmesinde sakınca gerekçesi: —'], hl: [2, 3] },
       lines: [['ic', 'Hâkim kararı yok. Savcılığın yazılı emri yok. “Gecikmesinde sakınca” gerekçesi bile yazılmamış.'], ['ic', 'Anayasa açık: Kanuna aykırı olarak elde edilmiş bulgular delil olarak kabul edilemez.']],
-      note: 'Arama kararsız yapılmış: Tabanca hukuka aykırı delil (Kayra Anayasası m.38).' },
+      note: 'Arama kararsız yapılmış: Tabanca hukuka aykırı delil (Frigya Anayasası m.38).' },
     { id: 'sanik', icon: 'speak', label: 'Sanığı dinle', sub: 'Haldun Sezer', stand: 'haldun',
       lines: [['haldun', 'Rıza otuz yıllık dostumdu. O gece Boğazkent\'teydim, evimde. Eşim de şahittir.'], ['haldun', 'Tabanca mı? Arabam o hafta iki gün serviste kaldı. Kim koyduysa...', { e: 'smug' }]],
       qs: [
@@ -537,7 +537,7 @@ const EVENTS = [
   { id: 'gosteri', when: g => g.caseIdx === 1, who: 'ada', text: '{ebvcm}, yarın akşam okulda gösterimiz var! Ben ağaç oluyorum. Geleceksin, değil mi?', ch: [
     { l: 'Söz, en önde olacağım', fx: { aile: 10 }, after: 'Ada boynuna sarılıp “En güzel ağaç ben olacağım” diyor.' },
     { l: 'Dosyalar birikti, çalışmam lazım', fx: { aile: -8 }, extraTime: 1, promise: 1, after: 'Gece yarısına kadar dosya okudun. Yarınki duruşmada daha fazla zamanın olacak.' }] },
-  { id: 'baris_haber', when: g => g.plan && g.plan.includes('kan') && g.caseIdx <= 4, who: 'deniz', text: 'Barış yine bir işe girmiş, çok para kazanıyormuş. Emekli teyzelere “yatırım danışmanlığı”... Bilmiyorum, içim rahat değil.', ch: [
+  { id: 'baris_haber', when: g => g.plan && g.plan.includes('kan') && g.caseIdx <= 12, who: 'deniz', text: 'Barış yine bir işe girmiş, çok para kazanıyormuş. Emekli teyzelere “yatırım danışmanlığı”... Bilmiyorum, içim rahat değil.', ch: [
     { l: 'Bir konuşayım onunla', fx: { aile: 3 }, after: 'Barış telefonu açmadı.' },
     { l: 'Büyüdü artık, karışmayalım', fx: {}, after: 'Deniz iç çekip pencereye dönüyor.' }] },
   { id: 'deniz_cekil', after: 'kan', when: g => g.flags.kanV === 'cekil', who: 'deniz', text: 'Kızgınım. Ama dün gece düşündüm... Sen bakmasan başkası bakacaktı. Belki de doğrusu buydu.', ch: [
@@ -546,7 +546,7 @@ const EVENTS = [
     { l: 'Özür dilerim', fx: { aile: 4 } }, { l: 'Kanun buydu', fx: { aile: -5 } }] },
   { id: 'deniz_ber', after: 'kan', when: g => g.flags.kanV === 'ber', who: 'deniz', text: 'Sana nasıl teşekkür edeceğimi bilmiyorum. Annem bütün gün ağladı, bu sefer sevinçten.', ch: [
     { l: 'Bir daha olmayacak', fx: { aile: 4, vicdan: -2 } }, { l: 'Sus, kimse duymasın', fx: { aile: 2, vicdan: -4 } }] },
-  { id: 'kopru_uyari', when: g => g.caseIdx === 5, who: 'selcuk', text: 'Köprü dosyası sana düşmüş. Dikkatli ol; bu dosya ya kariyer yapar ya da bitirir. Benden duymuş olma.', ch: [
+  { id: 'kopru_uyari', when: g => g.caseIdx === 10, who: 'selcuk', text: 'Köprü dosyası sana düşmüş. Dikkatli ol; bu dosya ya kariyer yapar ya da bitirir. Benden duymuş olma.', ch: [
     { l: 'Teşekkürler', fx: {} }, { l: 'Kimden duymamış olayım?', fx: { devlet: -2 }, after: 'Telefonu kapattı.' }] },
   { id: 'yusuf_mektup', when: g => ['tck147', 'hagb'].includes(g.flags.mamaV), who: 'yusuf', expr: 'happy', text: 'Sayın Başkan, kızım artık iyi. Bir inşaatta iş buldum. Size dua ediyoruz. — Yusuf Demir', ch: [{ l: 'Mektubu çekmeceye koy', fx: { aile: 2, vicdan: 4 } }] },
   { id: 'emre_anne', when: g => g.flags.vitrinV === 'ber', who: 'hatice', text: 'Oğlumu bana geri verdin. Allah da seni ailene bağışlasın.', ch: [{ l: 'Elini tut', fx: { kamuoyu: 2, vicdan: 4 } }] },
@@ -572,7 +572,7 @@ const EVENTS = [
     { l: 'Alalım', fx: { para: -8, aile: 6 } }, { l: 'Şimdilik bilgisayarı birlikte kullanalım', fx: { aile: -3 } }] },
   { id: 'kart', who: 'banka', text: 'Kredi kartınızın son ödeme günü bugün. Ödenmeyen tutara gecikme faizi uygulanacaktır.', ch: [
     { l: 'Tamamını öde', fx: { para: -6 } }, { l: 'Asgari tutarı öde', fx: { para: -2 }, set: { debt: 1 }, after: 'Faiz işlemeye devam ediyor...' }] },
-  { id: 'torpil', chance: .35, when: g => g.caseIdx <= 4, who: 'rifat', text: 'Benim oğlanın bir trafik davası var, senin adliyede. Bir göz atıversen, senden ne çıkar?', ch: [
+  { id: 'torpil', chance: .35, when: g => g.caseIdx <= 10, who: 'rifat', text: 'Benim oğlanın bir trafik davası var, senin adliyede. Bir göz atıversen, senden ne çıkar?', ch: [
     { l: 'Olmaz Rıfat Amca', fx: { aile: -5, vicdan: 3 }, after: 'Akrabalar arasında “kendini bir şey sanıyor” diye konuşuluyor.' },
     { l: 'Bir bakarım', fx: { aile: 4, vicdan: -6 }, set: { torpil: 1 } }] },
   { id: 'necmi_borc', when: g => g.borc >= 20, who: 'necmi', text: g => `Borcun ${TL(g.borc)} oldu Sayın Başkan. Acelemiz yok... Şimdilik.`, ch: g => [

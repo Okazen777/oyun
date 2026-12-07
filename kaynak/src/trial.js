@@ -8,6 +8,7 @@ Object.assign(CH, {
 CH.saray = { name: 'Gizli numara', role: 'Başkent', av: '☎' };
 CONTACT.saray = { name: 'Gizli numara', sub: 'Başkent', av: '☎', col: '#2a2a33' };
 CONTACT.selcuk = { name: 'Selçuk', sub: 'Kurul', av: 'S', col: '#2a4a7a' };
+CONTACT.necmi = { name: 'Necmi Turan', sub: 'Lale', av: 'N', col: '#4a1424' };
 
 function trialDefs() {
   const bil = (G.truth && G.truth.bil) || 'selcuk';

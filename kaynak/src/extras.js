@@ -70,11 +70,11 @@ async function achView() {
 
 /* ---------- Zeynep: the clerk who knows the calendar ---------- */
 EVENTS.push(
-  { id: 'zeynep1', when: g => g.caseIdx >= 4, who: 'katip', expr: 'scared', text: 'Başkanım, size bir şey söylemem lazım. Komiser Bulut haftalardır duruşma takvimlerini istiyor. Vermezsem kardeşimin dosyasını “hızlandıracağını” söyledi. İki kez verdim. Özür dilerim.', ch: [
+  { id: 'zeynep1', when: g => g.caseIdx >= 9, who: 'katip', expr: 'scared', text: 'Başkanım, size bir şey söylemem lazım. Komiser Bulut haftalardır duruşma takvimlerini istiyor. Vermezsem kardeşimin dosyasını “hızlandıracağını” söyledi. İki kez verdim. Özür dilerim.', ch: [
     { l: 'Seni koruyacağım. Bundan sonra bana söyle', fx: { devlet: -3, vicdan: 3 }, set: { zeynepSafe: 1 }, after: 'Zeynep ağlıyor, sonra gülümsüyor. “Bir şey daha var,” diyor, “ama onu sonra.”' },
     { l: 'Bunu müfettişe bildirmeliyim', fx: { devlet: 3, vicdan: -2 }, set: { zeynepReport: 1 }, after: 'Ertesi hafta Zeynep başka bir adliyeye tayin edildi. Masanda çay yok artık.' },
     { l: 'Duymamış olayım', fx: { vicdan: -3 }, after: 'Zeynep başını sallıyor. Gözlerini senden kaçırıyor.' }] },
-  { id: 'zeynep2', when: g => g.flags.zeynepSafe && g.caseIdx >= 7, who: 'katip', expr: 'calm', text: 'Söz vermiştim. Komiser Bulut\'la son konuşmamı telefonuma kaydettim. Takvimleri kime götürdüğünü söylüyor: “Lale\'deki dostlarımıza.”', ch: [
+  { id: 'zeynep2', when: g => g.flags.zeynepSafe && g.caseIdx >= 14, who: 'katip', expr: 'calm', text: 'Söz vermiştim. Komiser Bulut\'la son konuşmamı telefonuma kaydettim. Takvimleri kime götürdüğünü söylüyor: “Lale\'deki dostlarımıza.”', ch: [
     { l: 'Kaydı sakla, Zeynep', fx: { vicdan: 2 }, set: { zeynepKayit: 1 }, after: 'Zeynep telefonu çantasının en dibine koyuyor.' }] }
 );
 

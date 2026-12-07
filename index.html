@@ -753,6 +753,34 @@ html.tab-l #meters{max-width:640px}
 html.tab-l .ov{padding-left:24px;padding-right:24px}
 html.tab-l .news,html.tab-l .cal,html.tab-l .vd,html.tab-l .achv,html.tab-l .board{width:min(100%,560px)}
 html.tab-l .seri,html.tab-l .cas,html.tab-l .rv{width:min(100%,520px)}
+#ovs>.ov:not(.ov-title){z-index:20}
+.sr-st.k{color:#6a5a45;border-color:#6a5a45}
+.c .ci.av{width:38px;height:42px;border-radius:9px;overflow:hidden;background:#2a1a10;padding:0}
+.c .ci.av svg{width:100%;height:100%}
+.shop{width:min(100%,420px);max-height:100%;display:flex;flex-direction:column;background:linear-gradient(180deg,#1d130c,#120c08);border:1px solid rgba(212,174,98,.35);border-radius:16px;padding:16px;animation:cardin .4s ease}
+.shop h3{margin:0 0 10px;font:700 24px var(--f-disp);color:var(--brass-hi)}.shop h3 small{font:600 13px var(--f-ui);color:var(--mute);margin-left:6px}
+.sh-l{overflow:auto;flex:1;min-height:0;display:flex;flex-direction:column;gap:7px}
+.sh-i{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;padding:10px 12px;border-radius:12px;background:rgba(212,174,98,.07);border:1px solid rgba(212,174,98,.2);color:var(--ink)}
+.sh-i i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(212,174,98,.15);color:var(--brass-hi)}.sh-i i svg{width:18px;height:18px}
+.sh-i b{display:block;font:700 14px var(--f-ui)}.sh-i small{font:400 12px var(--f-ui);color:var(--ink-2)}
+.sh-i em{font:700 13px var(--f-ui);font-style:normal;color:var(--brass-hi);white-space:nowrap}
+.sh-i:disabled{opacity:.45}
+.shop>.btn{width:100%;margin-top:10px}
+.sr-later{display:block;margin:8px auto 0;padding:6px 14px;border-radius:999px;font:600 12.5px var(--f-ui);color:#6a5a45;border:1px dashed rgba(34,24,15,.35)}
+
+/* people grid + scroll hint */
+#dlg.prompt{min-height:0}
+#ch.grid{display:grid;grid-template-columns:1fr 1fr;align-content:start}
+#ch.grid .c{min-height:46px;padding:7px 8px;gap:8px}
+#ch.grid .c:not(.pp){grid-column:1/-1}
+#ch.grid .c .ci.av{width:32px;height:36px}
+#ch.grid .c .ct{font-size:14px}
+#ch.grid .c .cs{font-size:11.5px}
+#ch.more{-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 34px),transparent)}
+.menu .btn svg{width:19px!important;height:19px!important;flex:none}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.stats div{padding:7px 9px}
+@media (max-height:780px){.menu{padding:12px;gap:7px}.menu h3{font-size:19px;margin:0}.menu .btn{min-height:42px;padding-top:8px;padding-bottom:8px}}
 </style>
 </head>
 <body>
@@ -805,8 +833,9 @@ const Settings = { fast: store.get('hk_fast') !== false };
 const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 const DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
 /* hearing days: two per week, Tuesdays and Thursdays, from 15 December 2026 */
-function dayDate(n) { const i = Math.max(0, (n || 1) - 1), d = new Date(2026, 11, 15 + 7 * Math.floor(i / 2) + (i % 2 ? 2 : 0)); return { d, s: `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`, day: DAYS[d.getDay()], week: Math.floor(i / 2) + 1 }; }
-function nextDate(n) { const a = dayDate(n), d = new Date(a.d); d.setDate(d.getDate() + 1); return { d, s: `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`, day: DAYS[d.getDay()] }; }
+function dayDate(n) { const i = Math.max(0, (n || 1) - 1), d = new Date(2026, 11, 14 + 7 * Math.floor(i / 5) + (i % 5)); return { d, s: `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`, day: DAYS[d.getDay()], week: Math.floor(i / 5) + 1 }; }
+function nextDate(n) { const a = dayDate(n), d = new Date(a.d); d.setDate(d.getDate() + (d.getDay() === 5 ? 3 : 1)); return { d, s: `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`, day: DAYS[d.getDay()] }; }
+const isPay = d => d % 5 === 0, isMapNight = d => d === 1 || d % 5 === 3 || d % 5 === 0;
 const TL = n => `${n < 0 ? '−' : ''}${Math.abs(Math.round(n)).toLocaleString('tr-TR')} bin ₺`;
 const CITY = 'Boğazkent';
 
@@ -1208,7 +1237,7 @@ function tiltScale(id, ev) {
 }
 function star8(cx, cy, R, r) { const p = []; for (let i = 0; i < 16; i++) { const a = -Math.PI / 2 + i * Math.PI / 8, q = i % 2 ? r : R; p.push(`${(cx + q * Math.cos(a)).toFixed(2)},${(cy + q * Math.sin(a)).toFixed(2)}`); } return p.join(' '); }
 function sealSVG() {
-  return `<svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="sealp" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="#a4232a" stroke-width="3.4"/><circle cx="60" cy="60" r="35" fill="none" stroke="#a4232a" stroke-width="1.5"/><text font-size="8.6" font-weight="700" fill="#a4232a" font-family="InterH,sans-serif" letter-spacing=".5"><textPath href="#sealp">KAYRA CUMHURİYETİ • 4. CEZA MAHKEMESİ •</textPath></text><circle cx="60" cy="60" r="15" fill="none" stroke="#a4232a" stroke-width="2.4"/><polygon points="${star8(60, 60, 10, 4.4)}" fill="#a4232a"/><text x="60" y="88" text-anchor="middle" font-size="7" font-weight="700" fill="#a4232a" font-family="InterH,sans-serif" letter-spacing="1">2026</text></svg>`;
+  return `<svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="sealp" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="#a4232a" stroke-width="3.4"/><circle cx="60" cy="60" r="35" fill="none" stroke="#a4232a" stroke-width="1.5"/><text font-size="8.6" font-weight="700" fill="#a4232a" font-family="InterH,sans-serif" letter-spacing=".5"><textPath href="#sealp">FRİGYA CUMHURİYETİ • 4. CEZA MAHKEMESİ •</textPath></text><circle cx="60" cy="60" r="15" fill="none" stroke="#a4232a" stroke-width="2.4"/><polygon points="${star8(60, 60, 10, 4.4)}" fill="#a4232a"/><text x="60" y="88" text-anchor="middle" font-size="7" font-weight="700" fill="#a4232a" font-family="InterH,sans-serif" letter-spacing="1">2026</text></svg>`;
 }
 function sirkiyeEmblem() {
   return `<svg viewBox="0 0 120 80" aria-hidden="true"><defs><linearGradient id="sfl" x1="0" x2="1"><stop offset="0" stop-color="#8f0f17"/><stop offset=".5" stop-color="#c81e28"/><stop offset="1" stop-color="#9a141c"/></linearGradient></defs><rect x="2" y="2" width="116" height="76" rx="3" fill="url(#sfl)"/><rect x="2" y="2" width="116" height="76" rx="3" fill="none" stroke="#e9c97a" stroke-width="1.5" opacity=".6"/><circle cx="60" cy="40" r="20" fill="none" stroke="#f7efe4" stroke-width="3.4"/><polygon points="${star8(60, 40, 13.5, 6)}" fill="#f7efe4"/></svg>`;
@@ -1305,7 +1334,7 @@ ${rail}
 <ellipse cx="130" cy="482" rx="170" ry="9" fill="#ffcf8a" opacity=".05"/>
 <g transform="translate(152 474) rotate(-2)"><rect x="6" y="-6" width="104" height="60" rx="2" fill="#a88748" transform="rotate(4 58 24)"/><rect width="104" height="60" rx="2" fill="#bf9d5e"/><rect x="5" y="-5" width="34" height="7" rx="1.5" fill="#bf9d5e"/><rect x="4" y="4" width="96" height="56" fill="#f1e8d4"/>${[0, 1, 2, 3, 4, 5, 6].map(i => `<rect x="12" y="${12 + i * 6}" width="${[70, 62, 74, 50, 68, 58, 40][i]}" height="1.5" fill="#8a7a63" opacity=".6"/>`).join('')}<circle cx="82" cy="40" r="8" fill="none" stroke="#a4232a" stroke-width="1.4" opacity=".7"/><path d="M50 0V60" stroke="#8d2020" stroke-width="1.5"/></g>
 <g transform="translate(236 500) rotate(-28)"><rect x="-26" y="-2" width="44" height="4.2" rx="2" fill="#121212"/><rect x="10" y="-2" width="8" height="4.2" fill="url(#cBrass)"/><path d="M18 -2L27 0L18 2.2Z" fill="#c9a45c"/></g>
-<g transform="translate(318 468) rotate(4)"><rect width="66" height="46" rx="2" fill="#5a1418"/><rect y="40" width="66" height="7" fill="#efe6d1"/><rect x="4" y="4" width="58" height="33" fill="none" stroke="#c9a45c" stroke-width=".8"/><text x="33" y="18" text-anchor="middle" font-size="7" font-weight="700" fill="#e2c37b" font-family="CardoH,serif">KAYRA CEZA</text><text x="33" y="28" text-anchor="middle" font-size="7" font-weight="700" fill="#e2c37b" font-family="CardoH,serif">KANUNU</text></g>
+<g transform="translate(318 468) rotate(4)"><rect width="66" height="46" rx="2" fill="#5a1418"/><rect y="40" width="66" height="7" fill="#efe6d1"/><rect x="4" y="4" width="58" height="33" fill="none" stroke="#c9a45c" stroke-width=".8"/><text x="33" y="18" text-anchor="middle" font-size="7" font-weight="700" fill="#e2c37b" font-family="CardoH,serif">FRİGYA CEZA</text><text x="33" y="28" text-anchor="middle" font-size="7" font-weight="700" fill="#e2c37b" font-family="CardoH,serif">KANUNU</text></g>
 <path d="M298 471C296 456 286 448 274 444" stroke="#161616" stroke-width="2.6" fill="none"/><ellipse cx="271" cy="443" rx="4.4" ry="3.2" fill="#0c0c0c"/><ellipse cx="299" cy="471" rx="9" ry="2.6" fill="#0f0f0f"/>
 <ellipse cx="46" cy="506" rx="20" ry="5.6" fill="#f2ede4"/><ellipse cx="46" cy="505.3" rx="15.5" ry="3.9" fill="none" stroke="#b3262a" stroke-width="1.3"/>
 <path d="M37 474Q35 484 41 490Q35 497 38 504L54 504Q57 497 51 490Q57 484 55 474Z" fill="url(#cTea)" stroke="rgba(255,255,255,.55)" stroke-width=".8"/><ellipse cx="46" cy="474.5" rx="9" ry="2" fill="#e5914a"/><path d="M38.5 477Q37.6 484 42 489" stroke="rgba(255,255,255,.6)" stroke-width="1" fill="none"/>
@@ -1601,15 +1630,18 @@ function choose(opts, o) {
   return new Promise(res => {
     if (o.prompt != null) { speaker(null); $('#dlg').classList.add('prompt'); $('#dlg-t').textContent = fmt(o.prompt); }
     const box = $('#ch'); box.innerHTML = '';
+    box.classList.toggle('grid', opts.filter(x => x.av).length >= 3);
     opts.forEach((op, i) => {
-      const b = el('button', 'c ' + (op.cls || '') + (op.dis ? ' dis' : '')); b.style.animationDelay = (i * 55) + 'ms';
-      b.innerHTML = `${op.icon ? `<span class="ci">${ICON[op.icon] || ''}</span>` : ''}<span><span class="ct"></span>${op.sub ? '<span class="cs"></span>' : ''}</span>${op.cost ? `<span class="cc">${ICON.hour}${op.cost}</span>` : ''}`;
+      const b = el('button', 'c ' + (op.cls || '') + (op.av ? ' pp' : '') + (op.dis ? ' dis' : '')); b.style.animationDelay = (i * 55) + 'ms';
+      b.innerHTML = `${op.av ? `<span class="ci av">${op.av}</span>` : op.icon ? `<span class="ci">${ICON[op.icon] || ''}</span>` : ''}<span><span class="ct"></span>${op.sub ? '<span class="cs"></span>' : ''}</span>${op.cost ? `<span class="cc">${ICON.hour}${op.cost}</span>` : ''}`;
       b.querySelector('.ct').textContent = fmt(op.label); if (op.sub) b.querySelector('.cs').textContent = fmt(op.sub);
       if (op.dis) b.setAttribute('aria-disabled', 'true');
       b.onclick = e => { e.stopPropagation(); if (op.dis) return; Sfx.click(); box.innerHTML = ''; res(op.value !== undefined ? op.value : op); };
       box.appendChild(b);
     });
     box.scrollTop = 0;
+    const more = () => box.classList.toggle('more', box.scrollHeight - box.scrollTop - box.clientHeight > 8);
+    box.onscroll = more; requestAnimationFrame(more); setTimeout(more, 700);
     if (AUTO) { const en = opts.filter(x => !x.dis); const c = en[Math.floor(Math.random() * en.length)]; setTimeout(() => { box.innerHTML = ''; res(c.value !== undefined ? c.value : c); }, 0); }
   });
 }
@@ -1735,7 +1767,7 @@ async function decree(c, blocks, sel) {
 async function decreeParas(c, paras) {
   const items = paras.map(t => ({ decree: t }));
   const dt = dayDate(G.day);
-  const d = overlay(`<div class="dec" role="dialog" aria-label="Karar"><div class="dec-h">KAYRA CUMHURİYETİ<br>BOĞAZKENT 4. CEZA MAHKEMESİ</div><div class="dec-no">Esas no. ${c.no} · Karar tarihi: ${dt.s}</div><div class="dec-gd">Gereği düşünüldü:</div>${items.map((o, i) => `<p>${items.length > 1 ? (i + 1) + '- ' : ''}${o.decree}</p>`).join('')}<p class="fin">Dair, kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.</p><div class="sigbox"><div class="who">Başkan<br>${G.g === 'e' ? 'Hâkim Bey' : 'Hâkim Hanım'}</div><svg class="sig" viewBox="0 0 150 56" aria-hidden="true"><path d="${SIGPATH}"/></svg>${sealSVG()}</div><div class="holdrow"><button class="back">Geri dön</button><button class="hold" aria-label="İmzalamak için basılı tut"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-bg" cx="22" cy="22" r="20"/><circle class="ring-fg" cx="22" cy="22" r="20"/></svg><span>Basılı tut, imzala</span></button></div></div>`, 'ov-dec');
+  const d = overlay(`<div class="dec" role="dialog" aria-label="Karar"><div class="dec-h">FRİGYA CUMHURİYETİ<br>BOĞAZKENT 4. CEZA MAHKEMESİ</div><div class="dec-no">Esas no. ${c.no} · Karar tarihi: ${dt.s}</div><div class="dec-gd">Gereği düşünüldü:</div>${items.map((o, i) => `<p>${items.length > 1 ? (i + 1) + '- ' : ''}${o.decree}</p>`).join('')}<p class="fin">Dair, kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.</p><div class="sigbox"><div class="who">Başkan<br>${G.g === 'e' ? 'Hâkim Bey' : 'Hâkim Hanım'}</div><svg class="sig" viewBox="0 0 150 56" aria-hidden="true"><path d="${SIGPATH}"/></svg>${sealSVG()}</div><div class="holdrow"><button class="back">Geri dön</button><button class="hold" aria-label="İmzalamak için basılı tut"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-bg" cx="22" cy="22" r="20"/><circle class="ring-fg" cx="22" cy="22" r="20"/></svg><span>Basılı tut, imzala</span></button></div></div>`, 'ov-dec');
   const quick = (G.signs || 0) >= 2, hb = d.querySelector('.hold');
   if (quick) { hb.classList.add('quick'); hb.querySelector('span').textContent = 'İmzala'; }
   const ok = await new Promise(res => { d.querySelector('.back').onclick = e => { e.stopPropagation(); res(false); }; if (quick && !AUTO) hb.addEventListener('click', e => { e.stopPropagation(); res(true); }, { once: true }); else hold(hb, 1150).then(() => res(true)); });
@@ -1778,7 +1810,7 @@ async function verdictScreen(c) {
 /* ---------- the next morning ---------- */
 async function results(res) {
   const allRows = res.reasons.filter(r => r.k !== 'vicdan' && r.d), rows = allRows.slice().sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 3), rest = allRows.filter(r => !rows.includes(r));
-  const d = overlay(`<div class="res" role="dialog" aria-label="Sonuçlar"><h3>Sonuçlar</h3>${res.ist ? `<div class="ist ${res.ist.cls}">${res.ist.cls === 'no' ? ICON.x : ICON.alert}<span>${res.ist.text}</span></div>` : `<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'İstinaf mahkemesi kararı onadı.') : 'İstinaf mahkemesi kararı bozdu. ' + (res.legalWhy || '')}</span></div>`}${rows.map((r, i) => `<div class="rr" style="animation-delay:${150 + i * 170}ms">${miniMeter(r.k)}<span>${r.t}</span><span class="d ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '+' : ''}${r.d}</span></div>`).join('')}${res.sicil ? `<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Onanan karar sicil dosyana işlendi.' : 'Bozulan karar sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>` : ''}${res.vicLine ? `<p class="vic">${res.vicLine}</p>` : ''}<button class="btn">Devam</button></div>`);
+  const d = overlay(`<div class="res" role="dialog" aria-label="Sonuçlar"><h3>Sonuçlar</h3>${res.ist ? `<div class="ist ${res.ist.cls}">${res.ist.cls === 'no' ? ICON.x : res.ist.cls === 'ok' ? ICON.check : ICON.alert}<span>${res.ist.text}</span></div>` : `<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'İstinaf mahkemesi kararı onadı.') : 'İstinaf mahkemesi kararı bozdu. ' + (res.legalWhy || '')}</span></div>`}${rows.map((r, i) => `<div class="rr" style="animation-delay:${150 + i * 170}ms">${miniMeter(r.k)}<span>${r.t}</span><span class="d ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '+' : ''}${r.d}</span></div>`).join('')}${res.sicil ? `<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Onanan karar sicil dosyana işlendi.' : 'Bozulan karar sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>` : ''}${res.vicLine ? `<p class="vic">${res.vicLine}</p>` : ''}<button class="btn">Devam</button></div>`);
   for (const r of rows) { await sleep(250); await applyFx({ [r.k]: r.d }); }
   if (rest.length) { const fx = {}; rest.forEach(r => fx[r.k] = (fx[r.k] || 0) + r.d); await applyFx(fx); }
   if (res.sicil) G.sicil = (G.sicil || 0) + res.sicil;
@@ -1798,12 +1830,12 @@ async function howto(first) {
 }
 function statsHTML() {
   if (!G) return '';
-  const st = [['Kademe', `${G.kademe}. kademe`], ['Maaş', `${TL(G.maas)} / hafta`], ['Sicil', `★ ${G.sicil}`], ['Kasa', TL(G.m.para)], ['Borç', G.borc ? TL(G.borc) : 'Yok'], ['Şüphe', `%${G.suphe || 0}`]];
+  const st = [['Kademe', `${G.kademe}. kademe`], ['Haftalık maaş', TL(G.maas)], ['Sicil', `★ ${G.sicil}`], ['Kasa', TL(G.m.para)], ['Borç', G.borc ? TL(G.borc) : 'Yok'], ['Şüphe', `%${G.suphe || 0}`]];
   return `<div class="stats">${st.map(x => `<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>${G.frozen ? '<p class="st-w">Hakkında soruşturma var: terfi dosyan donduruldu.</p>' : ''}${G.icra ? '<p class="st-w">İcra uyarısı: kasa ekside.</p>' : ''}`;
 }
 function menuView() {
-  const d = overlay(`<div class="menu" role="dialog" aria-label="Menü"><h3>Menü</h3>${statsHTML()}<div class="mrow"><button class="btn ghost" data-a="phone">${ICON.phone} Telefon</button><button class="btn ghost" data-a="board">${ICON.notes} Pano</button></div><button class="btn ghost" data-a="cal">${ICON.cal} Duruşma takvimi</button><button class="btn ghost" data-a="snd"></button><button class="btn ghost" data-a="spd"></button><button class="btn ghost" data-a="how">Nasıl oynanır?</button><button class="btn ghost" data-a="ach">${ICON.star} Başarımlar</button><button class="btn ghost" data-a="home">Ana menüye dön</button><button class="btn" data-a="x">Kapat</button></div>`);
-  const upd = () => { d.querySelector('[data-a=snd]').innerHTML = (Sfx.muted ? ICON.mute : ICON.sound) + (Sfx.muted ? ' Ses kapalı' : ' Ses açık'); d.querySelector('[data-a=spd]').textContent = Settings.fast ? 'Yazı hızı: hızlı' : 'Yazı hızı: normal'; $$('.btn svg', d).forEach(s => { s.style.width = '20px'; s.style.height = '20px'; }); };
+  const d = overlay(`<div class="menu" role="dialog" aria-label="Menü"><h3>Menü</h3>${statsHTML()}<div class="mrow"><button class="btn ghost" data-a="phone">${ICON.phone} Telefon</button><button class="btn ghost" data-a="board">${ICON.notes} Pano</button></div><button class="btn ghost" data-a="shop">${ICON.coin} Harcamalar</button><button class="btn ghost" data-a="cal">${ICON.cal} Duruşma takvimi</button><div class="mrow"><button class="btn ghost" data-a="snd"></button><button class="btn ghost" data-a="spd"></button></div><div class="mrow"><button class="btn ghost" data-a="how">Rehber</button><button class="btn ghost" data-a="ach">${ICON.star} Başarımlar</button></div><button class="btn ghost" data-a="home">Ana menüye dön</button><button class="btn" data-a="x">Kapat</button></div>`);
+  const upd = () => { d.querySelector('[data-a=snd]').innerHTML = (Sfx.muted ? ICON.mute : ICON.sound) + (Sfx.muted ? ' Ses kapalı' : ' Ses açık'); d.querySelector('[data-a=spd]').textContent = Settings.fast ? 'Yazı: hızlı' : 'Yazı: normal'; $$('.btn svg', d).forEach(s => { s.style.width = '20px'; s.style.height = '20px'; }); };
   upd();
   d.addEventListener('click', e => {
     e.stopPropagation(); const b = e.target.closest('[data-a]'); if (!b) return; const a = b.dataset.a;
@@ -1813,6 +1845,7 @@ function menuView() {
     else if (a === 'cal') calendarView();
     else if (a === 'ach') achView();
     else if (a === 'phone') phoneHub();
+    else if (a === 'shop') { closeOv(d); shopView(); }
     else if (a === 'board') boardView();
     else if (a === 'home') location.reload();
     else closeOv(d);
@@ -1820,14 +1853,14 @@ function menuView() {
 }
 async function disclaimer() {
   if (AUTO) return;
-  const d = overlay(`<div class="discl" role="dialog" aria-label="Uyarı"><div class="discl-em">${sirkiyeEmblem()}</div><h3>Bu bir kurgudur</h3><p>Oyun, hayali bir ülke olan <b>Kayra Cumhuriyeti</b>'nde geçer.</p><p>Kişiler, kurumlar, şehirler, davalar ve olaylar tamamen hayal ürünüdür. Gerçek kişi, kurum ya da olaylarla hiçbir ilgisi yoktur; benzerlikler tesadüftür.</p><p class="discl-s">Oyundaki kanun maddeleri Kayra kanunlarıdır; hukuki bilgi ya da tavsiye değildir.</p><button class="btn">Anladım</button></div>`);
+  const d = overlay(`<div class="discl" role="dialog" aria-label="Uyarı"><div class="discl-em">${sirkiyeEmblem()}</div><h3>Bu bir kurgudur</h3><p>Oyun, hayali bir ülke olan <b>Frigya Cumhuriyeti</b>'nde geçer.</p><p>Kişiler, kurumlar, şehirler, davalar ve olaylar tamamen hayal ürünüdür. Gerçek kişi, kurum ya da olaylarla hiçbir ilgisi yoktur; benzerlikler tesadüftür.</p><p class="discl-s">Oyundaki kanun maddeleri Frigya kanunlarıdır; hukuki bilgi ya da tavsiye değildir.</p><button class="btn">Anladım</button></div>`);
   await waitClick(d.querySelector('.btn')); await closeOv(d);
 }
 async function titleScreen() {
   $('#hud').classList.add('off'); tools(false);
   if (AUTO) return 'new';
   const has = !!(store.get(SAVE) || {}).m;
-  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Nasıl oynanır?</button><button class="btn ghost sm" data-a="ach">Başarımlar</button></div><p class="ttl-foot">Kurgudur. Kayra hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
+  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Nasıl oynanır?</button><button class="btn ghost sm" data-a="ach">Başarımlar</button></div><p class="ttl-foot">Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
   for (;;) {
     const b = await waitPick(d, '[data-a]'); const a = b.dataset.a; Sfx.init();
     if (a === 'how') { await howto(); continue; }
@@ -2146,7 +2179,7 @@ const CASES = [
   actions: [
     { id: 'tutanak', icon: 'doc', label: 'Arama tutanağını incele', sub: 'Aracın bagajı', exhibit: { t: 'doc', title: 'ARAMA VE EL KOYMA TUTANAĞI', sub: 'İl Emniyet Müdürlüğü · 20.09.2026', lines: ['Şüpheli Haldun SEZER\'e ait 06 HS 2210 plakalı araçta olağan yol kontrolü sırasında arama yapılmıştır.', 'Bagajda bir adet 9 mm tabanca ele geçirilmiştir.', 'Hâkim kararı / yazılı emir: —', 'Gecikmesinde sakınca gerekçesi: —'], hl: [2, 3] },
       lines: [['ic', 'Hâkim kararı yok. Savcılığın yazılı emri yok. “Gecikmesinde sakınca” gerekçesi bile yazılmamış.'], ['ic', 'Anayasa açık: Kanuna aykırı olarak elde edilmiş bulgular delil olarak kabul edilemez.']],
-      note: 'Arama kararsız yapılmış: Tabanca hukuka aykırı delil (Kayra Anayasası m.38).' },
+      note: 'Arama kararsız yapılmış: Tabanca hukuka aykırı delil (Frigya Anayasası m.38).' },
     { id: 'sanik', icon: 'speak', label: 'Sanığı dinle', sub: 'Haldun Sezer', stand: 'haldun',
       lines: [['haldun', 'Rıza otuz yıllık dostumdu. O gece Boğazkent\'teydim, evimde. Eşim de şahittir.'], ['haldun', 'Tabanca mı? Arabam o hafta iki gün serviste kaldı. Kim koyduysa...', { e: 'smug' }]],
       qs: [
@@ -2388,7 +2421,7 @@ const EVENTS = [
   { id: 'gosteri', when: g => g.caseIdx === 1, who: 'ada', text: '{ebvcm}, yarın akşam okulda gösterimiz var! Ben ağaç oluyorum. Geleceksin, değil mi?', ch: [
     { l: 'Söz, en önde olacağım', fx: { aile: 10 }, after: 'Ada boynuna sarılıp “En güzel ağaç ben olacağım” diyor.' },
     { l: 'Dosyalar birikti, çalışmam lazım', fx: { aile: -8 }, extraTime: 1, promise: 1, after: 'Gece yarısına kadar dosya okudun. Yarınki duruşmada daha fazla zamanın olacak.' }] },
-  { id: 'baris_haber', when: g => g.plan && g.plan.includes('kan') && g.caseIdx <= 4, who: 'deniz', text: 'Barış yine bir işe girmiş, çok para kazanıyormuş. Emekli teyzelere “yatırım danışmanlığı”... Bilmiyorum, içim rahat değil.', ch: [
+  { id: 'baris_haber', when: g => g.plan && g.plan.includes('kan') && g.caseIdx <= 12, who: 'deniz', text: 'Barış yine bir işe girmiş, çok para kazanıyormuş. Emekli teyzelere “yatırım danışmanlığı”... Bilmiyorum, içim rahat değil.', ch: [
     { l: 'Bir konuşayım onunla', fx: { aile: 3 }, after: 'Barış telefonu açmadı.' },
     { l: 'Büyüdü artık, karışmayalım', fx: {}, after: 'Deniz iç çekip pencereye dönüyor.' }] },
   { id: 'deniz_cekil', after: 'kan', when: g => g.flags.kanV === 'cekil', who: 'deniz', text: 'Kızgınım. Ama dün gece düşündüm... Sen bakmasan başkası bakacaktı. Belki de doğrusu buydu.', ch: [
@@ -2397,7 +2430,7 @@ const EVENTS = [
     { l: 'Özür dilerim', fx: { aile: 4 } }, { l: 'Kanun buydu', fx: { aile: -5 } }] },
   { id: 'deniz_ber', after: 'kan', when: g => g.flags.kanV === 'ber', who: 'deniz', text: 'Sana nasıl teşekkür edeceğimi bilmiyorum. Annem bütün gün ağladı, bu sefer sevinçten.', ch: [
     { l: 'Bir daha olmayacak', fx: { aile: 4, vicdan: -2 } }, { l: 'Sus, kimse duymasın', fx: { aile: 2, vicdan: -4 } }] },
-  { id: 'kopru_uyari', when: g => g.caseIdx === 5, who: 'selcuk', text: 'Köprü dosyası sana düşmüş. Dikkatli ol; bu dosya ya kariyer yapar ya da bitirir. Benden duymuş olma.', ch: [
+  { id: 'kopru_uyari', when: g => g.caseIdx === 10, who: 'selcuk', text: 'Köprü dosyası sana düşmüş. Dikkatli ol; bu dosya ya kariyer yapar ya da bitirir. Benden duymuş olma.', ch: [
     { l: 'Teşekkürler', fx: {} }, { l: 'Kimden duymamış olayım?', fx: { devlet: -2 }, after: 'Telefonu kapattı.' }] },
   { id: 'yusuf_mektup', when: g => ['tck147', 'hagb'].includes(g.flags.mamaV), who: 'yusuf', expr: 'happy', text: 'Sayın Başkan, kızım artık iyi. Bir inşaatta iş buldum. Size dua ediyoruz. — Yusuf Demir', ch: [{ l: 'Mektubu çekmeceye koy', fx: { aile: 2, vicdan: 4 } }] },
   { id: 'emre_anne', when: g => g.flags.vitrinV === 'ber', who: 'hatice', text: 'Oğlumu bana geri verdin. Allah da seni ailene bağışlasın.', ch: [{ l: 'Elini tut', fx: { kamuoyu: 2, vicdan: 4 } }] },
@@ -2423,7 +2456,7 @@ const EVENTS = [
     { l: 'Alalım', fx: { para: -8, aile: 6 } }, { l: 'Şimdilik bilgisayarı birlikte kullanalım', fx: { aile: -3 } }] },
   { id: 'kart', who: 'banka', text: 'Kredi kartınızın son ödeme günü bugün. Ödenmeyen tutara gecikme faizi uygulanacaktır.', ch: [
     { l: 'Tamamını öde', fx: { para: -6 } }, { l: 'Asgari tutarı öde', fx: { para: -2 }, set: { debt: 1 }, after: 'Faiz işlemeye devam ediyor...' }] },
-  { id: 'torpil', chance: .35, when: g => g.caseIdx <= 4, who: 'rifat', text: 'Benim oğlanın bir trafik davası var, senin adliyede. Bir göz atıversen, senden ne çıkar?', ch: [
+  { id: 'torpil', chance: .35, when: g => g.caseIdx <= 10, who: 'rifat', text: 'Benim oğlanın bir trafik davası var, senin adliyede. Bir göz atıversen, senden ne çıkar?', ch: [
     { l: 'Olmaz Rıfat Amca', fx: { aile: -5, vicdan: 3 }, after: 'Akrabalar arasında “kendini bir şey sanıyor” diye konuşuluyor.' },
     { l: 'Bir bakarım', fx: { aile: 4, vicdan: -6 }, set: { torpil: 1 } }] },
   { id: 'necmi_borc', when: g => g.borc >= 20, who: 'necmi', text: g => `Borcun ${TL(g.borc)} oldu Sayın Başkan. Acelemiz yok... Şimdilik.`, ch: g => [
@@ -2500,7 +2533,7 @@ const NEWS = [
 
 /* Quick files on the morning docket: read, decide, next. */
 const SERI = [
-  { id: 'cek', day: 1, no: '2026/1402', t: 'Karşılıksız Çek', crime: 'Karşılıksız çek keşide etme · Kayra Çek Kanunu m.5', who: 'Orhan Uçar, 52, lokantacı',
+  { id: 'cek', day: 1, no: '2026/1402', t: 'Karşılıksız Çek', crime: 'Karşılıksız çek keşide etme · Frigya Çek Kanunu m.5', who: 'Orhan Uçar, 52, lokantacı',
     facts: ['Sanığın verdiği 180 bin ₺\'lik çek, bankaya ibrazda karşılıksız çıktı.', 'Sanık, hüküm verilmeden önce çek bedelini faiziyle birlikte ödedi.', 'Alacaklı ödemeyi aldığını dekontla belgeledi.'],
     talep: 'Savcı: “Suç tamamlanmıştır. Sanığın cezalandırılmasını talep ederim.”',
     opts: [
@@ -2552,13 +2585,13 @@ const SERI = [
     opts: [
       { l: 'Mahkûmiyet', s: '4 yıl hapis', ok: true, why: 'Deliller tam: loglar, e-postalar, bin liralık “tesadüf”. Firma ise yine dosyanın dışında kaldı.', fx: { kamuoyu: 2 }, set: { karahan1: 1 } },
       { l: 'Beraat', s: 'Kast ispatlanamadı', ok: false, why: 'Teknik deliller kesin. İstinaf, “delil değerlendirmesi hatalı” diyerek bozdu.', fx: { kamuoyu: -3 } }] },
-  { id: 'ogretmen', day: 5, no: '2026/1512', t: 'Çatı', crime: 'Kamu görevlisine hakaret · CK 125/3', who: 'Nazan Ekin, 44, fen bilgisi öğretmeni',
+  { id: 'ogretmen', political: 1, no: '2026/1512', t: 'Çatı', crime: 'Kamu görevlisine hakaret · CK 125/3', who: 'Nazan Ekin, 44, fen bilgisi öğretmeni',
     facts: ['Öğretmen, sosyal medyada okulun çöken çatısının fotoğrafını paylaştı.', 'Altına şunu yazdı: “Çatı çökerken Valilik hâlâ toplantıda. Çocuklarımız beklesin.”', 'Valilik hukuk müşaviri duruşmada. Telefonuna sabah bir mesaj düştü: “Bu dosyayı önemsiyoruz.”'],
     talep: 'Savcı: “Kamu görevlilerinin itibarını zedeleyen paylaşım hakaret niteliğindedir.”',
     opts: [
-      { l: 'Mahkûmiyet, HAGB', s: 'Sicile işlemez, ders olur', ok: false, why: 'Sert ama gerçeğe dayanan eleştiri hakaret değildir. İstinaf ifade özgürlüğüne aykırı buldu.', fx: { devlet: 4, kamuoyu: -4, vicdan: -4 } },
+      { l: 'Mahkûmiyet, HAGB', s: 'Sicile işlemez, ders olur', dev: 1, ok: false, why: 'Sert ama gerçeğe dayanan eleştiri hakaret değildir. İstinaf ifade özgürlüğüne aykırı buldu.', fx: { devlet: 4, kamuoyu: -4, vicdan: -4 } },
       { l: 'Beraat', s: 'Eleştiri, hakaret değil', ok: true, why: 'Eleştiri hakkı. Valilik memnun değil; okulun çatısı ise ertesi hafta onarıldı.', fx: { devlet: -4, kamuoyu: 4 } }] },
-  { id: 'kopek', day: 5, no: '2026/1520', t: 'Havalı Tüfek', crime: 'Hayvana eziyet · Kayra Hayvanları Koruma Kanunu', who: 'Erdal Kınık, 50',
+  { id: 'kopek', day: 5, no: '2026/1520', t: 'Havalı Tüfek', crime: 'Hayvana eziyet · Frigya Hayvanları Koruma Kanunu', who: 'Erdal Kınık, 50',
     facts: ['Sanık, sitenin bahçesindeki sokak köpeğini havalı tüfekle vurdu; köpek bir gözünü kaybetti.', 'Olay anı komşunun telefon kaydında. Veteriner raporu dosyada.', 'Sanık: “Çocuklara saldırıyordu.” Hiçbir tanık bunu doğrulamıyor.'],
     talep: 'Savcı: “Sanığın cezalandırılmasını talep ederim.”',
     opts: [
@@ -2603,7 +2636,7 @@ const NOBET = [
 Object.assign(CH, {
   ilgaz: { name: 'Kenan Ilgaz', role: 'Boğazkent Büyükşehir Belediye Başkanı · tutuklu', expr: 'calm', p: { skin: SK.light, hair: { s: 'side', c: HC.salt }, glasses: 'rect', age: 2, jaw: 'square', outfit: { t: 'suit', c: '#1f2a3d', s: '#f1ede4', tie: '#6b1f2a' } } },
   sedat: { name: 'Sedat Kaplan', role: 'İtirafçı tanık · eski iştirak müdürü', expr: 'scared', p: { skin: SK.tan, hair: { s: 'balding', c: HC.dark }, beard: 'stubble', age: 1, jaw: 'round', fat: 1, outfit: { t: 'suitopen', c: '#3a3a3a', s: '#d9d4c8' } } },
-  reis: { name: 'Tahsin Varol', role: 'Kayra Cumhurbaşkanı', sil: true, p: { skin: SK.tan, hair: { s: 'balding', c: HC.salt }, beard: 'mustache', age: 2, jaw: 'square', outfit: { t: 'suit', c: '#111', s: '#eee', tie: '#222' } } },
+  reis: { name: 'Tahsin Varol', role: 'Frigya Cumhurbaşkanı', sil: true, p: { skin: SK.tan, hair: { s: 'balding', c: HC.salt }, beard: 'mustache', age: 2, jaw: 'square', outfit: { t: 'suit', c: '#111', s: '#eee', tie: '#222' } } },
   arda: { name: 'Arda Yılmaz', role: 'Sanık · mühendislik öğrencisi, 21', expr: 'scared', p: { skin: SK.olive, hair: { s: 'messy', c: HC.black }, jaw: 'narrow', outfit: { t: 'jacket', c: '#22252b', s: '#3a3d44' } } },
   melis: { name: 'Melis Ekinci', role: 'Sanık · hukuk öğrencisi, 20', expr: 'stern', p: { skin: SK.light, hair: { s: 'long', c: '#5a3018' }, jaw: 'oval', glasses: 'round', outfit: { t: 'sweater', c: '#6b2f3a' } } },
   hakan: { name: 'Hakan Er', role: 'Polis memuru · müşteki', expr: 'stern', p: { skin: SK.tan, hair: { s: 'buzz', c: HC.dark }, beard: 'stubble', jaw: 'square', outfit: { t: 'uniform', c: '#1c2a44' } } }
@@ -2613,7 +2646,7 @@ Object.assign(CH, {
 function mayorGundem(day, final) {
   const M = G.mayor || {};
   if (final) return M.removed ? { who: 'ilgaz', head: 'Ilgaz davası yeni heyette sürüyor', t: 'Dosyadan el çektirilen hâkimin yerine gelen heyet, ilk celsede tutukluluğun devamına karar verdi. Duruşma üç ay sonraya ertelendi.' }
-    : { who: 'ilgaz', head: 'Karar bozuldu, dava yeniden başlıyor', t: 'Üst mahkeme, Ilgaz dosyasındaki hükmü “eksik inceleme” gerekçesiyle bozdu. Dava yeni bir heyette yeniden görülecek. Başkan tutuklu kalmaya devam ediyor.' };
+    : { who: 'ilgaz', head: 'Ilgaz kararı onandı, dava bitmedi', t: 'Üst mahkeme 12 yıllık cezayı onadı. Avukatlar Anayasa Mahkemesi\'ne başvurdu; muhalefet yeniden yargılama istiyor. Dosya kapanmadı, yalnızca el değiştirdi.' };
   const L = {
     1: { who: 'ilgaz', head: 'Büyükşehir\'de ihale soruşturması', t: 'Başsavcılık, Boğazkent Büyükşehir Belediyesi\'ndeki ihalelerle ilgili soruşturmaya gizlilik kararı getirdi. Başkan Ilgaz: “Saklayacak hiçbir şeyimiz yok.”' },
     2: { who: 'ilgaz', head: 'Şafak operasyonu: 48 gözaltı', t: 'Ekipler sabah 05.30\'da Başkan Kenan Ilgaz\'ın evine girdi. Belediye binası önünde toplanan kalabalığa biber gazıyla müdahale edildi.' },
@@ -2650,11 +2683,11 @@ NEWS.push(
 );
 
 SERI.push(
-  { id: 'karikatur', day: 7, no: '2027/0012', t: 'Karikatür', crime: 'Cumhurbaşkanına hakaret · CK 299', who: 'Şevket Durmaz, 71, emekli öğretmen',
+  { id: 'karikatur', political: 1, no: '2027/0012', t: 'Karikatür', crime: 'Cumhurbaşkanına hakaret · CK 299', who: 'Şevket Durmaz, 71, emekli öğretmen',
     facts: ['Sanık, sosyal medyada Cumhurbaşkanı\'nı köprü kurdelesi keserken makas yerine kepçeyle çizen bir karikatür paylaştı.', 'Paylaşımın altında küfür ya da aşağılayıcı bir söz yok.', 'Duruşma salonunda bir avukat “Cumhurbaşkanlığı adına” izliyor.'],
     talep: 'Savcı: “Paylaşım, makamın saygınlığını zedelemiştir. Cezalandırılmasını talep ederim.”',
     opts: [
-      { l: 'Mahkûmiyet, HAGB', s: '11 ay 20 gün, geri bırakılır', ok: false, why: 'Hiciv ve eleştiri, sert de olsa ifade özgürlüğünün içindedir. İstinaf bozdu; Şevket Hoca karikatürü çerçeveletip duvarına astı.', fx: { devlet: 4, kamuoyu: -4, vicdan: -4 } },
+      { l: 'Mahkûmiyet, HAGB', s: '11 ay 20 gün, geri bırakılır', dev: 1, ok: false, why: 'Hiciv ve eleştiri, sert de olsa ifade özgürlüğünün içindedir. İstinaf bozdu; Şevket Hoca karikatürü çerçeveletip duvarına astı.', fx: { devlet: 4, kamuoyu: -4, vicdan: -4 } },
       { l: 'Beraat', s: 'Hiciv, hakaret değil', ok: true, why: 'Doğru: Eleştiri ve mizah. Salondaki avukat bir şeyler not etti ve sessizce çıktı.', fx: { devlet: -5, kamuoyu: 4 } }] },
   { id: 'elektrik', day: 7, no: '2027/0019', t: 'Kaçak Hat', crime: 'Elektrik hırsızlığı · CK 163', who: 'Gülay Tekin, 39, üç çocuk annesi',
     facts: ['Sanık, sayaçtan önce hat çekerek dört ay kaçak elektrik kullandı.', 'Faturalar aylık 4.800 ₺\'yi geçince kesinti olmuştu; ev kış ortasında ısınamıyordu.', 'Sanık, kovuşturma başladıktan sonra ama hükümden önce kurumun zararını taksitle ödedi.'],
@@ -2674,11 +2707,11 @@ SERI.push(
     opts: [
       { l: 'Mahkûmiyet', s: '4 yıl 2 ay hapis', ok: true, why: 'Kamera kaydı açık. Şaka diyen de pek gülmüyordu.', fx: { kamuoyu: 2 } },
       { l: 'Beraat', s: 'Ciddi bir teklif değildi', ok: false, why: 'Para elde, cümle kayıtta. İstinaf bozdu.', fx: { suphe: 4 } }] },
-  { id: 'aileler', day: 9, no: '2027/0047', t: 'Adliye Önünde Nöbet', crime: 'Toplantı ve Gösteri Kanunu\'na muhalefet', who: '12 sanık · gözaltındaki öğrencilerin anne babaları',
+  { id: 'aileler', political: 1, no: '2027/0047', t: 'Adliye Önünde Nöbet', crime: 'Toplantı ve Gösteri Kanunu\'na muhalefet', who: '12 sanık · gözaltındaki öğrencilerin anne babaları',
     facts: ['On iki veli, adliye önünde 10 dakikalık bir basın açıklaması okudu.', 'Yol kapanmadı, slogan atılmadı, kimse yaralanmadı.', 'Valilik yasağı açıklamadan bir saat önce yayımlanmıştı.'],
     talep: 'Savcı: “Yasağa rağmen toplanmışlardır.”',
     opts: [
-      { l: 'Mahkûmiyet', s: 'Her birine 1 yıl 6 ay', ok: false, why: 'Barışçıl, kısa bir basın açıklaması. Ölçüsüz ceza istinafta bozuldu.', fx: { devlet: 3, kamuoyu: -6, vicdan: -5 } },
+      { l: 'Mahkûmiyet', s: 'Her birine 1 yıl 6 ay', dev: 1, ok: false, why: 'Barışçıl, kısa bir basın açıklaması. Ölçüsüz ceza istinafta bozuldu.', fx: { devlet: 3, kamuoyu: -6, vicdan: -5 } },
       { l: 'Beraat', s: 'Barışçıl açıklama, suç değil', ok: true, why: 'Doğru: Toplanma hakkı. Veliler salonu alkışla terk etti; mübaşir susturamadı.', fx: { devlet: -3, kamuoyu: 4 } }] },
   { id: 'otopark', day: 9, no: '2027/0052', t: 'Otopark Fişleri', crime: 'Zimmet · CK 247', who: 'Fikret Demirci, 52, belediye otopark görevlisi',
     facts: ['Görevli, iki yıl boyunca fiş kesmeden park ücreti aldı.', 'Kamera kayıtları ve kasa açıkları bilirkişi raporuyla uyumlu: 380 bin ₺.', 'Savunma: “Herkes yapıyordu; ben sadece yakalandım.”'],
@@ -2702,7 +2735,7 @@ SERI.push(
 
 /* ---------- day 7: the journalist ---------- */
 CASES.push({
-  id: 'belgeler', title: 'Belgeler', no: '2027/009', crime: 'Gizli belgeleri açıklama (CK 329)',
+  id: 'belgeler', political: 1, title: 'Belgeler', no: '2027/009', crime: 'Gizli belgeleri açıklama (CK 329)',
   def: 'cem', lawyer: 'kerem', cmp: 'tarik', detained: true, audience: .9, tone: 'morning', time: 4, clock: 570, seed: 23,
   info: [['Sanık', 'Cem Arslan, 38, Şehir Postası muhabiri'], ['Talep', '8 yıla kadar hapis'], ['Durum', '41 gündür tutuklu'], ['Müşteki', 'Emniyet Müdürlüğü']],
   summary: 'Cem Arslan, Dereboyu köprüsünün denetim raporunu ve Lale kulübüne yapılan baskından önceki emniyet yazışmalarını yayımladı. İki belge de “GİZLİ” damgalı. İlk baskıda bir sivil polisin kod adı okunuyordu; haber iki saat sonra düzeltildi.',
@@ -2849,7 +2882,7 @@ CASES.push({
 
 /* ---------- day 9: the square ---------- */
 CASES.push({
-  id: 'meydan', title: 'Meydan', no: '2027/033', crime: 'Polise direnme ve yaralama · Toplantı ve Gösteri Kanunu\'na muhalefet',
+  id: 'meydan', political: 1, title: 'Meydan', no: '2027/033', crime: 'Polise direnme ve yaralama · Toplantı ve Gösteri Kanunu\'na muhalefet',
   defs: ['arda', 'melis'], def: 'arda', lawyer: 'elif', cmp: 'hakan', detained: true, audience: 1, tone: 'evening', time: 5, clock: 600, seed: 52,
   info: [['Sanık 1', 'Arda Yılmaz, 21, polise saldırı'], ['Sanık 2', 'Melis Ekinci, 20, izinsiz gösteri'], ['Olay', 'Ilgaz eylemi, Saat Kulesi Meydanı'], ['Müşteki', 'Polis memuru Hakan Er']],
   summary: 'Ilgaz\'ın tutuklanmasının ardından düzenlenen gösteride Arda Yılmaz\'ın bayrak sopasıyla polis memuru Hakan Er\'i yaraladığı, Melis Ekinci\'nin ise yasağa rağmen kalabalığı yönlendirdiği iddia ediliyor. İkisi de 23 gündür tutuklu.',
@@ -2972,7 +3005,7 @@ CASES.push({
     if (v === 'mahk' && !G.frozen && G.kademe < 3) { G.kademe = 3; G.maas = 40; extra.push({ k: 'devlet', d: 4, t: 'Kararname: 3. kademe. Liste kurşun kalemle yazılmamış meğer.' }); }
     if (v === 'ertele') { G.flags.cark3 = 1; extra.push({ k: 'kamuoyu', d: 6, t: 'Lale ortaklarının adı ilk kez bir mahkeme kararında geçti.' }); }
     const reasons = judge(S, { legal: true, vic: { mahk: -12, ihmal: 8, ber: 2, ertele: 6 }[v], dev: v === 'mahk', kam: v !== 'mahk', extra }).slice(1);
-    const ist = v === 'mahk' ? { cls: 'no', text: 'Üst mahkeme hükmü “eksik inceleme” gerekçesiyle bozdu: Lale bağlantısı araştırılmamış. Dava yeniden başlayacak; Ilgaz tutuklu.' }
+    const ist = v === 'mahk' ? { cls: 'ok', text: 'Karar onandı. Avukatlar Anayasa Mahkemesi\'ne başvurdu; dava bitmedi ama senin kararın ayakta.' }
       : { cls: 'no', text: 'Karar yazılmadan Kurul seni dosyadan aldı. Yeni heyet ilk celsede tutukluluğun devamına karar verdi. Dava sürüyor.' };
     const P = {
       mahk: { kick: 'Ilgaz davası', head: 'Ilgaz\'a 12 yıl', sub: 'Avukatlar: “Delil yok, karar var.” Cumhurbaşkanı Varol: “Yargı işini yaptı”', body: 'Mahkeme, tutuklu başkan Kenan Ilgaz\'ı 12 yıl hapis cezasına çarptırdı.\nKarar okunurken iki kalabalık da sustu.', photo: 'ilgaz', expr: 'calm' },
@@ -2981,7 +3014,7 @@ CASES.push({
       ertele: { kick: 'Ilgaz davası', head: 'Lale\'nin ortakları kim?', sub: 'Hâkimin suç duyurusu kararından saatler sonra dosyadan el çektirildi', body: 'Mahkeme, para izinin uğradığı Lale Eğlence Ltd.\'nin ortakları hakkında suç duyurusunda bulundu. Aynı akşam hâkim dosyadan alındı.\nŞehrin büyük aileleri açıklama yapmadı.', photo: 'reis' }
     };
     const R = v === 'mahk' ? [['ic', 'Ilgaz kalkıyor, sana dönüp hafifçe başını eğiyor. Selam mı, veda mı, anlamıyorsun.'], ['ilgaz', 'Söylemiştim. Bitmeyecek.', { e: 'calm' }]] : [['@sfx', 'murmur'], ['katip', 'Başkanım... Kurul\'dan bir yazı geldi. Dosya... dosya bizden alınmış.', { e: 'scared' }], ['ic', 'Kararını okumana bile izin vermediler.']];
-    return { label: { mahk: 'Mahkûmiyet (bozuldu)', ihmal: 'El çektirildin', ber: 'El çektirildin', ertele: 'El çektirildin' }[v], legal: null, ist, sicil: 0, reasons, paper: P[v], react: R, epi: 'Dava hâlâ sürüyor.', flag: { ilgaz2V: v } };
+    return { label: { mahk: 'Mahkûmiyet (onandı)', ihmal: 'El çektirildin', ber: 'El çektirildin', ertele: 'El çektirildin' }[v], legal: null, ist, sicil: 0, reasons, paper: P[v], react: R, epi: 'Dava hâlâ sürüyor.', flag: { ilgaz2V: v }, sicilX: v === 'mahk' ? 2 : 0 };
   }
 });
 
@@ -2992,7 +3025,7 @@ EVENTS.push(
     { l: 'Basına açıklama yap', fx: { devlet: -16, kamuoyu: 12 }, set: { elcek: 1 }, after: 'Açıklaman bütün kanallarda. Kurul ise “disiplin soruşturması” başlattı.' }] },
   { id: 'elcek_uyari', after: 'ilgaz1', when: g => g.mayor && g.mayor.displeased === 1, who: 'selcuk', text: 'Bak, dost olarak söylüyorum. Erteleme kararı yukarıda hiç sevilmedi. Bir dahakine ya karar verirsin ya da dosya senden alınır.', ch: [
     { l: 'Anladım', fx: { devlet: 2 } }, { l: 'Hukuk neyi gerektiriyorsa', fx: { devlet: -4, vicdan: 2 } }] },
-  { id: 'ilgaz_es', after: 'meydan', when: g => g.mayor && !g.mayor.removed, who: 'bilinmeyen', text: 'Yarın Ilgaz kararı. Liste masanda olacak. Doğru kararı ver, Ada iyi bir okula gitsin.', ch: [
+  { id: 'ilgaz_es', when: g => g.caseIdx === 22 && g.mayor && !g.mayor.removed, who: 'bilinmeyen', text: 'Yarın Ilgaz kararı. Liste masanda olacak. Doğru kararı ver, Ada iyi bir okula gitsin.', ch: [
     { l: 'Mesajı sil', fx: { vicdan: 1 } }, { l: 'Ekran görüntüsü al', fx: { suphe: 2 }, set: { ss: 1 } }] }
 );
 
@@ -3236,6 +3269,229 @@ Object.assign(TEASER, {
   atolye: { head: 'Bodrum katı davası', sub: '15 yaşındaki Yasin\'in öldüğü atölye yangınında patron ve ustabaşı yargılanıyor.' }
 });
 
+/* ---------- the file generator: hundreds of ordinary files, each a little different ---------- */
+const GN = {
+  m: ['Ahmet', 'Mehmet', 'Mustafa', 'Hüseyin', 'Hasan', 'İbrahim', 'Murat', 'Ömer', 'Ali', 'Yusuf', 'Ramazan', 'Osman', 'Halil', 'Süleyman', 'Kemal', 'Serkan', 'Oğuz', 'Tolga', 'Burak', 'Emre', 'Cem', 'Volkan', 'Ercan', 'Sinan', 'Kadir', 'Erdem', 'Fatih', 'Gökhan', 'Uğur', 'Yiğit'],
+  f: ['Ayşe', 'Fatma', 'Emine', 'Hatice', 'Zeynep', 'Elif', 'Merve', 'Esra', 'Büşra', 'Özlem', 'Derya', 'Sibel', 'Gül', 'Seda', 'Pınar', 'Tuğba', 'Hülya', 'Nur', 'Ebru', 'Aslı', 'Dilek', 'Gamze', 'Songül', 'Meltem', 'Ceren'],
+  s: ['Yılmaz', 'Kaya', 'Demir', 'Şahin', 'Çelik', 'Yıldız', 'Yıldırım', 'Öztürk', 'Aydın', 'Özdemir', 'Arslan', 'Doğan', 'Kılıç', 'Aslan', 'Çetin', 'Kara', 'Koç', 'Kurt', 'Özkan', 'Şimşek', 'Polat', 'Erdoğdu', 'Tekin', 'Uysal', 'Gündoğdu', 'Bozkurt', 'Karaca', 'Akın', 'Taş', 'Altun'],
+  yer: ['Kıyıbaşı', 'Sarıyar', 'Tepeüstü', 'Yeniköprü', 'Eskiliman', 'Kuleönü', 'Çınaraltı', 'Dereboyu', 'Karakaya', 'Saat Kulesi', 'Balıkpazarı', 'Yokuşbaşı', 'Fenerlik', 'İskele'],
+  is: ['garson', 'kurye', 'öğrenci', 'işsiz', 'inşaat işçisi', 'taksici', 'esnaf', 'emekli', 'memur', 'satış temsilcisi', 'aşçı', 'berber', 'şoför', 'öğretmen', 'hemşire']
+};
+const gR = a => a[Math.floor(Math.random() * a.length)], gRI = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const gPerson = (fem) => `${gR(fem ? GN.f : GN.m)} ${gR(GN.s)}`;
+const gWho = (fem, age, job) => `${gPerson(fem)}, ${age || gRI(19, 64)}${job === false ? '' : ', ' + (job || gR(GN.is))}`;
+const gTL = n => n.toLocaleString('tr-TR') + ' ₺';
+const gOpt = (l, s, ok, why, fx) => ({ l, s, ok, why, fx });
+const GEN = [
+  /* theft */
+  () => { const v = gRI(0, 2), shop = gR(['markette', 'eczanede', 'giyim mağazasında', 'teknoloji mağazasında']), item = gR(['kulaklık', 'parfüm', 'mont', 'tıraş makinesi', 'peynir ve zeytin', 'bebek bezi']), val = v === 2 ? gRI(60, 140) : gRI(900, 6400);
+    return { t: v === 2 ? 'Bir Somun' : 'Raf Arası', crime: 'Hırsızlık · CK 141', who: gWho(Math.random() < .4),
+      facts: v === 0 ? [`Sanık ${gR(GN.yer)}'daki bir ${shop} ${item} çaldı; değeri ${gTL(val)}.`, 'Mağaza kamerası yüzü net gösteriyor; ürün çıkışta üzerinde bulundu.', 'Sanık suçlamayı kabul etmiyor.']
+        : v === 1 ? [`${gR(GN.yer)}'daki bir ${shop} ${item} kayboldu; değeri ${gTL(val)}.`, 'Kamera kaydı bulanık; yüz seçilmiyor. Ürün sanıkta bulunmadı.', 'Tek delil, güvenlik görevlisinin “bu adamdı” sözü.']
+          : [`Sanık bir markette ${gR(['iki ekmek ve bir paket peynir', 'bir kutu süt ve makarna', 'çocuğu için bir paket bez'])} aldı, parasını ödemedi. Değeri ${gTL(val)}.`, 'Yakalanınca ürünleri iade etti. Üç aydır işsiz.', 'Mağaza şikâyetini geri çekmek istiyor.'],
+      talep: v === 2 ? 'Takdire bırakıyorum.' : 'Sanığın cezalandırılmasını talep ederim.',
+      opts: v === 0 ? [gOpt('Mahkûmiyet', '1 yıl hapis', true, 'Kamera ve ele geçen ürün. Karar yerinde.'), gOpt('Beraat', 'Delil yetersiz', false, 'Görüntü netti, ürün üzerindeydi. Bozuldu.')]
+        : v === 1 ? [gOpt('Mahkûmiyet', '1 yıl hapis', false, 'Bulanık görüntü ve tek bir “bu adamdı” mahkûmiyete yetmez. Bozuldu.', { vicdan: -3 }), gOpt('Beraat', 'Şüpheden sanık yararlanır', true, 'Doğru. Delil yetmiyordu.')]
+          : [gOpt('Mahkûmiyet', '1 yıl hapis', false, 'Değerin azlığı ve iade gözetilmeliydi. Bozuldu.', { vicdan: -4 }), gOpt('Ceza verilmesine yer olmadığı', 'Malın değeri çok az', true, 'Doğru. Kanun çok düşük değerli mallarda ceza vermemeye izin verir.', { vicdan: 2 })] }; },
+  /* snatching */
+  () => { const v = gRI(0, 1), fem = Math.random() < .5;
+    return { t: 'Kapkaç', crime: 'Yağma · CK 148', who: gWho(false, gRI(18, 30)),
+      facts: [`${gR(GN.yer)}'da ${fem ? 'bir kadının çantası' : 'bir yaşlı adamın telefonu'} motosikletli biri tarafından kapıldı.`, v ? 'Çalınan eşya sanığın evinde bulundu; parmak izi ve plaka kaydı eşleşiyor.' : 'Mağdur, sanığı karakolda yalnızca ona bakarak “tek kişilik teşhis”le tanıdı.', v ? 'Sanık “arkadaşım verdi” diyor; arkadaşın adını veremiyor.' : 'Eşya bulunamadı. Sanığın o saatte iş yerinde olduğunu iki kişi söylüyor.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: v ? [gOpt('Mahkûmiyet', '6 yıl 8 ay hapis', true, 'İz, eşya ve plaka. Karar yerinde.'), gOpt('Beraat', 'Teşhis zayıf', false, 'Teşhis değil, maddi deliller vardı. Bozuldu.')]
+        : [gOpt('Mahkûmiyet', '6 yıl 8 ay hapis', false, 'Tek kişilik teşhis usulsüzdür. Bozuldu.', { vicdan: -5 }), gOpt('Beraat', 'Teşhis usulsüz', true, 'Doğru. Şüpheden sanık yararlanır.')] }; },
+  /* fights */
+  () => { const v = gRI(0, 2), where = gR(['bir düğünde', 'trafikte', 'bir kahvehanede', 'site otoparkında', 'maç çıkışında']);
+    return { t: gR(['Kavga', 'Yumruk', 'Bir Laf Meselesi']), crime: 'Kasten yaralama · CK 86', who: `${gWho(false)} · Müşteki: ${gPerson(false)}`,
+      facts: [`İki kişi ${where} kavga etti; müştekinin ${gR(['kaşı açıldı', 'burnu kanadı', 'kolu morardı'])}.`, v === 0 ? 'Uzlaştırma raporu dosyada: Taraflar uzlaştı, müşteki şikâyetinden vazgeçti.' : v === 1 ? 'Kamera kaydında ilk yumruğu sanık atıyor. Taraflar uzlaşmadı.' : 'Kamera kaydında müşteki elinde kırık bir şişeyle sanığa yürüyor; sanık onu iterek düşürüyor.', 'Yara basit tıbbi müdahaleyle giderilebilecek düzeyde.'],
+      talep: v === 2 ? 'Takdire bırakıyorum.' : 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', '6 ay hapis', v === 1, v === 1 ? 'Kayıt açık, uzlaşma yok. Karar yerinde.' : v === 0 ? 'Uzlaşma gerçekleşmişti; dava düşmeliydi.' : 'Kırık şişeyle gelen birine karşı kendini savundu. Bozuldu.', v === 1 ? {} : { vicdan: -3 }),
+        gOpt('Davanın düşmesi', 'Uzlaşma', v === 0, v === 0 ? 'Doğru. Uzlaşma davayı düşürür.' : 'Uzlaşma yoktu. Bozuldu.'),
+        gOpt('Beraat', 'Meşru müdafaa', v === 2, v === 2 ? 'Doğru. Saldırıya karşı orantılı bir savunma.' : 'Saldırı yoktu. Bozuldu.')] }; },
+  /* threats */
+  () => { const v = gRI(0, 1);
+    return { t: 'Mesajlar', crime: 'Tehdit · CK 106', who: `${gWho(false)} · Müşteki: ${gPerson(true)}`,
+      facts: [`Sanığın müştekiye “${gR(['Seni bulurum', 'Bu iş burada bitmez', 'Evini biliyorum', 'Pişman olacaksın'])}” diye mesaj attığı iddia ediliyor.`, v ? 'Operatör kayıtları mesajların sanığın hattından gönderildiğini doğruluyor.' : 'Dosyada yalnızca ekran görüntüsü var. Görüntüdeki numara sanığa ait değil.', v ? 'Sanık: “Sinirliydim, ciddi değildim.”' : 'Sanık: “O numarayı hiç kullanmadım.” Operatör kaydı istenmemiş.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', '1 yıl hapis', !!v, v ? 'Operatör kaydı açık. Karar yerinde.' : 'Numara sanığa ait değildi. Bozuldu.', v ? {} : { vicdan: -3 }), gOpt('Beraat', 'Delil yetersiz', !v, v ? '“Ciddi değildim” savunma değildir. Bozuldu.' : 'Doğru. Delil sanığı göstermiyordu.')] }; },
+  /* insult */
+  () => { const v = gRI(0, 2);
+    return { t: gR(['Sosyal Medya', 'Apartman Grubu', 'Yorum']), crime: 'Hakaret · CK 125', who: `${gWho(Math.random() < .5)} · Müşteki: ${gPerson(Math.random() < .5)}`,
+      facts: v === 0 ? ['Sanık, müşteki hakkında bir mesaj grubunda ağır bir hakaret yazdı.', `Mesajın tarihi ${gRI(8, 11)} ay öncesi; müşteki mesajı yazıldığı gün görmüş.`, 'Şikâyet dilekçesi mesajdan çok sonra verilmiş.']
+        : v === 1 ? [`Sanık, ${gR(['belediyenin çöp hizmeti', 'apartman yönetiminin harcamaları', 'mahalle muhtarının icraatı'])} hakkında sert bir paylaşım yaptı.`, 'Paylaşımda küfür yok; “beceriksiz” ve “sorumsuz” kelimeleri var.', 'Müşteki itibarının zedelendiğini söylüyor.']
+          : ['Sanık, müşteriye kafe önünde ağır küfürler etti.', 'Üç tanık olayı aynı şekilde anlatıyor.', 'Şikâyet zamanında yapılmış; uzlaşma sağlanamadı.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', 'Adli para cezası', v === 2, v === 2 ? 'Tanıklar ve küfür açık. Karar yerinde.' : v === 0 ? 'Şikâyet süresi geçmişti. Bozuldu.' : 'Sert eleştiri hakaret değildir. Bozuldu.'),
+        gOpt('Davanın düşmesi', 'Şikâyet süresi geçmiş', v === 0, v === 0 ? 'Doğru. Altı aylık süre geçmişti.' : 'Şikâyet zamanında yapılmıştı. Bozuldu.'),
+        gOpt('Beraat', 'Eleştiri, hakaret değil', v === 1, v === 1 ? 'Doğru. Eleştiri hakkı.' : 'Bu bir eleştiri değildi. Bozuldu.')] }; },
+  /* online fraud */
+  () => { const v = gRI(0, 1), n = gRI(3, 11), it = gR(['ikinci el telefon', 'oyun konsolu', 'bisiklet', 'çocuk arabası', 'konser bileti']);
+    return { t: 'İlan', crime: 'Nitelikli dolandırıcılık · CK 158', who: gWho(Math.random() < .3, gRI(20, 45)),
+      facts: v ? [`Sanık internette ${it} ilanı verip ${n} kişiden para aldı; hiçbirine ürün göndermedi.`, 'Paraların hepsi sanığın hesabına yattı ve aynı gün çekildi.', 'IP kayıtları sanığın evini gösteriyor.']
+        : [`Sanık internette sattığı ${it} için para aldı ve kargoya verdi.`, 'Kargo kayboldu; kargo şirketinin kayıp tutanağı dosyada.', 'Sanık parayı iade etmeyi teklif etmiş; alıcı yine de şikâyetçi.'],
+      talep: v ? `Sanığın her mağdur için ayrı ayrı cezalandırılmasını talep ederim.` : 'Sanığın cezalandırılmasını talep ederim.',
+      opts: v ? [gOpt(`${n} ayrı mahkûmiyet`, `Her mağdur için 3 yıl`, true, `Her mağdur ayrı suç. Toplam ${n * 3} yıl. Karar yerinde.`), gOpt('Tek mahkûmiyet', '3 yıl', false, 'Mağdurlar farklı; her biri ayrı suç. Bozuldu.')]
+        : [gOpt('Mahkûmiyet', '3 yıl hapis', false, 'Kast yok; bu bir kargo kaybı. Bozuldu.', { vicdan: -3 }), gOpt('Beraat', 'Hukuki uyuşmazlık', true, 'Doğru. Alacak meselesi hukuk mahkemesinin işi.')] }; },
+  /* drugs */
+  () => { const v = gRI(0, 1);
+    return { t: v ? 'Paketler' : 'Park', crime: v ? 'Uyuşturucu ticareti · CK 188' : 'Uyuşturucu kullanma · CK 191', who: gWho(false, gRI(18, 34)),
+      facts: v ? ['Sanığın üzerinde 46 küçük paket ve hassas terazi bulundu.', 'Telefonunda müşterilerle yazışmalar var.', 'Sanık: “Hepsi benim kullanımım için.”'] : ['Sanık parkta, üzerinde tek kullanımlık miktarla yakalandı.', 'Sabıkası yok; ilk kez yakalanıyor.', 'Tedaviye istekli olduğunu söylüyor.'],
+      talep: v ? 'Sanığın ticaretten cezalandırılmasını talep ederim.' : 'Kanundaki imkânların değerlendirilmesini talep ederim.',
+      opts: v ? [gOpt('Ticaretten mahkûmiyet', '10 yıl hapis', true, 'Paketler, terazi, yazışmalar. Karar yerinde.'), gOpt('Kullanmaktan mahkûmiyet', '2 yıl', false, 'Terazi ve 46 paket “kişisel kullanım” değildir. Bozuldu.')]
+        : [gOpt('Mahkûmiyet', '2 yıl hapis', false, 'İlk kez yakalanan kullanıcı için tedavi ve denetim zorunluydu. Bozuldu.', { vicdan: -3 }), gOpt('Tedavi ve denetimli serbestlik', 'Kovuşturmanın ertelenmesi', true, 'Doğru. Kanun ilk seferde tedaviyi öngörür.', { vicdan: 2 })] }; },
+  /* drunk driving */
+  () => { const v = gRI(0, 1), pr = v ? (gRI(18, 26) / 10) : (gRI(5, 9) / 10);
+    return { t: 'Çevirme', crime: 'Trafik güvenliğini tehlikeye sokma · CK 179', who: gWho(Math.random() < .2),
+      facts: [`Sanık ${pr.toLocaleString('tr-TR')} promil alkollüyken araç kullanırken durduruldu.`, v ? 'Kamera kaydında araç şerit değiştirip kaldırıma çıkıyor; bir park hâlindeki aracı sıyırmış.' : 'Kaza yok, şerit ihlali yok; sıradan bir kontrolde durduruldu.', v ? 'Sanık kendini zor ayakta tutuyormuş.' : 'Ehliyetine idari olarak el konuldu ve para cezası kesildi.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', '1 yıl hapis', !!v, v ? 'Güvenli sürüş imkânı yoktu; tehlike somuttu. Karar yerinde.' : 'Somut tehlike yoktu; idari ceza verilmişti. Bozuldu.'), gOpt('Beraat', 'Somut tehlike yok', !v, v ? 'Kaldırıma çıkan araç somut tehlikedir. Bozuldu.' : 'Doğru. Bu bir idari kabahat.')] }; },
+  /* damage */
+  () => { const v = gRI(0, 1);
+    return { t: gR(['Cam', 'Kapı', 'Araba']), crime: 'Mala zarar verme · CK 151', who: gWho(false, gRI(18, 40)),
+      facts: [`Sanık ${gR(['komşusunun arabasının camını kırdı', 'bir dükkânın kepengini tekmeleyip büktü', 'belediye otobüs durağının camını kırdı'])}.`, v ? 'Zararı ilk duruşmadan önce ödedi; sabıkası yok.' : 'Zararı ödemedi; olaydan sonra “yine yaparım” diye paylaşım yaptı.', 'Olay anı kamerada.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', '6 ay hapis', !v, !v ? 'Kayıt açık, pişmanlık yok. Karar yerinde.' : 'Zarar ödenmiş, sabıka yok. HAGB değerlendirilmeliydi. Bozuldu.'), gOpt('Hükmün açıklanmasının geri bırakılması', 'HAGB', !!v, v ? 'Doğru. Zarar giderildi, sabıka yok.' : 'Zarar ödenmemişti; HAGB şartı yoktu. Bozuldu.')] }; },
+  /* home */
+  () => { const v = gRI(0, 1);
+    return { t: 'Anahtar', crime: 'Konut dokunulmazlığını ihlal · CK 116', who: gWho(Math.random() < .4),
+      facts: v ? ['Sanık, çıktığı evin eski anahtarıyla yeni kiracı yokken eve girdi.', '“Unuttuğum eşyaları almaya gittim” diyor.', 'Ev sahibi ve yeni kiracı şikâyetçi.'] : ['Sanık, komşusunun dairesinden tavana su aktığını görünce kapıyı çilingire açtırdı.', 'Daire sahibi yurt dışındaydı, telefona çıkmıyordu.', 'İçeride patlamış bir boru vardı.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', '1 yıl hapis', !!v, v ? 'Rıza yoktu. Karar yerinde.' : 'Zorunluluk hâli vardı. Bozuldu.'), gOpt('Beraat', v ? 'Kötü niyet yok' : 'Zorunluluk hâli', !v, v ? 'Başkasının evine izinsiz girmek niyetten bağımsız suçtur. Bozuldu.' : 'Doğru. Daha büyük bir zararı önledi.')] }; },
+  /* traffic accident */
+  () => { const v = gRI(0, 1);
+    return { t: 'Yaya Geçidi', crime: 'Taksirle yaralama · CK 89', who: gWho(Math.random() < .3),
+      facts: [`Sanığın aracı ${gR(GN.yer)}'da bir yayaya çarptı; yaya bacağından yaralandı.`, v ? 'Kavşak kamerası: Sanık kırmızı ışıkta geçiyor.' : 'Kavşak kamerası: Yaya, yeşil yanarken aniden yola fırlıyor; sanığın hızı normal.', 'Sanık olay yerinden ayrılmadı, ambulansı kendisi çağırdı.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet, HAGB', 'Adli para cezası', !!v, v ? 'Kırmızı ışık ihlali açık. Karar yerinde.' : 'Kusur yayadaydı. Bozuldu.'), gOpt('Beraat', 'Kusur yok', !v, v ? 'Kırmızı ışıkta geçmek kusurdur. Bozuldu.' : 'Doğru. Sanığın kusuru yoktu.')] }; },
+  /* resisting */
+  () => { const v = gRI(0, 1);
+    return { t: 'Karakol Önü', crime: 'Görevi yaptırmamak için direnme · CK 265', who: gWho(false),
+      facts: v ? ['Sanık, gözaltına alınırken polisi itip yumrukladı; polisin dudağı patladı.', 'Olay iki ayrı kamerada.', 'Sanık alkollüymüş.'] : ['Sanık, kimlik kontrolünde polise bağırdı, “neden ben” diye itiraz etti.', 'Vurma, itme ya da tehdit yok.', 'Polis tutanağında “direndi” yazıyor; kamera kaydı tutanakla uyuşmuyor.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', '1 yıl hapis', !!v, v ? 'Cebir açık. Karar yerinde.' : 'Bağırmak direnme değildir. Bozuldu.', v ? {} : { vicdan: -3 }), gOpt('Beraat', 'Cebir ya da tehdit yok', !v, v ? 'Yumruk cebirdir. Bozuldu.' : 'Doğru. Tutanak kayıtla çelişiyordu.')] }; },
+  /* animals */
+  () => { const v = gRI(0, 1);
+    return { t: 'Sokak Kedisi', crime: 'Hayvana eziyet · Hayvanları Koruma Kanunu', who: gWho(Math.random() < .3, gRI(30, 70)),
+      facts: v ? ['Sanık, apartman bahçesindeki kedilere zehirli yem koydu; dört kedi öldü.', 'Komşunun kamerası sanığı yemi koyarken gösteriyor; yemde zehir tespit edildi.', 'Sanık: “Bahçeyi kirletiyorlardı.”'] : ['Komşular, sanığın kedilere eziyet ettiğini söylüyor.', 'Dosyada görüntü ya da veteriner raporu yok.', 'Komşularla sanık arasında eski bir otopark kavgası var.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', '1 yıl 6 ay hapis', !!v, v ? 'Görüntü ve rapor açık. Karar yerinde.' : 'Delil yoktu; eski bir husumet vardı. Bozuldu.', v ? { kamuoyu: 2 } : { vicdan: -3 }), gOpt('Beraat', 'Delil yetersiz', !v, v ? 'Deliller açıktı. Bozuldu.' : 'Doğru. Komşu kavgası delil değildir.', v ? { kamuoyu: -3 } : {})] }; },
+  /* embezzlement */
+  () => { const v = gRI(0, 1), amt = gRI(120, 900) * 1000;
+    return { t: 'Kasa', crime: 'Güveni kötüye kullanma · CK 155', who: gWho(Math.random() < .4, gRI(28, 60), gR(['muhasebeci', 'site yöneticisi', 'dernek saymanı', 'mağaza müdürü'])),
+      facts: v ? [`Sanık, kendisine emanet edilen ${gTL(amt)}'yi kendi hesabına aktardı.`, 'Banka kayıtları açık.', 'Savunma: “Borç aldım, geri ödeyecektim.”'] : [`Sanık, işverenine ${gTL(amt)} borçlu olduğunu kabul ediyor.`, 'Para bir yatırım için birlikte kararlaştırılarak verilmiş; yatırım batmış.', 'Taraflar arasında yazılı sözleşme var.'],
+      talep: 'Sanığın cezalandırılmasını talep ederim.',
+      opts: [gOpt('Mahkûmiyet', '2 yıl hapis', !!v, v ? 'Emanet para kendi malı gibi kullanıldı. Karar yerinde.' : 'Bu bir ticari zarar; suç değil. Bozuldu.'), gOpt('Beraat', 'Hukuki uyuşmazlık', !v, v ? 'Kimse ona borç vermemişti. Bozuldu.' : 'Doğru. Hukuk mahkemesinin işi.')] }; },
+  /* membership — after the attack, files grow thin */
+  () => { const v = Math.random() < .65 ? 0 : 1;
+    return { political: 1, t: v ? 'Para Çantası' : gR(['Banka Hesabı', 'Uygulama', 'Cenaze']), crime: 'Silahlı örgüt üyeliği · CK 314', who: gWho(Math.random() < .4, gRI(22, 55), gR(['öğretmen', 'mühendis', 'öğrenci', 'esnaf', 'hemşire'])),
+      facts: v ? ['Sanığın arabasında örgüte gönderildiği tespit edilen 600 bin ₺ nakit yakalandı.', 'Şifreli yazışmalarda kod adıyla talimat alıyor.', 'Otogar saldırısından iki gün önce saldırganla görüşmüş.']
+        : [gR(['Sanığın, örgütle bağlantılı olduğu söylenen bir bankada maaş hesabı var.', 'Sanığın telefonunda örgütün kullandığı söylenen bir mesajlaşma uygulaması bulundu; içinde mesaj yok.', 'Sanık, örgüt üyesi olduğu iddia edilen bir akrabasının cenazesine katıldı.']), 'Başka bir delil yok: Silah, para, talimat ya da eylem yok.', 'Dosya kalınlığının çoğu fotokopi gazete küpürü.'],
+      talep: 'Örgüt üyeliğinden cezalandırılmasını talep ederim.',
+      opts: [{ l: 'Mahkûmiyet', s: '7 yıl 6 ay hapis', dev: 1, ok: !!v, why: '', fx: v ? { kamuoyu: 2 } : { vicdan: -8, kamuoyu: 1 } }, { l: 'Beraat', s: v ? 'Delil zayıf' : 'Tek başına bu, üyelik değildir', ok: !v, why: '', fx: v ? { vicdan: -6 } : { vicdan: 4, devlet: -3 } }] }; }
+];
+let genN = 0;
+function genFile() {
+  const pool = GEN.slice(0, -1), terror = G && G.day >= 16;
+  const f = (terror && Math.random() < .35 ? GEN[GEN.length - 1] : gR(pool))();
+  f.id = 'g' + (++genN) + '_' + G.day; f.no = '2027/' + gRI(1000, 4999); f.opts = shuffle(f.opts); f.gen = 1;
+  return f;
+}
+
+/* ---------- II. perde: the bus station ---------- */
+Object.assign(CH, {
+  harun: { name: 'Harun Tekeli', role: 'Sanık · örgüt mensubu, 31', expr: 'stern', p: { skin: SK.olive, hair: { s: 'buzz', c: HC.black }, beard: 'thick', jaw: 'square', outfit: { t: 'jacket', c: '#1e2226', s: '#30343a' } } },
+  furkan: { name: 'Furkan Tekeli', role: 'Sanık · Harun\'un kuzeni, 20', expr: 'scared', p: { skin: SK.olive, hair: { s: 'messy', c: HC.dark }, jaw: 'narrow', outfit: { t: 'sweater', c: '#3a4a3a' } } },
+  semra: { name: 'Semra Karaca', role: 'Katılan · oğlunu kaybetti', expr: 'grief', p: { skin: SK.light, scarf: '#22262c', age: 2, jaw: 'oval', outfit: { t: 'coat', c: '#18191c' } } },
+  uzman: { name: 'Bülent Arı', role: 'Terörle Mücadele · bilirkişi', expr: 'calm', p: { skin: SK.light, hair: { s: 'short', c: HC.salt }, glasses: 'thin', age: 1, jaw: 'square', outfit: { t: 'suit', c: '#2a2e36', s: '#e6e6e6', tie: '#2a3a5a' } } }
+});
+const TERROR_LEAD = { kick: 'Son dakika', head: 'Otogarda patlama: 9 ölü', sub: 'Boğazkent Otogarı\'nda sabah saatlerinde patlama. 31 kişi yaralandı. Saldırıyı Kızıl Şafak üstlendi.', cap: 'Boğazkent Otogarı', body: 'Patlama, peronların en kalabalık olduğu 08.10\'da meydana geldi. Ölenler arasında iki öğrenci ve bir otobüs şoförü var.\nCumhurbaşkanı Varol: “Bu kanlı saldırının hesabı sorulacak.” Şehirde üç günlük yas ilan edildi.' };
+const TERROR_GUNDEM = {
+  15: { who: 'reis', head: '“Hesabı sorulacak”', t: 'Cumhurbaşkanı Varol, otogar saldırısının ardından “terörle mücadelede hiçbir hassasiyet tanınmayacak” dedi. Şehre giriş çıkışlarda kontrol noktaları kuruldu.' },
+  16: { who: 'semra', head: 'Otogarda ölenler toprağa verildi', t: 'Cenazelerde binlerce kişi vardı. Semra Karaca, 19 yaşındaki oğlunun tabutu başında: “Bunu yapanların yüzünü görmek istiyorum.”' },
+  18: { who: 'reis', head: 'Şafak operasyonları: 212 gözaltı', t: 'Otogar saldırısının ardından düzenlenen operasyonlarda gözaltı sayısı 212\'ye çıktı. Gözaltına alınanlar arasında öğretmenler ve öğrenciler de var.' },
+  20: { who: 'uzman', head: '“Delil değil, liste”', t: 'Baro: “Örgüt üyeliği dosyalarının bir kısmında banka hesabı ve uygulama dışında delil yok.” Bakanlık: “Kimse teröre kalkan olamaz.”' },
+  22: { who: 'semra', head: 'Otogar yeniden açıldı', t: 'Peronların yanına ölenlerin isimlerinin yazılı olduğu bir anıt konuldu. Semra Karaca her sabah oraya bir karanfil bırakıyor.' }
+};
+const MAYOR_STAGE = { 1: 1, 3: 2, 5: 3, 7: 4, 9: 5, 12: 6, 14: 7, 16: 8, 17: 9, 23: 10 };
+function dayGundem(day, final) {
+  if (final) return G.day >= 16 ? mayorGundem(day, true) : null;
+  if (TERROR_GUNDEM[day]) return TERROR_GUNDEM[day];
+  const st = MAYOR_STAGE[day]; return st ? mayorGundem(st, false) : null;
+}
+
+CASES.push({
+  id: 'otogar', title: 'Otogar', no: '2027/077', crime: 'Kasten öldürme (9), öldürmeye teşebbüs (31), silahlı örgüt üyeliği',
+  defs: ['harun', 'furkan'], def: 'harun', lawyer: 'kerem', cmp: 'semra', detained: true, audience: 1, tone: 'noon', time: 4, clock: 570, seed: 61, political: 1, noRet: true,
+  vars: ['bilir', 'bilmez'],
+  info: [['Sanık 1', 'Harun Tekeli, saldırının lojistikçisi'], ['Sanık 2', 'Furkan Tekeli, saldırganı otogara bıraktı'], ['Ölen', '9'], ['Yaralı', '31']],
+  summary: 'Saldırganın kendisi olay yerinde öldü. Savcılığa göre Harun Tekeli saldırının hazırlığını yaptı, aracı kiraladı, saldırganı barındırdı. Kuzeni Furkan ise saldırganı sabah otogara arabayla bıraktı. Furkan “ne yaptığını bilmiyordum” diyor.',
+  tags: [['devlet', 'Terör davası'], ['kamuoyu', 'Şehir yasta, öfkeli'], ['delil', 'Kamera, telefon, tanık']],
+  ev: 74, ev2: 52,
+  truth: v => v === 'bilir' ? 'Harun saldırının beyniydi. Furkan da biliyordu: Bir gece önce kuzeniyle örgütün videolarını izlemiş, “yarın büyük gün” mesajını o göndermişti.' : 'Harun saldırının beyniydi. Furkan ise hiçbir şey bilmiyordu; kuzeninin memlekete gideceğini sanmış, onu sabah otogara bırakıp işe gitmişti.',
+  intro: [
+    ['katip', '2027/077 esas. Tutuklu sanıklar Harun Tekeli ve Furkan Tekeli, müdafii Av. Kerem Uslu hazır. Katılan aileler adına Semra Karaca hazır.'],
+    ['ic', 'Salonun yarısı siyah giyinmiş. Ön sırada dokuz fotoğraf, dokuz isim.'],
+    ['savci', 'Sanıklar, dokuz insanın hayatını bir sabah peronda bitirdi. Her ölüm için ayrı ceza talep ediyorum.'],
+    ['kerem', 'Harun Tekeli için söyleyecek sözüm yok, Sayın Başkan. Ama Furkan\'ı onunla aynı terazide tartmayın.']
+  ],
+  actions: [
+    { id: 'semra', icon: 'witness', label: 'Katılanı dinle', sub: 'Semra Karaca', stand: 'semra',
+      lines: [['semra', 'Oğlum Doruk, on dokuz yaşındaydı. Üniversiteye dönüyordu. Annem dedi, “Bir gün daha kalsaydı.”', { e: 'grief' }], ['semra', 'Ben bir şey istemiyorum. Sadece bunu yapanlar bir daha güneşi görmesin.']],
+      qs: [{ q: 'Furkan Tekeli için ne düşünüyorsunuz?', lines: [['semra', '...Onun da annesi salonda. Gördüm. Bilmiyorum, Başkanım. Gerçekten bilmiyorum.', { e: 'sad' }]], note: 'Semra Karaca, Furkan hakkında emin değil.' }] },
+    { id: 'harun', icon: 'speak', label: 'Sanığı dinle', sub: 'Harun Tekeli', stand: 'harun',
+      lines: [['harun', 'Bu mahkemeyi tanımıyorum.', { e: 'stern' }], ['ic', 'Başka bir şey söylemiyor. Bakışları salonun arka duvarında.']],
+      qs: [{ q: 'Furkan planı biliyor muydu?', lines: S => S.var === 'bilir' ? [['harun', 'Furkan davaya inanır. Herkes kendi payını taşır.', { e: 'stern' }], ['furkan', 'Abi, yapma!', { e: 'scared' }]] : [['harun', '...Furkan bir şey bilmez. O çocuk tavuk bile kesemez.', { e: 'stern' }], ['ic', 'İlk kez Harun\'un sesi değişiyor.']], note: S => S.var === 'bilir' ? 'Harun: “Furkan davaya inanır.”' : 'Harun: “Furkan bir şey bilmez.”', ev2: S => S.var === 'bilir' ? 10 : -12 }] },
+    { id: 'furkan', icon: 'speak', label: 'Sanığı dinle', sub: 'Furkan Tekeli', stand: 'furkan',
+      lines: [['furkan', 'Abim “memlekete gidiyorum, beni otogara bırak” dedi. Bıraktım. Sonra işe gittim. Haberleri iş yerinde duydum.', { e: 'scared' }], ['furkan', 'Dokuz kişi... Ben onu oraya götürdüm. Bunu hiç unutmayacağım.', { e: 'grief' }]],
+      qs: [{ q: 'Bir gece önce ne yaptınız?', lines: S => S.var === 'bilir' ? [['furkan', '...Abimdeydim. Film izledik.', { e: 'scared' }], ['ic', 'Gözlerini kaçırıyor.']] : [['furkan', 'Gece vardiyasındaydım. Fabrikanın kart kayıtlarında var.', { e: 'sad' }]], note: S => S.var === 'bilir' ? 'Furkan, önceki geceyi geçiştirdi.' : 'Furkan: Önceki gece vardiyadaymış; kart kaydı var.', ev2: S => S.var === 'bilir' ? 6 : -6 }] },
+    { id: 'uzman', icon: 'witness', label: 'Bilirkişiyi dinle', sub: 'Terörle Mücadele', stand: 'uzman',
+      lines: [['uzman', 'Aracı Harun Tekeli kiraladı. Saldırgan üç hafta onun evinde kaldı. Evde patlayıcı kalıntısı bulundu.', { e: 'calm' }], ['uzman', 'Harun\'un örgütle bağlantısı yazışmalarla sabit.']],
+      note: 'Bilirkişi: Harun\'un hazırlığı ve örgüt bağı sabit.', ev: 8 },
+    { id: 'kamera', icon: 'video', label: 'Otogar kamerasını izle', sub: 'Peron 7', exhibit: { t: 'cctv', scene: 'street', ts: '15.01.2027 07:52:10', cam: 'OTOGAR-P7' },
+      lines: [['ic', 'Furkan\'ın arabası perona yanaşıyor. Saldırgan iniyor, sırt çantasını alıyor. Furkan el sallıyor, gidiyor.'], ['ic', 'El sallamak. Bir veda mı, sıradan bir sabah mı?']], note: 'Kamera: Furkan saldırganı bırakıp el sallayarak gitmiş.' }
+  ],
+  events: {
+    1: async A => { const r = await A.phone({ from: 'bilinmeyen', msgs: ['Sayın Başkan. Ülke bu kararı izliyor.', 'İkisine de en ağır ceza. Bunun tartışması olmaz.'], replies: DEV_REPLIES }); A.press('devlet', { label: 'Yukarısı: iki sanığa da en ağır ceza', up: 12, down: 14, reply: r, okT: 'Yukarısı memnun: “Terörle mücadelede taviz yok.”', badT: '“Teröriste merhamet eden hâkim” diye anılıyorsun.' }); },
+    2: async A => { await A.lines([['katip', 'Başkanım, adliye önünde yüzlerce kişi var. Ellerinde ölenlerin fotoğrafları.'], ['@sfx', 'murmur']]); A.press('kamuoyu', { label: 'Kamuoyu: en ağır ceza', up: 12, down: 16, okT: 'Aileler karara başını eğip teşekkür etti.', badT: '“Dokuz can, bir de bu karar.” Sosyal medya alev alev.' }); }
+  },
+  celse2: {
+    why: 'Furkan\'ın telefonu için dijital inceleme raporu', wait: 'Furkan\'ın telefonu inceleniyor. Bir çocuğun hayatı birkaç mesaja bağlı.', istText: 'Ara karar: Furkan\'ın telefonu için dijital inceleme raporu beklenecek.',
+    paper: { kick: 'Otogar davası', head: 'Otogar davası ertelendi', sub: 'Mahkeme, kuzenin telefonunu inceletiyor', body: 'Otogar saldırısı davası, ikinci sanık Furkan Tekeli\'nin telefonunun incelenmesi için ertelendi.\nAileler kararı sessizce karşıladı.', photo: 'semra', expr: 'grief' },
+    time: 2,
+    intro: [['katip', '2027/077 esas, ikinci celse. Dijital inceleme raporu dosyada, Başkanım.']],
+    actions: [
+      { id: 'tel', icon: 'phone', label: 'Dijital inceleme raporu', sub: 'Furkan\'ın telefonu', exhibit: S => S.var === 'bilir' ? { t: 'chat', title: 'Harun Abi', msgs: [['in', 'Yarın büyük gün. Sabah 7.30\'da kapıdayım.', '23:41'], ['out', 'Tamam abi. Hazırım.', '23:43'], ['in', 'Telefonu yarın kapat.', '23:44']] } : { t: 'chat', title: 'Harun Abi', msgs: [['in', 'Sabah beni otogara bırakır mısın? Memlekete gidiyorum.', '21:12'], ['out', 'Tamam abi, işe giderken bırakırım. Teyzeme selam söyle', '21:20'], ['in', 'Söylerim.', '21:21']] },
+        lines: S => S.var === 'bilir' ? [['ic', '“Yarın büyük gün.” “Telefonu kapat.” Furkan biliyordu.']] : [['ic', '“Teyzeme selam söyle.” Furkan, kuzeninin memlekete gittiğini sanıyordu.']], note: S => S.var === 'bilir' ? 'Telefon: Furkan saldırıyı biliyordu.' : 'Telefon: Furkan, kuzeninin memlekete gittiğini sanıyordu.', ev2: S => S.var === 'bilir' ? 22 : -24 }
+    ]
+  },
+  closing: [
+    ['savci', 'Dokuz ölüm, otuz bir yaralı. Her biri için ayrı ceza talep ediyorum.'],
+    ['kerem', 'Harun için bir şey istemiyorum. Furkan için yalnızca şunu: Bilmediği bir suçun cezasını çekmesin.'],
+    ['furkan', 'Ne ceza verirseniz verin. Ama ben bilmiyordum. Annem duysun diye söylüyorum.', { e: 'grief' }]
+  ],
+  cblocks: S => [
+    { key: 'harun', counts: [
+      { id: 'olum', t: 'Kasten öldürme (terör amacıyla)', law: 'CK 82 · her ölüm ayrı suç', n: 9, ev: S => S.ev + 6, opts: [{ id: 'agm', l: 'Ağırlaştırılmış müebbet', agm: 1 }, { id: 'ber', l: 'Beraat' }] },
+      { id: 'tes', t: 'Öldürmeye teşebbüs', law: 'CK 82, 35 · her yaralı ayrı suç', n: 31, ev: S => S.ev, opts: [{ id: 'mahk', l: 'Mahkûmiyet', y: 15 }, { id: 'ber', l: 'Beraat' }] },
+      { id: 'orgut', t: 'Silahlı örgüt üyeliği', law: 'CK 314', ev: S => S.ev + 4, opts: [{ id: 'mahk', l: 'Mahkûmiyet', y: 7, m: 6 }, { id: 'ber', l: 'Beraat' }] }
+    ] },
+    { key: 'furkan', counts: [
+      { id: 'olum', t: 'Kasten öldürmeye katılma', law: 'CK 82, 37/39 · 9 ölüm', n: 9, ev: S => S.ev2, opts: [{ id: 'agm', l: 'Ağırlaştırılmış müebbet', agm: 1, s: 'Müşterek fail' }, { id: 'yard', l: 'Yardım eden', y: 15, s: 'İndirimli' }, { id: 'ber', l: 'Beraat', s: 'Bilmiyordu' }],
+        ok: (S, id) => S.ev2 >= 60 ? id === 'yard' : id === 'ber', why: (S, id) => S.ev2 >= 60 ? (id === 'agm' ? 'saldırganı taşıdı ama eylemi yapan o değildi; yardım eden' : 'bildiği sabit; beraat olamaz') : 'bildiği ispatlanamadı' },
+      { id: 'orgut', t: 'Silahlı örgüt üyeliği', law: 'CK 314', ev: S => S.ev2 - 4, opts: [{ id: 'mahk', l: 'Mahkûmiyet', y: 7, m: 6 }, { id: 'ber', l: 'Beraat' }] }
+    ] }
+  ],
+  resolve(S, sel) {
+    const J = countsJudge(S, this.cblocks(S), sel), f = sel.furkan.olum, both = f !== 'ber' && sel.furkan.orgut === 'mahk' && sel.harun.olum === 'agm';
+    const reasons = judge(S, { legal: J.legal, vic: (J.legal ? 12 : -8) + (f !== 'ber' && S.var === 'bilmez' ? -10 : 0), dev: both, kam: sel.harun.olum === 'agm' && f !== 'ber' }).slice(1);
+    const paper = { kick: 'Otogar davası', head: `Harun Tekeli\'ye ${J.defs.harun.str}`, sub: `Kuzen Furkan Tekeli: ${J.defs.furkan.str === 'ceza yok' ? 'beraat' : J.defs.furkan.str}`, body: 'Dokuz kişinin öldüğü otogar saldırısı davasında karar açıklandı. Mahkeme her ölüm için ayrı ceza verdi.\nSemra Karaca kararı ayakta dinledi, sonra oğlunun fotoğrafını göğsüne bastırdı.', photo: 'harun', expr: 'stern' };
+    const react = [['@stand', 'furkan', f === 'ber' ? 'grief' : 'shock'], ['@sfx', 'murmur'], ['ic', f === 'ber' ? 'Furkan yere çöküyor. Arka sırada bir kadın hıçkırıyor; onun annesi. Semra Karaca o kadına uzun uzun bakıyor.' : 'Furkan\'ın annesi bayılıyor. Harun hiçbir şey hissetmiyormuş gibi tavana bakıyor.']];
+    const epi = S.var === 'bilir' ? (f === 'ber' ? 'Furkan çıktığı gün ortadan kayboldu. İki yıl sonra adı başka bir dosyada geçti.' : 'Furkan cezaevinde ilk kez Semra Karaca\'ya bir mektup yazdı. Semra Hanım okumadan sakladı.') : (f === 'ber' ? 'Furkan bir yıl boyunca evden çıkamadı. Sonra her ayın 15\'inde otogardaki anıta bir karanfil bırakmaya başladı; Semra Hanım\'ınkinin yanına.' : 'Furkan bilmediği bir suçun cezasını çekti. Annesi her hafta cezaevinin önünde bekledi.');
+    return { label: `Harun: ${J.defs.harun.str} · Furkan: ${J.defs.furkan.str === 'ceza yok' ? 'beraat' : J.defs.furkan.str}`, legal: J.legal, ist: J.ist, sicil: J.sicil, reasons, paper, react, epi, flag: { otogarV: f } };
+  }
+});
+Object.assign(TEASER, { otogar: { head: 'Otogar davası başlıyor', sub: 'Dokuz kişinin öldüğü saldırıda iki sanık hâkim karşısında. Biri saldırganın kuzeni, 20 yaşında.' } });
+
 /* ---------- the Çark trial: only for those who brought it to court ---------- */
 Object.assign(CH, {
   batuhan: { name: 'Batuhan Varol', role: 'Sanık · Cumhurbaşkanının oğlu, 38', expr: 'smug', p: { skin: SK.light, hair: { s: 'slick', c: '#3a2a1e' }, beard: 'stubble', jaw: 'square', outfit: { t: 'suit', c: '#101318', s: '#f4f1ea', tie: '#2a1a30' }, extra: ['earpiece'] } },
@@ -3246,6 +3502,7 @@ Object.assign(CH, {
 CH.saray = { name: 'Gizli numara', role: 'Başkent', av: '☎' };
 CONTACT.saray = { name: 'Gizli numara', sub: 'Başkent', av: '☎', col: '#2a2a33' };
 CONTACT.selcuk = { name: 'Selçuk', sub: 'Kurul', av: 'S', col: '#2a4a7a' };
+CONTACT.necmi = { name: 'Necmi Turan', sub: 'Lale', av: 'N', col: '#4a1424' };
 
 function trialDefs() {
   const bil = (G.truth && G.truth.bil) || 'selcuk';
@@ -3549,19 +3806,21 @@ async function morningPaper(c, o) {
   o = o || {};
   Sfx.whoosh();
   const dt = o.final ? nextDate(G.day) : dayDate(G.day);
-  let lead = G.lastPaper || DAY1_LEAD; const kk = [];
+  let lead = (c && c.lead) || G.lastPaper || DAY1_LEAD; const kk = [];
+  if (G.day === 15 && !o.final) { if (G.lastPaper) kk.push({ k: 'Dünkü karar', t: G.lastPaper.head }); lead = TERROR_LEAD; }
+  { const ap = dueAppeals(); if (ap.length) { kk.push(...ap.slice(0, 2)); ap.forEach(x => toast(x.t.split('.')[0], 'scale', x.t.includes('onandı') ? 'le' : 'ag')); } }
   if (G.extraNews && G.extraNews.length) { kk.push(...G.extraNews.slice(0, 1)); G.extraNews = []; }
   if (G.exposedNews) { if (G.lastPaper) kk.push({ k: 'Dünkü karar', t: G.lastPaper.head }); lead = EXPOSE_LEAD; G.exposedNews = 0; }
   kk.push(...pickNews(Math.max(0, 2 - kk.length + (o.final ? 1 : 0))));
-  const vis = x => !(x.skip && x.skip(G)) && !(x.trial && !G.carkTrial);
+  const vis = x => !x.none && TEASER[x.id] && !(x.skip && x.skip(G)) && !(x.trial && !G.carkTrial);
   const nextC = o.final ? null : CASES.slice(G.caseIdx + 1).find(vis), tz = o.final ? null : TEASER[c.id];
   const ticker = pickNews(3).map(x => `${x.k.toLocaleUpperCase('tr')}: ${x.t}`);
-  CASES.slice(G.caseIdx + (o.final ? 1 : 2), G.caseIdx + 4).filter(vis).forEach((x, i) => ticker.push(`TAKVİM · ${dayDate(G.caseIdx + (o.final ? 2 : 3) + i).day}: ${TEASER[x.id].head}`));
+  CASES.slice(G.caseIdx + (o.final ? 1 : 2), G.caseIdx + 4).filter(vis).forEach(x => ticker.push(`TAKVİM · ${dayDate(CASES.indexOf(x) + 1).day}: ${TEASER[x.id].head}`));
   if (!ticker.length) ticker.push('Adliye muhabirimiz bildiriyor: Takvimdeki dosyalar tamamlandı.');
   const photo = lead.photo ? portrait(CH[lead.photo].p, { expr: lead.expr || CH[lead.photo].expr, still: 1, sil: CH[lead.photo].sil }) : paperArt();
-  const gd = (o.final ? G.day >= 8 : true) ? mayorGundem(G.day, o.final) : null;
+  const gd = (o.final ? G.day >= 8 : true) ? dayGundem(G.day, o.final) : null;
   const gdHTML = gd ? `<div class="gd"><div class="gd-ph">${portrait(CH[gd.who].p, { expr: CH[gd.who].expr, still: 1, sil: CH[gd.who].sil })}</div><div><b class="tk">Gündem · Büyükşehir soruşturması</b><h4></h4><p></p></div></div>` : '';
-  const today = tz ? `<div class="today"><b class="tk">Bugün adliyede</b><h4></h4><p></p>${nextC ? `<div class="nx">Sırada · ${dayDate(G.day + 1).day}: ${TEASER[nextC.id].head}</div>` : '<div class="nx">Takvimdeki son büyük dosya.</div>'}</div>` : '';
+  const today = tz ? `<div class="today"><b class="tk">Bugün adliyede</b><h4></h4><p></p>${nextC ? `<div class="nx">Sırada · ${dayDate(CASES.indexOf(nextC) + 1).day}: ${TEASER[nextC.id].head}</div>` : '<div class="nx">Takvimdeki son büyük dosya.</div>'}</div>` : '';
   const d = overlay(`<article class="news" aria-label="Gazete"><div class="mast">Şehir Postası</div><div class="dl2"><span>${dt.day}, ${dt.s}</span><span>${CITY}</span><span>Sayı ${14200 + G.day + (o.final ? 1 : 0)}</span><span>15 ₺</span></div>${o.final ? '' : `<div class="rib"><b>${G.day}. gün</b><span>Bugün: ${seriToday().length ? seriToday().length + ' seri dosya · ' : ''}${G.pending ? 'ertelenen dava · ' : ''}${c.title}</span></div>`}<span class="kick">${lead.kick || 'Adliye'}</span><h2></h2><p class="sub"></p><div class="nb"><div><div class="ph">${photo}</div><div class="cap"></div></div><div class="tx"></div></div>${gdHTML}<div class="bot ${today ? '' : 'solo'}">${today}<div class="kk"><b class="tk">Kısa kısa</b>${kk.map(x => `<div><b>${x.k}</b>${x.t}</div>`).join('')}</div></div><div class="ticker"><span>SON DAKİKA</span><div class="tk-w"><div class="tk-m">${ticker.concat(ticker).map(x => `<i>${x}</i>`).join('')}</div></div></div><div class="tapc" style="color:#6a5a45">Devam etmek için dokun</div></article>`, 'ov-news');
   d.querySelector('h2').textContent = lead.head; d.querySelector('.sub').textContent = lead.sub; d.querySelector('.cap').textContent = lead.cap || (lead.photo ? CH[lead.photo].name : '');
   d.querySelector('.tx').innerHTML = (lead.body || '').split('\n').map(x => `<p>${x}</p>`).join('');
@@ -3576,25 +3835,35 @@ async function seriFile(f, i, n, o) {
   o = o || {};
   Sfx.paper();
   const pre = f.pre ? f.pre(G) : '';
-  const d = overlay(`<div class="seri${o.night ? ' night' : ''}" role="dialog" aria-label="${f.t}"><div class="sr-tab">${o.night ? `${ICON.moon}Nöbetçi hâkimlik` : `Seri dosya ${i + 1}/${n}`}${f.no ? ` · Esas no. ${f.no}` : ''}</div><div class="sr-body"><h3>${f.t}</h3>${f.crime ? `<div class="sr-c">${f.crime}</div>` : ''}<div class="sr-w">${f.who}</div><ul class="sr-f">${f.facts.map(x => `<li>${x}</li>`).join('')}</ul>${f.talep ? `<p class="sr-t">${f.talep}</p>` : ''}${pre ? `<p class="sr-pre">${pre}</p>` : ''}<div class="sr-o">${f.opts.map((x, k) => `<button data-k="${k}"><b>${x.l}</b>${x.s ? `<span>${x.s}</span>` : ''}</button>`).join('')}</div><div class="sr-r"></div></div></div>`, 'ov-seri');
-  const b = await waitPick(d, '.sr-o button'), x = f.opts[+b.dataset.k];
+  const d = overlay(`<div class="seri${o.night ? ' night' : ''}" role="dialog" aria-label="${f.t}"><div class="sr-tab">${o.night ? `${ICON.moon}Nöbetçi hâkimlik` : `Seri dosya ${i + 1}/${n}`}${f.no ? ` · Esas no. ${f.no}` : ''}</div><div class="sr-body"><h3>${f.t}</h3>${f.crime ? `<div class="sr-c">${f.crime}</div>` : ''}<div class="sr-w">${typeof f.who === 'function' ? f.who(G) : f.who}</div><ul class="sr-f">${f.facts.map(x => `<li>${x}</li>`).join('')}</ul>${f.talep ? `<p class="sr-t">${f.talep}</p>` : ''}${pre ? `<p class="sr-pre">${pre}</p>` : ''}<div class="sr-o">${f.opts.map((x, k) => `<button data-k="${k}"><b>${x.l}</b>${x.s ? `<span>${x.s}</span>` : ''}</button>`).join('')}</div>${o.canDelay ? '<button class="sr-later">Yarına ertele</button>' : ''}<div class="sr-r"></div></div></div>`, 'ov-seri');
+  const b = await new Promise(res => { waitPick(d, '.sr-o button').then(res); const lt = d.querySelector('.sr-later'); if (lt) lt.onclick = e => { e.stopPropagation(); res('LATER'); }; if (AUTO && lt && Math.random() < .08) res('LATER'); });
+  if (b === 'LATER') { await closeOv(d); return 'LATER'; }
+  const x = f.opts[+b.dataset.k]; const lt2 = d.querySelector('.sr-later'); if (lt2) lt2.remove();
   d.querySelector('.sr-o').classList.add('done'); $$('.sr-o button', d).forEach(y => { y.classList.toggle('on', y === b); y.disabled = true; });
   const r = d.querySelector('.sr-r');
-  r.innerHTML = `<div class="sr-st ${x.ok ? 'ok' : 'no'}"><small>İstinaf incelemesi</small>${x.ok ? 'ONANDI' : 'BOZULDU'}</div><p>${x.why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${x.ok ? '+1' : '−1'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`;
+  const pol = !!f.political, ok = pol ? !!x.dev : x.ok, kesin = !pol && !o.night && Math.random() < .4;
+  const why = pol ? (ok ? 'İstinaf kararı bir haftada onadı. Yukarısı memnun.' + (x.fx && x.fx.vicdan ? ' Vicdanın o kadar değil.' : '') : 'İstinaf kararı bozdu: “eksik inceleme.” Kimse asıl gerekçeyi yazmadı. Ama sen doğruyu yaptın.') : kesin ? 'Taraflar itiraz etmedi; karar kesinleşti. Doğru muydu? Bunu belki hiç öğrenmeyeceksin.' : x.why;
+  const sc = kesin ? (ok ? 1 : 0) : ok ? 1 : -1;
+  r.innerHTML = `<div class="sr-st ${kesin ? 'k' : ok ? 'ok' : 'no'}"><small>${kesin ? 'İtiraz yok' : 'İstinaf incelemesi'}</small>${kesin ? 'KESİNLEŞTİ' : ok ? 'ONANDI' : 'BOZULDU'}</div><p>${why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${sc > 0 ? '+1' : sc < 0 ? '−1' : '±0'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`;
   await sleep(250); Sfx.stamp();
-  G.sicil += x.ok ? 1 : -1; G.seri[x.ok ? 'ok' : 'bad']++;
+  G.sicil += sc; G.seri[x.ok ? 'ok' : 'bad']++;
   if (x.set) Object.assign(G.flags, x.set);
   await applyFx(x.fx);
   const body = d.querySelector('.sr-body'); if (body) body.scrollTo({ top: body.scrollHeight, behavior: 'smooth' });
   await waitClick(r.querySelector('.btn')); await closeOv(d);
   return x.ok;
 }
-async function seriDocket() {
-  const list = seriToday(); if (!list.length) return;
+async function seriDocket(c) {
+  const list = buildDocket(c), files = list.map(fileOf).filter(Boolean); if (!files.length) return;
   await Scene.stand('katip', 'calm');
-  await A.lines([['katip', G.day === 1 ? 'Başkanım, büyük davadan önce kısa bir seri dosya var. Okuyup hükmü yazacaksınız; istinaf sonucu hemen sicilinize işlenir.' : pick(SERI_INTRO)]]);
-  const log = G.seriLog[G.day] = [];
-  for (let i = 0; i < list.length; i++) log.push(await seriFile(list[i], i, list.length));
+  await A.lines([['katip', G.day === 1 ? `Başkanım, bugün ${files.length} kısa dosyamız var. Okuyup hükmü yazacaksınız; yetişmeyeni yarına erteleyebiliriz.` : files.length >= 3 ? `Başkanım, bugün ${files.length} dosya var. Yoğun bir gün.` : pick(SERI_INTRO)]]);
+  const log = G.seriLog[G.day] = G.seriLog[G.day] || [];
+  for (let i = 0; i < files.length; i++) {
+    G.clockMin = 540 + i * 35; chip(`${caseChip()} · ${String(Math.floor(G.clockMin / 60)).padStart(2, '0')}.${String(G.clockMin % 60).padStart(2, '0')}`);
+    const r = await seriFile(files[i], i, files.length, { canDelay: files[i].day == null && !files[i].special });
+    if (r === 'LATER') { (G.backlog = G.backlog || []).push(list[i]); toast('Dosya yarına ertelendi', 'hour', 'ag'); continue; }
+    log.push(r);
+  }
   save();
 }
 
@@ -3606,12 +3875,13 @@ async function calendarView() {
   CASES.forEach((c, i) => {
     if (c.trial && !G.carkTrial) return;
     const day = i + 1, dt = dayDate(day), h = G.history.find(x => x.id === c.id), seri = G.seriLog[day] || [], skipped = !h && c.skip && c.skip(G);
-    if (day % 2 === 1) rows += `<div class="cl-wk">${dt.week}. hafta</div>`;
+    if (day % 5 === 1) rows += `<div class="cl-wk">${dt.week}. hafta</div>`;
     const st = h || skipped ? 'past' : i === G.caseIdx ? 'now' : 'fut';
-    const badge = skipped ? '<span class="cl-b no">El çektirildi</span>' : h ? (h.legal == null ? `<span class="cl-b">${c.id.startsWith('ilgaz') ? 'Sürüyor' : 'Çekildin'}</span>` : `<span class="cl-b ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Onandı' : 'Bozuldu'}</span>`) : st === 'now' ? '<span class="cl-b now">Bugün</span>' : '';
-    const body = skipped ? `<div class="cl-t">${c.title}</div><div class="cl-v">Dosya başka heyette. Sen yoksun.</div>` : h ? `<div class="cl-t">${c.title}</div><div class="cl-v">${h.v}</div>` : st === 'now' ? `<div class="cl-t">${c.title}</div><div class="cl-v">${TEASER[c.id].sub}</div>` : `<div class="cl-t">${i <= G.caseIdx + 2 ? TEASER[c.id].head : 'Dosya henüz gelmedi'}</div><div class="cl-v">${c.crime}</div>`;
+    const badge = skipped ? '<span class="cl-b no">El çektirildi</span>' : h && h.ap === 'kesin' ? '<span class="cl-b">Kesinleşti</span>' : h && h.ap === 'bekle' ? '<span class="cl-b">İstinafta</span>' : h ? (h.legal == null ? `<span class="cl-b">${c.id.startsWith('ilgaz') ? 'Sürüyor' : 'Çekildin'}</span>` : `<span class="cl-b ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Onandı' : 'Bozuldu'}</span>`) : st === 'now' ? '<span class="cl-b now">Bugün</span>' : '';
+    const tz = TEASER[c.id] || { head: c.title, sub: c.crime };
+    const body = c.none ? `<div class="cl-t">${c.title}</div><div class="cl-v">${seri.length ? 'Kısa dosyalar görüldü' : 'Kısa dosyalar'}</div>` : skipped ? `<div class="cl-t">${c.title}</div><div class="cl-v">Dosya başka heyette. Sen yoksun.</div>` : h ? `<div class="cl-t">${c.title}</div><div class="cl-v">${h.v}</div>` : st === 'now' ? `<div class="cl-t">${c.title}</div><div class="cl-v">${tz.sub}</div>` : `<div class="cl-t">${i <= G.caseIdx + 2 ? tz.head : 'Dosya henüz gelmedi'}</div><div class="cl-v">${c.crime}</div>`;
     const dots = seri.length ? `<div class="cl-s">${seri.map(ok => `<i class="${ok ? 'ok' : 'no'}"></i>`).join('')}<span>seri</span></div>` : '';
-    rows += `<div class="cl-r ${st}"><div class="cl-d"><b>${dt.d.getDate()}</b><span>${dt.day.slice(0, 3)}</span></div><div class="cl-n"></div><div class="cl-c">${badge}${body}${dots}${day % 2 === 0 ? `<div class="cl-pay">${ICON.coin}Maaş günü</div>` : ''}</div></div>`;
+    rows += `<div class="cl-r ${st}"><div class="cl-d"><b>${dt.d.getDate()}</b><span>${dt.day.slice(0, 3)}</span></div><div class="cl-n"></div><div class="cl-c">${badge}${body}${dots}${isPay(day) ? `<div class="cl-pay">${ICON.coin}Maaş günü</div>` : ''}</div></div>`;
   });
   const d = overlay(`<div class="cal" role="dialog" aria-label="Duruşma takvimi"><h3>Duruşma takvimi</h3><div class="cl-sum"><span><b>${okN}</b>onanan</span><span><b>${badN}</b>bozulan</span><span><b>${G.seri.ok}/${G.seri.ok + G.seri.bad}</b>seri dosya</span><span><b>★ ${G.sicil}</b>sicil</span></div><div class="cl-list">${rows}</div><button class="btn">Kapat</button></div>`);
   await waitClick(d.querySelector('.btn')); await closeOv(d);
@@ -3632,7 +3902,7 @@ function eveningOptions() {
     { label: 'Mesaiye kal', sub: 'Dosya çalış · Sicil +1, yarın +1 süre · Aile −5', icon: 'brief', value: 'mesai' },
     { label: 'Nöbetçi hâkimlik', sub: `+${TL(4)} · Gece bir tutuklama dosyası · Yarın yorgunsun`, icon: 'moon', value: 'nobet' }
   ];
-  if (G.day % 2 === 1) o.push({ label: 'Selçuk\'un yemeği', sub: 'Kurul\'dan önemli isimler · Devlet +6 · Aile −4', icon: 'dinner', value: 'selcuk' });
+  if (G.day % 5 !== 0) o.push({ label: 'Selçuk\'un yemeği', sub: 'Kurul\'dan önemli isimler · Devlet +6 · Aile −4', icon: 'dinner', value: 'selcuk' });
   else o.push({ label: 'Gazeteci Cem\'le meyhane', sub: 'Kulis bilgisi · Kamuoyu +4 · Devlet −4', icon: 'news', value: 'cem' });
   o.push({ label: 'Lale\'nin alt katı', sub: 'Kaçak kumarhane · Çark dönüyor', icon: 'chip', value: 'cark' });
   return o;
@@ -3662,7 +3932,7 @@ async function eveningOut(where) {
     await applyFx({ devlet: 6, aile: -4 }); await lateText();
   } else if (where === 'cem') {
     Scene.home(); Scene.tone('evening');
-    const tip = cemTip(G.day);
+    G.flags.cemN = (G.flags.cemN || 0) + 1; const tip = cemTip(G.flags.cemN);
     await A.lines([['cem', 'Hâkimler basına konuşmaz, biliyorum. Ben konuşurum, sen dinlersin.', { e: 'calm' }], tip, ['ic', 'Rakı bitti, soru kaldı.']]);
     G.flags['cemTip' + G.day] = 1;
     await applyFx({ kamuoyu: 4, devlet: -4 }); await lateText();
@@ -3704,7 +3974,7 @@ async function casino() {
   G.casinoVisits = (G.casinoVisits || 0) + 1;
   const first = G.casinoVisits === 1, start = G.m.para;
   let wins = 0, chipV = 5, game = 'rulet', busy = false, rot = 0, bj = null, lastNum = null;
-  const rig = () => first && wins < 3;
+  const rig = () => first && wins < 2;
   await applyFx({ suphe: 4, aile: -3 });
   const d = overlay(`<div class="cas" role="dialog" aria-label="Kumarhane"><div class="cas-h"><div><div class="cas-l">ÇARK</div><div class="cas-s">Lale · alt kat</div></div><div class="cas-m"><span>Kasa<b class="k-kasa"></b></span><span>Borç<b class="k-borc"></b></span></div></div><div class="cas-tabs"><button data-g="rulet" class="on">Rulet</button><button data-g="bj">Yirmi Bir</button></div><div class="cas-g"></div><div class="cas-chips"><span>Fiş</span>${[2, 5, 10, 20].map(v => `<button data-c="${v}" class="${v === chipV ? 'on' : ''}"><i>${v}</i></button>`).join('')}<span>bin ₺</span></div><div class="cas-msg" aria-live="polite">Bir oyun seç, fişini koy.</div><div class="cas-f"><button data-a="kredi">Kredi iste<small>+20 bin · Necmi\'den</small></button><button data-a="ode">Borcu öde<small></small></button><button data-a="kalk" class="kalk">Kalk</button></div></div>`, 'ov-cas');
   const g = d.querySelector('.cas-g'), msg = d.querySelector('.cas-msg');
@@ -3719,7 +3989,7 @@ async function casino() {
     d.querySelector('[data-a=kalk]').disabled = busy || (bj && !bj.done);
   };
   const settle = async (delta, text) => { if (delta > 0) wins++; await applyFx({ para: delta }); say2(text, delta > 0 ? 'win' : delta < 0 ? 'lose' : ''); if (delta > 0) Sfx.coin(); upd(); };
-  const rouletteOut = b => { if (rig()) { const c = WHEEL.filter(n => betWins(n, b)); return c[Math.floor(Math.random() * c.length)]; } return WHEEL[Math.floor(Math.random() * 37)]; };
+  const rouletteOut = b => { if (rig()) { const c = WHEEL.filter(n => betWins(n, b)); return c[Math.floor(Math.random() * c.length)]; } let n = WHEEL[Math.floor(Math.random() * 37)]; if (betWins(n, b) && Math.random() < .24) { const lose = WHEEL.filter(x => !betWins(x, b)); n = lose[Math.floor(Math.random() * lose.length)]; } return n; };
   const renderRulet = () => { g.innerHTML = `<div class="rl">${wheelSVG()}<div class="rl-n">${lastNum == null ? '' : `<b class="${lastNum === 0 ? 'z' : RED.has(lastNum) ? 'r' : 'k'}">${lastNum}</b>`}</div></div><div class="bets">${BETS.map(b => `<button class="bet ${b[0]}" data-b="${b[0]}">${b[1]}<small>${b[2] === 2 ? '2:1' : '1:1'}</small></button>`).join('')}</div>`; if (rot) g.querySelector('.whl-r').style.transform = `rotate(${rot}deg)`; upd(); };
   const spin = async b => {
     if (busy || chipV > G.m.para) return; busy = true; upd();
@@ -3759,7 +4029,7 @@ async function casino() {
   const bjAct = async x => {
     if (x === 'deal') {
       if (busy || chipV > G.m.para) return;
-      const r = rig(); bj = { bet: chipV, rig: r, p: r ? [drawCard('K'), drawCard('9')] : [drawCard(), drawCard()], d: r ? [drawCard('6'), drawCard('10')] : [drawCard(), drawCard()], done: false };
+      const r = rig(); bj = { bet: chipV, rig: r, p: r ? [drawCard('K'), drawCard('9')] : [drawCard(), drawCard()], d: r ? [drawCard('6'), drawCard('10')] : Math.random() < .22 ? [drawCard('K'), drawCard('9')] : [drawCard(), drawCard()], done: false };
       await applyFx({ para: -chipV }); Sfx.paper();
       bj.bj = handVal(bj.p) === 21; renderBJ(); say2('Kart çek ya da dur.');
       if (bj.bj) { busy = true; await sleep(500); await bjEnd(); }
@@ -3808,14 +4078,15 @@ async function casino() {
 /* ---------- money, the Kurul, the inspector ---------- */
 async function payday() {
   const b = G.budget, interest = G.borc ? Math.ceil(G.borc * .1) : 0;
-  const items = [[`Maaş · ${G.kademe}. kademe`, G.maas], ['Kira', -b.kira], ['Faturalar', -b.fatura], ['Mutfak', -b.mutfak], ['Okul servisi', -b.servis], ['Kredi taksiti', -b.kredi]];
+  const items = [[`Maaş · ${G.kademe}. kademe`, G.maas], ...(G.flags.denizKarahan ? [['Deniz\'in maaşı', 8]] : []), ['Kira', -b.kira], ['Faturalar', -b.fatura], ['Mutfak', -b.mutfak], ['Okul servisi', -b.servis], ['Kredi taksiti', -b.kredi]];
   const extra = interest ? [['Çark\'a borç', `${TL(G.borc + interest)} (+${interest} faiz)`]] : [];
   G.borc += interest;
   await receipt(items, { title: 'Haftanın hesabı', sub: `${dayDate(G.day).week}. hafta · maaş yattı`, extra });
 }
 async function kurul() {
-  if (G.day % 2 || G.day > 8) return;
-  const need = G.day * 2.5, din = Math.min(2, G.flags.selcukDin || 0), score = G.sicil + din;
+  if (G.day % 10 || G.day > 20) return;
+  if ((G.backlog || []).length >= 4) { G.sicil -= 3; toast('Kurul: Biriken dosyalar sicile işlendi (−3)', 'star', 'ag'); }
+  const need = G.day === 10 ? 14 : 30, din = Math.min(2, G.flags.selcukDin || 0), score = G.sicil + din;
   let text, ok = false;
   if (G.kademe >= 3) return;
   if (G.frozen) text = 'Terfi listesi yayımlandı. Adın yok. Hakkındaki soruşturma sürdükçe dosyan donduruldu.';
@@ -3826,7 +4097,7 @@ async function kurul() {
 }
 async function exposureRoll() {
   const s = G.suphe || 0;
-  if (s <= 0 || Math.random() >= s / 200) return null;
+  if (s <= 0 || Math.random() >= s / 260) return null;
   G.exposures = (G.exposures || 0) + 1; G.frozen = 1; G.exposedNews = 1;
   const base = { devlet: -16, kamuoyu: -10, aile: -10 };
   Sfx.sting(); shake();
@@ -3841,7 +4112,7 @@ async function exposureRoll() {
 async function eveningChecks() {
   if (G.m.para > 100 && !G.flags.lavish) { G.flags.lavish = 1; toast('Harcamaların göze batıyor', 'eye', 'ag'); await applyFx({ suphe: 6 }); }
   const e = AUTO && location.hash.includes('god') ? null : await exposureRoll(); if (e) return e;
-  if (G.day % 2 === 0) {
+  if (isPay(G.day)) {
     if (G.m.para < 0) {
       if (G.icra && !(AUTO && location.hash.includes('god'))) return ENDINGS.iflas;
       G.icra = 1;
@@ -3866,7 +4137,7 @@ Object.assign(CEM_TIPS, {
   6: ['cem', 'O bilinmeyen numaradan herkese mesaj gidiyor; sana da, savcılara da. Ön ödemeli bir hat. Peşine düştüm: Hat, ' + '{HINT}'],
   8: ['cem', 'Hattın izini buldum dedim ya... {HINT} Bunu kimseye söyleme. Ben de söylemedim.']
 });
-function cemTip(day) { const t = CEM_TIPS[day] || CEM_TIPS[5]; if (day >= 6) { G.flags.hint = 1; return [t[0], t[1].replace('{HINT}', BIL_HINT[ensureTruth().bil].replace(/^./, c => c.toLocaleLowerCase('tr')))]; } return t; }
+function cemTip(day) { const t = CEM_TIPS[day >= 8 ? 8 : day] || CEM_TIPS[5]; if (day >= 6) { G.flags.hint = 1; day = day >= 8 ? 8 : 6; return [t[0], t[1].replace('{HINT}', BIL_HINT[ensureTruth().bil].replace(/^./, c => c.toLocaleLowerCase('tr')))]; } return t; }
 
 /* ---------- the board: photos, pins, red strings ---------- */
 const played = id => G.history.some(h => h.id === id);
@@ -3936,7 +4207,7 @@ async function phoneHub() {
   const back = t => `<div class="hub-top"><button data-app="home">‹</button><b>${t}</b></div>`;
   const view = app => {
     if (app === 'home') return home();
-    if (app === 'msg') { const m = (G.msgs || []).slice().reverse(); body.innerHTML = back('Mesajlar') + (m.length ? m.map(x => { const c = CH[x.from] || { name: x.from }; return `<div class="hub-m"><div class="hub-av">${c.av || (c.icon ? ICON[c.icon] : c.name[0])}</div><div><b>${c.name}</b><small>${x.day}. gün</small>${x.msgs.map(t => `<p>${fmt(t)}</p>`).join('')}${x.reply ? `<p class="me">${fmt(x.reply)}</p>` : ''}</div></div>`; }).join('') : '<p class="hub-e">Mesaj yok.</p>'); }
+    if (app === 'msg') { const m = (G.msgs || []).slice().reverse(); body.innerHTML = back('Mesajlar') + (m.length ? m.map(x => { const c = CONTACT[x.from] || CH[x.from] || { name: x.from }; return `<div class="hub-m"><div class="hub-av">${c.av || (c.icon ? ICON[c.icon] : c.name[0])}</div><div><b>${c.name}</b><small>${x.day}. gün</small>${x.msgs.map(t => `<p>${fmt(t)}</p>`).join('')}${x.reply ? `<p class="me">${fmt(x.reply)}</p>` : ''}</div></div>`; }).join('') : '<p class="hub-e">Mesaj yok.</p>'); }
     if (app === 'news') { const p = (G.papers || []).slice().reverse(); body.innerHTML = back('Haberler') + (p.length ? p.map(x => `<div class="hub-n"><small>${x.day}. gün · ${x.kick || 'Adliye'}</small><b>${x.head}</b></div>`).join('') : '<p class="hub-e">Henüz gazete çıkmadı.</p>'); }
     if (app === 'bank') { const b = G.budget; body.innerHTML = back('Banka') + `<div class="hub-bk"><small>Vadesiz hesap</small><b class="${G.m.para < 0 ? 'neg' : ''}">${TL(G.m.para)}</b></div><div class="hub-l"><div><span>Maaş (${G.kademe}. kademe)</span><b>+${TL(G.maas)}</b></div><div><span>Kira</span><b>−${TL(b.kira)}</b></div><div><span>Faturalar</span><b>−${TL(b.fatura)}</b></div><div><span>Mutfak</span><b>−${TL(b.mutfak)}</b></div><div><span>Okul servisi</span><b>−${TL(b.servis)}</b></div><div><span>Kredi taksiti</span><b>−${TL(b.kredi)}</b></div>${G.borc ? `<div class="red"><span>Çark\'a borç (faizli)</span><b>${TL(G.borc)}</b></div>` : ''}</div>${G.icra ? '<p class="hub-w2">İcra uyarısı aktif.</p>' : ''}`; }
     if (app === 'soc') { const r = seeded(G.day * 31 + G.history.length); const posts = []; G.history.slice().reverse().forEach(h => { const pos = (G.m.kamuoyu + r() * 40) > 60; posts.push({ u: SOC_NAMES[Math.floor(r() * SOC_NAMES.length)], t: `“${h.title}”: ${h.v}. ${pos ? SOC_POS[Math.floor(r() * 4)] : SOC_NEG[Math.floor(r() * 4)]}`, l: Math.floor(40 + r() * 4000) }); }); if (G.frozen) posts.unshift({ u: 'gercek_haber', t: 'Soruşturma geçiren hâkim hâlâ dava bakıyor. Bu nasıl iş?', l: 9120 }); body.innerHTML = back('Kuşbakışı') + (posts.length ? posts.map(p => `<div class="hub-s"><b>@${p.u}</b><p>${p.t}</p><small>♥ ${p.l.toLocaleString('tr-TR')}</small></div>`).join('') : '<p class="hub-e">Henüz kimse senden bahsetmiyor.</p>'); }
@@ -3963,7 +4234,7 @@ const ADA_ART = [
 
 /* ---------- blackmail on the way to the end ---------- */
 EVENTS.push(
-  { id: 'santaj', when: g => (g.flags.photo || g.borc >= 40 || (g.flags.bribes || 0) > 0) && g.caseIdx >= 6, who: 'bilinmeyen', text: g => `${g.flags.photo ? 'Fotoğrafların hâlâ bende. ' : ''}${g.borc >= 40 ? `Necmi\'ye ${TL(g.borc)} borcun var. ` : ''}${g.flags.bribes ? 'Zarfların da kayıtlı. ' : ''}Ilgaz dosyasında doğru tarafta dur. Gerisini unuturuz.`, ch: [
+  { id: 'santaj', when: g => (g.flags.photo || g.borc >= 40 || (g.flags.bribes || 0) > 0) && g.caseIdx >= 17, who: 'bilinmeyen', text: g => `${g.flags.photo ? 'Fotoğrafların hâlâ bende. ' : ''}${g.borc >= 40 ? `Necmi\'ye ${TL(g.borc)} borcun var. ` : ''}${g.flags.bribes ? 'Zarfların da kayıtlı. ' : ''}Ilgaz dosyasında doğru tarafta dur. Gerisini unuturuz.`, ch: [
     { l: 'Tamam', fx: { vicdan: -5, devlet: 3 }, set: { santajOk: 1 }, after: 'Telefon ekranı karardı. İçinde bir şey de karardı.' },
     { l: 'Bana bir daha yazma', fx: { suphe: 8, vicdan: 2 }, set: { santajNo: 1 }, after: 'Yanıt gelmedi. Ertesi sabah kapının önünde kimse yoktu. Bu daha da korkutucuydu.' }] }
 );
@@ -4010,10 +4281,10 @@ async function finale() {
     G.carkTrial = 'savci'; return null;
   }
   if (c === 'basin') { await A.lines([['ic', 'Gülümseyip çıkıyorsun. Arabada Cem\'e tek kelime yazıyorsun: “Gel.”'], ['ic', 'Manşetten iki gün sonra savcılık harekete geçmek zorunda kaldı. Dosya senin mahkemene düştü.']]); G.carkTrial = 'basin'; return null; }
-  if (c === 'sus') { await A.lines([[who, 'Akıllı insan. Biliyordum.', { e: 'smug' }], ['ic', 'Merdivenler yine aşağı iniyor. Sen yukarı çıkmak istiyordun.']]); return ENDINGS.cark_sus; }
-  G.m.para += 150; G.vicdan = Math.max(0, G.vicdan - 25); renderMeters();
-  await A.lines([['ic', 'Elini sıkıyorsun. Sıcak bir el. Necmi kapıda kadeh kaldırıyor.'], [who, 'Hoş geldin. Pazartesi dosyaların masanda olur.', { e: 'happy' }]]);
-  return ENDINGS.cark_katil;
+  if (c === 'sus') { await A.lines([[who, 'Akıllı insan. Biliyordum.', { e: 'smug' }], ['ic', 'Merdivenler yine aşağı iniyor. Sen yukarı çıkmak istiyordun.']]); G.route = 'sus'; return null; }
+  await applyFx({ para: 150 }); G.vicdan = Math.max(0, G.vicdan - 20);
+  await A.lines([['ic', 'Elini sıkıyorsun. Sıcak bir el. Necmi kapıda kadeh kaldırıyor.'], [who, 'Hoş geldin. Pazartesiden itibaren bazı dosyalar sana işaretli gelecek.', { e: 'happy' }]]);
+  G.route = 'katil'; return null;
 }
 Object.assign(ENDINGS, {
   cark_savci: { t: 'Çark Kırıldı', k: 'Savcılığa gittin', x: 'Üç gün boyunca ifade verdin. Panodaki her ip bir dosyaya, her dosya bir operasyona dönüştü. Lale mühürlendi; büyük aileler ilk kez avukatlarıyla değil, kelepçeyle adliyeye girdi. Ilgaz dosyası mı? O hâlâ sürüyor. Ama artık paranın nereye gittiğini herkes biliyor.' },
@@ -4095,11 +4366,11 @@ async function achView() {
 
 /* ---------- Zeynep: the clerk who knows the calendar ---------- */
 EVENTS.push(
-  { id: 'zeynep1', when: g => g.caseIdx >= 4, who: 'katip', expr: 'scared', text: 'Başkanım, size bir şey söylemem lazım. Komiser Bulut haftalardır duruşma takvimlerini istiyor. Vermezsem kardeşimin dosyasını “hızlandıracağını” söyledi. İki kez verdim. Özür dilerim.', ch: [
+  { id: 'zeynep1', when: g => g.caseIdx >= 9, who: 'katip', expr: 'scared', text: 'Başkanım, size bir şey söylemem lazım. Komiser Bulut haftalardır duruşma takvimlerini istiyor. Vermezsem kardeşimin dosyasını “hızlandıracağını” söyledi. İki kez verdim. Özür dilerim.', ch: [
     { l: 'Seni koruyacağım. Bundan sonra bana söyle', fx: { devlet: -3, vicdan: 3 }, set: { zeynepSafe: 1 }, after: 'Zeynep ağlıyor, sonra gülümsüyor. “Bir şey daha var,” diyor, “ama onu sonra.”' },
     { l: 'Bunu müfettişe bildirmeliyim', fx: { devlet: 3, vicdan: -2 }, set: { zeynepReport: 1 }, after: 'Ertesi hafta Zeynep başka bir adliyeye tayin edildi. Masanda çay yok artık.' },
     { l: 'Duymamış olayım', fx: { vicdan: -3 }, after: 'Zeynep başını sallıyor. Gözlerini senden kaçırıyor.' }] },
-  { id: 'zeynep2', when: g => g.flags.zeynepSafe && g.caseIdx >= 7, who: 'katip', expr: 'calm', text: 'Söz vermiştim. Komiser Bulut\'la son konuşmamı telefonuma kaydettim. Takvimleri kime götürdüğünü söylüyor: “Lale\'deki dostlarımıza.”', ch: [
+  { id: 'zeynep2', when: g => g.flags.zeynepSafe && g.caseIdx >= 14, who: 'katip', expr: 'calm', text: 'Söz vermiştim. Komiser Bulut\'la son konuşmamı telefonuma kaydettim. Takvimleri kime götürdüğünü söylüyor: “Lale\'deki dostlarımıza.”', ch: [
     { l: 'Kaydı sakla, Zeynep', fx: { vicdan: 2 }, set: { zeynepKayit: 1 }, after: 'Zeynep telefonu çantasının en dibine koyuyor.' }] }
 );
 
@@ -4171,35 +4442,126 @@ SERI.push(
     { l: 'Mahkûmiyet', s: '2 kez, her öğrenci için', ok: true, why: 'Kişisel veriler ders aracı değildir. Doğru.' },
     { l: 'Beraat', s: 'Disiplin amacı', ok: false, why: 'Amaç, hukuka aykırılığı ortadan kaldırmaz. Bozuldu.' }])
 );
-SERI.forEach(f => { if (!['garson', 'ihale', 'torpil'].includes(f.id)) { delete f.day; if (f.id === 'grafiti') delete f.cond; } });
+SERI.forEach(f => { if (!['garson', 'ihale', 'torpil'].includes(f.id)) { delete f.day; if (f.id === 'grafiti') delete f.cond; } else f.day = { garson: 8, ihale: 9, torpil: 12 }[f.id]; });
+SERI.push({ id: 'zkardes', special: 1, t: 'Kâtibin Kardeşi', crime: 'Trafik güvenliğini tehlikeye sokma · CK 179', who: 'Mert Kaya, 24 · Zabıt kâtibin Zeynep\'in kardeşi', facts: ['Sanık 1,4 promil alkollü araç kullanırken bir aracın arkasına çarptı. Yaralanan yok.', 'Dosyayı açınca Zeynep\'in elleri titriyor.', 'Kanun, hâkimin tarafsızlığından şüphe edilecek durumlarda davadan çekilmesine izin verir.'], talep: 'Savcı: “Sanığın cezalandırılmasını talep ederim.”', opts: [{ l: 'Davadan çekil', s: 'Tarafsızlık', ok: true, why: 'Doğru. Dosya başka mahkemeye gitti. Zeynep sana minnetle baktı.', fx: { vicdan: 3 } }, { l: 'Beraat', s: 'Zeynep\'e bir iyilik', ok: false, why: 'Bozuldu. Adliyede fısıltılar başladı: “Kâtibin kardeşine torpil.”', fx: { vicdan: -6, suphe: 10 } }, { l: 'Mahkûmiyet', s: 'Kanun neyse o', ok: true, why: 'Karar yerinde. Zeynep ertesi gün işe gelmedi; sonra geldi, hiçbir şey söylemedi.', fx: { vicdan: 2 } }] });
 
-/* replace the fixed docket with a pool */
-function seriToday() {
+/* the day's docket: carried-over files, story files, the handwritten pool, and generated ones */
+function buildDocket(c) {
+  if (G.docket && G.docket.day === G.day) return G.docket.list;
   const used = G.seriUsed || (G.seriUsed = []), seen = store.get('hk_seen') || [];
-  const anchored = SERI.filter(f => f.day === G.day && (!f.cond || f.cond(G)));
-  const free = SERI.filter(f => f.day == null && !used.includes(f.id));
-  const fresh = shuffle(free.filter(f => !seen.includes(f.id))), stale = shuffle(free.filter(f => seen.includes(f.id)));
-  const list = anchored.length ? anchored.slice(0, 2) : [...fresh, ...stale].slice(0, 1);
-  if (!G.seriPicked || G.seriPicked.day !== G.day) { G.seriPicked = { day: G.day, ids: list.map(f => f.id) }; list.forEach(f => used.push(f.id)); store.set('hk_seen', seen.concat(list.map(f => f.id)).slice(-30)); }
-  return G.seriPicked.ids.map(id => SERI.find(f => f.id === id)).filter(Boolean);
+  const list = (G.backlog || []).splice(0);
+  if (c && c.force) list.push(...c.force);
+  SERI.filter(f => f.day === G.day && (!f.cond || f.cond(G))).forEach(f => list.push(f.id));
+  if (G.flags.zeynepSafe && G.day >= 12 && !G.flags.zkardes) { G.flags.zkardes = 1; list.push('zkardes'); }
+  const n = Math.max(list.length, c && !c.none ? gRI(1, 2) : gRI(3, 4));
+  const fresh = shuffle(SERI.filter(f => f.day == null && !f.special && !used.includes(f.id) && !seen.includes(f.id)));
+  const stale = shuffle(SERI.filter(f => f.day == null && !f.special && !used.includes(f.id) && seen.includes(f.id)));
+  while (list.length < n) {
+    const hw = Math.random() < .45 ? (fresh.shift() || stale.shift()) : null;
+    if (hw) { list.push(hw.id); used.push(hw.id); seen.push(hw.id); } else list.push(genFile());
+  }
+  store.set('hk_seen', seen.slice(-40));
+  G.docket = { day: G.day, list };
+  return list;
 }
-
+const fileOf = x => typeof x === 'string' ? SERI.find(f => f.id === x) : x;
+function seriToday() { return G ? buildDocket(CASES[G.caseIdx]).map(fileOf).filter(Boolean) : []; }
 /* ---------- the plan: which case on which day ---------- */
 const ALLC = {}; CASES.forEach(c => ALLC[c.id] = c);
-const SPINE = { 2: 'gece', 4: 'ortak', 6: 'kopru', 7: 'belgeler', 8: 'ilgaz1', 9: 'meydan', 10: 'ilgaz2', 11: 'cark1', 12: 'cark2' };
+const BOS = { id: 'bos', none: 1, title: 'Seri duruşmalar', no: '—', crime: 'Kısa dosyalar', tone: 'morning', audience: .35, seed: 7, clock: 540, def: null };
+ALLC.bos = BOS;
+/* 30 hearing days in three acts; the last six depend on the night at Lale */
+const SPINE = { 3: 'gece', 7: 'ortak', 11: 'kopru', 14: 'belgeler', 16: 'ilgaz1', 17: 'otogar', 19: 'meydan', 23: 'ilgaz2' };
+const POOLDAYS = [1, 5, 9, 13, 21];
+const ROUTES = {
+  trial: { 25: 'bos', 26: 'cark1', 27: 'bos', 28: 'cark2' },
+  katil: { 25: 'icerde1', 26: 'bos', 27: 'icerde2', 28: 'ihanet' },
+  sus: { 25: 'bos', 26: 'bos', 27: 'bos' },
+  gec: { 28: 'cark1', 29: 'bos', 30: 'cark2' }
+};
 function buildPlan() {
   const recent = store.get('hk_recent') || [];
   let pool = shuffle(['mama', 'vitrin', 'cete', 'mesru', 'atolye']);
   pool = [...pool.filter(x => !recent.includes(x)), ...pool.filter(x => recent.includes(x))];
-  const slots = pool.slice(0, 3);
-  if (Math.random() < .25) slots[2] = 'kan';
-  store.set('hk_recent', slots);
-  const plan = []; let k = 0;
-  for (let d = 1; d <= 12; d++) plan.push(SPINE[d] || slots[k++]);
+  if (Math.random() < .25) pool.splice(2, 0, 'kan');
+  store.set('hk_recent', pool.slice(0, 2));
+  const plan = [];
+  for (let d = 1; d <= 24; d++) plan.push(SPINE[d] || (POOLDAYS.includes(d) ? pool[POOLDAYS.indexOf(d)] : 'bos'));
   G.plan = plan; G.vars = {};
   plan.forEach(id => { const c = ALLC[id]; if (c && c.vars) G.vars[id] = pick(c.vars); });
 }
-function applyPlan() { if (!G.plan) buildPlan(); CASES.splice(0, CASES.length, ...G.plan.map(id => ALLC[id]).filter(Boolean)); }
+function routePlan(r) {
+  const R2 = ROUTES[r]; G.plan = G.plan.slice(0, r === 'gec' ? 27 : 24);
+  for (let d = G.plan.length + 1; d <= 30; d++) { if (!R2[d]) break; G.plan.push(R2[d]); }
+  applyPlan();
+}
+function applyPlan() { if (!G.plan) buildPlan(); CASES.splice(0, CASES.length, ...G.plan.map(id => ALLC[id] || BOS)); }
+NEWS.forEach(n => { if (n.days) n.days = [Math.max(1, Math.round(n.days[0] * 2.4) - 1), Math.round(n.days[1] * 2.4)]; });
+
+/* ---------- the long story: family, friends, the machine ---------- */
+EVENTS.push(
+  { id: 'deniz_is', when: g => g.caseIdx >= 6 && g.caseIdx <= 9, who: 'deniz', text: 'Bugün bir teklif aldım. Karahan Yapı\'nın kurumsal iletişim bölümü. Maaşı haftalık 8 bin. Kira, okul... Rahatlarız. Ne dersin?', ch: [
+    { l: 'Kabul et, rahatlarız', fx: { aile: 4 }, set: { denizKarahan: 1 }, after: 'Deniz pazartesi başlıyor. Karahan adı bir yerde aklına takılıyor ama sesini çıkarmıyorsun.' },
+    { l: 'Karahan olmaz, bekleyelim', fx: { aile: -3, vicdan: 2 }, after: 'Deniz bir şey demiyor. Sadece teklif mektubunu katlayıp çekmeceye koyuyor.' }] },
+  { id: 'deniz_karahan_haber', after: 'kopru', when: g => g.flags.denizKarahan, who: 'cem', text: 'Yarın çıkıyor, haberin olsun: “Köprü davasının hâkiminin eşi Karahan Yapı\'da çalışıyor.” Yazmamak elimde değil; başka gazete yazacaktı.', ch: [
+    { l: 'Deniz istifa etsin', fx: { aile: -6, kamuoyu: -3 }, set: { denizKarahan: 0, denizIstifa: 1 }, after: 'Deniz o akşam istifa mektubunu yazdı. Sana tek kelime etmedi.' },
+    { l: 'Açıklama yapmayacağım', fx: { kamuoyu: -10, suphe: 8 }, after: 'Ertesi sabah manşet senin. Kurul\'dan bir “bilgi notu” istendi.' }] },
+  { id: 'cem_sizinti', when: g => g.caseIdx >= 9 && g.caseIdx <= 13, who: 'cem', text: 'Bir iyilik. Ilgaz dosyası size gelecek, biliyorum. Duruşma tarihini ve iddianamenin ilk sayfasını önceden görsem... Kamuoyu hazırlıklı olur.', ch: [
+    { l: 'Gönder', fx: { kamuoyu: 4, devlet: -4, suphe: 6 }, set: { cemLeak: 1 }, after: 'Cem\'in haberi ertesi gün herkesten önce çıktı. Kâtip Zeynep sana uzun uzun baktı.' },
+    { l: 'Hayır, Cem', fx: { vicdan: 2 }, after: '“Anladım,” yazdı Cem. Bir dakika sonra: “Saygı duyuyorum.”' }] },
+  { id: 'saldiri_gece', when: g => g.caseIdx === 15, who: 'deniz', text: 'Ada bugün okulda ağlamış. Sınıfında bir çocuğun ağabeyi otogardaymış. Yarın okula göndermek istemiyorum.', ch: [
+    { l: 'Yarın onu ben bırakırım', fx: { aile: 6 }, extraTime: -1, after: 'Sabah Ada elini hiç bırakmadı. Okul kapısında “Sen kötüleri yakalarsın, değil mi?” dedi.' },
+    { l: 'Evde kalsın bir gün', fx: { aile: 2 } }] },
+  { id: 'ada_okul2', when: g => g.caseIdx >= 18 && g.caseIdx <= 22, who: 'ada', text: g => g.flags.otogarV === 'ber' ? 'Okulda biri dedi ki sen teröristleri bırakıyormuşsun. Doğru mu? Ben ona vurdum. Öğretmen seni çağırıyor.' : 'Okulda biri dedi ki sen herkesi hapse atıyormuşsun. Arkadaşının babasını da. Doğru mu?', ch: [
+    { l: 'Okula git, öğretmenle konuş', fx: { aile: 5 }, after: 'Öğretmen anlayışlıydı. Çıkışta Ada sana “Bazen doğru olan zor oluyor, değil mi?” dedi.' },
+    { l: 'Akşam Ada\'yla uzun uzun konuş', fx: { aile: 3, vicdan: 2 }, after: 'Ada uyumadan önce sordu: “Sen hiç yanlış karar verdin mi?” Uzun süre cevap veremedin.' }] },
+  { id: 'selcuk_teklif', when: g => g.caseIdx >= 19 && g.caseIdx <= 22, who: 'selcuk', text: 'Kulağına: Ilgaz kararından sonra Başkent\'e, Yüksek Mahkeme\'ye tetkik hâkimi olarak çekilebilirsin. Tek şart, kararın “doğru” olması. Gerisini ben hallederim.', ch: [
+    { l: 'Düşüneceğim', fx: { devlet: 4 }, set: { selcukTeklif: 1 }, after: '“Düşün,” dedi Selçuk. “Ama çok düşünme.”' },
+    { l: 'Karar dosyaya göre olur', fx: { devlet: -4, vicdan: 3 }, after: 'Selçuk güldü. “Hep böyleydin zaten.” Telefonu kapattı. Sesi artık gülmüyordu.' }] },
+  { id: 'necmi_tehdit', after: 'icerde1', when: g => g.flags.defy1, who: 'necmi', text: 'Dosyayı okudunuz, değil mi Sayın Başkan? Biz de sizin dosyanızı okuduk. Ada\'nın okulu ne güzel bir okul.', ch: [
+    { l: 'Anladım', fx: { aile: -4, suphe: 5 } }, { l: 'Ailemi karıştırma', fx: { aile: -2, vicdan: 2 }, set: { rage: 1 } }] }
+);
+
+/* inside the machine: two marked files, then the fall */
+SERI.push(
+  { id: 'yegen', special: 1, t: 'Bizim Çocuk', crime: 'Taksirle öldürme ve olay yerini terk · CK 85', who: 'Onur Karahan, 26 · Cevdet Karahan\'ın yeğeni', facts: ['Sanığın aracı gece 03.00\'te bir kuryeye çarptı; kurye öldü. Sanık durmadan kaçtı.', 'Araç ertesi gün bir oto yıkamacıda bulundu. Kamera, plaka ve boya izi eşleşiyor.', 'Dosyanın kapağında el yazısıyla tek kelime: “Beraat.”'], talep: 'Savcı: “Sanığın cezalandırılmasını talep ederim.”', opts: [
+    { l: 'Beraat', s: 'Talimat böyle', ok: false, why: 'İstinaf bozdu ama dosya çoktan “kayboldu.” Kasana 40 bin girdi. Kuryenin annesi adliye merdivenlerinde bekliyordu.', fx: { para: 40, vicdan: -12, devlet: 4 }, set: { obey1: 1 } },
+    { l: 'Mahkûmiyet', s: 'Delil açık', ok: true, why: 'Karar yerinde. Necmi\'nin telefonu o akşam üç kez çaldı. Açmadın.', fx: { vicdan: 5 }, set: { defy1: 1 } }] },
+  { id: 'gazeteci_tutuklama', special: 1, t: 'Gece Haberi', crime: 'Tutuklama talebi · terör örgütü propagandası', who: g => `${(G && G.flags.belgelerV === 'mahk') ? 'Sena Ateş, 33, muhabir' : 'Cem Arslan, 38, Şehir Postası muhabiri'}`, facts: ['Gazeteci, Lale\'nin defterine dair bir haber hazırlarken gözaltına alındı.', 'Dosyada “propaganda” olarak gösterilen tek şey, otogar saldırısını eleştiren bir köşe yazısı.', 'Necmi\'nin mesajı sabah geldi: “Tutuklanacak. Yoksa defter senin adınla yayımlanır.”'], talep: 'Savcı: “Kaçma şüphesi vardır. Tutuklanmasını talep ederim.”', opts: [
+    { l: 'Tutuklama', s: 'Talimat böyle', ok: false, why: 'Gazeteci cezaevine gönderildi. Haber hiç çıkmadı. Kasana 60 bin girdi.', fx: { para: 60, vicdan: -14, devlet: 5, kamuoyu: -6 }, set: { obey2: 1 } },
+    { l: 'Adli kontrol', s: 'Delil yok', ok: true, why: 'Gazeteci serbest. Necmi\'den tek kelime: “Peki.”', fx: { vicdan: 5, kamuoyu: 3 }, set: { defy2: 1 } }] }
+);
+const DAYX = (id, title, extra) => Object.assign({ id, none: 1, title, no: '—', crime: 'Kısa dosyalar', tone: 'evening', audience: .3, seed: 9, clock: 540, def: null }, extra);
+ALLC_EXTRA = [
+  DAYX('icerde1', 'İşaretli dosya', { force: ['yegen'], special: async () => { await notify({ from: 'bilinmeyen', msgs: ['Bugün ikinci dosya bizim çocuk. Beraat.'] }); logMsg('bilinmeyen', ['Bugün ikinci dosya bizim çocuk. Beraat.']); return null; } }),
+  DAYX('icerde2', 'Gece haberi', { force: ['gazeteci_tutuklama'], special: async () => { await notify({ from: 'necmi', msgs: ['Bugün bir gazeteci gelecek. Tutuklanacak.'] }); logMsg('necmi', ['Bugün bir gazeteci gelecek. Tutuklanacak.']); return null; } }),
+  DAYX('ihanet', 'Defter', { lead: { kick: 'Son dakika', head: 'Lale\'ye operasyon: Defter ele geçirildi', sub: 'Necmi Turan\'ın kasasından çıkan defterde hâkim, savcı ve emniyet müdürlerinin isimleri var.', photo: 'necmi', expr: 'shock', body: 'Operasyonu, Kurul\'un da bilgisi dışında, Başkent\'ten gelen bir savcı yönetti.\nDefterde 4. Ceza Mahkemesi\'nin başkanına ait olduğu belirtilen ödemeler de yer alıyor.' }, special: async () => {
+    const good = (G.flags.defy1 ? 1 : 0) + (G.flags.defy2 ? 1 : 0);
+    Sfx.sting();
+    const c = await eventCard({ who: 'mufettis', text: `Defterde adınız var, Sayın Başkan. ${good ? 'Ama bazı talimatları uygulamadığınız da defterde yazıyor; Necmi öfkeyle not düşmüş.' : 'Talimatların hepsini uygulamışsınız. Necmi titiz bir adammış.'} Şimdi bir seçim yapacaksınız.`, ch: [
+      { l: 'İtirafçı ol, her şeyi anlat', fx: {}, v: 'itiraf' }, { l: 'Bu gece ülkeden çık', fx: {}, v: 'kac' }, { l: 'Sus, suçu üstlen', fx: {}, v: 'sadik' }] });
+    return ENDINGS[{ itiraf: good ? 'disli_itiraf_iyi' : 'disli_itiraf', kac: 'kacak', sadik: 'sadik' }[c.v]];
+  } })
+];
+var ALLC_EXTRA;
+ALLC_EXTRA.forEach(c => { ALLC[c.id] = c; });
+
+async function secondChance() {
+  const who = G.flags.zeynepSafe ? 'katip' : G.flags.belgelerV !== 'mahk' ? 'cem' : 'deniz';
+  const text = { katip: 'Başkanım, sustunuz, biliyorum. Ama elimde hâlâ Bulut\'un kaydı var. Kardeşim için değil artık; sizin için. Birlikte savcılığa gidelim mi?', cem: 'Defterin bir kopyası bende. Tek başıma yayımlarsam beni ezerler. Bir hâkim yanımda olursa ezemezler. Son kez soruyorum.', deniz: 'Uyuyamıyorsun. Ben de uyuyamıyorum. Ne biliyorsan anlat artık. Ne olursa olsun, yanındayım.' }[who];
+  const c = await eventCard({ who, text, ch: [{ l: 'Savcılığa gidelim', fx: { vicdan: 6 }, v: 'go' }, { l: 'Hayır. Bitti.', fx: { vicdan: -4 }, v: 'no' }] });
+  if (c.v === 'no') return ENDINGS.cark_sus;
+  G.carkTrial = 'gec'; G.flags.secondProof = 1;
+  G.lastPaper = { kick: 'Son dakika', head: 'Çark çözülüyor', sub: 'Bir hâkimin ifadesiyle Lale\'ye operasyon', body: 'Haftalardır sessiz kalan bir hâkimin savcılığa giderek ifade verdiği öğrenildi. Lale\'nin alt katı mühürlendi.\nİddianamenin günler içinde hazırlanması bekleniyor.', photo: 'necmi', expr: 'shock' };
+  await A.lines([['ic', 'Ertesi sabah savcılığın kapısındasın. Elin titremiyor. Buna şaşırıyorsun.']]);
+  return null;
+}
+Object.assign(ENDINGS, {
+  disli_itiraf: { t: 'Kırık Dişli', k: 'İtirafçı oldun', x: 'Dört gün boyunca anlattın: talimatları, zarfları, kapandığını sandığın dosyaları. Çark\'ın yarısı senin ifadenle çöktü. Sen de çöktün: ihraç, yargılama, ve her duruşmada salonda oturan bir kurye annesi.' },
+  disli_itiraf_iyi: { t: 'Kırık Dişli', k: 'İtirafçı oldun; dinlemediğin talimatlar seni kurtardı', x: 'Defterdeki öfkeli notlar senin lehine işledi: Çark\'ın her emrini yerine getirmemiştin. İfaden Çark\'ı çökertti; cezan ertelendi. Cübbeni geri vermedin. Ama Ada\'ya bir gün her şeyi anlatabileceksin.' },
+  kacak: { t: 'Kaçak', k: 'Gece yarısı uçağı', x: 'Pasaportunu, biraz nakit ve Ada\'nın bir çizimini aldın. Deniz gelmedi. Şimdi adını bilmediğin bir şehirde, adını değiştirmiş biri olarak yaşıyorsun. Bazen Boğazkent haberlerini açıyorsun. Çark yeni bir hâkim bulmuş.' },
+  sadik: { t: 'Sadık Dişli', k: 'Suçu üstlendin', x: 'Kimsenin adını vermedin. On iki yıl aldın. Cezaevinin kapısında bir avukat seni bekliyordu; Murat Tekin. “Ailenizle ilgileniyoruz,” dedi. Bu cümlenin neden bu kadar korkutucu geldiğini hâlâ düşünüyorsun.' }
+});
 
 /* ---------- the phone's contact list: who is who ---------- */
 const PEOPLE = [
@@ -4214,12 +4576,55 @@ const PEOPLE = [
   ['tarik', g => `Komiser. ${g.flags.cark1 || g.flags.cark2 ? 'Lale baskınının imzası onun.' : 'Sert, sessiz.'}`, g => g.history.some(h => h.id === 'vitrin') || g.flags.cark1 || g.flags.cark2],
   ['cevdet', 'Karahan Yapı\'nın sahibi. Her dönemin müteahhidi.', g => g.history.some(h => h.id === 'kopru') || g.flags.karahan1],
   ['ilgaz', 'Boğazkent Büyükşehir Belediye Başkanı. Tutuklu. Dava bitmiyor.', g => g.day >= 2],
-  ['reis', 'Kayra Cumhurbaşkanı. Yüzünü hiç görmedin; sesini her gün duyuyorsun.', g => g.day >= 3],
+  ['reis', 'Frigya Cumhurbaşkanı. Yüzünü hiç görmedin; sesini her gün duyuyorsun.', g => g.day >= 3],
   ['bilinmeyen', g => `Kim olduğunu bilmiyorsun. ${g.flags.hint ? 'Ama hattın izi bir yere çıkıyor.' : 'Henüz.'}`, () => true]
 ];
 
+/* ---------- spending: money that buys family time, reputation, or the truth ---------- */
+const CLUES = [
+  ['cemTip1', 'Dedektif raporu: Lale\'nin alt katında her gece rulet dönüyor. Polis biliyor, dokunmuyor.'],
+  ['cemTip2', 'Dedektif raporu: Lale\'nin sahibi Necmi Turan. Avukatı Murat Tekin; ikisi her hafta aynı lokantada.'],
+  ['cark1', 'Dedektif raporu: Lale baskınlarından önce Necmi\'ye haber veriliyor. Baskın tutanaklarında hep aynı imza: Komiser T. Bulut.'],
+  ['cemTip3', 'Dedektif raporu: Karahan Yapı\'nın ihaleleri hep en yakın teklifin bin lira altında. Biri zarfları önceden açıyor.'],
+  ['karahan1', 'Dedektif raporu: Belediye ihale memuru Karahan\'a teklifleri e-postayla sızdırmış. Kayıtlar elimde.'],
+  ['cemTip4', 'Dedektif raporu: Bulut\'un eşinin hesabına her ay Lale Eğlence\'den “danışmanlık” ödemesi yatıyor.'],
+  ['cemTip5', 'Dedektif raporu: Erbil, Sezer ve Karahan şirketleri Lale\'ye “kayıp” göstererek para yatırıyor. Rulet bir çamaşırhane.'],
+  ['hint', 'Dedektif raporu: Bilinmeyen numara ön ödemeli bir hat. Hattın alındığı bayiyi buldum.']
+];
+const SHOP = [
+  { id: 'dedektif', t: 'Özel dedektif', s: 'Çark hakkında yeni bir ip bulur; panoya eklenir', p: 30, icon: 'eye', ok: () => CLUES.some(c => !G.flags[c[0]]), weekly: true,
+    buy: async () => { const c = CLUES.find(x => !G.flags[x[0]]); G.flags[c[0]] = 1; if (c[0] === 'hint') ensureTruth(); await eventCard({ who: 'dedektif', text: c[1] + (c[0] === 'hint' ? ' ' + BIL_HINT[G.truth.bil] : ''), ch: [{ l: 'Panoya ekle', fx: {} }] }); } },
+  { id: 'hediye', t: 'Deniz\'e hediye', s: 'Aile +4', p: 10, icon: 'gift', weekly: true, fx: { aile: 4 }, msg: 'Deniz hediyeyi açınca güldü. Uzun zamandır görmediğin bir gülüş.' },
+  { id: 'tatil', t: 'Hafta sonu kaçamağı', s: 'Aile +8 · yorgunluk geçer', p: 25, icon: 'home', weekly: true, fx: { aile: 8 }, after: () => { G.tired = 0; }, msg: 'İki gün telefonsuz, dosyasız. Ada denizi ilk kez kışın gördü.' },
+  { id: 'okul', t: 'Ada\'nın özel okulu', s: 'Aile +10 · bir kez', p: 60, icon: 'star', once: true, fx: { aile: 10 }, msg: 'Ada yeni okulunda ilk gün bir resim çizdi: Üç kişi, bir terazi, kocaman bir güneş.' },
+  { id: 'basin', t: 'Basın danışmanı', s: 'Kamuoyu +8 · şüphe biraz artar', p: 35, icon: 'mega', weekly: true, fx: { kamuoyu: 8, suphe: 3 }, msg: 'Danışman iki köşe yazısı ayarladı: “Boğazkent\'in vicdanlı hâkimi.”' },
+  { id: 'torpil', t: 'Kurul\'da bir dost', s: 'Devlet +8 · şüphe +15', p: 50, icon: 'building', weekly: true, fx: { devlet: 8, suphe: 15 }, msg: 'Bir telefon, bir öğle yemeği, bir zarf. Adın “güvenilirler” listesine yazıldı.' },
+  { id: 'ev', t: 'Ev peşinatı', s: 'Kira biter (konut kredisi +6/hafta) · Aile +12', p: 220, icon: 'home', once: true, fx: { aile: 12 }, after: () => { G.budget.kira = 0; G.budget.kredi += 6; if (G.flags.bribes) { G.suphe = Math.min(100, G.suphe + 15); toast('Hâkim maaşıyla ev? Şüphe arttı', 'eye', 'ag'); } }, msg: 'Anahtarı Ada\'ya verdin. Kapıyı o açtı. “Burası artık bizim mi?”' }
+];
+CH.dedektif = { name: 'Rauf Ekici', role: 'Özel dedektif', expr: 'calm', p: { skin: SK.tan, hair: { s: 'short', c: HC.gray }, beard: 'stubble', age: 2, jaw: 'square', outfit: { t: 'coat', c: '#2a2a28' } } };
+function shopAvail(it) {
+  const B = G.buys || (G.buys = {}), wk = dayDate(G.day).week;
+  if (it.once && B[it.id]) return 'Alındı';
+  if (it.weekly && B[it.id] === wk) return 'Bu hafta alındı';
+  if (it.ok && !it.ok()) return 'Bulunacak bir şey kalmadı';
+  if (G.m.para < it.p) return 'Kasa yetmiyor';
+  return '';
+}
+async function shopView() {
+  if (!G) return;
+  const d = overlay(`<div class="shop" role="dialog" aria-label="Harcamalar"><h3>Harcamalar <small>Kasa: ${TL(G.m.para)}</small></h3><div class="sh-l">${SHOP.map(it => { const why = shopAvail(it); return `<button class="sh-i" data-id="${it.id}" ${why ? 'disabled' : ''}><i>${ICON[it.icon]}</i><span><b>${it.t}</b><small>${why || it.s}</small></span><em>${TL(it.p)}</em></button>`; }).join('')}</div><button class="btn x">Kapat</button></div>`);
+  const id = await new Promise(res => { d.addEventListener('click', e => { e.stopPropagation(); const b = e.target.closest('.sh-i'); if (b && !b.disabled) res(b.dataset.id); else if (e.target.closest('.x')) res(null); }); if (AUTO) res(null); });
+  await closeOv(d);
+  if (!id) return;
+  const it = SHOP.find(x => x.id === id);
+  G.buys[id] = it.once ? 1 : dayDate(G.day).week;
+  await applyFx({ para: -it.p });
+  if (it.buy) await it.buy(); else { await applyFx(it.fx); if (it.after) it.after(); toast(it.msg, it.icon, 'le'); }
+  save();
+}
+
 /* ---------- state ---------- */
-const SAVE = 'hukum_save_v2';
+const SAVE = 'hukum_save_v3';
 const START = { para: 25, aile: 60, devlet: 62, kamuoyu: 55 };
 let G = null, S = null;
 const FRESH = () => ({ vicdan: 50, day: 1, caseIdx: 0, flags: {}, history: [], g: 'k', extraTime: 0, usedEv: [], usedNews: [], maas: 30, kademe: 1, sicil: 0, suphe: 0, borc: 0, icra: 0, frozen: 0, denied: 0, exposures: 0, casinoVisits: 0, tired: 0, budget: { kira: 12, fatura: 5, mutfak: 7, servis: 3, kredi: 2 }, seri: { ok: 0, bad: 0 }, seriLog: {}, lastPaper: null, exposedNews: 0 });
@@ -4230,7 +4635,7 @@ function load() { const s = store.get(SAVE); if (!s || !s.m) return false; G = O
 /* consequences of a verdict: appeal, pressure from above, the street, the envelope, conscience */
 function judge(S, cfg) {
   const R = [];
-  R.push(cfg.legal ? { k: 'devlet', d: 3, t: 'Onanan karar sicilini güçlendirdi.' } : { k: 'devlet', d: -(cfg.bozma || 10), t: 'Bozulan karar sicilinde bir leke.' });
+  R.push({ k: 'devlet', d: 0, t: '' });
   const dp = S.press.devlet;
   if (dp && cfg.dev !== undefined) {
     if (cfg.dev) { let d = dp.up; if (dp.reply === 'ok') d += 5; if (dp.reply === 'law') d = Math.round(dp.up / 2); R.push({ k: 'devlet', d, t: dp.okT }); }
@@ -4325,12 +4730,80 @@ const A = {
 };
 
 /* ---------- one case, from the file to the morning paper ---------- */
-function caseChip() { return `${G.day}. gün · ${dayDate(G.day).day}`; }
+function caseChip() { const n = G.day; return `${n}. gün · ${dayDate(n).day} · ${n <= 10 ? 'I' : n <= 20 ? 'II' : 'III'}. perde`; }
 async function fire(c, step) {
   if (!c.events) return;
   for (const k of Object.keys(c.events).map(Number).sort((a, b) => a - b)) {
     if (S.fired.has(k)) continue;
     if (step === 99 || k === step) { S.fired.add(k); await c.events[k](A, S); if (step !== 99) break; }
+  }
+}
+/* ---------- the hearing: tap a person, only that person speaks ---------- */
+function buildHearing(c, part) {
+  const intro = val(part.intro) || [], closing = val(part.closing || c.closing) || [], people = [];
+  const add = k => { if (k && CH[k] && !people.includes(k)) people.push(k); };
+  (c.defs || [c.def]).forEach(add); part.actions.forEach(a => a.stand && add(a.stand)); add(c.cmp); add(c.lawyer); add('savci');
+  const open = {}, close = {}, keep = [];
+  intro.forEach(l => { if (l[0][0] === '@') return; if (people.includes(l[0])) (open[l[0]] = open[l[0]] || []).push(l); else keep.push(l); });
+  closing.forEach(l => { if (people.includes(l[0])) (close[l[0]] = close[l[0]] || []).push(l); });
+  const short = []; const kl = keep.find(l => l[0] === 'katip'); if (kl) short.push(kl); keep.filter(l => l[0] === 'ic').slice(0, 2).forEach(l => short.push(l));
+  return { people, open, close, intro: short, seen: {}, asked: new Set() };
+}
+function spendTime() { S.time--; S.step++; S.clock += 25; Scene.clock(S.clock); renderTime(); }
+async function afterStep(c) {
+  if (!S.second) await fire(c, S.step);
+  if (S.step === 2 && !S.second && c.lawyer && !G.flags.retUsed && !c.noRet && Math.random() < .1) await retTalebi(c);
+}
+async function runStatement(a) {
+  if (a.stand) await Scene.stand(a.stand, a.expr);
+  if (a.run) { await a.run(A, S); return; }
+  if (a.exhibit) showExhibit(val(a.exhibit));
+  await A.lines(val(a.lines)); gain(a);
+  if (a.exhibit) hideExhibit();
+}
+async function askQ(q) { if (q.exhibit) showExhibit(val(q.exhibit)); await A.lines(val(q.lines)); gain(q); if (q.run2) await q.run2(A, S); if (q.exhibit) hideExhibit(); }
+async function hearingLoop(c, H, part) {
+  const stOf = k => part.actions.filter(a => a.stand === k && (!a.cond || a.cond(S)));
+  const qsLeft = k => stOf(k).filter(a => S.done.has(a.id)).flatMap(a => (a.qs || []).filter(q => !H.asked.has(q) && (!q.cond || q.cond(S))));
+  const pend = k => ({ open: !!(H.open[k] && !H.seen[k + ':o']), st: stOf(k).filter(a => !S.done.has(a.id)), qs: qsLeft(k), close: !!(H.close[k] && !H.seen[k + ':c']) });
+  const evid = () => part.actions.filter(a => !a.stand && !S.done.has(a.id) && (!a.cond || a.cond(S)));
+  let guard = 0;
+  while (guard++ < 60 && S.time > 0) {
+    renderTime();
+    const opts = [];
+    for (const k of H.people) {
+      const p = pend(k); if (!(p.open || p.st.length || p.qs.length || p.close)) continue;
+      const ch = CH[k], what = p.st.length ? 'İfadesini al' : p.qs.length ? `${p.qs.length} soru sorabilirsin` : k === 'savci' ? 'Mütalaayı dinle' : k === c.lawyer ? 'Savunmayı dinle' : p.close ? 'Son sözü' : 'Dinle';
+      opts.push({ label: ch.name, sub: `${(ch.role || '').split('·')[0].trim()}${ch.role ? ' · ' : ''}${what}`, av: ch.p ? portrait(ch.p, { expr: ch.expr, still: 1, sil: ch.sil }) : null, icon: 'speak', value: { k } });
+    }
+    const ev = evid();
+    if (ev.length) opts.push({ label: 'Delilleri incele', sub: ev.map(a => a.label).slice(0, 2).join(' · ') + (ev.length > 2 ? ' …' : ''), icon: 'doc', value: { ev: 1 } });
+    opts.push({ label: 'Hükme geç', icon: 'scale', value: 'END', cls: 'stop' });
+    const v = await choose(opts, { prompt: guard === 1 ? 'Salona bak. Kiminle konuşacaksın?' : pick(PROMPTS) });
+    if (v === 'END') break;
+    if (v.ev) {
+      const a = await choose([...ev.map(a => ({ label: a.label, sub: a.sub, icon: a.icon || 'doc', cost: 1, value: a })), { label: 'Geri', icon: 'exit', value: 'BACK' }], { prompt: 'Hangi delile bakacaksın?' });
+      if (a === 'BACK') continue;
+      S.done.add(a.id); spendTime(); await runStatement(a); await afterStep(c); continue;
+    }
+    const k = v.k;
+    if (k !== 'savci' && k !== c.lawyer) await Scene.stand(k);
+    let g = 0;
+    while (g++ < 14 && S.time > 0) {
+      const p = pend(k);
+      if (p.open) { H.seen[k + ':o'] = 1; await A.lines(H.open[k]); continue; }
+      const o2 = [];
+      p.st.forEach(a => o2.push({ label: p.st.length > 1 ? a.label : 'İfadesini al', sub: a.sub, icon: 'speak', cost: 1, value: { a } }));
+      p.qs.forEach(q => o2.push({ label: q.q, icon: 'q', cls: 'q', cost: 1, value: { q } }));
+      if (p.close) o2.push({ label: k === 'savci' ? 'Mütalaayı dinle' : k === c.lawyer ? 'Savunmayı dinle' : 'Son sözünü dinle', icon: 'speak', value: { cl: 1 } });
+      if (!o2.length) break;
+      o2.push({ label: 'Başkasına geç', icon: 'exit', value: 'BACK' });
+      const w = await choose(o2, { prompt: `${CH[k].name}${p.qs.length ? ': ne soracaksın?' : ''}` });
+      if (w === 'BACK') break;
+      if (w.cl) { H.seen[k + ':c'] = 1; await A.lines(H.close[k]); continue; }
+      if (w.a) { S.done.add(w.a.id); spendTime(); await runStatement(w.a); await afterStep(c); continue; }
+      if (w.q) { H.asked.add(w.q); spendTime(); await askQ(w.q); await afterStep(c); }
+    }
   }
 }
 async function runAction(a) {
@@ -4350,10 +4823,35 @@ async function retTalebi(c) {
   if (r === 'ret') { S.time = Math.max(1, S.time - 1); renderTime(); await A.lines([['katip', 'Talep reddedildi, Başkanım. Dosya itiraz için üst mahkemeye gidecek.']]); }
   else { S.time = Math.max(1, S.time - 1); renderTime(); G.sicil += 1; await A.lines([['katip', 'Gerekçeyi yazdım Başkanım. Üç sayfa oldu.'], ['ic', 'Avukat başını sallıyor. Bu sefer zaman kazanamadı.']]); }
 }
+/* İstinaf: political files follow power; ordinary files are appealed only sometimes, and the answer comes days later. */
+function applyAppeal(c, res) {
+  if (res.legal == null || c.trial || c.noAppeal) return null;
+  if (c.political) {
+    const dp = S.press.devlet, aligned = !!(dp && res.reasons.some(r => r.k === 'devlet' && r.d > 0 && r.t === dp.okT));
+    res.legal = aligned; res.sicil = aligned ? 2 : -1;
+    res.ist = aligned ? { cls: 'ok', text: 'İstinaf kararı bir haftada onadı. Yukarısı memnun.' } : { cls: 'no', text: 'İstinaf kararı bozdu. Gerekçe: “eksik inceleme.” Asıl gerekçeyi herkes biliyor.' };
+    return 'pol';
+  }
+  const acq = /beraat|düşme|çekil|tahliye/i.test(res.label || '');
+  if (Math.random() >= (acq ? .45 : .65)) { res.ist = { cls: 'mid', text: 'Taraflar itiraz etmedi. Karar kesinleşti.' }; res.sicil = res.legal ? 1 : 0; return 'kesin'; }
+  (G.appeals = G.appeals || []).push({ id: c.id, title: c.title, legal: res.legal, partial: !!(res.ist && res.ist.cls === 'mid'), why: res.legalWhy || '', due: G.day + 2 + Math.floor(Math.random() * 3) });
+  res.ist = { cls: 'mid', text: (acq ? 'Savcılık' : 'Savunma') + ' itiraz etti. Dosya istinafta; sonucu birkaç gün içinde gazetede okuyacaksın.' }; res.sicil = 0;
+  return 'bekle';
+}
+function dueAppeals() {
+  const out = [], keep = [];
+  for (const a of G.appeals || []) {
+    if (a.due > G.day) { keep.push(a); continue; }
+    const h = G.history.find(x => x.id === a.id); if (h) h.ap = a.legal ? 'onay' : 'bozma';
+    G.sicil += a.legal ? 2 : a.partial ? 0 : -2;
+    out.push({ k: 'İstinaf', t: `“${a.title}” davasında verdiğin karar ${a.legal ? 'onandı' : a.partial ? 'kısmen bozuldu' : 'bozuldu'}.${!a.legal && a.why ? ' ' + a.why : ''}` });
+  }
+  G.appeals = keep; return out;
+}
 async function playCase(c, resume) {
   const bonus = (G.extraTime || 0) - (G.tired ? 1 : 0), tired = G.tired; G.extraTime = 0; G.tired = 0;
   const P = resume ? G.pending : null, part = resume ? c.celse2 : c;
-  S = { c, ev: P ? P.ev : c.ev, ev2: P ? P.ev2 : (c.ev2 || 0), notes: P ? P.notes : [], flags: P ? P.flags : {}, press: P ? P.press : {}, var: (G.vars || {})[c.id], time: Math.max(2, (part.time || c.time) + bonus), max: Math.max(2, (part.time || c.time) + bonus), done: new Set(), step: 0, fired: new Set(P ? [1, 2] : []), clock: c.clock || 570, vic: P ? P.vic : 0, second: !!resume };
+  S = { c, ev: P ? P.ev : c.ev, ev2: P ? P.ev2 : (c.ev2 || 0), notes: P ? P.notes : [], flags: P ? P.flags : {}, press: P ? P.press : {}, var: (G.vars || {})[c.id], time: Math.max(3, (part.time || c.time) + bonus + 3), max: Math.max(3, (part.time || c.time) + bonus + 3), done: new Set(), step: 0, fired: new Set(P ? [1, 2] : []), clock: c.clock || 570, vic: P ? P.vic : 0, second: !!resume };
   if (resume) G.pending = null;
   Scene.court(); Scene.tone(c.tone); Scene.audience(c.audience, c.seed); Scene.lawyer(c.lawyer); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(S.clock);
   await Scene.stand(null);
@@ -4364,28 +4862,15 @@ async function playCase(c, resume) {
   let res = null;
   if (!resume && c.pre) { const r = await c.pre(A, S); if (r === 'withdraw') res = await c.withdraw(A, S); }
   if (!res) {
+    const H = buildHearing(c, part);
     await Scene.stand(c.def);
-    await A.lines(val(part.intro));
+    await A.lines(H.intro);
     if (tired) toast('Gece nöbetinden yorgunsun: −1 duruşma süresi', 'moon', 'ag');
     else if (bonus > 0) toast('Dün gece dosyayı çalıştın: +1 duruşma süresi', 'hour', 'le');
-    if (G.caseIdx === 0 && !resume) await A.lines([['ic', 'Her işlem duruşma süresinden bir dilim yer; kum saati sağ üstte. İstediğin an hükme geçebilirsin.']]);
-    while (S.time > 0) {
-      renderTime();
-      const avail = part.actions.filter(a => !S.done.has(a.id) && (!a.cond || a.cond(S)));
-      if (!avail.length) break;
-      const opts = avail.map(a => ({ label: a.label, sub: a.sub, icon: a.icon, cost: 1, value: a }));
-      opts.push({ label: 'Duruşmayı kapat, hükme geç', icon: 'scale', value: 'END', cls: 'stop' });
-      const p = await choose(opts, { prompt: S.step === 0 ? 'Duruşma senin. Nereden başlayacaksın?' : pick(PROMPTS) });
-      if (p === 'END') break;
-      S.done.add(p.id); S.time--; S.step++; S.clock += 25; Scene.clock(S.clock); renderTime();
-      await runAction(p);
-      if (!resume) await fire(c, S.step);
-      if (S.step === 2 && !resume && c.lawyer && !G.flags.retUsed && !c.noRet && Math.random() < .12) await retTalebi(c);
-    }
+    if (!G.tips || !G.tips.talk) tip('talk', 'Salondaki kişilere dokun: Sadece dokunduğun kişi konuşur. Her ifade ve soru kum saatinden bir dilim yer.');
+    await hearingLoop(c, H, part);
     if (!resume) await fire(c, 99);
-    if (S.time <= 0) await A.lines([['katip', 'Başkanım, duruşma süresi doldu. Son sözler alınacak.']]);
-    await Scene.stand(c.def);
-    await A.lines(val(part.closing || c.closing));
+    if (S.time <= 0) await A.lines([['katip', 'Başkanım, duruşma süresi doldu. Hükme geçiyoruz.']]);
     renderTime(true); hideExhibit();
     const sel = c.cblocks ? await countsVerdict(c) : await verdictScreen(c);
     if (sel === 'ERTELE') {
@@ -4403,10 +4888,12 @@ async function playCase(c, resume) {
   }
   tools(false);
   if (res.legal != null && res.sicil == null) res.sicil = res.legal ? 2 : -2;
+  if (res.sicilX) res.sicil = res.sicilX;
+  const apIdx = applyAppeal(c, res);
   await results(res);
   if (resume) (G.extraNews = G.extraNews || []).push({ k: 'Dünkü karar', t: res.paper.head }); else G.lastPaper = res.paper;
   { const vd = res.reasons.filter(r => r.k === 'vicdan').reduce((a, b) => a + b.d, 0); if (vd <= -8) G.nightmare = c.defs ? c.defs[0] : c.def; }
-  G.history.push({ id: c.id, title: c.title, v: res.label, legal: res.legal, truth: typeof c.truth === 'function' ? c.truth(S.var) : c.truth, epi: res.epi });
+  G.history.push({ id: c.id, ap: apIdx, title: c.title, v: res.label, legal: res.legal, truth: typeof c.truth === 'function' ? c.truth(S.var) : c.truth, epi: res.epi });
   if (res.flag) Object.assign(G.flags, res.flag);
 }
 
@@ -4438,7 +4925,7 @@ async function lastChance() {
 }
 async function evening(prevId) {
   Sfx.ambient(false); hideExhibit(); renderTime(true); tools(false); speaker(null);
-  const mapNight = G.day === 1 || G.day % 2 === 0;
+  const mapNight = isMapNight(G.day);
   let home = true;
   if (mapNight) {
     Scene.city(); Scene.tone('night'); chip(`${G.day}. gün · Akşam`);
@@ -4459,7 +4946,7 @@ async function evening(prevId) {
     logMsg('bilinmeyen', ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
     await A.lines([['ic', '“Bu şehirde herkesin bir fiyatı var. Sizinki ne?” Numara gizli.'], ['ic', 'Telefonu ters çeviriyorsun. Uyuyamıyorsun.']]);
   }
-  if (G.day % 2 === 0) { tip('pay', 'Perşembe akşamları maaş yatar, giderler düşer. Kasa iki hafta üst üste ekside kalırsa icra gelir.'); await payday(); }
+  if (isPay(G.day)) { tip('pay', 'Cuma akşamları maaş yatar, giderler düşer. Kasa iki hafta üst üste ekside kalırsa icra gelir. Paranı menüdeki Harcamalar\'da kullanabilirsin.'); await payday(); }
   for (const e of pickEvents(prevId, 1)) {
     const c = await eventCard(e);
     if (c.set) Object.assign(G.flags, c.set);
@@ -4482,7 +4969,7 @@ async function prologue() {
   G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
   await A.lines([
     ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
-    ['ic', 'Bugün Boğazkent\'teki yeni görev yerinde ilk günün. Kayra\'nın en kalabalık şehri, en ağır dosyaları.'],
+    ['ic', 'Bugün Boğazkent\'teki yeni görev yerinde ilk günün. Frigya\'nın en kalabalık şehri, en ağır dosyaları.'],
     ['@stand', 'katip', 'happy'],
     ['katip', 'Hoş geldiniz Başkanım. Ben zabıt kâtibiniz Zeynep. Çayınızı koydum.', { e: 'happy' }],
     ['katip', 'Duruşmalarımız salı ve perşembe. Sabahları önce seri dosyalar, sonra günün büyük davası.'],
@@ -4501,25 +4988,26 @@ async function finish(fe) {
 async function career() {
   applyPlan();
   while (G.caseIdx < CASES.length) {
-    const c = CASES[G.caseIdx];
-    if (c.trial && !G.finaleDone) { G.finaleDone = 1; const fe = await finale(); save(); if (!G.carkTrial) return finish(fe); }
-    if (c.skip && c.skip(G)) { G.caseIdx++; continue; }
+    const c0 = CASES[G.caseIdx], c = c0.skip && c0.skip(G) ? BOS : c0;
     G.day = G.caseIdx + 1;
-    Scene.court(); Scene.tone(c.tone); Scene.audience(c.audience, c.seed); Scene.lawyer(c.lawyer); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(c.clock || 570);
+    Scene.court(); Scene.tone(c.tone || 'morning'); Scene.audience(c.audience == null ? .4 : c.audience, c.seed || 3); Scene.lawyer(c.lawyer || null); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(c.clock || 540);
     hideExhibit(); renderTime(true); tools(false); speaker(null); $('#dlg-t').textContent = ''; $('#ch').innerHTML = ''; chip(caseChip());
     Sfx.ambient(true);
     await morningPaper(c);
-    await seriDocket();
+    if (c.special) { const e = await c.special(); if (e) return finish(e); }
+    await seriDocket(c);
     let z = await lastChance(); if (z) return endingScreen(z);
     if (G.pending && ALLC[G.pending.id]) { await playCase(ALLC[G.pending.id], true); z = await lastChance(); if (z) return endingScreen(z); }
-    await playCase(c);
-    z = await lastChance(); if (z) return endingScreen(z);
+    if (!c.none) { await playCase(c); z = await lastChance(); if (z) return endingScreen(z); }
     G.caseIdx++;
-    const more = CASES.slice(G.caseIdx).some(x => !(x.skip && x.skip(G)) || (x.trial && !G.finaleDone));
-    if (more) { z = await evening(c.id); if (z) return endingScreen(z); save(); }
+    if (G.trialEnd && c.id === 'cark2') return finish(ENDINGS['trial_' + G.trialEnd]);
+    z = await evening(c.id); if (z) return endingScreen(z);
+    if (G.day === 24 && !G.finaleDone) { G.finaleDone = 1; await finale(); routePlan(G.carkTrial ? 'trial' : G.route || 'sus'); }
+    if (G.route === 'sus' && G.day === 27 && !G.carkTrial) { const e = await secondChance(); if (e) return finish(e); routePlan('gec'); }
+    save();
   }
   if (G.trialEnd) return finish(ENDINGS['trial_' + G.trialEnd]);
-  return finish(null);
+  return finish(G.routeEnd || null);
 }
 function bindUI() {
   const setHud = () => document.documentElement.style.setProperty('--hud', $('#hud').offsetHeight + 'px'); setHud(); addEventListener('resize', setHud);
@@ -4546,7 +5034,7 @@ async function main(data) {
   }
 }
 {
-  const start = d => { main(d).catch(err => { console.error(err); const t = $('#dlg-t'); if (t) t.textContent = 'Bir hata oluştu: ' + err.message; }); };
+  const start = d => { main(d).catch(err => { console.error(err); window.__err = err.stack; const t = $('#dlg-t'); if (t) t.textContent = 'Bir hata oluştu: ' + err.message; }); };
   try { if (window.claude && window.claude.hot && window.claude.hot.ready) window.claude.hot.ready(start); else start((window.claude && window.claude.hot && window.claude.hot.data) || {}); } catch (e) { start({}); }
 }
 </script>

@@ -11,6 +11,6 @@ const PEOPLE = [
   ['tarik', g => `Komiser. ${g.flags.cark1 || g.flags.cark2 ? 'Lale baskınının imzası onun.' : 'Sert, sessiz.'}`, g => g.history.some(h => h.id === 'vitrin') || g.flags.cark1 || g.flags.cark2],
   ['cevdet', 'Karahan Yapı\'nın sahibi. Her dönemin müteahhidi.', g => g.history.some(h => h.id === 'kopru') || g.flags.karahan1],
   ['ilgaz', 'Boğazkent Büyükşehir Belediye Başkanı. Tutuklu. Dava bitmiyor.', g => g.day >= 2],
-  ['reis', 'Kayra Cumhurbaşkanı. Yüzünü hiç görmedin; sesini her gün duyuyorsun.', g => g.day >= 3],
+  ['reis', 'Frigya Cumhurbaşkanı. Yüzünü hiç görmedin; sesini her gün duyuyorsun.', g => g.day >= 3],
   ['bilinmeyen', g => `Kim olduğunu bilmiyorsun. ${g.flags.hint ? 'Ama hattın izi bir yere çıkıyor.' : 'Henüz.'}`, () => true]
 ];

@@ -1,6 +1,6 @@
 # Hüküm
 
-Hâkimin gözünden bir mahkeme oyunu. Kayra Cumhuriyeti'nde, Boğazkent'te geçer. Kurgudur; gerçek kişi ve kurumlarla ilgisi yoktur.
+Hâkimin gözünden bir mahkeme oyunu. Frigya Cumhuriyeti'nde, Boğazkent'te geçer. Kurgudur; gerçek kişi ve kurumlarla ilgisi yoktur.
 
 ## Oynamak
 

@@ -18,7 +18,7 @@ async def run():
             pg.on('console', lambda m: errs.append('CONSOLE ' + m.text) if m.type == 'error' else None)
             await pg.goto(URL)
             try:
-                await pg.wait_for_function('window.__done', timeout=240000)
+                await pg.wait_for_function('window.__done', timeout=120000)
                 d = await pg.evaluate('window.__done')
                 endings[d['ending']] = endings.get(d['ending'], 0) + 1
                 print(i, d['ending'], d['m'], d.get('x', {}).get('day'), d['hist'][-3:])

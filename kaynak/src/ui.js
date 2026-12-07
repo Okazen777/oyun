@@ -115,15 +115,18 @@ function choose(opts, o) {
   return new Promise(res => {
     if (o.prompt != null) { speaker(null); $('#dlg').classList.add('prompt'); $('#dlg-t').textContent = fmt(o.prompt); }
     const box = $('#ch'); box.innerHTML = '';
+    box.classList.toggle('grid', opts.filter(x => x.av).length >= 3);
     opts.forEach((op, i) => {
-      const b = el('button', 'c ' + (op.cls || '') + (op.dis ? ' dis' : '')); b.style.animationDelay = (i * 55) + 'ms';
-      b.innerHTML = `${op.icon ? `<span class="ci">${ICON[op.icon] || ''}</span>` : ''}<span><span class="ct"></span>${op.sub ? '<span class="cs"></span>' : ''}</span>${op.cost ? `<span class="cc">${ICON.hour}${op.cost}</span>` : ''}`;
+      const b = el('button', 'c ' + (op.cls || '') + (op.av ? ' pp' : '') + (op.dis ? ' dis' : '')); b.style.animationDelay = (i * 55) + 'ms';
+      b.innerHTML = `${op.av ? `<span class="ci av">${op.av}</span>` : op.icon ? `<span class="ci">${ICON[op.icon] || ''}</span>` : ''}<span><span class="ct"></span>${op.sub ? '<span class="cs"></span>' : ''}</span>${op.cost ? `<span class="cc">${ICON.hour}${op.cost}</span>` : ''}`;
       b.querySelector('.ct').textContent = fmt(op.label); if (op.sub) b.querySelector('.cs').textContent = fmt(op.sub);
       if (op.dis) b.setAttribute('aria-disabled', 'true');
       b.onclick = e => { e.stopPropagation(); if (op.dis) return; Sfx.click(); box.innerHTML = ''; res(op.value !== undefined ? op.value : op); };
       box.appendChild(b);
     });
     box.scrollTop = 0;
+    const more = () => box.classList.toggle('more', box.scrollHeight - box.scrollTop - box.clientHeight > 8);
+    box.onscroll = more; requestAnimationFrame(more); setTimeout(more, 700);
     if (AUTO) { const en = opts.filter(x => !x.dis); const c = en[Math.floor(Math.random() * en.length)]; setTimeout(() => { box.innerHTML = ''; res(c.value !== undefined ? c.value : c); }, 0); }
   });
 }
@@ -249,7 +252,7 @@ async function decree(c, blocks, sel) {
 async function decreeParas(c, paras) {
   const items = paras.map(t => ({ decree: t }));
   const dt = dayDate(G.day);
-  const d = overlay(`<div class="dec" role="dialog" aria-label="Karar"><div class="dec-h">KAYRA CUMHURİYETİ<br>BOĞAZKENT 4. CEZA MAHKEMESİ</div><div class="dec-no">Esas no. ${c.no} · Karar tarihi: ${dt.s}</div><div class="dec-gd">Gereği düşünüldü:</div>${items.map((o, i) => `<p>${items.length > 1 ? (i + 1) + '- ' : ''}${o.decree}</p>`).join('')}<p class="fin">Dair, kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.</p><div class="sigbox"><div class="who">Başkan<br>${G.g === 'e' ? 'Hâkim Bey' : 'Hâkim Hanım'}</div><svg class="sig" viewBox="0 0 150 56" aria-hidden="true"><path d="${SIGPATH}"/></svg>${sealSVG()}</div><div class="holdrow"><button class="back">Geri dön</button><button class="hold" aria-label="İmzalamak için basılı tut"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-bg" cx="22" cy="22" r="20"/><circle class="ring-fg" cx="22" cy="22" r="20"/></svg><span>Basılı tut, imzala</span></button></div></div>`, 'ov-dec');
+  const d = overlay(`<div class="dec" role="dialog" aria-label="Karar"><div class="dec-h">FRİGYA CUMHURİYETİ<br>BOĞAZKENT 4. CEZA MAHKEMESİ</div><div class="dec-no">Esas no. ${c.no} · Karar tarihi: ${dt.s}</div><div class="dec-gd">Gereği düşünüldü:</div>${items.map((o, i) => `<p>${items.length > 1 ? (i + 1) + '- ' : ''}${o.decree}</p>`).join('')}<p class="fin">Dair, kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.</p><div class="sigbox"><div class="who">Başkan<br>${G.g === 'e' ? 'Hâkim Bey' : 'Hâkim Hanım'}</div><svg class="sig" viewBox="0 0 150 56" aria-hidden="true"><path d="${SIGPATH}"/></svg>${sealSVG()}</div><div class="holdrow"><button class="back">Geri dön</button><button class="hold" aria-label="İmzalamak için basılı tut"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-bg" cx="22" cy="22" r="20"/><circle class="ring-fg" cx="22" cy="22" r="20"/></svg><span>Basılı tut, imzala</span></button></div></div>`, 'ov-dec');
   const quick = (G.signs || 0) >= 2, hb = d.querySelector('.hold');
   if (quick) { hb.classList.add('quick'); hb.querySelector('span').textContent = 'İmzala'; }
   const ok = await new Promise(res => { d.querySelector('.back').onclick = e => { e.stopPropagation(); res(false); }; if (quick && !AUTO) hb.addEventListener('click', e => { e.stopPropagation(); res(true); }, { once: true }); else hold(hb, 1150).then(() => res(true)); });
@@ -292,7 +295,7 @@ async function verdictScreen(c) {
 /* ---------- the next morning ---------- */
 async function results(res) {
   const allRows = res.reasons.filter(r => r.k !== 'vicdan' && r.d), rows = allRows.slice().sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 3), rest = allRows.filter(r => !rows.includes(r));
-  const d = overlay(`<div class="res" role="dialog" aria-label="Sonuçlar"><h3>Sonuçlar</h3>${res.ist ? `<div class="ist ${res.ist.cls}">${res.ist.cls === 'no' ? ICON.x : ICON.alert}<span>${res.ist.text}</span></div>` : `<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'İstinaf mahkemesi kararı onadı.') : 'İstinaf mahkemesi kararı bozdu. ' + (res.legalWhy || '')}</span></div>`}${rows.map((r, i) => `<div class="rr" style="animation-delay:${150 + i * 170}ms">${miniMeter(r.k)}<span>${r.t}</span><span class="d ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '+' : ''}${r.d}</span></div>`).join('')}${res.sicil ? `<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Onanan karar sicil dosyana işlendi.' : 'Bozulan karar sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>` : ''}${res.vicLine ? `<p class="vic">${res.vicLine}</p>` : ''}<button class="btn">Devam</button></div>`);
+  const d = overlay(`<div class="res" role="dialog" aria-label="Sonuçlar"><h3>Sonuçlar</h3>${res.ist ? `<div class="ist ${res.ist.cls}">${res.ist.cls === 'no' ? ICON.x : res.ist.cls === 'ok' ? ICON.check : ICON.alert}<span>${res.ist.text}</span></div>` : `<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'İstinaf mahkemesi kararı onadı.') : 'İstinaf mahkemesi kararı bozdu. ' + (res.legalWhy || '')}</span></div>`}${rows.map((r, i) => `<div class="rr" style="animation-delay:${150 + i * 170}ms">${miniMeter(r.k)}<span>${r.t}</span><span class="d ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '+' : ''}${r.d}</span></div>`).join('')}${res.sicil ? `<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Onanan karar sicil dosyana işlendi.' : 'Bozulan karar sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>` : ''}${res.vicLine ? `<p class="vic">${res.vicLine}</p>` : ''}<button class="btn">Devam</button></div>`);
   for (const r of rows) { await sleep(250); await applyFx({ [r.k]: r.d }); }
   if (rest.length) { const fx = {}; rest.forEach(r => fx[r.k] = (fx[r.k] || 0) + r.d); await applyFx(fx); }
   if (res.sicil) G.sicil = (G.sicil || 0) + res.sicil;
@@ -312,12 +315,12 @@ async function howto(first) {
 }
 function statsHTML() {
   if (!G) return '';
-  const st = [['Kademe', `${G.kademe}. kademe`], ['Maaş', `${TL(G.maas)} / hafta`], ['Sicil', `★ ${G.sicil}`], ['Kasa', TL(G.m.para)], ['Borç', G.borc ? TL(G.borc) : 'Yok'], ['Şüphe', `%${G.suphe || 0}`]];
+  const st = [['Kademe', `${G.kademe}. kademe`], ['Haftalık maaş', TL(G.maas)], ['Sicil', `★ ${G.sicil}`], ['Kasa', TL(G.m.para)], ['Borç', G.borc ? TL(G.borc) : 'Yok'], ['Şüphe', `%${G.suphe || 0}`]];
   return `<div class="stats">${st.map(x => `<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>${G.frozen ? '<p class="st-w">Hakkında soruşturma var: terfi dosyan donduruldu.</p>' : ''}${G.icra ? '<p class="st-w">İcra uyarısı: kasa ekside.</p>' : ''}`;
 }
 function menuView() {
-  const d = overlay(`<div class="menu" role="dialog" aria-label="Menü"><h3>Menü</h3>${statsHTML()}<div class="mrow"><button class="btn ghost" data-a="phone">${ICON.phone} Telefon</button><button class="btn ghost" data-a="board">${ICON.notes} Pano</button></div><button class="btn ghost" data-a="cal">${ICON.cal} Duruşma takvimi</button><button class="btn ghost" data-a="snd"></button><button class="btn ghost" data-a="spd"></button><button class="btn ghost" data-a="how">Nasıl oynanır?</button><button class="btn ghost" data-a="ach">${ICON.star} Başarımlar</button><button class="btn ghost" data-a="home">Ana menüye dön</button><button class="btn" data-a="x">Kapat</button></div>`);
-  const upd = () => { d.querySelector('[data-a=snd]').innerHTML = (Sfx.muted ? ICON.mute : ICON.sound) + (Sfx.muted ? ' Ses kapalı' : ' Ses açık'); d.querySelector('[data-a=spd]').textContent = Settings.fast ? 'Yazı hızı: hızlı' : 'Yazı hızı: normal'; $$('.btn svg', d).forEach(s => { s.style.width = '20px'; s.style.height = '20px'; }); };
+  const d = overlay(`<div class="menu" role="dialog" aria-label="Menü"><h3>Menü</h3>${statsHTML()}<div class="mrow"><button class="btn ghost" data-a="phone">${ICON.phone} Telefon</button><button class="btn ghost" data-a="board">${ICON.notes} Pano</button></div><button class="btn ghost" data-a="shop">${ICON.coin} Harcamalar</button><button class="btn ghost" data-a="cal">${ICON.cal} Duruşma takvimi</button><div class="mrow"><button class="btn ghost" data-a="snd"></button><button class="btn ghost" data-a="spd"></button></div><div class="mrow"><button class="btn ghost" data-a="how">Rehber</button><button class="btn ghost" data-a="ach">${ICON.star} Başarımlar</button></div><button class="btn ghost" data-a="home">Ana menüye dön</button><button class="btn" data-a="x">Kapat</button></div>`);
+  const upd = () => { d.querySelector('[data-a=snd]').innerHTML = (Sfx.muted ? ICON.mute : ICON.sound) + (Sfx.muted ? ' Ses kapalı' : ' Ses açık'); d.querySelector('[data-a=spd]').textContent = Settings.fast ? 'Yazı: hızlı' : 'Yazı: normal'; $$('.btn svg', d).forEach(s => { s.style.width = '20px'; s.style.height = '20px'; }); };
   upd();
   d.addEventListener('click', e => {
     e.stopPropagation(); const b = e.target.closest('[data-a]'); if (!b) return; const a = b.dataset.a;
@@ -327,6 +330,7 @@ function menuView() {
     else if (a === 'cal') calendarView();
     else if (a === 'ach') achView();
     else if (a === 'phone') phoneHub();
+    else if (a === 'shop') { closeOv(d); shopView(); }
     else if (a === 'board') boardView();
     else if (a === 'home') location.reload();
     else closeOv(d);
@@ -334,14 +338,14 @@ function menuView() {
 }
 async function disclaimer() {
   if (AUTO) return;
-  const d = overlay(`<div class="discl" role="dialog" aria-label="Uyarı"><div class="discl-em">${sirkiyeEmblem()}</div><h3>Bu bir kurgudur</h3><p>Oyun, hayali bir ülke olan <b>Kayra Cumhuriyeti</b>'nde geçer.</p><p>Kişiler, kurumlar, şehirler, davalar ve olaylar tamamen hayal ürünüdür. Gerçek kişi, kurum ya da olaylarla hiçbir ilgisi yoktur; benzerlikler tesadüftür.</p><p class="discl-s">Oyundaki kanun maddeleri Kayra kanunlarıdır; hukuki bilgi ya da tavsiye değildir.</p><button class="btn">Anladım</button></div>`);
+  const d = overlay(`<div class="discl" role="dialog" aria-label="Uyarı"><div class="discl-em">${sirkiyeEmblem()}</div><h3>Bu bir kurgudur</h3><p>Oyun, hayali bir ülke olan <b>Frigya Cumhuriyeti</b>'nde geçer.</p><p>Kişiler, kurumlar, şehirler, davalar ve olaylar tamamen hayal ürünüdür. Gerçek kişi, kurum ya da olaylarla hiçbir ilgisi yoktur; benzerlikler tesadüftür.</p><p class="discl-s">Oyundaki kanun maddeleri Frigya kanunlarıdır; hukuki bilgi ya da tavsiye değildir.</p><button class="btn">Anladım</button></div>`);
   await waitClick(d.querySelector('.btn')); await closeOv(d);
 }
 async function titleScreen() {
   $('#hud').classList.add('off'); tools(false);
   if (AUTO) return 'new';
   const has = !!(store.get(SAVE) || {}).m;
-  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Nasıl oynanır?</button><button class="btn ghost sm" data-a="ach">Başarımlar</button></div><p class="ttl-foot">Kurgudur. Kayra hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
+  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Nasıl oynanır?</button><button class="btn ghost sm" data-a="ach">Başarımlar</button></div><p class="ttl-foot">Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
   for (;;) {
     const b = await waitPick(d, '[data-a]'); const a = b.dataset.a; Sfx.init();
     if (a === 'how') { await howto(); continue; }

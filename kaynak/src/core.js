@@ -19,8 +19,9 @@ const Settings = { fast: store.get('hk_fast') !== false };
 const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 const DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
 /* hearing days: two per week, Tuesdays and Thursdays, from 15 December 2026 */
-function dayDate(n) { const i = Math.max(0, (n || 1) - 1), d = new Date(2026, 11, 15 + 7 * Math.floor(i / 2) + (i % 2 ? 2 : 0)); return { d, s: `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`, day: DAYS[d.getDay()], week: Math.floor(i / 2) + 1 }; }
-function nextDate(n) { const a = dayDate(n), d = new Date(a.d); d.setDate(d.getDate() + 1); return { d, s: `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`, day: DAYS[d.getDay()] }; }
+function dayDate(n) { const i = Math.max(0, (n || 1) - 1), d = new Date(2026, 11, 14 + 7 * Math.floor(i / 5) + (i % 5)); return { d, s: `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`, day: DAYS[d.getDay()], week: Math.floor(i / 5) + 1 }; }
+function nextDate(n) { const a = dayDate(n), d = new Date(a.d); d.setDate(d.getDate() + (d.getDay() === 5 ? 3 : 1)); return { d, s: `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`, day: DAYS[d.getDay()] }; }
+const isPay = d => d % 5 === 0, isMapNight = d => d === 1 || d % 5 === 3 || d % 5 === 0;
 const TL = n => `${n < 0 ? '−' : ''}${Math.abs(Math.round(n)).toLocaleString('tr-TR')} bin ₺`;
 const CITY = 'Boğazkent';
 

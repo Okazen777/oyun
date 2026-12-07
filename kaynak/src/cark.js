@@ -10,7 +10,7 @@ Object.assign(CEM_TIPS, {
   6: ['cem', 'O bilinmeyen numaradan herkese mesaj gidiyor; sana da, savcılara da. Ön ödemeli bir hat. Peşine düştüm: Hat, ' + '{HINT}'],
   8: ['cem', 'Hattın izini buldum dedim ya... {HINT} Bunu kimseye söyleme. Ben de söylemedim.']
 });
-function cemTip(day) { const t = CEM_TIPS[day] || CEM_TIPS[5]; if (day >= 6) { G.flags.hint = 1; return [t[0], t[1].replace('{HINT}', BIL_HINT[ensureTruth().bil].replace(/^./, c => c.toLocaleLowerCase('tr')))]; } return t; }
+function cemTip(day) { const t = CEM_TIPS[day >= 8 ? 8 : day] || CEM_TIPS[5]; if (day >= 6) { G.flags.hint = 1; day = day >= 8 ? 8 : 6; return [t[0], t[1].replace('{HINT}', BIL_HINT[ensureTruth().bil].replace(/^./, c => c.toLocaleLowerCase('tr')))]; } return t; }
 
 /* ---------- the board: photos, pins, red strings ---------- */
 const played = id => G.history.some(h => h.id === id);
@@ -80,7 +80,7 @@ async function phoneHub() {
   const back = t => `<div class="hub-top"><button data-app="home">‹</button><b>${t}</b></div>`;
   const view = app => {
     if (app === 'home') return home();
-    if (app === 'msg') { const m = (G.msgs || []).slice().reverse(); body.innerHTML = back('Mesajlar') + (m.length ? m.map(x => { const c = CH[x.from] || { name: x.from }; return `<div class="hub-m"><div class="hub-av">${c.av || (c.icon ? ICON[c.icon] : c.name[0])}</div><div><b>${c.name}</b><small>${x.day}. gün</small>${x.msgs.map(t => `<p>${fmt(t)}</p>`).join('')}${x.reply ? `<p class="me">${fmt(x.reply)}</p>` : ''}</div></div>`; }).join('') : '<p class="hub-e">Mesaj yok.</p>'); }
+    if (app === 'msg') { const m = (G.msgs || []).slice().reverse(); body.innerHTML = back('Mesajlar') + (m.length ? m.map(x => { const c = CONTACT[x.from] || CH[x.from] || { name: x.from }; return `<div class="hub-m"><div class="hub-av">${c.av || (c.icon ? ICON[c.icon] : c.name[0])}</div><div><b>${c.name}</b><small>${x.day}. gün</small>${x.msgs.map(t => `<p>${fmt(t)}</p>`).join('')}${x.reply ? `<p class="me">${fmt(x.reply)}</p>` : ''}</div></div>`; }).join('') : '<p class="hub-e">Mesaj yok.</p>'); }
     if (app === 'news') { const p = (G.papers || []).slice().reverse(); body.innerHTML = back('Haberler') + (p.length ? p.map(x => `<div class="hub-n"><small>${x.day}. gün · ${x.kick || 'Adliye'}</small><b>${x.head}</b></div>`).join('') : '<p class="hub-e">Henüz gazete çıkmadı.</p>'); }
     if (app === 'bank') { const b = G.budget; body.innerHTML = back('Banka') + `<div class="hub-bk"><small>Vadesiz hesap</small><b class="${G.m.para < 0 ? 'neg' : ''}">${TL(G.m.para)}</b></div><div class="hub-l"><div><span>Maaş (${G.kademe}. kademe)</span><b>+${TL(G.maas)}</b></div><div><span>Kira</span><b>−${TL(b.kira)}</b></div><div><span>Faturalar</span><b>−${TL(b.fatura)}</b></div><div><span>Mutfak</span><b>−${TL(b.mutfak)}</b></div><div><span>Okul servisi</span><b>−${TL(b.servis)}</b></div><div><span>Kredi taksiti</span><b>−${TL(b.kredi)}</b></div>${G.borc ? `<div class="red"><span>Çark\'a borç (faizli)</span><b>${TL(G.borc)}</b></div>` : ''}</div>${G.icra ? '<p class="hub-w2">İcra uyarısı aktif.</p>' : ''}`; }
     if (app === 'soc') { const r = seeded(G.day * 31 + G.history.length); const posts = []; G.history.slice().reverse().forEach(h => { const pos = (G.m.kamuoyu + r() * 40) > 60; posts.push({ u: SOC_NAMES[Math.floor(r() * SOC_NAMES.length)], t: `“${h.title}”: ${h.v}. ${pos ? SOC_POS[Math.floor(r() * 4)] : SOC_NEG[Math.floor(r() * 4)]}`, l: Math.floor(40 + r() * 4000) }); }); if (G.frozen) posts.unshift({ u: 'gercek_haber', t: 'Soruşturma geçiren hâkim hâlâ dava bakıyor. Bu nasıl iş?', l: 9120 }); body.innerHTML = back('Kuşbakışı') + (posts.length ? posts.map(p => `<div class="hub-s"><b>@${p.u}</b><p>${p.t}</p><small>♥ ${p.l.toLocaleString('tr-TR')}</small></div>`).join('') : '<p class="hub-e">Henüz kimse senden bahsetmiyor.</p>'); }
@@ -107,7 +107,7 @@ const ADA_ART = [
 
 /* ---------- blackmail on the way to the end ---------- */
 EVENTS.push(
-  { id: 'santaj', when: g => (g.flags.photo || g.borc >= 40 || (g.flags.bribes || 0) > 0) && g.caseIdx >= 6, who: 'bilinmeyen', text: g => `${g.flags.photo ? 'Fotoğrafların hâlâ bende. ' : ''}${g.borc >= 40 ? `Necmi\'ye ${TL(g.borc)} borcun var. ` : ''}${g.flags.bribes ? 'Zarfların da kayıtlı. ' : ''}Ilgaz dosyasında doğru tarafta dur. Gerisini unuturuz.`, ch: [
+  { id: 'santaj', when: g => (g.flags.photo || g.borc >= 40 || (g.flags.bribes || 0) > 0) && g.caseIdx >= 17, who: 'bilinmeyen', text: g => `${g.flags.photo ? 'Fotoğrafların hâlâ bende. ' : ''}${g.borc >= 40 ? `Necmi\'ye ${TL(g.borc)} borcun var. ` : ''}${g.flags.bribes ? 'Zarfların da kayıtlı. ' : ''}Ilgaz dosyasında doğru tarafta dur. Gerisini unuturuz.`, ch: [
     { l: 'Tamam', fx: { vicdan: -5, devlet: 3 }, set: { santajOk: 1 }, after: 'Telefon ekranı karardı. İçinde bir şey de karardı.' },
     { l: 'Bana bir daha yazma', fx: { suphe: 8, vicdan: 2 }, set: { santajNo: 1 }, after: 'Yanıt gelmedi. Ertesi sabah kapının önünde kimse yoktu. Bu daha da korkutucuydu.' }] }
 );
@@ -154,10 +154,10 @@ async function finale() {
     G.carkTrial = 'savci'; return null;
   }
   if (c === 'basin') { await A.lines([['ic', 'Gülümseyip çıkıyorsun. Arabada Cem\'e tek kelime yazıyorsun: “Gel.”'], ['ic', 'Manşetten iki gün sonra savcılık harekete geçmek zorunda kaldı. Dosya senin mahkemene düştü.']]); G.carkTrial = 'basin'; return null; }
-  if (c === 'sus') { await A.lines([[who, 'Akıllı insan. Biliyordum.', { e: 'smug' }], ['ic', 'Merdivenler yine aşağı iniyor. Sen yukarı çıkmak istiyordun.']]); return ENDINGS.cark_sus; }
-  G.m.para += 150; G.vicdan = Math.max(0, G.vicdan - 25); renderMeters();
-  await A.lines([['ic', 'Elini sıkıyorsun. Sıcak bir el. Necmi kapıda kadeh kaldırıyor.'], [who, 'Hoş geldin. Pazartesi dosyaların masanda olur.', { e: 'happy' }]]);
-  return ENDINGS.cark_katil;
+  if (c === 'sus') { await A.lines([[who, 'Akıllı insan. Biliyordum.', { e: 'smug' }], ['ic', 'Merdivenler yine aşağı iniyor. Sen yukarı çıkmak istiyordun.']]); G.route = 'sus'; return null; }
+  await applyFx({ para: 150 }); G.vicdan = Math.max(0, G.vicdan - 20);
+  await A.lines([['ic', 'Elini sıkıyorsun. Sıcak bir el. Necmi kapıda kadeh kaldırıyor.'], [who, 'Hoş geldin. Pazartesiden itibaren bazı dosyalar sana işaretli gelecek.', { e: 'happy' }]]);
+  G.route = 'katil'; return null;
 }
 Object.assign(ENDINGS, {
   cark_savci: { t: 'Çark Kırıldı', k: 'Savcılığa gittin', x: 'Üç gün boyunca ifade verdin. Panodaki her ip bir dosyaya, her dosya bir operasyona dönüştü. Lale mühürlendi; büyük aileler ilk kez avukatlarıyla değil, kelepçeyle adliyeye girdi. Ilgaz dosyası mı? O hâlâ sürüyor. Ama artık paranın nereye gittiğini herkes biliyor.' },

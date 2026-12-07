@@ -26,19 +26,21 @@ async function morningPaper(c, o) {
   o = o || {};
   Sfx.whoosh();
   const dt = o.final ? nextDate(G.day) : dayDate(G.day);
-  let lead = G.lastPaper || DAY1_LEAD; const kk = [];
+  let lead = (c && c.lead) || G.lastPaper || DAY1_LEAD; const kk = [];
+  if (G.day === 15 && !o.final) { if (G.lastPaper) kk.push({ k: 'Dünkü karar', t: G.lastPaper.head }); lead = TERROR_LEAD; }
+  { const ap = dueAppeals(); if (ap.length) { kk.push(...ap.slice(0, 2)); ap.forEach(x => toast(x.t.split('.')[0], 'scale', x.t.includes('onandı') ? 'le' : 'ag')); } }
   if (G.extraNews && G.extraNews.length) { kk.push(...G.extraNews.slice(0, 1)); G.extraNews = []; }
   if (G.exposedNews) { if (G.lastPaper) kk.push({ k: 'Dünkü karar', t: G.lastPaper.head }); lead = EXPOSE_LEAD; G.exposedNews = 0; }
   kk.push(...pickNews(Math.max(0, 2 - kk.length + (o.final ? 1 : 0))));
-  const vis = x => !(x.skip && x.skip(G)) && !(x.trial && !G.carkTrial);
+  const vis = x => !x.none && TEASER[x.id] && !(x.skip && x.skip(G)) && !(x.trial && !G.carkTrial);
   const nextC = o.final ? null : CASES.slice(G.caseIdx + 1).find(vis), tz = o.final ? null : TEASER[c.id];
   const ticker = pickNews(3).map(x => `${x.k.toLocaleUpperCase('tr')}: ${x.t}`);
-  CASES.slice(G.caseIdx + (o.final ? 1 : 2), G.caseIdx + 4).filter(vis).forEach((x, i) => ticker.push(`TAKVİM · ${dayDate(G.caseIdx + (o.final ? 2 : 3) + i).day}: ${TEASER[x.id].head}`));
+  CASES.slice(G.caseIdx + (o.final ? 1 : 2), G.caseIdx + 4).filter(vis).forEach(x => ticker.push(`TAKVİM · ${dayDate(CASES.indexOf(x) + 1).day}: ${TEASER[x.id].head}`));
   if (!ticker.length) ticker.push('Adliye muhabirimiz bildiriyor: Takvimdeki dosyalar tamamlandı.');
   const photo = lead.photo ? portrait(CH[lead.photo].p, { expr: lead.expr || CH[lead.photo].expr, still: 1, sil: CH[lead.photo].sil }) : paperArt();
-  const gd = (o.final ? G.day >= 8 : true) ? mayorGundem(G.day, o.final) : null;
+  const gd = (o.final ? G.day >= 8 : true) ? dayGundem(G.day, o.final) : null;
   const gdHTML = gd ? `<div class="gd"><div class="gd-ph">${portrait(CH[gd.who].p, { expr: CH[gd.who].expr, still: 1, sil: CH[gd.who].sil })}</div><div><b class="tk">Gündem · Büyükşehir soruşturması</b><h4></h4><p></p></div></div>` : '';
-  const today = tz ? `<div class="today"><b class="tk">Bugün adliyede</b><h4></h4><p></p>${nextC ? `<div class="nx">Sırada · ${dayDate(G.day + 1).day}: ${TEASER[nextC.id].head}</div>` : '<div class="nx">Takvimdeki son büyük dosya.</div>'}</div>` : '';
+  const today = tz ? `<div class="today"><b class="tk">Bugün adliyede</b><h4></h4><p></p>${nextC ? `<div class="nx">Sırada · ${dayDate(CASES.indexOf(nextC) + 1).day}: ${TEASER[nextC.id].head}</div>` : '<div class="nx">Takvimdeki son büyük dosya.</div>'}</div>` : '';
   const d = overlay(`<article class="news" aria-label="Gazete"><div class="mast">Şehir Postası</div><div class="dl2"><span>${dt.day}, ${dt.s}</span><span>${CITY}</span><span>Sayı ${14200 + G.day + (o.final ? 1 : 0)}</span><span>15 ₺</span></div>${o.final ? '' : `<div class="rib"><b>${G.day}. gün</b><span>Bugün: ${seriToday().length ? seriToday().length + ' seri dosya · ' : ''}${G.pending ? 'ertelenen dava · ' : ''}${c.title}</span></div>`}<span class="kick">${lead.kick || 'Adliye'}</span><h2></h2><p class="sub"></p><div class="nb"><div><div class="ph">${photo}</div><div class="cap"></div></div><div class="tx"></div></div>${gdHTML}<div class="bot ${today ? '' : 'solo'}">${today}<div class="kk"><b class="tk">Kısa kısa</b>${kk.map(x => `<div><b>${x.k}</b>${x.t}</div>`).join('')}</div></div><div class="ticker"><span>SON DAKİKA</span><div class="tk-w"><div class="tk-m">${ticker.concat(ticker).map(x => `<i>${x}</i>`).join('')}</div></div></div><div class="tapc" style="color:#6a5a45">Devam etmek için dokun</div></article>`, 'ov-news');
   d.querySelector('h2').textContent = lead.head; d.querySelector('.sub').textContent = lead.sub; d.querySelector('.cap').textContent = lead.cap || (lead.photo ? CH[lead.photo].name : '');
   d.querySelector('.tx').innerHTML = (lead.body || '').split('\n').map(x => `<p>${x}</p>`).join('');
@@ -53,25 +55,35 @@ async function seriFile(f, i, n, o) {
   o = o || {};
   Sfx.paper();
   const pre = f.pre ? f.pre(G) : '';
-  const d = overlay(`<div class="seri${o.night ? ' night' : ''}" role="dialog" aria-label="${f.t}"><div class="sr-tab">${o.night ? `${ICON.moon}Nöbetçi hâkimlik` : `Seri dosya ${i + 1}/${n}`}${f.no ? ` · Esas no. ${f.no}` : ''}</div><div class="sr-body"><h3>${f.t}</h3>${f.crime ? `<div class="sr-c">${f.crime}</div>` : ''}<div class="sr-w">${f.who}</div><ul class="sr-f">${f.facts.map(x => `<li>${x}</li>`).join('')}</ul>${f.talep ? `<p class="sr-t">${f.talep}</p>` : ''}${pre ? `<p class="sr-pre">${pre}</p>` : ''}<div class="sr-o">${f.opts.map((x, k) => `<button data-k="${k}"><b>${x.l}</b>${x.s ? `<span>${x.s}</span>` : ''}</button>`).join('')}</div><div class="sr-r"></div></div></div>`, 'ov-seri');
-  const b = await waitPick(d, '.sr-o button'), x = f.opts[+b.dataset.k];
+  const d = overlay(`<div class="seri${o.night ? ' night' : ''}" role="dialog" aria-label="${f.t}"><div class="sr-tab">${o.night ? `${ICON.moon}Nöbetçi hâkimlik` : `Seri dosya ${i + 1}/${n}`}${f.no ? ` · Esas no. ${f.no}` : ''}</div><div class="sr-body"><h3>${f.t}</h3>${f.crime ? `<div class="sr-c">${f.crime}</div>` : ''}<div class="sr-w">${typeof f.who === 'function' ? f.who(G) : f.who}</div><ul class="sr-f">${f.facts.map(x => `<li>${x}</li>`).join('')}</ul>${f.talep ? `<p class="sr-t">${f.talep}</p>` : ''}${pre ? `<p class="sr-pre">${pre}</p>` : ''}<div class="sr-o">${f.opts.map((x, k) => `<button data-k="${k}"><b>${x.l}</b>${x.s ? `<span>${x.s}</span>` : ''}</button>`).join('')}</div>${o.canDelay ? '<button class="sr-later">Yarına ertele</button>' : ''}<div class="sr-r"></div></div></div>`, 'ov-seri');
+  const b = await new Promise(res => { waitPick(d, '.sr-o button').then(res); const lt = d.querySelector('.sr-later'); if (lt) lt.onclick = e => { e.stopPropagation(); res('LATER'); }; if (AUTO && lt && Math.random() < .08) res('LATER'); });
+  if (b === 'LATER') { await closeOv(d); return 'LATER'; }
+  const x = f.opts[+b.dataset.k]; const lt2 = d.querySelector('.sr-later'); if (lt2) lt2.remove();
   d.querySelector('.sr-o').classList.add('done'); $$('.sr-o button', d).forEach(y => { y.classList.toggle('on', y === b); y.disabled = true; });
   const r = d.querySelector('.sr-r');
-  r.innerHTML = `<div class="sr-st ${x.ok ? 'ok' : 'no'}"><small>İstinaf incelemesi</small>${x.ok ? 'ONANDI' : 'BOZULDU'}</div><p>${x.why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${x.ok ? '+1' : '−1'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`;
+  const pol = !!f.political, ok = pol ? !!x.dev : x.ok, kesin = !pol && !o.night && Math.random() < .4;
+  const why = pol ? (ok ? 'İstinaf kararı bir haftada onadı. Yukarısı memnun.' + (x.fx && x.fx.vicdan ? ' Vicdanın o kadar değil.' : '') : 'İstinaf kararı bozdu: “eksik inceleme.” Kimse asıl gerekçeyi yazmadı. Ama sen doğruyu yaptın.') : kesin ? 'Taraflar itiraz etmedi; karar kesinleşti. Doğru muydu? Bunu belki hiç öğrenmeyeceksin.' : x.why;
+  const sc = kesin ? (ok ? 1 : 0) : ok ? 1 : -1;
+  r.innerHTML = `<div class="sr-st ${kesin ? 'k' : ok ? 'ok' : 'no'}"><small>${kesin ? 'İtiraz yok' : 'İstinaf incelemesi'}</small>${kesin ? 'KESİNLEŞTİ' : ok ? 'ONANDI' : 'BOZULDU'}</div><p>${why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${sc > 0 ? '+1' : sc < 0 ? '−1' : '±0'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`;
   await sleep(250); Sfx.stamp();
-  G.sicil += x.ok ? 1 : -1; G.seri[x.ok ? 'ok' : 'bad']++;
+  G.sicil += sc; G.seri[x.ok ? 'ok' : 'bad']++;
   if (x.set) Object.assign(G.flags, x.set);
   await applyFx(x.fx);
   const body = d.querySelector('.sr-body'); if (body) body.scrollTo({ top: body.scrollHeight, behavior: 'smooth' });
   await waitClick(r.querySelector('.btn')); await closeOv(d);
   return x.ok;
 }
-async function seriDocket() {
-  const list = seriToday(); if (!list.length) return;
+async function seriDocket(c) {
+  const list = buildDocket(c), files = list.map(fileOf).filter(Boolean); if (!files.length) return;
   await Scene.stand('katip', 'calm');
-  await A.lines([['katip', G.day === 1 ? 'Başkanım, büyük davadan önce kısa bir seri dosya var. Okuyup hükmü yazacaksınız; istinaf sonucu hemen sicilinize işlenir.' : pick(SERI_INTRO)]]);
-  const log = G.seriLog[G.day] = [];
-  for (let i = 0; i < list.length; i++) log.push(await seriFile(list[i], i, list.length));
+  await A.lines([['katip', G.day === 1 ? `Başkanım, bugün ${files.length} kısa dosyamız var. Okuyup hükmü yazacaksınız; yetişmeyeni yarına erteleyebiliriz.` : files.length >= 3 ? `Başkanım, bugün ${files.length} dosya var. Yoğun bir gün.` : pick(SERI_INTRO)]]);
+  const log = G.seriLog[G.day] = G.seriLog[G.day] || [];
+  for (let i = 0; i < files.length; i++) {
+    G.clockMin = 540 + i * 35; chip(`${caseChip()} · ${String(Math.floor(G.clockMin / 60)).padStart(2, '0')}.${String(G.clockMin % 60).padStart(2, '0')}`);
+    const r = await seriFile(files[i], i, files.length, { canDelay: files[i].day == null && !files[i].special });
+    if (r === 'LATER') { (G.backlog = G.backlog || []).push(list[i]); toast('Dosya yarına ertelendi', 'hour', 'ag'); continue; }
+    log.push(r);
+  }
   save();
 }
 
@@ -83,12 +95,13 @@ async function calendarView() {
   CASES.forEach((c, i) => {
     if (c.trial && !G.carkTrial) return;
     const day = i + 1, dt = dayDate(day), h = G.history.find(x => x.id === c.id), seri = G.seriLog[day] || [], skipped = !h && c.skip && c.skip(G);
-    if (day % 2 === 1) rows += `<div class="cl-wk">${dt.week}. hafta</div>`;
+    if (day % 5 === 1) rows += `<div class="cl-wk">${dt.week}. hafta</div>`;
     const st = h || skipped ? 'past' : i === G.caseIdx ? 'now' : 'fut';
-    const badge = skipped ? '<span class="cl-b no">El çektirildi</span>' : h ? (h.legal == null ? `<span class="cl-b">${c.id.startsWith('ilgaz') ? 'Sürüyor' : 'Çekildin'}</span>` : `<span class="cl-b ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Onandı' : 'Bozuldu'}</span>`) : st === 'now' ? '<span class="cl-b now">Bugün</span>' : '';
-    const body = skipped ? `<div class="cl-t">${c.title}</div><div class="cl-v">Dosya başka heyette. Sen yoksun.</div>` : h ? `<div class="cl-t">${c.title}</div><div class="cl-v">${h.v}</div>` : st === 'now' ? `<div class="cl-t">${c.title}</div><div class="cl-v">${TEASER[c.id].sub}</div>` : `<div class="cl-t">${i <= G.caseIdx + 2 ? TEASER[c.id].head : 'Dosya henüz gelmedi'}</div><div class="cl-v">${c.crime}</div>`;
+    const badge = skipped ? '<span class="cl-b no">El çektirildi</span>' : h && h.ap === 'kesin' ? '<span class="cl-b">Kesinleşti</span>' : h && h.ap === 'bekle' ? '<span class="cl-b">İstinafta</span>' : h ? (h.legal == null ? `<span class="cl-b">${c.id.startsWith('ilgaz') ? 'Sürüyor' : 'Çekildin'}</span>` : `<span class="cl-b ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Onandı' : 'Bozuldu'}</span>`) : st === 'now' ? '<span class="cl-b now">Bugün</span>' : '';
+    const tz = TEASER[c.id] || { head: c.title, sub: c.crime };
+    const body = c.none ? `<div class="cl-t">${c.title}</div><div class="cl-v">${seri.length ? 'Kısa dosyalar görüldü' : 'Kısa dosyalar'}</div>` : skipped ? `<div class="cl-t">${c.title}</div><div class="cl-v">Dosya başka heyette. Sen yoksun.</div>` : h ? `<div class="cl-t">${c.title}</div><div class="cl-v">${h.v}</div>` : st === 'now' ? `<div class="cl-t">${c.title}</div><div class="cl-v">${tz.sub}</div>` : `<div class="cl-t">${i <= G.caseIdx + 2 ? tz.head : 'Dosya henüz gelmedi'}</div><div class="cl-v">${c.crime}</div>`;
     const dots = seri.length ? `<div class="cl-s">${seri.map(ok => `<i class="${ok ? 'ok' : 'no'}"></i>`).join('')}<span>seri</span></div>` : '';
-    rows += `<div class="cl-r ${st}"><div class="cl-d"><b>${dt.d.getDate()}</b><span>${dt.day.slice(0, 3)}</span></div><div class="cl-n"></div><div class="cl-c">${badge}${body}${dots}${day % 2 === 0 ? `<div class="cl-pay">${ICON.coin}Maaş günü</div>` : ''}</div></div>`;
+    rows += `<div class="cl-r ${st}"><div class="cl-d"><b>${dt.d.getDate()}</b><span>${dt.day.slice(0, 3)}</span></div><div class="cl-n"></div><div class="cl-c">${badge}${body}${dots}${isPay(day) ? `<div class="cl-pay">${ICON.coin}Maaş günü</div>` : ''}</div></div>`;
   });
   const d = overlay(`<div class="cal" role="dialog" aria-label="Duruşma takvimi"><h3>Duruşma takvimi</h3><div class="cl-sum"><span><b>${okN}</b>onanan</span><span><b>${badN}</b>bozulan</span><span><b>${G.seri.ok}/${G.seri.ok + G.seri.bad}</b>seri dosya</span><span><b>★ ${G.sicil}</b>sicil</span></div><div class="cl-list">${rows}</div><button class="btn">Kapat</button></div>`);
   await waitClick(d.querySelector('.btn')); await closeOv(d);
@@ -109,7 +122,7 @@ function eveningOptions() {
     { label: 'Mesaiye kal', sub: 'Dosya çalış · Sicil +1, yarın +1 süre · Aile −5', icon: 'brief', value: 'mesai' },
     { label: 'Nöbetçi hâkimlik', sub: `+${TL(4)} · Gece bir tutuklama dosyası · Yarın yorgunsun`, icon: 'moon', value: 'nobet' }
   ];
-  if (G.day % 2 === 1) o.push({ label: 'Selçuk\'un yemeği', sub: 'Kurul\'dan önemli isimler · Devlet +6 · Aile −4', icon: 'dinner', value: 'selcuk' });
+  if (G.day % 5 !== 0) o.push({ label: 'Selçuk\'un yemeği', sub: 'Kurul\'dan önemli isimler · Devlet +6 · Aile −4', icon: 'dinner', value: 'selcuk' });
   else o.push({ label: 'Gazeteci Cem\'le meyhane', sub: 'Kulis bilgisi · Kamuoyu +4 · Devlet −4', icon: 'news', value: 'cem' });
   o.push({ label: 'Lale\'nin alt katı', sub: 'Kaçak kumarhane · Çark dönüyor', icon: 'chip', value: 'cark' });
   return o;
@@ -139,7 +152,7 @@ async function eveningOut(where) {
     await applyFx({ devlet: 6, aile: -4 }); await lateText();
   } else if (where === 'cem') {
     Scene.home(); Scene.tone('evening');
-    const tip = cemTip(G.day);
+    G.flags.cemN = (G.flags.cemN || 0) + 1; const tip = cemTip(G.flags.cemN);
     await A.lines([['cem', 'Hâkimler basına konuşmaz, biliyorum. Ben konuşurum, sen dinlersin.', { e: 'calm' }], tip, ['ic', 'Rakı bitti, soru kaldı.']]);
     G.flags['cemTip' + G.day] = 1;
     await applyFx({ kamuoyu: 4, devlet: -4 }); await lateText();
@@ -181,7 +194,7 @@ async function casino() {
   G.casinoVisits = (G.casinoVisits || 0) + 1;
   const first = G.casinoVisits === 1, start = G.m.para;
   let wins = 0, chipV = 5, game = 'rulet', busy = false, rot = 0, bj = null, lastNum = null;
-  const rig = () => first && wins < 3;
+  const rig = () => first && wins < 2;
   await applyFx({ suphe: 4, aile: -3 });
   const d = overlay(`<div class="cas" role="dialog" aria-label="Kumarhane"><div class="cas-h"><div><div class="cas-l">ÇARK</div><div class="cas-s">Lale · alt kat</div></div><div class="cas-m"><span>Kasa<b class="k-kasa"></b></span><span>Borç<b class="k-borc"></b></span></div></div><div class="cas-tabs"><button data-g="rulet" class="on">Rulet</button><button data-g="bj">Yirmi Bir</button></div><div class="cas-g"></div><div class="cas-chips"><span>Fiş</span>${[2, 5, 10, 20].map(v => `<button data-c="${v}" class="${v === chipV ? 'on' : ''}"><i>${v}</i></button>`).join('')}<span>bin ₺</span></div><div class="cas-msg" aria-live="polite">Bir oyun seç, fişini koy.</div><div class="cas-f"><button data-a="kredi">Kredi iste<small>+20 bin · Necmi\'den</small></button><button data-a="ode">Borcu öde<small></small></button><button data-a="kalk" class="kalk">Kalk</button></div></div>`, 'ov-cas');
   const g = d.querySelector('.cas-g'), msg = d.querySelector('.cas-msg');
@@ -196,7 +209,7 @@ async function casino() {
     d.querySelector('[data-a=kalk]').disabled = busy || (bj && !bj.done);
   };
   const settle = async (delta, text) => { if (delta > 0) wins++; await applyFx({ para: delta }); say2(text, delta > 0 ? 'win' : delta < 0 ? 'lose' : ''); if (delta > 0) Sfx.coin(); upd(); };
-  const rouletteOut = b => { if (rig()) { const c = WHEEL.filter(n => betWins(n, b)); return c[Math.floor(Math.random() * c.length)]; } return WHEEL[Math.floor(Math.random() * 37)]; };
+  const rouletteOut = b => { if (rig()) { const c = WHEEL.filter(n => betWins(n, b)); return c[Math.floor(Math.random() * c.length)]; } let n = WHEEL[Math.floor(Math.random() * 37)]; if (betWins(n, b) && Math.random() < .24) { const lose = WHEEL.filter(x => !betWins(x, b)); n = lose[Math.floor(Math.random() * lose.length)]; } return n; };
   const renderRulet = () => { g.innerHTML = `<div class="rl">${wheelSVG()}<div class="rl-n">${lastNum == null ? '' : `<b class="${lastNum === 0 ? 'z' : RED.has(lastNum) ? 'r' : 'k'}">${lastNum}</b>`}</div></div><div class="bets">${BETS.map(b => `<button class="bet ${b[0]}" data-b="${b[0]}">${b[1]}<small>${b[2] === 2 ? '2:1' : '1:1'}</small></button>`).join('')}</div>`; if (rot) g.querySelector('.whl-r').style.transform = `rotate(${rot}deg)`; upd(); };
   const spin = async b => {
     if (busy || chipV > G.m.para) return; busy = true; upd();
@@ -236,7 +249,7 @@ async function casino() {
   const bjAct = async x => {
     if (x === 'deal') {
       if (busy || chipV > G.m.para) return;
-      const r = rig(); bj = { bet: chipV, rig: r, p: r ? [drawCard('K'), drawCard('9')] : [drawCard(), drawCard()], d: r ? [drawCard('6'), drawCard('10')] : [drawCard(), drawCard()], done: false };
+      const r = rig(); bj = { bet: chipV, rig: r, p: r ? [drawCard('K'), drawCard('9')] : [drawCard(), drawCard()], d: r ? [drawCard('6'), drawCard('10')] : Math.random() < .22 ? [drawCard('K'), drawCard('9')] : [drawCard(), drawCard()], done: false };
       await applyFx({ para: -chipV }); Sfx.paper();
       bj.bj = handVal(bj.p) === 21; renderBJ(); say2('Kart çek ya da dur.');
       if (bj.bj) { busy = true; await sleep(500); await bjEnd(); }
@@ -285,14 +298,15 @@ async function casino() {
 /* ---------- money, the Kurul, the inspector ---------- */
 async function payday() {
   const b = G.budget, interest = G.borc ? Math.ceil(G.borc * .1) : 0;
-  const items = [[`Maaş · ${G.kademe}. kademe`, G.maas], ['Kira', -b.kira], ['Faturalar', -b.fatura], ['Mutfak', -b.mutfak], ['Okul servisi', -b.servis], ['Kredi taksiti', -b.kredi]];
+  const items = [[`Maaş · ${G.kademe}. kademe`, G.maas], ...(G.flags.denizKarahan ? [['Deniz\'in maaşı', 8]] : []), ['Kira', -b.kira], ['Faturalar', -b.fatura], ['Mutfak', -b.mutfak], ['Okul servisi', -b.servis], ['Kredi taksiti', -b.kredi]];
   const extra = interest ? [['Çark\'a borç', `${TL(G.borc + interest)} (+${interest} faiz)`]] : [];
   G.borc += interest;
   await receipt(items, { title: 'Haftanın hesabı', sub: `${dayDate(G.day).week}. hafta · maaş yattı`, extra });
 }
 async function kurul() {
-  if (G.day % 2 || G.day > 8) return;
-  const need = G.day * 2.5, din = Math.min(2, G.flags.selcukDin || 0), score = G.sicil + din;
+  if (G.day % 10 || G.day > 20) return;
+  if ((G.backlog || []).length >= 4) { G.sicil -= 3; toast('Kurul: Biriken dosyalar sicile işlendi (−3)', 'star', 'ag'); }
+  const need = G.day === 10 ? 14 : 30, din = Math.min(2, G.flags.selcukDin || 0), score = G.sicil + din;
   let text, ok = false;
   if (G.kademe >= 3) return;
   if (G.frozen) text = 'Terfi listesi yayımlandı. Adın yok. Hakkındaki soruşturma sürdükçe dosyan donduruldu.';
@@ -303,7 +317,7 @@ async function kurul() {
 }
 async function exposureRoll() {
   const s = G.suphe || 0;
-  if (s <= 0 || Math.random() >= s / 200) return null;
+  if (s <= 0 || Math.random() >= s / 260) return null;
   G.exposures = (G.exposures || 0) + 1; G.frozen = 1; G.exposedNews = 1;
   const base = { devlet: -16, kamuoyu: -10, aile: -10 };
   Sfx.sting(); shake();
@@ -318,7 +332,7 @@ async function exposureRoll() {
 async function eveningChecks() {
   if (G.m.para > 100 && !G.flags.lavish) { G.flags.lavish = 1; toast('Harcamaların göze batıyor', 'eye', 'ag'); await applyFx({ suphe: 6 }); }
   const e = AUTO && location.hash.includes('god') ? null : await exposureRoll(); if (e) return e;
-  if (G.day % 2 === 0) {
+  if (isPay(G.day)) {
     if (G.m.para < 0) {
       if (G.icra && !(AUTO && location.hash.includes('god'))) return ENDINGS.iflas;
       G.icra = 1;

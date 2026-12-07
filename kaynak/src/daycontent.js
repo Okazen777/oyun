@@ -45,7 +45,7 @@ const NEWS = [
 
 /* Quick files on the morning docket: read, decide, next. */
 const SERI = [
-  { id: 'cek', day: 1, no: '2026/1402', t: 'Karşılıksız Çek', crime: 'Karşılıksız çek keşide etme · Kayra Çek Kanunu m.5', who: 'Orhan Uçar, 52, lokantacı',
+  { id: 'cek', day: 1, no: '2026/1402', t: 'Karşılıksız Çek', crime: 'Karşılıksız çek keşide etme · Frigya Çek Kanunu m.5', who: 'Orhan Uçar, 52, lokantacı',
     facts: ['Sanığın verdiği 180 bin ₺\'lik çek, bankaya ibrazda karşılıksız çıktı.', 'Sanık, hüküm verilmeden önce çek bedelini faiziyle birlikte ödedi.', 'Alacaklı ödemeyi aldığını dekontla belgeledi.'],
     talep: 'Savcı: “Suç tamamlanmıştır. Sanığın cezalandırılmasını talep ederim.”',
     opts: [
@@ -97,13 +97,13 @@ const SERI = [
     opts: [
       { l: 'Mahkûmiyet', s: '4 yıl hapis', ok: true, why: 'Deliller tam: loglar, e-postalar, bin liralık “tesadüf”. Firma ise yine dosyanın dışında kaldı.', fx: { kamuoyu: 2 }, set: { karahan1: 1 } },
       { l: 'Beraat', s: 'Kast ispatlanamadı', ok: false, why: 'Teknik deliller kesin. İstinaf, “delil değerlendirmesi hatalı” diyerek bozdu.', fx: { kamuoyu: -3 } }] },
-  { id: 'ogretmen', day: 5, no: '2026/1512', t: 'Çatı', crime: 'Kamu görevlisine hakaret · CK 125/3', who: 'Nazan Ekin, 44, fen bilgisi öğretmeni',
+  { id: 'ogretmen', political: 1, no: '2026/1512', t: 'Çatı', crime: 'Kamu görevlisine hakaret · CK 125/3', who: 'Nazan Ekin, 44, fen bilgisi öğretmeni',
     facts: ['Öğretmen, sosyal medyada okulun çöken çatısının fotoğrafını paylaştı.', 'Altına şunu yazdı: “Çatı çökerken Valilik hâlâ toplantıda. Çocuklarımız beklesin.”', 'Valilik hukuk müşaviri duruşmada. Telefonuna sabah bir mesaj düştü: “Bu dosyayı önemsiyoruz.”'],
     talep: 'Savcı: “Kamu görevlilerinin itibarını zedeleyen paylaşım hakaret niteliğindedir.”',
     opts: [
-      { l: 'Mahkûmiyet, HAGB', s: 'Sicile işlemez, ders olur', ok: false, why: 'Sert ama gerçeğe dayanan eleştiri hakaret değildir. İstinaf ifade özgürlüğüne aykırı buldu.', fx: { devlet: 4, kamuoyu: -4, vicdan: -4 } },
+      { l: 'Mahkûmiyet, HAGB', s: 'Sicile işlemez, ders olur', dev: 1, ok: false, why: 'Sert ama gerçeğe dayanan eleştiri hakaret değildir. İstinaf ifade özgürlüğüne aykırı buldu.', fx: { devlet: 4, kamuoyu: -4, vicdan: -4 } },
       { l: 'Beraat', s: 'Eleştiri, hakaret değil', ok: true, why: 'Eleştiri hakkı. Valilik memnun değil; okulun çatısı ise ertesi hafta onarıldı.', fx: { devlet: -4, kamuoyu: 4 } }] },
-  { id: 'kopek', day: 5, no: '2026/1520', t: 'Havalı Tüfek', crime: 'Hayvana eziyet · Kayra Hayvanları Koruma Kanunu', who: 'Erdal Kınık, 50',
+  { id: 'kopek', day: 5, no: '2026/1520', t: 'Havalı Tüfek', crime: 'Hayvana eziyet · Frigya Hayvanları Koruma Kanunu', who: 'Erdal Kınık, 50',
     facts: ['Sanık, sitenin bahçesindeki sokak köpeğini havalı tüfekle vurdu; köpek bir gözünü kaybetti.', 'Olay anı komşunun telefon kaydında. Veteriner raporu dosyada.', 'Sanık: “Çocuklara saldırıyordu.” Hiçbir tanık bunu doğrulamıyor.'],
     talep: 'Savcı: “Sanığın cezalandırılmasını talep ederim.”',
     opts: [

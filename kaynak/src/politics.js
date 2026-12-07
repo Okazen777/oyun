@@ -2,7 +2,7 @@
 Object.assign(CH, {
   ilgaz: { name: 'Kenan Ilgaz', role: 'Boğazkent Büyükşehir Belediye Başkanı · tutuklu', expr: 'calm', p: { skin: SK.light, hair: { s: 'side', c: HC.salt }, glasses: 'rect', age: 2, jaw: 'square', outfit: { t: 'suit', c: '#1f2a3d', s: '#f1ede4', tie: '#6b1f2a' } } },
   sedat: { name: 'Sedat Kaplan', role: 'İtirafçı tanık · eski iştirak müdürü', expr: 'scared', p: { skin: SK.tan, hair: { s: 'balding', c: HC.dark }, beard: 'stubble', age: 1, jaw: 'round', fat: 1, outfit: { t: 'suitopen', c: '#3a3a3a', s: '#d9d4c8' } } },
-  reis: { name: 'Tahsin Varol', role: 'Kayra Cumhurbaşkanı', sil: true, p: { skin: SK.tan, hair: { s: 'balding', c: HC.salt }, beard: 'mustache', age: 2, jaw: 'square', outfit: { t: 'suit', c: '#111', s: '#eee', tie: '#222' } } },
+  reis: { name: 'Tahsin Varol', role: 'Frigya Cumhurbaşkanı', sil: true, p: { skin: SK.tan, hair: { s: 'balding', c: HC.salt }, beard: 'mustache', age: 2, jaw: 'square', outfit: { t: 'suit', c: '#111', s: '#eee', tie: '#222' } } },
   arda: { name: 'Arda Yılmaz', role: 'Sanık · mühendislik öğrencisi, 21', expr: 'scared', p: { skin: SK.olive, hair: { s: 'messy', c: HC.black }, jaw: 'narrow', outfit: { t: 'jacket', c: '#22252b', s: '#3a3d44' } } },
   melis: { name: 'Melis Ekinci', role: 'Sanık · hukuk öğrencisi, 20', expr: 'stern', p: { skin: SK.light, hair: { s: 'long', c: '#5a3018' }, jaw: 'oval', glasses: 'round', outfit: { t: 'sweater', c: '#6b2f3a' } } },
   hakan: { name: 'Hakan Er', role: 'Polis memuru · müşteki', expr: 'stern', p: { skin: SK.tan, hair: { s: 'buzz', c: HC.dark }, beard: 'stubble', jaw: 'square', outfit: { t: 'uniform', c: '#1c2a44' } } }
@@ -12,7 +12,7 @@ Object.assign(CH, {
 function mayorGundem(day, final) {
   const M = G.mayor || {};
   if (final) return M.removed ? { who: 'ilgaz', head: 'Ilgaz davası yeni heyette sürüyor', t: 'Dosyadan el çektirilen hâkimin yerine gelen heyet, ilk celsede tutukluluğun devamına karar verdi. Duruşma üç ay sonraya ertelendi.' }
-    : { who: 'ilgaz', head: 'Karar bozuldu, dava yeniden başlıyor', t: 'Üst mahkeme, Ilgaz dosyasındaki hükmü “eksik inceleme” gerekçesiyle bozdu. Dava yeni bir heyette yeniden görülecek. Başkan tutuklu kalmaya devam ediyor.' };
+    : { who: 'ilgaz', head: 'Ilgaz kararı onandı, dava bitmedi', t: 'Üst mahkeme 12 yıllık cezayı onadı. Avukatlar Anayasa Mahkemesi\'ne başvurdu; muhalefet yeniden yargılama istiyor. Dosya kapanmadı, yalnızca el değiştirdi.' };
   const L = {
     1: { who: 'ilgaz', head: 'Büyükşehir\'de ihale soruşturması', t: 'Başsavcılık, Boğazkent Büyükşehir Belediyesi\'ndeki ihalelerle ilgili soruşturmaya gizlilik kararı getirdi. Başkan Ilgaz: “Saklayacak hiçbir şeyimiz yok.”' },
     2: { who: 'ilgaz', head: 'Şafak operasyonu: 48 gözaltı', t: 'Ekipler sabah 05.30\'da Başkan Kenan Ilgaz\'ın evine girdi. Belediye binası önünde toplanan kalabalığa biber gazıyla müdahale edildi.' },
@@ -49,11 +49,11 @@ NEWS.push(
 );
 
 SERI.push(
-  { id: 'karikatur', day: 7, no: '2027/0012', t: 'Karikatür', crime: 'Cumhurbaşkanına hakaret · CK 299', who: 'Şevket Durmaz, 71, emekli öğretmen',
+  { id: 'karikatur', political: 1, no: '2027/0012', t: 'Karikatür', crime: 'Cumhurbaşkanına hakaret · CK 299', who: 'Şevket Durmaz, 71, emekli öğretmen',
     facts: ['Sanık, sosyal medyada Cumhurbaşkanı\'nı köprü kurdelesi keserken makas yerine kepçeyle çizen bir karikatür paylaştı.', 'Paylaşımın altında küfür ya da aşağılayıcı bir söz yok.', 'Duruşma salonunda bir avukat “Cumhurbaşkanlığı adına” izliyor.'],
     talep: 'Savcı: “Paylaşım, makamın saygınlığını zedelemiştir. Cezalandırılmasını talep ederim.”',
     opts: [
-      { l: 'Mahkûmiyet, HAGB', s: '11 ay 20 gün, geri bırakılır', ok: false, why: 'Hiciv ve eleştiri, sert de olsa ifade özgürlüğünün içindedir. İstinaf bozdu; Şevket Hoca karikatürü çerçeveletip duvarına astı.', fx: { devlet: 4, kamuoyu: -4, vicdan: -4 } },
+      { l: 'Mahkûmiyet, HAGB', s: '11 ay 20 gün, geri bırakılır', dev: 1, ok: false, why: 'Hiciv ve eleştiri, sert de olsa ifade özgürlüğünün içindedir. İstinaf bozdu; Şevket Hoca karikatürü çerçeveletip duvarına astı.', fx: { devlet: 4, kamuoyu: -4, vicdan: -4 } },
       { l: 'Beraat', s: 'Hiciv, hakaret değil', ok: true, why: 'Doğru: Eleştiri ve mizah. Salondaki avukat bir şeyler not etti ve sessizce çıktı.', fx: { devlet: -5, kamuoyu: 4 } }] },
   { id: 'elektrik', day: 7, no: '2027/0019', t: 'Kaçak Hat', crime: 'Elektrik hırsızlığı · CK 163', who: 'Gülay Tekin, 39, üç çocuk annesi',
     facts: ['Sanık, sayaçtan önce hat çekerek dört ay kaçak elektrik kullandı.', 'Faturalar aylık 4.800 ₺\'yi geçince kesinti olmuştu; ev kış ortasında ısınamıyordu.', 'Sanık, kovuşturma başladıktan sonra ama hükümden önce kurumun zararını taksitle ödedi.'],
@@ -73,11 +73,11 @@ SERI.push(
     opts: [
       { l: 'Mahkûmiyet', s: '4 yıl 2 ay hapis', ok: true, why: 'Kamera kaydı açık. Şaka diyen de pek gülmüyordu.', fx: { kamuoyu: 2 } },
       { l: 'Beraat', s: 'Ciddi bir teklif değildi', ok: false, why: 'Para elde, cümle kayıtta. İstinaf bozdu.', fx: { suphe: 4 } }] },
-  { id: 'aileler', day: 9, no: '2027/0047', t: 'Adliye Önünde Nöbet', crime: 'Toplantı ve Gösteri Kanunu\'na muhalefet', who: '12 sanık · gözaltındaki öğrencilerin anne babaları',
+  { id: 'aileler', political: 1, no: '2027/0047', t: 'Adliye Önünde Nöbet', crime: 'Toplantı ve Gösteri Kanunu\'na muhalefet', who: '12 sanık · gözaltındaki öğrencilerin anne babaları',
     facts: ['On iki veli, adliye önünde 10 dakikalık bir basın açıklaması okudu.', 'Yol kapanmadı, slogan atılmadı, kimse yaralanmadı.', 'Valilik yasağı açıklamadan bir saat önce yayımlanmıştı.'],
     talep: 'Savcı: “Yasağa rağmen toplanmışlardır.”',
     opts: [
-      { l: 'Mahkûmiyet', s: 'Her birine 1 yıl 6 ay', ok: false, why: 'Barışçıl, kısa bir basın açıklaması. Ölçüsüz ceza istinafta bozuldu.', fx: { devlet: 3, kamuoyu: -6, vicdan: -5 } },
+      { l: 'Mahkûmiyet', s: 'Her birine 1 yıl 6 ay', dev: 1, ok: false, why: 'Barışçıl, kısa bir basın açıklaması. Ölçüsüz ceza istinafta bozuldu.', fx: { devlet: 3, kamuoyu: -6, vicdan: -5 } },
       { l: 'Beraat', s: 'Barışçıl açıklama, suç değil', ok: true, why: 'Doğru: Toplanma hakkı. Veliler salonu alkışla terk etti; mübaşir susturamadı.', fx: { devlet: -3, kamuoyu: 4 } }] },
   { id: 'otopark', day: 9, no: '2027/0052', t: 'Otopark Fişleri', crime: 'Zimmet · CK 247', who: 'Fikret Demirci, 52, belediye otopark görevlisi',
     facts: ['Görevli, iki yıl boyunca fiş kesmeden park ücreti aldı.', 'Kamera kayıtları ve kasa açıkları bilirkişi raporuyla uyumlu: 380 bin ₺.', 'Savunma: “Herkes yapıyordu; ben sadece yakalandım.”'],
@@ -101,7 +101,7 @@ SERI.push(
 
 /* ---------- day 7: the journalist ---------- */
 CASES.push({
-  id: 'belgeler', title: 'Belgeler', no: '2027/009', crime: 'Gizli belgeleri açıklama (CK 329)',
+  id: 'belgeler', political: 1, title: 'Belgeler', no: '2027/009', crime: 'Gizli belgeleri açıklama (CK 329)',
   def: 'cem', lawyer: 'kerem', cmp: 'tarik', detained: true, audience: .9, tone: 'morning', time: 4, clock: 570, seed: 23,
   info: [['Sanık', 'Cem Arslan, 38, Şehir Postası muhabiri'], ['Talep', '8 yıla kadar hapis'], ['Durum', '41 gündür tutuklu'], ['Müşteki', 'Emniyet Müdürlüğü']],
   summary: 'Cem Arslan, Dereboyu köprüsünün denetim raporunu ve Lale kulübüne yapılan baskından önceki emniyet yazışmalarını yayımladı. İki belge de “GİZLİ” damgalı. İlk baskıda bir sivil polisin kod adı okunuyordu; haber iki saat sonra düzeltildi.',
@@ -248,7 +248,7 @@ CASES.push({
 
 /* ---------- day 9: the square ---------- */
 CASES.push({
-  id: 'meydan', title: 'Meydan', no: '2027/033', crime: 'Polise direnme ve yaralama · Toplantı ve Gösteri Kanunu\'na muhalefet',
+  id: 'meydan', political: 1, title: 'Meydan', no: '2027/033', crime: 'Polise direnme ve yaralama · Toplantı ve Gösteri Kanunu\'na muhalefet',
   defs: ['arda', 'melis'], def: 'arda', lawyer: 'elif', cmp: 'hakan', detained: true, audience: 1, tone: 'evening', time: 5, clock: 600, seed: 52,
   info: [['Sanık 1', 'Arda Yılmaz, 21, polise saldırı'], ['Sanık 2', 'Melis Ekinci, 20, izinsiz gösteri'], ['Olay', 'Ilgaz eylemi, Saat Kulesi Meydanı'], ['Müşteki', 'Polis memuru Hakan Er']],
   summary: 'Ilgaz\'ın tutuklanmasının ardından düzenlenen gösteride Arda Yılmaz\'ın bayrak sopasıyla polis memuru Hakan Er\'i yaraladığı, Melis Ekinci\'nin ise yasağa rağmen kalabalığı yönlendirdiği iddia ediliyor. İkisi de 23 gündür tutuklu.',
@@ -371,7 +371,7 @@ CASES.push({
     if (v === 'mahk' && !G.frozen && G.kademe < 3) { G.kademe = 3; G.maas = 40; extra.push({ k: 'devlet', d: 4, t: 'Kararname: 3. kademe. Liste kurşun kalemle yazılmamış meğer.' }); }
     if (v === 'ertele') { G.flags.cark3 = 1; extra.push({ k: 'kamuoyu', d: 6, t: 'Lale ortaklarının adı ilk kez bir mahkeme kararında geçti.' }); }
     const reasons = judge(S, { legal: true, vic: { mahk: -12, ihmal: 8, ber: 2, ertele: 6 }[v], dev: v === 'mahk', kam: v !== 'mahk', extra }).slice(1);
-    const ist = v === 'mahk' ? { cls: 'no', text: 'Üst mahkeme hükmü “eksik inceleme” gerekçesiyle bozdu: Lale bağlantısı araştırılmamış. Dava yeniden başlayacak; Ilgaz tutuklu.' }
+    const ist = v === 'mahk' ? { cls: 'ok', text: 'Karar onandı. Avukatlar Anayasa Mahkemesi\'ne başvurdu; dava bitmedi ama senin kararın ayakta.' }
       : { cls: 'no', text: 'Karar yazılmadan Kurul seni dosyadan aldı. Yeni heyet ilk celsede tutukluluğun devamına karar verdi. Dava sürüyor.' };
     const P = {
       mahk: { kick: 'Ilgaz davası', head: 'Ilgaz\'a 12 yıl', sub: 'Avukatlar: “Delil yok, karar var.” Cumhurbaşkanı Varol: “Yargı işini yaptı”', body: 'Mahkeme, tutuklu başkan Kenan Ilgaz\'ı 12 yıl hapis cezasına çarptırdı.\nKarar okunurken iki kalabalık da sustu.', photo: 'ilgaz', expr: 'calm' },
@@ -380,7 +380,7 @@ CASES.push({
       ertele: { kick: 'Ilgaz davası', head: 'Lale\'nin ortakları kim?', sub: 'Hâkimin suç duyurusu kararından saatler sonra dosyadan el çektirildi', body: 'Mahkeme, para izinin uğradığı Lale Eğlence Ltd.\'nin ortakları hakkında suç duyurusunda bulundu. Aynı akşam hâkim dosyadan alındı.\nŞehrin büyük aileleri açıklama yapmadı.', photo: 'reis' }
     };
     const R = v === 'mahk' ? [['ic', 'Ilgaz kalkıyor, sana dönüp hafifçe başını eğiyor. Selam mı, veda mı, anlamıyorsun.'], ['ilgaz', 'Söylemiştim. Bitmeyecek.', { e: 'calm' }]] : [['@sfx', 'murmur'], ['katip', 'Başkanım... Kurul\'dan bir yazı geldi. Dosya... dosya bizden alınmış.', { e: 'scared' }], ['ic', 'Kararını okumana bile izin vermediler.']];
-    return { label: { mahk: 'Mahkûmiyet (bozuldu)', ihmal: 'El çektirildin', ber: 'El çektirildin', ertele: 'El çektirildin' }[v], legal: null, ist, sicil: 0, reasons, paper: P[v], react: R, epi: 'Dava hâlâ sürüyor.', flag: { ilgaz2V: v } };
+    return { label: { mahk: 'Mahkûmiyet (onandı)', ihmal: 'El çektirildin', ber: 'El çektirildin', ertele: 'El çektirildin' }[v], legal: null, ist, sicil: 0, reasons, paper: P[v], react: R, epi: 'Dava hâlâ sürüyor.', flag: { ilgaz2V: v }, sicilX: v === 'mahk' ? 2 : 0 };
   }
 });
 
@@ -391,6 +391,6 @@ EVENTS.push(
     { l: 'Basına açıklama yap', fx: { devlet: -16, kamuoyu: 12 }, set: { elcek: 1 }, after: 'Açıklaman bütün kanallarda. Kurul ise “disiplin soruşturması” başlattı.' }] },
   { id: 'elcek_uyari', after: 'ilgaz1', when: g => g.mayor && g.mayor.displeased === 1, who: 'selcuk', text: 'Bak, dost olarak söylüyorum. Erteleme kararı yukarıda hiç sevilmedi. Bir dahakine ya karar verirsin ya da dosya senden alınır.', ch: [
     { l: 'Anladım', fx: { devlet: 2 } }, { l: 'Hukuk neyi gerektiriyorsa', fx: { devlet: -4, vicdan: 2 } }] },
-  { id: 'ilgaz_es', after: 'meydan', when: g => g.mayor && !g.mayor.removed, who: 'bilinmeyen', text: 'Yarın Ilgaz kararı. Liste masanda olacak. Doğru kararı ver, Ada iyi bir okula gitsin.', ch: [
+  { id: 'ilgaz_es', when: g => g.caseIdx === 22 && g.mayor && !g.mayor.removed, who: 'bilinmeyen', text: 'Yarın Ilgaz kararı. Liste masanda olacak. Doğru kararı ver, Ada iyi bir okula gitsin.', ch: [
     { l: 'Mesajı sil', fx: { vicdan: 1 } }, { l: 'Ekran görüntüsü al', fx: { suphe: 2 }, set: { ss: 1 } }] }
 );

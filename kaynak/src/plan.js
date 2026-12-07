@@ -50,32 +50,58 @@ SERI.push(
     { l: 'Mahkûmiyet', s: '2 kez, her öğrenci için', ok: true, why: 'Kişisel veriler ders aracı değildir. Doğru.' },
     { l: 'Beraat', s: 'Disiplin amacı', ok: false, why: 'Amaç, hukuka aykırılığı ortadan kaldırmaz. Bozuldu.' }])
 );
-SERI.forEach(f => { if (!['garson', 'ihale', 'torpil'].includes(f.id)) { delete f.day; if (f.id === 'grafiti') delete f.cond; } });
+SERI.forEach(f => { if (!['garson', 'ihale', 'torpil'].includes(f.id)) { delete f.day; if (f.id === 'grafiti') delete f.cond; } else f.day = { garson: 8, ihale: 9, torpil: 12 }[f.id]; });
+SERI.push({ id: 'zkardes', special: 1, t: 'Kâtibin Kardeşi', crime: 'Trafik güvenliğini tehlikeye sokma · CK 179', who: 'Mert Kaya, 24 · Zabıt kâtibin Zeynep\'in kardeşi', facts: ['Sanık 1,4 promil alkollü araç kullanırken bir aracın arkasına çarptı. Yaralanan yok.', 'Dosyayı açınca Zeynep\'in elleri titriyor.', 'Kanun, hâkimin tarafsızlığından şüphe edilecek durumlarda davadan çekilmesine izin verir.'], talep: 'Savcı: “Sanığın cezalandırılmasını talep ederim.”', opts: [{ l: 'Davadan çekil', s: 'Tarafsızlık', ok: true, why: 'Doğru. Dosya başka mahkemeye gitti. Zeynep sana minnetle baktı.', fx: { vicdan: 3 } }, { l: 'Beraat', s: 'Zeynep\'e bir iyilik', ok: false, why: 'Bozuldu. Adliyede fısıltılar başladı: “Kâtibin kardeşine torpil.”', fx: { vicdan: -6, suphe: 10 } }, { l: 'Mahkûmiyet', s: 'Kanun neyse o', ok: true, why: 'Karar yerinde. Zeynep ertesi gün işe gelmedi; sonra geldi, hiçbir şey söylemedi.', fx: { vicdan: 2 } }] });
 
-/* replace the fixed docket with a pool */
-function seriToday() {
+/* the day's docket: carried-over files, story files, the handwritten pool, and generated ones */
+function buildDocket(c) {
+  if (G.docket && G.docket.day === G.day) return G.docket.list;
   const used = G.seriUsed || (G.seriUsed = []), seen = store.get('hk_seen') || [];
-  const anchored = SERI.filter(f => f.day === G.day && (!f.cond || f.cond(G)));
-  const free = SERI.filter(f => f.day == null && !used.includes(f.id));
-  const fresh = shuffle(free.filter(f => !seen.includes(f.id))), stale = shuffle(free.filter(f => seen.includes(f.id)));
-  const list = anchored.length ? anchored.slice(0, 2) : [...fresh, ...stale].slice(0, 1);
-  if (!G.seriPicked || G.seriPicked.day !== G.day) { G.seriPicked = { day: G.day, ids: list.map(f => f.id) }; list.forEach(f => used.push(f.id)); store.set('hk_seen', seen.concat(list.map(f => f.id)).slice(-30)); }
-  return G.seriPicked.ids.map(id => SERI.find(f => f.id === id)).filter(Boolean);
+  const list = (G.backlog || []).splice(0);
+  if (c && c.force) list.push(...c.force);
+  SERI.filter(f => f.day === G.day && (!f.cond || f.cond(G))).forEach(f => list.push(f.id));
+  if (G.flags.zeynepSafe && G.day >= 12 && !G.flags.zkardes) { G.flags.zkardes = 1; list.push('zkardes'); }
+  const n = Math.max(list.length, c && !c.none ? gRI(1, 2) : gRI(3, 4));
+  const fresh = shuffle(SERI.filter(f => f.day == null && !f.special && !used.includes(f.id) && !seen.includes(f.id)));
+  const stale = shuffle(SERI.filter(f => f.day == null && !f.special && !used.includes(f.id) && seen.includes(f.id)));
+  while (list.length < n) {
+    const hw = Math.random() < .45 ? (fresh.shift() || stale.shift()) : null;
+    if (hw) { list.push(hw.id); used.push(hw.id); seen.push(hw.id); } else list.push(genFile());
+  }
+  store.set('hk_seen', seen.slice(-40));
+  G.docket = { day: G.day, list };
+  return list;
 }
-
+const fileOf = x => typeof x === 'string' ? SERI.find(f => f.id === x) : x;
+function seriToday() { return G ? buildDocket(CASES[G.caseIdx]).map(fileOf).filter(Boolean) : []; }
 /* ---------- the plan: which case on which day ---------- */
 const ALLC = {}; CASES.forEach(c => ALLC[c.id] = c);
-const SPINE = { 2: 'gece', 4: 'ortak', 6: 'kopru', 7: 'belgeler', 8: 'ilgaz1', 9: 'meydan', 10: 'ilgaz2', 11: 'cark1', 12: 'cark2' };
+const BOS = { id: 'bos', none: 1, title: 'Seri duruşmalar', no: '—', crime: 'Kısa dosyalar', tone: 'morning', audience: .35, seed: 7, clock: 540, def: null };
+ALLC.bos = BOS;
+/* 30 hearing days in three acts; the last six depend on the night at Lale */
+const SPINE = { 3: 'gece', 7: 'ortak', 11: 'kopru', 14: 'belgeler', 16: 'ilgaz1', 17: 'otogar', 19: 'meydan', 23: 'ilgaz2' };
+const POOLDAYS = [1, 5, 9, 13, 21];
+const ROUTES = {
+  trial: { 25: 'bos', 26: 'cark1', 27: 'bos', 28: 'cark2' },
+  katil: { 25: 'icerde1', 26: 'bos', 27: 'icerde2', 28: 'ihanet' },
+  sus: { 25: 'bos', 26: 'bos', 27: 'bos' },
+  gec: { 28: 'cark1', 29: 'bos', 30: 'cark2' }
+};
 function buildPlan() {
   const recent = store.get('hk_recent') || [];
   let pool = shuffle(['mama', 'vitrin', 'cete', 'mesru', 'atolye']);
   pool = [...pool.filter(x => !recent.includes(x)), ...pool.filter(x => recent.includes(x))];
-  const slots = pool.slice(0, 3);
-  if (Math.random() < .25) slots[2] = 'kan';
-  store.set('hk_recent', slots);
-  const plan = []; let k = 0;
-  for (let d = 1; d <= 12; d++) plan.push(SPINE[d] || slots[k++]);
+  if (Math.random() < .25) pool.splice(2, 0, 'kan');
+  store.set('hk_recent', pool.slice(0, 2));
+  const plan = [];
+  for (let d = 1; d <= 24; d++) plan.push(SPINE[d] || (POOLDAYS.includes(d) ? pool[POOLDAYS.indexOf(d)] : 'bos'));
   G.plan = plan; G.vars = {};
   plan.forEach(id => { const c = ALLC[id]; if (c && c.vars) G.vars[id] = pick(c.vars); });
 }
-function applyPlan() { if (!G.plan) buildPlan(); CASES.splice(0, CASES.length, ...G.plan.map(id => ALLC[id]).filter(Boolean)); }
+function routePlan(r) {
+  const R2 = ROUTES[r]; G.plan = G.plan.slice(0, r === 'gec' ? 27 : 24);
+  for (let d = G.plan.length + 1; d <= 30; d++) { if (!R2[d]) break; G.plan.push(R2[d]); }
+  applyPlan();
+}
+function applyPlan() { if (!G.plan) buildPlan(); CASES.splice(0, CASES.length, ...G.plan.map(id => ALLC[id] || BOS)); }
+NEWS.forEach(n => { if (n.days) n.days = [Math.max(1, Math.round(n.days[0] * 2.4) - 1), Math.round(n.days[1] * 2.4)]; });

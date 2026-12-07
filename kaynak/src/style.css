@@ -738,3 +738,31 @@ html.tab-l #meters{max-width:640px}
 html.tab-l .ov{padding-left:24px;padding-right:24px}
 html.tab-l .news,html.tab-l .cal,html.tab-l .vd,html.tab-l .achv,html.tab-l .board{width:min(100%,560px)}
 html.tab-l .seri,html.tab-l .cas,html.tab-l .rv{width:min(100%,520px)}
+#ovs>.ov:not(.ov-title){z-index:20}
+.sr-st.k{color:#6a5a45;border-color:#6a5a45}
+.c .ci.av{width:38px;height:42px;border-radius:9px;overflow:hidden;background:#2a1a10;padding:0}
+.c .ci.av svg{width:100%;height:100%}
+.shop{width:min(100%,420px);max-height:100%;display:flex;flex-direction:column;background:linear-gradient(180deg,#1d130c,#120c08);border:1px solid rgba(212,174,98,.35);border-radius:16px;padding:16px;animation:cardin .4s ease}
+.shop h3{margin:0 0 10px;font:700 24px var(--f-disp);color:var(--brass-hi)}.shop h3 small{font:600 13px var(--f-ui);color:var(--mute);margin-left:6px}
+.sh-l{overflow:auto;flex:1;min-height:0;display:flex;flex-direction:column;gap:7px}
+.sh-i{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;padding:10px 12px;border-radius:12px;background:rgba(212,174,98,.07);border:1px solid rgba(212,174,98,.2);color:var(--ink)}
+.sh-i i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(212,174,98,.15);color:var(--brass-hi)}.sh-i i svg{width:18px;height:18px}
+.sh-i b{display:block;font:700 14px var(--f-ui)}.sh-i small{font:400 12px var(--f-ui);color:var(--ink-2)}
+.sh-i em{font:700 13px var(--f-ui);font-style:normal;color:var(--brass-hi);white-space:nowrap}
+.sh-i:disabled{opacity:.45}
+.shop>.btn{width:100%;margin-top:10px}
+.sr-later{display:block;margin:8px auto 0;padding:6px 14px;border-radius:999px;font:600 12.5px var(--f-ui);color:#6a5a45;border:1px dashed rgba(34,24,15,.35)}
+
+/* people grid + scroll hint */
+#dlg.prompt{min-height:0}
+#ch.grid{display:grid;grid-template-columns:1fr 1fr;align-content:start}
+#ch.grid .c{min-height:46px;padding:7px 8px;gap:8px}
+#ch.grid .c:not(.pp){grid-column:1/-1}
+#ch.grid .c .ci.av{width:32px;height:36px}
+#ch.grid .c .ct{font-size:14px}
+#ch.grid .c .cs{font-size:11.5px}
+#ch.more{-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 34px),transparent)}
+.menu .btn svg{width:19px!important;height:19px!important;flex:none}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.stats div{padding:7px 9px}
+@media (max-height:780px){.menu{padding:12px;gap:7px}.menu h3{font-size:19px;margin:0}.menu .btn{min-height:42px;padding-top:8px;padding-bottom:8px}}
