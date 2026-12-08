@@ -144,14 +144,74 @@
 'Bel fıtığı bekleme salonunda başlar. Adliyeye minder getirin.'
 @@S92c16d9
 'Hâkimlere öneri: Karar okurken bir ayağınızı hafif öne alın. Hem bel rahatlar, hem karar sağlam durur.'
+@@S807b022
+'Duruşma salonundaki sandalyeler ergonomik değil. Herkes bilsin: dik oturmak ikrar sayılmaz.'
+@@S546ec3a
+'Dosya taşırken iki kolu birden kullanın. Adalet dengeli olmalı, omuzlar da.'
+@@S7ccb8d4
+'Tokmağa sertçe vurmak kararı güçlendirmez, dirseği zayıflatır.'
+@@S412962d
+'Sabah esnemesi bedava bir egzersizdir. Duruşmada esnemek ise başka bir şey. Zamanlamaya dikkat.'
+@@S7458270
+'Kâtiplere: Klavyede bilekleriniz havada dursun. Tutanak düzgün, tendon mutlu.'
+@@S3abb62a
+'Avukatlara not: İtiraz ederken ayağa fırlamayın. Önce arka bacak kaslarınız itiraz eder.'
+@@Sabea2c4
+'Simidi yürürken yemeyin. Hem mide hem duruş bozulur. Oturun, çayı da yanına alın.'
+@@S3d387ac
+'Asansör beklerken parmak ucunda yükselip inin. Baldırlar güçlenir, asansör yine gelmez.'
+@@S8aa0ce4
+'Topuklu ayakkabıyla adliye merdiveni cesaret ister. Ben önermem.'
+@@S892fda8
+'Boyun ağrısının bir numaralı sebebi telefona eğilmek. İki numaralı sebebi telefondaki habere eğilmek.'
+@@Se0d8d96
+'Gülmek karın kaslarını çalıştırır. Durmuş Bey\'in esprileri hariç; onlar sadece kaş kaldırma egzersizi.'
+@@Se6b7705
+'Derin nefes: Dört saniye alın, dört saniye tutun, dört saniye verin. Karar okunurken de işe yarar.'
+@@S088be81
+'Yastığınız ne çok yüksek ne çok alçak olsun. Tıpkı cezalar gibi: ölçülü.'
+@@S100bff6
+'Pazar yürüyüşü yapın. Pazar yerinde değil, sahilde.'
+@@S4751f44
+'Kışın sabah sporu yapacaksanız önce ısının. Arabayı ısıttığınız kadar kendinizi de ısıtın.'
+@@S8cd7329
+'Günde sekiz bardak su için. Çay sayılmaz. Biliyorum, kalbinizi kırdım.'
+@@Sf7aa085
+'Kurul yazısını okurken kaşlarınızı çatmayın. Alın kasları da yorulur.'
+@@Sb81a3f0
+'Masa başında çalışanlar saatte bir omuz çevirsin. Öne beş, geriye beş.'
+@@S6399fa9
+'Merdiven inerken tırabzanı tutun. Kimse görmüyor, utanmayın.'
+@@Sda4ff0d
+'Uzun bekleyen tanıklara: Sandalyede ayak bileklerinizi çevirin. Tanıklık bekler, kan dolaşımı beklemez.'
+@@S8f08755
+'Bayramda el öpmeye eğilirken dizden kırın, belden değil. Hem gelenek korunur hem bel.'
+@@S1b92bce
+'Gece geç saate kadar dosya okuyanlar: Lamba arkadan değil, yandan gelsin. Göz de yorulmasın, vicdan da.'
+@@S92fbddf
+'Esneme hareketi yapan herkes biraz komik görünür. Komik görünmekten korkan kaslar sertleşir.'
+@@Sf2e1f8c
+'Vapurda ayakta kalırsanız dizlerinizi hafif bükün. Dalga gelir, siz gitmezsiniz.'
+@@Sadc2670
+'Kalabalık asansörde nefesinizi tutmayın. Kimse sizi duymaz, ama diyafram duyar.'
+@@S5b0637a
+'Yeni yıla girerken eski kas ağrılarınızı geride bırakın. Randevular yeni yılda da açık.'
+@@S4bf5aa0
+'Maaş günü sevinçten zıplamayın. Menisküs affetmez.'
+@@S3efd0ec
+'Maaş yatınca omuzlarınız düşüyorsa sebep kas değil, kira.'
+@@S483ab09
+'Maaş günü alışveriş torbalarını iki ele eşit dağıtın. Bütçeyi de.'
+@@Scb95d46
+'Maaş günü derin bir nefes alın. Ay sonu için de biraz saklayın.'
 @@Sdf4dbab
 'Kurul toplantısında saatlerce oturanlara: Bacak bacak üstüne atmayın. Sicil bozulmaz ama damar sıkışır.'
 @@Se007035
 'Otogar saldırısında yaralananlar için gönüllü rehabilitasyon ekibi kurduk. Kapımız açık, ücret yok.'
 @@S5334bc4
 'Kurul günü sinir stresi boyunda toplanır. Başınızı yavaşça iki yana çevirin. Hayır anlamında değil.'
-@@S4bf5aa0
-'Maaş günü sevinçten zıplamayın. Menisküs affetmez.'
+@@Sc6df29e
+'Köpek gezdirirken tasmayı bileğinize dolamayın. Seda Hanım, Korsan\'a söyleyin, çekiştirmesin.'
 @@S91a94dd
 'Fizyoterapist İbrahim Çetinkaya'
 @@S7b42fc8
@@ -164,6 +224,66 @@
 'Kayıp ilanı'
 @@S85c7100
 'M. Okan Özen\'in kalemi kaybolmuştur. Bulana ödül: bir oyun.'
+@@Sb848e26
+'Seda Doğan'
+@@S69d7a61
+'Korsan\'ın sahibi'
+@@S4203e42
+'Bugün Korsan veterinere gitti. Doktor “tek gözle dünyanın en mutlu köpeği” dedi. Ben de öyle düşünüyorum.'
+@@Sf14065c
+'İlk kez top getirdi! Sonra topu bana vermedi ama olsun, ilk duruşma sayılmaz. 😄'
+@@Sb274731
+'Korsan\'a göz bandına benzeyen minik bir bandana aldım. Mahallede artık herkes ona “Kaptan” diyor. Kendisi çok ciddi.'
+@@S880272f
+'Postacıyla arası hâlâ kötü. Her gün havlıyor, postacı her gün ona bisküvi veriyor. Sanırım uzlaşmaya varacaklar.'
+@@S58a7ab8
+'“Otur” komutunu öğrendi! Yalnız sadece peynir görünce oturuyor. Şartlı bir itaat bu.'
+@@Sffa89ac
+'Bugün adliyenin önünden geçtik. Korsan merdivenlerde durdu, uzun uzun kapıya baktı. Sanırım sizi aradı. ❤️'
+@@S6703d15
+'Komşunun kedisi Pamuk\'la arkadaş oldular. Pamuk hep onun görmeyen tarafında yürüyor; sanki ona yol gösteriyor.'
+@@Seac1670
+'Gece ayakkabılarımın üstünde uyudu. Sabah işe geç kaldım; kalksam uyanacaktı. Değdi mi? Değdi.'
+@@S8ef886b
+'Sahile götürdüm. Dalgalara havladı, dalgalar geri çekildi. Kendini çok başarılı hissediyor.'
+@@S80676af
+'Haberiniz olsun: Korsan, adliyedeki çocuk bekleme odası için terapi köpeği eğitimine başladı. Duruşma bekleyen çocuklar onu çok sevecek.'
+@@Sd392b16
+'Bugün Korsan\'ın yuva yıldönümü. Köpek pastası yaptım; pastayı yedi, mumu da yemeye çalıştı. 🎂🐾'
+@@S78b9d8f
+'Korsan bekleme odasındaki ilk gününü tamamladı. Ağlayan bir çocuk onun kulağını tutunca susmuş. Size anlatmadan duramadım.'
+@@Sfacd265
+'Mahalle'
+@@S96b57e0
+'Tek gözlü köpeğe yeni yuva: Seda Doğan, sahiplendiği köpeğe “Korsan” adını verdi. “Bir gözü eksik ama kalbi iki kişilik,” diyor.'
+@@S0cf0743
+'Sokaktan'
+@@Sd3ff080
+'Seda Doğan\'ın mahallede kurduğu mama ve su noktaları kırkı geçti. Esnaf da katılınca kampanyanın adı kondu: “Her kapıda bir kap.”'
+@@S3e96725
+'Korsan kaybolmamıştır. Fırının önünde simit beklemektedir. Lütfen merak etmeyin. — S.D.'
+@@Sed4307e
+'Haftanın iyilik hikâyesi'
+@@Se2d0701
+'Seda Doğan ve gönüllüler, kış gelmeden sokak hayvanları için 60 kulübe yaptı. Birinin üstünde küçük bir tabela var: “Korsan\'ın misafirhanesi.”'
+@@S1fb65cb
+'Sahilde ilk “Patili Koşu” yapıldı. Birinci Korsan, ikinci herkes. Jüri itiraz kabul etmedi.'
+@@S230fdf9
+'Durmuş Bozkurt yeni romanına bir köpek ekledi: “Adı Korsan. Seda Hanım\'dan izin aldım; Korsan\'dan alamadım, kendisi meşguldü.”'
+@@S653ad2a
+'Çocuk bekleme odasının yeni gönüllüsü dört ayaklı: Terapi köpeği adayı Korsan, sahibi Seda Doğan\'la haftada iki gün görevde.'
+@@S82f784c
+'Okur mektubu'
+@@S570ae69
+'“Sahilde Korsan\'la tanıştık, oğlum bir saat onunla oynadı. Seda Hanım\'a teşekkürler.” — Bir anne'
+@@S9cc3a27
+'Hâkim {hitap}, ben Seda Doğan. Havalı tüfek davasındaki tek gözlü köpeği ben sahiplendim. Adı artık Korsan. 🐾'
+@@Sfc3e9cb
+'Kararı okuyunca ağladım. Teşekkür ederim.'
+@@S6f088bf
+'Hâkim {hitap}, ben Seda Doğan. Adliyenin arka bahçesine sığınan tek gözlü köpeği hatırlar mısınız? Her sabah simidinizin yarısını ona veriyordunuz.'
+@@Sbdba7e3
+'Onu ben sahiplendim. Adı artık Korsan. 🐾'
 @@S4f10e6e
 'Hayalet Faturalar'
 @@S4811e83
@@ -398,6 +518,10 @@
 'Öbür Taraf'
 @@S1d54c5a
 'İki kez kaldın. Hâkim olamadın; avukat oldun. Yirmi yıl sonra Boğazkent Adliyesi\'nde, kürsüdeki bir hâkimin karşısında savunma yapıyorsun. Hâkim sana dönüp soruyor: “Tutuklama bir ceza mıdır, avukat bey?” Bu sefer cevabı biliyorsun.'
+@@S1bc5ffc
+'Korsan\'ın dostu'
+@@S6cffe25
+'Seda Doğan\'dan Korsan\'ın yedi haberini al.'
 @@S7065336
 'Yapımcıyı tanıyor'
 @@S3a08936

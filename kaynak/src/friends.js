@@ -57,7 +57,9 @@ async function durmusCafe() {
 }
 async function durmusText() {
   if (AUTO || Math.random() > .2) return;
-  const j = pick(DURMUS_JOKES);
+  const used = G.flags.durJ = G.flags.durJ || [], pool = DURMUS_JOKES.map((x, i) => i).filter(i => !used.includes(i));
+  if (!pool.length) return;
+  const i = pick(pool); used.push(i); const j = DURMUS_JOKES[i];
   await notify({ from: 'durmus', msgs: [j] }); logMsg('durmus', [j]);
 }
 function kursuExcerpt() {
@@ -91,7 +93,39 @@ const IBRAHIM = [
   'Yürüyüş en iyi ilaçtır. İkinci en iyi ilaç ben.',
   'Uzun süre ekrana bakanlar: Yirmi dakikada bir yirmi saniye uzağa bakın. Haberlere değil.',
   'Bel fıtığı bekleme salonunda başlar. Adliyeye minder getirin.',
-  'Hâkimlere öneri: Karar okurken bir ayağınızı hafif öne alın. Hem bel rahatlar, hem karar sağlam durur.'
+  'Hâkimlere öneri: Karar okurken bir ayağınızı hafif öne alın. Hem bel rahatlar, hem karar sağlam durur.',
+  'Duruşma salonundaki sandalyeler ergonomik değil. Herkes bilsin: dik oturmak ikrar sayılmaz.',
+  'Dosya taşırken iki kolu birden kullanın. Adalet dengeli olmalı, omuzlar da.',
+  'Tokmağa sertçe vurmak kararı güçlendirmez, dirseği zayıflatır.',
+  'Sabah esnemesi bedava bir egzersizdir. Duruşmada esnemek ise başka bir şey. Zamanlamaya dikkat.',
+  'Kâtiplere: Klavyede bilekleriniz havada dursun. Tutanak düzgün, tendon mutlu.',
+  'Avukatlara not: İtiraz ederken ayağa fırlamayın. Önce arka bacak kaslarınız itiraz eder.',
+  'Simidi yürürken yemeyin. Hem mide hem duruş bozulur. Oturun, çayı da yanına alın.',
+  'Asansör beklerken parmak ucunda yükselip inin. Baldırlar güçlenir, asansör yine gelmez.',
+  'Topuklu ayakkabıyla adliye merdiveni cesaret ister. Ben önermem.',
+  'Boyun ağrısının bir numaralı sebebi telefona eğilmek. İki numaralı sebebi telefondaki habere eğilmek.',
+  'Gülmek karın kaslarını çalıştırır. Durmuş Bey\'in esprileri hariç; onlar sadece kaş kaldırma egzersizi.',
+  'Derin nefes: Dört saniye alın, dört saniye tutun, dört saniye verin. Karar okunurken de işe yarar.',
+  'Yastığınız ne çok yüksek ne çok alçak olsun. Tıpkı cezalar gibi: ölçülü.',
+  'Pazar yürüyüşü yapın. Pazar yerinde değil, sahilde.',
+  'Kışın sabah sporu yapacaksanız önce ısının. Arabayı ısıttığınız kadar kendinizi de ısıtın.',
+  'Günde sekiz bardak su için. Çay sayılmaz. Biliyorum, kalbinizi kırdım.',
+  'Kurul yazısını okurken kaşlarınızı çatmayın. Alın kasları da yorulur.',
+  'Masa başında çalışanlar saatte bir omuz çevirsin. Öne beş, geriye beş.',
+  'Merdiven inerken tırabzanı tutun. Kimse görmüyor, utanmayın.',
+  'Uzun bekleyen tanıklara: Sandalyede ayak bileklerinizi çevirin. Tanıklık bekler, kan dolaşımı beklemez.',
+  'Bayramda el öpmeye eğilirken dizden kırın, belden değil. Hem gelenek korunur hem bel.',
+  'Gece geç saate kadar dosya okuyanlar: Lamba arkadan değil, yandan gelsin. Göz de yorulmasın, vicdan da.',
+  'Esneme hareketi yapan herkes biraz komik görünür. Komik görünmekten korkan kaslar sertleşir.',
+  'Vapurda ayakta kalırsanız dizlerinizi hafif bükün. Dalga gelir, siz gitmezsiniz.',
+  'Kalabalık asansörde nefesinizi tutmayın. Kimse sizi duymaz, ama diyafram duyar.',
+  'Yeni yıla girerken eski kas ağrılarınızı geride bırakın. Randevular yeni yılda da açık.'
+];
+const IBRAHIM_PAY = [
+  'Maaş günü sevinçten zıplamayın. Menisküs affetmez.',
+  'Maaş yatınca omuzlarınız düşüyorsa sebep kas değil, kira.',
+  'Maaş günü alışveriş torbalarını iki ele eşit dağıtın. Bütçeyi de.',
+  'Maaş günü derin bir nefes alın. Ay sonu için de biraz saklayın.'
 ];
 const IBRAHIM_DAY = {
   10: 'Kurul toplantısında saatlerce oturanlara: Bacak bacak üstüne atmayın. Sicil bozulmaz ama damar sıkışır.',
@@ -100,19 +134,78 @@ const IBRAHIM_DAY = {
 };
 function ibrahimNews() {
   if (!G || !G.day) return null;
+  const f = G.flags;
   let t = IBRAHIM_DAY[G.day];
-  if (!t && isPay(G.day)) t = 'Maaş günü sevinçten zıplamayın. Menisküs affetmez.';
-  if (!t) { const o = G.ibOrder || (G.ibOrder = shuffle(IBRAHIM.map((x, i) => i))); t = IBRAHIM[o[(G.day - 1) % o.length]]; }
+  if (!t && (f.sedaM || 0) >= 3 && !f.ibKorsan) { f.ibKorsan = 1; t = 'Köpek gezdirirken tasmayı bileğinize dolamayın. Seda Hanım, Korsan\'a söyleyin, çekiştirmesin.'; }
+  if (!t && isPay(G.day)) { f.ibPay = (f.ibPay || 0) + 1; if (f.ibPay <= IBRAHIM_PAY.length) t = IBRAHIM_PAY[f.ibPay - 1]; }
+  if (!t) {
+    if (!G.ibOrder || G.ibOrder.length !== IBRAHIM.length) { G.ibOrder = shuffle(IBRAHIM.map((x, i) => i)); f.ibN = 0; }
+    if ((f.ibN || 0) >= G.ibOrder.length) return null;
+    t = IBRAHIM[G.ibOrder[f.ibN || 0]]; f.ibN = (f.ibN || 0) + 1;
+  }
   return { k: 'Fizyoterapist İbrahim Çetinkaya', t: `“${t}”` };
 }
 function friendNews() {
+  if (G.fnDay === G.day && G.fnOut) return G.fnOut.slice();
   const out = [];
   const ib = ibrahimNews(); if (ib) out.push(ib);
+  const sd = sedaNews(); if (sd) out.push(sd);
   if (G.day === 5) out.push({ k: 'Kültür', t: 'Yazar Durmuş Bozkurt yeni romanı “Kürsü” için adliyede: “Duruşmaları izleyeceğim. Kimse korkmasın, isim vermem; sadece espri yaparım.”' });
   if (G.day === 18) out.push({ k: 'Kürsü\'den bir bölüm', t: fmt(kursuExcerpt()) });
   if (G.day === 40) out.push({ k: 'Kültür', t: 'Durmuş Bozkurt\'un ikinci romanı “Tabure” çıktı: “Bu kez daha alçakgönüllüyüm. Kitap da kısa.”' });
   if (G.day === 6) out.push({ k: 'Kayıp ilanı', t: 'M. Okan Özen\'in kalemi kaybolmuştur. Bulana ödül: bir oyun.' });
-  return out;
+  G.fnDay = G.day; G.fnOut = out.slice(0, 3);
+  return out.slice(0, 3);
+}
+
+/* ---------- Seda Doğan ve tek gözlü Korsan ---------- */
+CONTACT.seda = { name: 'Seda Doğan', sub: 'Korsan\'ın sahibi', av: 'S', col: '#b5654a' };
+const SEDA_MSGS = [
+  'Bugün Korsan veterinere gitti. Doktor “tek gözle dünyanın en mutlu köpeği” dedi. Ben de öyle düşünüyorum.',
+  'İlk kez top getirdi! Sonra topu bana vermedi ama olsun, ilk duruşma sayılmaz. 😄',
+  'Korsan\'a göz bandına benzeyen minik bir bandana aldım. Mahallede artık herkes ona “Kaptan” diyor. Kendisi çok ciddi.',
+  'Postacıyla arası hâlâ kötü. Her gün havlıyor, postacı her gün ona bisküvi veriyor. Sanırım uzlaşmaya varacaklar.',
+  '“Otur” komutunu öğrendi! Yalnız sadece peynir görünce oturuyor. Şartlı bir itaat bu.',
+  'Bugün adliyenin önünden geçtik. Korsan merdivenlerde durdu, uzun uzun kapıya baktı. Sanırım sizi aradı. ❤️',
+  'Komşunun kedisi Pamuk\'la arkadaş oldular. Pamuk hep onun görmeyen tarafında yürüyor; sanki ona yol gösteriyor.',
+  'Gece ayakkabılarımın üstünde uyudu. Sabah işe geç kaldım; kalksam uyanacaktı. Değdi mi? Değdi.',
+  'Sahile götürdüm. Dalgalara havladı, dalgalar geri çekildi. Kendini çok başarılı hissediyor.',
+  'Haberiniz olsun: Korsan, adliyedeki çocuk bekleme odası için terapi köpeği eğitimine başladı. Duruşma bekleyen çocuklar onu çok sevecek.',
+  'Bugün Korsan\'ın yuva yıldönümü. Köpek pastası yaptım; pastayı yedi, mumu da yemeye çalıştı. 🎂🐾',
+  'Korsan bekleme odasındaki ilk gününü tamamladı. Ağlayan bir çocuk onun kulağını tutunca susmuş. Size anlatmadan duramadım.'
+];
+const SEDA_NEWS = [
+  { k: 'Mahalle', t: 'Tek gözlü köpeğe yeni yuva: Seda Doğan, sahiplendiği köpeğe “Korsan” adını verdi. “Bir gözü eksik ama kalbi iki kişilik,” diyor.' },
+  { k: 'Sokaktan', t: 'Seda Doğan\'ın mahallede kurduğu mama ve su noktaları kırkı geçti. Esnaf da katılınca kampanyanın adı kondu: “Her kapıda bir kap.”' },
+  { k: 'Kayıp ilanı', t: 'Korsan kaybolmamıştır. Fırının önünde simit beklemektedir. Lütfen merak etmeyin. — S.D.' },
+  { k: 'Haftanın iyilik hikâyesi', t: 'Seda Doğan ve gönüllüler, kış gelmeden sokak hayvanları için 60 kulübe yaptı. Birinin üstünde küçük bir tabela var: “Korsan\'ın misafirhanesi.”' },
+  { k: 'Şehir', t: 'Sahilde ilk “Patili Koşu” yapıldı. Birinci Korsan, ikinci herkes. Jüri itiraz kabul etmedi.' },
+  { k: 'Kültür', t: 'Durmuş Bozkurt yeni romanına bir köpek ekledi: “Adı Korsan. Seda Hanım\'dan izin aldım; Korsan\'dan alamadım, kendisi meşguldü.”' },
+  { k: 'Adliye', t: 'Çocuk bekleme odasının yeni gönüllüsü dört ayaklı: Terapi köpeği adayı Korsan, sahibi Seda Doğan\'la haftada iki gün görevde.' },
+  { k: 'Okur mektubu', t: '“Sahilde Korsan\'la tanıştık, oğlum bir saat onunla oynadı. Seda Hanım\'a teşekkürler.” — Bir anne' }
+];
+function sedaNews() {
+  const f = G.flags;
+  if (!f.sedaM || (f.sedaNN || 0) >= SEDA_NEWS.length) return null;
+  if (f.sedaND && G.day - f.sedaND < 4) return null;
+  const n = SEDA_NEWS[f.sedaNN || 0]; f.sedaNN = (f.sedaNN || 0) + 1; f.sedaND = G.day;
+  return n;
+}
+async function sedaText() {
+  const f = G.flags;
+  if (G.day < 6 || (f.sedaD && G.day - f.sedaD < 3)) return;
+  const n = f.sedaM || 0;
+  let msgs;
+  if (n === 0) msgs = (G.seriUsed || []).includes('kopek')
+    ? ['Hâkim {hitap}, ben Seda Doğan. Havalı tüfek davasındaki tek gözlü köpeği ben sahiplendim. Adı artık Korsan. 🐾', 'Kararı okuyunca ağladım. Teşekkür ederim.']
+    : ['Hâkim {hitap}, ben Seda Doğan. Adliyenin arka bahçesine sığınan tek gözlü köpeği hatırlar mısınız? Her sabah simidinizin yarısını ona veriyordunuz.', 'Onu ben sahiplendim. Adı artık Korsan. 🐾'];
+  else if (n - 1 < SEDA_MSGS.length) msgs = [SEDA_MSGS[n - 1]];
+  else return;
+  f.sedaM = n + 1; f.sedaD = G.day;
+  if (!AUTO) await notify({ from: 'seda', msgs });
+  logMsg('seda', msgs); unread(1);
+  G.vicdan = clamp(G.vicdan + 1, 0, 100);
+  if (f.sedaM >= 7) ach('korsan');
 }
 
 /* ---------- Melih Sarıkaya: sahte fatura davası ---------- */
@@ -190,4 +283,4 @@ EVENTS.push(
 Object.assign(ENDINGS, {
   avukat: { k: 'Mülakat', t: 'Öbür Taraf', x: 'İki kez kaldın. Hâkim olamadın; avukat oldun. Yirmi yıl sonra Boğazkent Adliyesi\'nde, kürsüdeki bir hâkimin karşısında savunma yapıyorsun. Hâkim sana dönüp soruyor: “Tutuklama bir ceza mıdır, avukat bey?” Bu sefer cevabı biliyorsun.' }
 });
-ACH.push(['okan', 'Yapımcıyı tanıyor', 'Mülakatta M. Okan Özen\'in adını duy.'], ['torpil', 'Torpilli', 'Mülakattan “birilerinin” sayesinde geç.'], ['avukat', 'Öbür taraf', 'Mülakatta iki kez kal.'], ['melih', 'Rakamın yanında', 'Melih Sarıkaya\'yı haksız cezadan kurtar.'], ['durmus', 'Kafe Kürsü müdavimi', 'Durmuş\'la beş akşam geçir.']);
+ACH.push(['korsan', 'Korsan\'ın dostu', 'Seda Doğan\'dan Korsan\'ın yedi haberini al.'], ['okan', 'Yapımcıyı tanıyor', 'Mülakatta M. Okan Özen\'in adını duy.'], ['torpil', 'Torpilli', 'Mülakattan “birilerinin” sayesinde geç.'], ['avukat', 'Öbür taraf', 'Mülakatta iki kez kal.'], ['melih', 'Rakamın yanında', 'Melih Sarıkaya\'yı haksız cezadan kurtar.'], ['durmus', 'Kafe Kürsü müdavimi', 'Durmuş\'la beş akşam geçir.']);

@@ -2861,7 +2861,7 @@ const SERI = [
     facts: ['The defendant shot a stray dog in the estate garden with an air rifle; the dog lost an eye.', 'The moment is on a neighbour\'s phone. The vet\'s report is in the file.', 'Defendant: “It was attacking children.” No witness confirms that.'],
     talep: 'Prosecutor: “I ask that the defendant be punished.”',
     opts: [
-      { l: 'Conviction', s: '1 year in prison', ok: true, why: 'Video, report, an inconsistent defence. Upheld; a teacher adopted the one-eyed dog.', fx: { kamuoyu: 3 } },
+      { l: 'Conviction', s: '1 year in prison', ok: true, why: 'Video, report, an inconsistent defence. Upheld; Seda Doğan adopted the one-eyed dog and named him Korsan.', fx: { kamuoyu: 3 } },
       { l: 'Acquittal', s: 'Could be self-defence', ok: false, why: 'Not a shred of evidence of an attack. Overturned on appeal, and social media didn\'t forgive.', fx: { kamuoyu: -5 } }] },
   { id: 'tehdit', day: 6, no: '2026/1544', t: 'Night Messages', crime: 'Threats · PC 106', who: 'Serkan Bilge, 33 · Complainant: Dilek Su, 30',
     facts: ['In one night the defendant sent his estranged wife 41 messages: “I won\'t let you live.”', 'Defence: “The screenshots are fake, they can\'t be evidence.”', 'Operator records confirm the messages came from the defendant\'s line.'],
@@ -4974,7 +4974,9 @@ async function durmusCafe() {
 }
 async function durmusText() {
   if (AUTO || Math.random() > .2) return;
-  const j = pick(DURMUS_JOKES);
+  const used = G.flags.durJ = G.flags.durJ || [], pool = DURMUS_JOKES.map((x, i) => i).filter(i => !used.includes(i));
+  if (!pool.length) return;
+  const i = pick(pool); used.push(i); const j = DURMUS_JOKES[i];
   await notify({ from: 'durmus', msgs: [j] }); logMsg('durmus', [j]);
 }
 function kursuExcerpt() {
@@ -5008,7 +5010,39 @@ const IBRAHIM = [
   'Walking is the best medicine. The second best is me.',
   'For those who stare at screens all day: every twenty minutes, look into the distance for twenty seconds. Not at the news.',
   'Herniated discs start in the waiting room. Bring a cushion to court.',
-  'A tip for judges: when reading a verdict, put one foot slightly forward. Your back relaxes and the verdict stands firm.'
+  'A tip for judges: when reading a verdict, put one foot slightly forward. Your back relaxes and the verdict stands firm.',
+  'The courtroom chairs aren\'t ergonomic. Let everyone know: sitting up straight is not a confession.',
+  'Carry files with both arms. Justice should be balanced, and so should your shoulders.',
+  'Banging the gavel hard doesn\'t strengthen the verdict; it weakens the elbow.',
+  'A morning stretch is free exercise. Yawning in a hearing is another matter. Mind your timing.',
+  'To court clerks: keep your wrists raised at the keyboard. Tidy record, happy tendons.',
+  'A note to lawyers: don\'t leap to your feet to object. Your hamstrings will object first.',
+  'Don\'t eat your bagel on the move. It\'s bad for your stomach and your posture. Sit down, with a tea beside you.',
+  'While waiting for the lift, rise onto your toes and back down. Your calves get stronger; the lift still won\'t come.',
+  'Taking the courthouse steps in high heels takes courage. I don\'t recommend it.',
+  'The number one cause of neck pain is bending over your phone. Number two is bending over the news on your phone.',
+  'Laughing works the stomach muscles. Except Mr Durmuş\'s jokes; those only exercise the eyebrows.',
+  'Deep breathing: in for four seconds, hold for four, out for four. It works while a verdict is read, too.',
+  'Your pillow should be neither too high nor too low. Like sentences: proportionate.',
+  'Take a Sunday walk. On the seafront, not round the market.',
+  'If you exercise on winter mornings, warm up first. Warm yourself up as much as you warm up the car.',
+  'Drink eight glasses of water a day. Tea doesn\'t count. I know, I\'ve broken your heart.',
+  'Don\'t frown while reading letters from the Council. Forehead muscles get tired too.',
+  'Desk workers: roll your shoulders once an hour. Five forwards, five back.',
+  'Hold the handrail going downstairs. Nobody\'s watching; don\'t be embarrassed.',
+  'To witnesses waiting a long time: circle your ankles in your chair. Testimony can wait; your circulation can\'t.',
+  'When you bend to kiss an elder\'s hand at the holidays, bend at the knees, not the waist. Tradition and back both preserved.',
+  'Reading files late at night? The lamp should be beside you, not behind you. Spare your eyes, and your conscience.',
+  'Everyone looks a bit silly stretching. The muscles of those afraid of looking silly stiffen up.',
+  'If you\'re standing on the ferry, keep your knees slightly bent. The wave comes; you stay.',
+  'Don\'t hold your breath in a crowded lift. Nobody will hear you, but your diaphragm will.',
+  'Leave last year\'s aches behind as you go into the new year. Appointments are open in the new year too.'
+];
+const IBRAHIM_PAY = [
+  'Don\'t jump for joy on payday. Your meniscus won\'t forgive you.',
+  'If your shoulders drop when your salary comes in, the cause isn\'t muscular. It\'s the rent.',
+  'On payday, split the shopping bags evenly between both hands. And the budget.',
+  'On payday, take a deep breath. And save a little for the end of the month.'
 ];
 const IBRAHIM_DAY = {
   10: 'To those sitting for hours in Council meetings: don\'t cross your legs. Your record won\'t suffer, but your veins will.',
@@ -5017,19 +5051,78 @@ const IBRAHIM_DAY = {
 };
 function ibrahimNews() {
   if (!G || !G.day) return null;
+  const f = G.flags;
   let t = IBRAHIM_DAY[G.day];
-  if (!t && isPay(G.day)) t = 'Don\'t jump for joy on payday. Your meniscus won\'t forgive you.';
-  if (!t) { const o = G.ibOrder || (G.ibOrder = shuffle(IBRAHIM.map((x, i) => i))); t = IBRAHIM[o[(G.day - 1) % o.length]]; }
+  if (!t && (f.sedaM || 0) >= 3 && !f.ibKorsan) { f.ibKorsan = 1; t = 'Don\'t wrap the lead round your wrist when walking the dog. Ms Seda, tell Korsan not to pull.'; }
+  if (!t && isPay(G.day)) { f.ibPay = (f.ibPay || 0) + 1; if (f.ibPay <= IBRAHIM_PAY.length) t = IBRAHIM_PAY[f.ibPay - 1]; }
+  if (!t) {
+    if (!G.ibOrder || G.ibOrder.length !== IBRAHIM.length) { G.ibOrder = shuffle(IBRAHIM.map((x, i) => i)); f.ibN = 0; }
+    if ((f.ibN || 0) >= G.ibOrder.length) return null;
+    t = IBRAHIM[G.ibOrder[f.ibN || 0]]; f.ibN = (f.ibN || 0) + 1;
+  }
   return { k: 'Physiotherapist İbrahim Çetinkaya', t: `“${t}”` };
 }
 function friendNews() {
+  if (G.fnDay === G.day && G.fnOut) return G.fnOut.slice();
   const out = [];
   const ib = ibrahimNews(); if (ib) out.push(ib);
+  const sd = sedaNews(); if (sd) out.push(sd);
   if (G.day === 5) out.push({ k: 'Culture', t: 'Writer Durmuş Bozkurt is at the courthouse for his new novel “The Bench”: “I\'ll be watching hearings. Nobody panic, I won\'t name names; I\'ll only make jokes.”' });
   if (G.day === 18) out.push({ k: 'An excerpt from The Bench', t: fmt(kursuExcerpt()) });
   if (G.day === 40) out.push({ k: 'Culture', t: 'Durmuş Bozkurt\'s second novel “The Stool” is out: “This time I\'m more modest. The book\'s shorter too.”' });
   if (G.day === 6) out.push({ k: 'Lost', t: 'M. Okan Özen has lost his pen. Reward for the finder: one game.' });
-  return out;
+  G.fnDay = G.day; G.fnOut = out.slice(0, 3);
+  return out.slice(0, 3);
+}
+
+/* ---------- Seda Doğan ve tek gözlü Korsan ---------- */
+CONTACT.seda = { name: 'Seda Doğan', sub: 'Korsan\'s owner', av: 'S', col: '#b5654a' };
+const SEDA_MSGS = [
+  'Korsan went to the vet today. The doctor called him “the happiest one-eyed dog in the world”. I think so too.',
+  'He brought the ball back for the first time! Then he wouldn\'t give it to me, but never mind, it was only a first hearing. 😄',
+  'I got Korsan a tiny bandana that looks like an eyepatch. Now the whole neighbourhood calls him “Captain”. He takes it very seriously.',
+  'He and the postman still don\'t get on. He barks every day; the postman gives him a biscuit every day. I think they\'ll settle out of court.',
+  'He\'s learned “sit”! Only when he sees cheese, though. Conditional obedience.',
+  'We walked past the courthouse today. Korsan stopped on the steps and stared at the door for ages. I think he was looking for you. ❤️',
+  'He\'s made friends with the neighbour\'s cat, Pamuk. Pamuk always walks on his blind side, as if showing him the way.',
+  'He slept on my shoes last night. I was late for work this morning; if I\'d got up he\'d have woken. Worth it? Worth it.',
+  'I took him to the beach. He barked at the waves and the waves pulled back. He feels very accomplished.',
+  'Just so you know: Korsan has started training as a therapy dog for the children\'s waiting room at the courthouse. Kids waiting for hearings are going to love him.',
+  'It\'s Korsan\'s adoption anniversary. I made a dog cake; he ate the cake and tried to eat the candle too. 🎂🐾',
+  'Korsan finished his first day in the waiting room. A crying child held his ear and went quiet. I couldn\'t not tell you.'
+];
+const SEDA_NEWS = [
+  { k: 'Neighbourhood', t: 'A new home for a one-eyed dog: Seda Doğan has named the dog she adopted “Korsan”. “One eye short, but a heart big enough for two,” she says.' },
+  { k: 'Street life', t: 'Seda Doğan\'s food and water points in the neighbourhood now number over forty. When the shopkeepers joined in, the campaign got a name: “A bowl at every door.”' },
+  { k: 'Lost', t: 'Korsan is not lost. He is waiting outside the bakery for a bagel. Please don\'t worry. — S.D.' },
+  { k: 'Good news of the week', t: 'Before winter, Seda Doğan and volunteers built 60 shelters for street animals. One has a little sign on top: “Korsan\'s guesthouse.”' },
+  { k: 'City', t: 'The first “Paws Run” was held on the seafront. First place: Korsan. Second: everyone else. The jury accepted no appeals.' },
+  { k: 'Culture', t: 'Durmuş Bozkurt has added a dog to his new novel: “His name is Korsan. I asked Ms Seda\'s permission; I couldn\'t ask Korsan, he was busy.”' },
+  { k: 'Courthouse', t: 'The children\'s waiting room has a new four-legged volunteer: therapy dog in training Korsan, on duty two days a week with his owner Seda Doğan.' },
+  { k: 'Letters', t: '“We met Korsan on the beach and my son played with him for an hour. Thank you, Ms Seda.” — A mother' }
+];
+function sedaNews() {
+  const f = G.flags;
+  if (!f.sedaM || (f.sedaNN || 0) >= SEDA_NEWS.length) return null;
+  if (f.sedaND && G.day - f.sedaND < 4) return null;
+  const n = SEDA_NEWS[f.sedaNN || 0]; f.sedaNN = (f.sedaNN || 0) + 1; f.sedaND = G.day;
+  return n;
+}
+async function sedaText() {
+  const f = G.flags;
+  if (G.day < 6 || (f.sedaD && G.day - f.sedaD < 3)) return;
+  const n = f.sedaM || 0;
+  let msgs;
+  if (n === 0) msgs = (G.seriUsed || []).includes('kopek')
+    ? ['Judge, it\'s Seda Doğan. I adopted the one-eyed dog from the air rifle case. His name is Korsan now. 🐾', 'I cried when I read the verdict. Thank you.']
+    : ['Judge, it\'s Seda Doğan. Do you remember the one-eyed dog who took shelter in the courthouse\'s back garden? You gave him half your bagel every morning.', 'I adopted him. His name is Korsan now. 🐾'];
+  else if (n - 1 < SEDA_MSGS.length) msgs = [SEDA_MSGS[n - 1]];
+  else return;
+  f.sedaM = n + 1; f.sedaD = G.day;
+  if (!AUTO) await notify({ from: 'seda', msgs });
+  logMsg('seda', msgs); unread(1);
+  G.vicdan = clamp(G.vicdan + 1, 0, 100);
+  if (f.sedaM >= 7) ach('korsan');
 }
 
 /* ---------- Melih Sarıkaya: sahte fatura davası ---------- */
@@ -5107,7 +5200,7 @@ EVENTS.push(
 Object.assign(ENDINGS, {
   avukat: { k: 'The Interview', t: 'The Other Side', x: 'You failed twice. You never became a judge; you became a lawyer. Twenty years later, at Boğazkent Courthouse, you\'re making a defence before a judge on the bench. The judge turns and asks: “Is detention a punishment, counsel?” This time you know the answer.' }
 });
-ACH.push(['okan', 'Knows the maker', 'Hear M. Okan Özen\'s name at the interview.'], ['torpil', 'Well connected', 'Pass the interview thanks to “someone”.'], ['avukat', 'The other side', 'Fail the interview twice.'], ['melih', 'With the numbers', 'Save Melih Sarıkaya from an unjust sentence.'], ['durmus', 'Café Bench regular', 'Spend five evenings with Durmuş.']);
+ACH.push(['korsan', 'Korsan\'s friend', 'Get seven updates about Korsan from Seda Doğan.'], ['okan', 'Knows the maker', 'Hear M. Okan Özen\'s name at the interview.'], ['torpil', 'Well connected', 'Pass the interview thanks to “someone”.'], ['avukat', 'The other side', 'Fail the interview twice.'], ['melih', 'With the numbers', 'Save Melih Sarıkaya from an unjust sentence.'], ['durmus', 'Café Bench regular', 'Spend five evenings with Durmuş.']);
 
 /* ---------- Mağaza: ek paketler, kozmetik, ödüllü reklam ----------
    Android uygulamasında window.HukumNative (Store.java) Google Play satın alma ve AdMob ile konuşur.
@@ -6452,6 +6545,7 @@ async function evening(prevId) {
       if (G.flags.promiseHome) { G.flags.promiseHome = 0; await applyFx({ aile: -5 }); toast('Deniz: “Weren\'t you coming home early?”', 'home', 'ag'); }
     } else { G.flags.promiseHome = 0; await applyFx({ aile: 3 }); }
   } else { G.flags.promiseHome = 0; await durmusText(); }
+  if (typeof sedaText === 'function') await sedaText();
   let z = await lastChance(); if (z) return z;
   Scene.home(); Scene.tone('night'); chip(`Day ${G.day} · Night`);
   await A.lines([['ic', home ? pick(EVE_INTRO) : pick(LATE_INTRO)]]);

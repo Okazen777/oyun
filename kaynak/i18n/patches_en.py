@@ -16,6 +16,9 @@ PRE = [  # applied to the Turkish source before translation
     ("const L = { mahk: 'mahkûm', tahrik: 'indirimli (HAGB)', ber: 'beraat' };", "const L = { mahk: 'convicted', tahrik: 'reduced (deferred verdict)', ber: 'acquitted' };"),
 ]
 JS = [
+    ("{ k: 'Mahalle',", "{ k: 'Neighbourhood',"),
+    ("{ k: 'Sokaktan',", "{ k: 'Street life',"),
+    ("{ k: 'Okur mektubu',", "{ k: 'Letters',"),
     ('Esas no. ${c.no}', 'Case no. ${c.no}'),
     ('Karar tarihi: ${dt.s}', 'Date of verdict: ${dt.s}'),
     ('aria-label="Telefon"', 'aria-label="Phone"'),

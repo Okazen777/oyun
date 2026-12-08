@@ -107,7 +107,7 @@ const SERI = [
     facts: ['Sanık, sitenin bahçesindeki sokak köpeğini havalı tüfekle vurdu; köpek bir gözünü kaybetti.', 'Olay anı komşunun telefon kaydında. Veteriner raporu dosyada.', 'Sanık: “Çocuklara saldırıyordu.” Hiçbir tanık bunu doğrulamıyor.'],
     talep: 'Savcı: “Sanığın cezalandırılmasını talep ederim.”',
     opts: [
-      { l: 'Mahkûmiyet', s: '1 yıl hapis', ok: true, why: 'Video, rapor, tutarsız savunma. Karar onandı; tek gözlü köpeği bir öğretmen sahiplendi.', fx: { kamuoyu: 3 } },
+      { l: 'Mahkûmiyet', s: '1 yıl hapis', ok: true, why: 'Video, rapor, tutarsız savunma. Karar onandı; tek gözlü köpeği Seda Doğan sahiplendi; adını Korsan koydu.', fx: { kamuoyu: 3 } },
       { l: 'Beraat', s: 'Meşru müdafaa olabilir', ok: false, why: 'Saldırıya dair tek bir delil yok. İstinaf bozdu, sosyal medya da affetmedi.', fx: { kamuoyu: -5 } }] },
   { id: 'tehdit', day: 6, no: '2026/1544', t: 'Gece Mesajları', crime: 'Tehdit · CK 106', who: 'Serkan Bilge, 33 · Müşteki: Dilek Su, 30',
     facts: ['Sanık, ayrıldığı eşine bir gecede 41 mesaj attı: “Seni yaşatmam.”', 'Savunma: “Ekran görüntüleri sahte, delil olamaz.”', 'Operatör kayıtları mesajların sanığın hattından gönderildiğini doğruluyor.'],

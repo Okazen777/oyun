@@ -340,6 +340,7 @@ async function evening(prevId) {
       if (G.flags.promiseHome) { G.flags.promiseHome = 0; await applyFx({ aile: -5 }); toast('Deniz: “Hani erken gelecektin?”', 'home', 'ag'); }
     } else { G.flags.promiseHome = 0; await applyFx({ aile: 3 }); }
   } else { G.flags.promiseHome = 0; await durmusText(); }
+  if (typeof sedaText === 'function') await sedaText();
   let z = await lastChance(); if (z) return z;
   Scene.home(); Scene.tone('night'); chip(`${G.day}. gün · Gece`);
   await A.lines([['ic', home ? pick(EVE_INTRO) : pick(LATE_INTRO)]]);

@@ -332,8 +332,8 @@
 'Sanık: “Çocuklara saldırıyordu.” Hiçbir tanık bunu doğrulamıyor.'
 @@Sdb641a5
 'Savcı: “Sanığın cezalandırılmasını talep ederim.”'
-@@S727c254
-'Video, rapor, tutarsız savunma. Karar onandı; tek gözlü köpeği bir öğretmen sahiplendi.'
+@@S6ede3a4
+'Video, rapor, tutarsız savunma. Karar onandı; tek gözlü köpeği Seda Doğan sahiplendi; adını Korsan koydu.'
 @@Sba3de34
 'Meşru müdafaa olabilir'
 @@Sb45b7a9
