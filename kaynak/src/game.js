@@ -167,9 +167,11 @@ async function hearingLoop(c, H, part) {
     }
     const ev = evid();
     if (ev.length) opts.push({ label: 'Delilleri incele', sub: ev.map(a => a.label).slice(0, 2).join(' · ') + (ev.length > 2 ? ' …' : ''), icon: 'doc', value: { ev: 1 } });
+    if (S.time === 1 && !S.adTime) opts.push({ label: 'Biraz daha zaman', sub: NATIVE ? 'Kısa bir reklam izle: +1 süre' : '+1 süre · web sürümünde ücretsiz', icon: 'hour', value: 'AD' });
     opts.push({ label: 'Hükme geç', icon: 'scale', value: 'END', cls: 'stop' });
     const v = await choose(opts, { prompt: guard === 1 ? 'Olay bu. Kimi daha dinlemek istersin? Yeterliyse hükme geç.' : pick(PROMPTS) });
     if (v === 'END') break;
+    if (v === 'AD') { S.adTime = 1; if (await rewardedAd()) { S.time++; S.max++; renderTime(); toast('+1 duruşma süresi', 'hour', 'le'); } else toast('Reklam şu an yüklenemedi', 'hour', 'ag'); continue; }
     if (v.ev) {
       const a = await choose([...ev.map(a => ({ label: a.label, sub: a.sub, icon: a.icon || 'doc', cost: 1, value: a })), { label: 'Geri', icon: 'exit', value: 'BACK' }], { prompt: 'Hangi delile bakacaksın?' });
       if (a === 'BACK') continue;

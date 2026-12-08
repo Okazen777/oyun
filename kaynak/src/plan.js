@@ -95,6 +95,7 @@ function buildPlan() {
   store.set('hk_recent', pool.slice(0, POOLDAYS.length));
   const plan = [];
   for (let d = 1; d <= 24; d++) plan.push(SPINE[d] || (POOLDAYS.includes(d) ? pool[POOLDAYS.indexOf(d)] : 'bos'));
+  if (typeof limanOn === 'function' && limanOn()) for (const d in LIMAN_DAYS) if (plan[d - 1] === 'bos') plan[d - 1] = LIMAN_DAYS[d];
   G.plan = plan; G.vars = {};
   plan.forEach(id => { const c = ALLC[id]; if (c && c.vars) G.vars[id] = pick(c.vars); });
 }
@@ -104,7 +105,7 @@ function routePlan(r) {
   applyPlan();
 }
 function endlessExtend() {
-  const played = G.history.map(h => h.id), all = ['mama', 'vitrin', 'cete', 'mesru', 'atolye', 'kan', 'musavir'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : []).filter(id => ALLC[id]);
+  const played = G.history.map(h => h.id), all = ['mama', 'vitrin', 'cete', 'mesru', 'atolye', 'kan', 'musavir'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : [], typeof limanOn === 'function' && limanOn() ? ['konteyner', 'balikci', 'gocmen', 'kimyasal'] : []).filter(id => ALLC[id]);
   for (let i = 0; i < 6; i++) {
     const d = G.plan.length + 1;
     if (d % 3) { G.plan.push('bos'); continue; }

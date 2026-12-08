@@ -12,6 +12,8 @@ const CLUES = [
 const SHOP = [
   { id: 'dedektif', t: 'Özel dedektif', s: 'Çark hakkında yeni bir ip bulur; panoya eklenir', p: 30, icon: 'eye', ok: () => CLUES.some(c => !G.flags[c[0]]), weekly: true,
     buy: async () => { const c = CLUES.find(x => !G.flags[x[0]]); G.flags[c[0]] = 1; if (c[0] === 'hint') ensureTruth(); await eventCard({ who: 'dedektif', text: c[1] + (c[0] === 'hint' ? ' ' + BIL_HINT[G.truth.bil] : ''), ch: [{ l: 'Panoya ekle', fx: {} }] }); } },
+  { id: 'ihbar_ad', t: 'Anonim ihbar', s: 'Kısa bir reklam izle; panoya bir ip eklensin', p: 0, ad: 1, icon: 'eye', ok: () => CLUES.some(c => !G.flags[c[0]]), weekly: true,
+    buy: async () => { if (!(await rewardedAd())) { toast('Reklam şu an yüklenemedi', 'eye', 'ag'); G.buys.ihbar_ad = 0; return; } const c = CLUES.find(x => !G.flags[x[0]]); G.flags[c[0]] = 1; if (c[0] === 'hint') ensureTruth(); await eventCard({ who: 'bilinmeyen', text: 'Zarfın içinde imzasız bir not: ' + c[1].replace(/^Dedektif raporu: /, '') + (c[0] === 'hint' ? ' ' + BIL_HINT[G.truth.bil] : ''), ch: [{ l: 'Panoya ekle', fx: {} }] }); } },
   { id: 'hediye', t: 'Deniz\'e hediye', s: 'Aile +4', p: 10, icon: 'gift', weekly: true, fx: { aile: 4 }, msg: 'Deniz hediyeyi açınca güldü. Uzun zamandır görmediğin bir gülüş.' },
   { id: 'tatil', t: 'Hafta sonu kaçamağı', s: 'Aile +8 · yorgunluk geçer', p: 25, icon: 'home', weekly: true, fx: { aile: 8 }, after: () => { G.tired = 0; }, msg: 'İki gün telefonsuz, dosyasız. Ada denizi ilk kez kışın gördü.' },
   { id: 'okul', t: 'Ada\'nın özel okulu', s: 'Aile +10 · bir kez', p: 60, icon: 'star', once: true, fx: { aile: 10 }, msg: 'Ada yeni okulunda ilk gün bir resim çizdi: Üç kişi, bir terazi, kocaman bir güneş.' },
@@ -30,7 +32,7 @@ function shopAvail(it) {
 }
 async function shopView() {
   if (!G) return;
-  const d = overlay(`<div class="shop" role="dialog" aria-label="Harcamalar"><h3>Harcamalar <small>Kasa: ${TL(G.m.para)}</small></h3><div class="sh-l">${SHOP.map(it => { const why = shopAvail(it); return `<button class="sh-i" data-id="${it.id}" ${why ? 'disabled' : ''}><i>${ICON[it.icon]}</i><span><b>${it.t}</b><small>${why || it.s}</small></span><em>${TL(it.p)}</em></button>`; }).join('')}</div><button class="btn x">Kapat</button></div>`);
+  const d = overlay(`<div class="shop" role="dialog" aria-label="Harcamalar"><h3>Harcamalar <small>Kasa: ${TL(G.m.para)}</small></h3><div class="sh-l">${SHOP.map(it => { const why = shopAvail(it); return `<button class="sh-i" data-id="${it.id}" ${why ? 'disabled' : ''}><i>${ICON[it.icon]}</i><span><b>${it.t}</b><small>${why || it.s}</small></span><em>${it.ad ? (NATIVE ? 'Reklam' : 'Ücretsiz') : TL(it.p)}</em></button>`; }).join('')}</div><button class="btn x">Kapat</button></div>`);
   const id = await new Promise(res => { d.addEventListener('click', e => { e.stopPropagation(); const b = e.target.closest('.sh-i'); if (b && !b.disabled) res(b.dataset.id); else if (e.target.closest('.x')) res(null); }); if (AUTO) res(null); });
   await closeOv(d);
   if (!id) return;

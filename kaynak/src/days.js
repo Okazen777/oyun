@@ -17,7 +17,7 @@ function paperArt() {
 function pickNews(n) {
   const used = G.usedNews || (G.usedNews = []);
   const okDay = x => !x.days || (G.day >= x.days[0] && G.day <= x.days[1]);
-  const pool = NEWS.filter(x => okDay(x) && (!x.when || x.when(G)) && !used.includes(x.t));
+  const pool = NEWS.filter(x => okDay(x) && (!x.when || x.when(G)) && !used.includes(x.t) && (!x.liman || (typeof limanOn === 'function' && limanOn())));
   const out = [...pool.filter(x => x.when), ...shuffle(pool.filter(x => !x.when))].slice(0, n);
   out.forEach(x => used.push(x.t));
   return out;
@@ -306,6 +306,8 @@ async function payday() {
   const extra = interest ? [['Çark\'a borç', `${TL(G.borc + interest)} (+${interest} faiz)`]] : [];
   G.borc += interest;
   await receipt(items, { title: 'Haftanın hesabı', sub: `${dayDate(G.day).week}. hafta · maaş yattı`, extra });
+  const v = await choose([{ label: `Kısa bir reklam izle: +${TL(10)} ikramiye`, sub: NATIVE ? 'İsteğe bağlı' : 'Web sürümünde ücretsiz', icon: 'coin', value: 1 }, { label: 'Geç', icon: 'exit', value: 0 }], { prompt: 'Adliye lokalinde bir duyuru: “Hafta sonu ikramiyesi için kısa bir tanıtım filmi izleyin.”' });
+  if (v) { if (await rewardedAd()) await applyFx({ para: 10 }); else toast('Reklam şu an yüklenemedi', 'coin', 'ag'); }
 }
 async function kurul() {
   if (G.day % 10 || (G.day > 20 && !G.endless)) return;

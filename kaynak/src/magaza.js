@@ -4,7 +4,7 @@
 const NATIVE = (() => { try { return window.HukumNative || null; } catch (e) { return null; } })();
 const MAGAZA = [
   { grp: 'Dava paketleri', items: [
-    { id: 'paket_liman', t: 'Liman Davaları', s: '5 büyük dava ve bir kaçakçılık hikâyesi. Gümrük, konteynerler, gece vardiyası.', soon: 1 },
+    { id: 'paket_liman', t: 'Liman Davaları', s: '5 büyük dava, tek bir kaçakçılık ağı: kör geçen konteynerler, bir balıkçı teknesi, dondurucu bir tır ve limanın müdürü. Yeni oyunda başlar.', pack: 1 },
     { id: 'paket_secim', t: 'Boğazkent\'te Seçim', s: 'Seçim haftası: sandık, oy pusulası, bir aday ve senin kürsün.', soon: 1 },
     { id: 'sehir_kumsal', t: 'Yeni şehir: Kumsal', s: 'Başka bir şehirde yeni bir 30 gün, yeni bir örgüt.', soon: 1 }] },
   { grp: 'Kürsü teması', items: [
@@ -45,14 +45,14 @@ async function magazaView() {
   const render = () => MAGAZA.map(g => `<h4>${g.grp}</h4>` + g.items.map(it => {
     const own = owns(it.id), using = (it.theme && (store.get('hk_theme') || 'tema_pirinc') === it.id) || (it.seal && (store.get('hk_seal') || 'muhur_kirmizi') === it.id);
     const sw = it.theme ? `<i class="mg-sw" style="background:linear-gradient(135deg,${it.theme[2]},${it.theme[0]} 50%,${it.theme[1]})"></i>` : it.seal ? `<i class="mg-sw" style="border:3px solid ${it.seal};background:transparent"></i>` : `<i class="mg-sw pk">${ICON.brief}</i>`;
-    const btn = it.soon ? '<span class="mg-soon">Yakında</span>' : using ? '<span class="mg-on">Kullanılıyor</span>' : own ? `<button class="mg-b" data-use="${it.id}">Kullan</button>` : `<button class="mg-b buy" data-buy="${it.id}">${NATIVE ? 'Satın al' : 'Android\'de'}</button>`;
+    const btn = it.soon ? '<span class="mg-soon">Yakında</span>' : it.pack && own ? '<span class="mg-on">Sahipsin</span>' : using ? '<span class="mg-on">Kullanılıyor</span>' : own ? `<button class="mg-b" data-use="${it.id}">Kullan</button>` : `<button class="mg-b buy" data-buy="${it.id}">${NATIVE ? 'Satın al' : 'Android\'de'}</button>`;
     return `<div class="mg-i">${sw}<div class="mg-t"><b>${it.t}</b><span>${it.s}</span></div>${btn}</div>`;
   }).join('')).join('');
   const d = overlay(`<div class="mag" role="dialog" aria-label="Mağaza"><h3>Mağaza</h3><p class="mg-n">Oyunun tamamı ücretsiz. Buradakiler isteğe bağlı: yeni dava paketleri ve görünüm.</p><div class="mg-l">${render()}</div><button class="btn">Kapat</button></div>`);
   d.addEventListener('click', async e => {
     const u = e.target.closest('[data-use]'), b = e.target.closest('[data-buy]');
     if (u) { e.stopPropagation(); const it = magItem(u.dataset.use); store.set(it.theme ? 'hk_theme' : 'hk_seal', it.id); applyCosmetics(); Sfx.click(); d.querySelector('.mg-l').innerHTML = render(); }
-    if (b) { e.stopPropagation(); b.disabled = true; b.textContent = '…'; const ok = await buyItem(b.dataset.buy); if (ok) { const it = magItem(b.dataset.buy); store.set(it.theme ? 'hk_theme' : 'hk_seal', it.id); applyCosmetics(); toast('Satın alındı: ' + it.t, 'star', 'le'); } d.querySelector('.mg-l').innerHTML = render(); }
+    if (b) { e.stopPropagation(); b.disabled = true; b.textContent = '…'; const ok = await buyItem(b.dataset.buy); if (ok) { const it = magItem(b.dataset.buy); if (it.theme || it.seal) { store.set(it.theme ? 'hk_theme' : 'hk_seal', it.id); applyCosmetics(); } toast('Satın alındı: ' + it.t + (it.pack ? ' · yeni oyunda başlar' : ''), 'star', 'le'); } d.querySelector('.mg-l').innerHTML = render(); }
   });
   await waitClick(d.querySelector('.btn')); await closeOv(d);
 }
