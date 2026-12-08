@@ -80,7 +80,7 @@ const BOS = { id: 'bos', none: 1, title: 'Seri duruşmalar', no: '—', crime: '
 ALLC.bos = BOS;
 /* 30 hearing days in three acts; the last six depend on the night at Lale */
 const SPINE = { 3: 'gece', 4: 'musavir', 7: 'ortak', 11: 'kopru', 14: 'belgeler', 16: 'ilgaz1', 17: 'otogar', 19: 'meydan', 23: 'ilgaz2' };
-const POOLDAYS = [1, 5, 9, 13, 21];
+const POOLDAYS = [1, 2, 5, 9, 13, 20, 21];
 const ROUTES = {
   trial: { 25: 'bos', 26: 'cark1', 27: 'bos', 28: 'cark2' },
   katil: { 25: 'icerde1', 26: 'bos', 27: 'icerde2', 28: 'ihanet' },
@@ -89,10 +89,10 @@ const ROUTES = {
 };
 function buildPlan() {
   const recent = store.get('hk_recent') || [];
-  let pool = shuffle(['mama', 'vitrin', 'cete', 'mesru', 'atolye']);
+  let pool = shuffle(['mama', 'vitrin', 'cete', 'mesru', 'atolye'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : []));
   pool = [...pool.filter(x => !recent.includes(x)), ...pool.filter(x => recent.includes(x))];
   if (Math.random() < .25) pool.splice(2, 0, 'kan');
-  store.set('hk_recent', pool.slice(0, 2));
+  store.set('hk_recent', pool.slice(0, POOLDAYS.length));
   const plan = [];
   for (let d = 1; d <= 24; d++) plan.push(SPINE[d] || (POOLDAYS.includes(d) ? pool[POOLDAYS.indexOf(d)] : 'bos'));
   G.plan = plan; G.vars = {};
