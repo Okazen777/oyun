@@ -781,6 +781,83 @@ html.tab-l .seri,html.tab-l .cas,html.tab-l .rv{width:min(100%,520px)}
 .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
 .stats div{padding:7px 9px}
 @media (max-height:780px){.menu{padding:12px;gap:7px}.menu h3{font-size:19px;margin:0}.menu .btn{min-height:42px;padding-top:8px;padding-bottom:8px}}
+
+/* ===== açılış ekranı ===== */
+.ov-spl{background:radial-gradient(120% 90% at 50% 42%,#1a110a,#070504 70%);z-index:60!important}
+.spl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:opacity .6s ease,transform .6s ease}
+.ov-spl.out .spl{opacity:0;transform:scale(1.07)}
+.spl-glow{position:absolute;left:50%;top:44%;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;background:radial-gradient(circle,rgba(212,174,98,.17),transparent 60%);opacity:0;animation:splFade 1.6s .4s forwards,splBreath 3.6s 2s ease-in-out infinite alternate;pointer-events:none}
+.spl-em{width:128px;height:128px;overflow:visible;position:relative;filter:drop-shadow(0 0 18px rgba(212,174,98,.25))}
+.spl-em .d{fill:none;stroke:url(#splg);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:1;animation:splDraw 1.2s cubic-bezier(.65,0,.25,1) forwards}
+.spl-em .d.l2{animation-delay:.3s}
+.spl-em .d.l3{animation-delay:.6s}
+.spl-em .f{fill:url(#splg);opacity:0;animation:splFade .7s 1.35s forwards}
+.spl-logo{position:relative;margin:20px 0 6px;font:700 56px/1 var(--f-disp);letter-spacing:.18em;padding-left:.18em;white-space:nowrap;color:#e6c57f;text-shadow:0 0 26px rgba(212,174,98,.3)}
+.spl-logo span{display:inline-block;opacity:0;transform:translateY(14px);filter:blur(7px);animation:splIn .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(1.15s + var(--i) * .09s)}
+.spl-logo::after{content:attr(data-t);position:absolute;inset:0;padding-left:.18em;letter-spacing:.18em;color:transparent;text-shadow:none;background:linear-gradient(105deg,transparent 42%,rgba(255,247,222,.95) 50%,transparent 58%);background-size:320% 100%;background-position:160% 0;-webkit-background-clip:text;background-clip:text;animation:splShine 3.2s 2.3s ease-in-out infinite;pointer-events:none}
+.spl-sub{margin:4px 0 0;font:600 11.5px var(--f-ui);letter-spacing:.44em;padding-left:.44em;color:rgba(226,194,124,.6);opacity:0;animation:splFade .9s 1.9s forwards}
+.spl-bar{width:132px;height:2px;margin-top:30px;border-radius:2px;background:rgba(212,174,98,.15);overflow:hidden;transition:opacity .4s}
+.spl-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a7813c,#f3dc9c);animation:splLoad 2.4s .25s cubic-bezier(.45,0,.2,1) forwards}
+.spl-tap{position:absolute;left:0;right:0;bottom:calc(15% + env(safe-area-inset-bottom));margin:0;font:500 13px var(--f-ui);letter-spacing:.16em;color:rgba(236,220,190,.75);opacity:0}
+.spl-ver{position:absolute;left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom));margin:0;font:500 10.5px var(--f-ui);letter-spacing:.12em;color:rgba(155,139,115,.55)}
+.ov-spl.ready .spl-bar{opacity:0}
+.ov-spl.ready .spl-tap{animation:splPulse 1.9s ease-in-out infinite}
+.ov-spl.ready{cursor:pointer}
+@keyframes splDraw{to{stroke-dashoffset:0}}
+@keyframes splFade{to{opacity:1}}
+@keyframes splIn{to{opacity:1;transform:none;filter:none}}
+@keyframes splShine{0%{background-position:160% 0}55%,100%{background-position:-60% 0}}
+@keyframes splLoad{to{width:100%}}
+@keyframes splPulse{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes splBreath{from{transform:scale(.94)}to{transform:scale(1.06)}}
+@media (max-width:360px){.spl-logo{font-size:46px}}
+
+/* ===== hâkimlik mülakatı ===== */
+.ov-exam{background:#0b0806;z-index:30!important}
+.exm{position:absolute;inset:0;display:flex;flex-direction:column;width:100%;max-width:560px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom));transition:opacity 1.2s}
+.exm-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 2px 10px}
+.exm-k{font:600 11px var(--f-ui);letter-spacing:.16em;color:var(--brass)}
+.exm-skip{background:none;border:1px solid rgba(212,174,98,.28);color:var(--mute);border-radius:99px;padding:6px 13px;font:600 12px var(--f-ui);cursor:pointer}
+.exm-stage{position:relative;flex:0 0 auto;height:min(36vh,290px);min-height:190px;border-radius:14px;overflow:hidden;border:1px solid rgba(212,174,98,.18);background:radial-gradient(60% 70% at 50% 0%,rgba(255,214,140,.2),transparent 70%),repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0 2px,transparent 2px 20%),linear-gradient(180deg,#432a17,#2a190e 72%)}
+.exm-stage::after{content:'';position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(0,0,0,.5));pointer-events:none}
+.exm-em{position:absolute;top:7%;left:50%;width:15%;max-width:64px;transform:translateX(-50%);opacity:.5}
+.exm-em svg{width:100%;height:auto;display:block}
+.exm-p{position:absolute;bottom:22%;width:31%;transition:filter .45s,transform .45s}
+.exm-p svg{display:block;width:100%;height:auto}
+.exm-p.p1{left:2.5%}.exm-p.p2{left:34.5%}.exm-p.p3{left:66.5%}
+.exm-p.dim{filter:brightness(.5) saturate(.6)}
+.exm-p.on{transform:translateY(-4px)}
+.exm-table{position:absolute;left:-2%;right:-2%;bottom:0;height:27%;display:flex;justify-content:space-around;align-items:flex-start;padding-top:3.5%;background:linear-gradient(180deg,#6a4626 0 8%,#2a4434 8%,#18291f);box-shadow:0 -8px 20px rgba(0,0,0,.45)}
+.exm-table span{font:700 9px var(--f-ui);letter-spacing:.16em;color:#ecdcb0;background:linear-gradient(#3b2a19,#22180e);border:1px solid rgba(212,174,98,.45);border-radius:3px;padding:3px 9px;box-shadow:0 2px 4px rgba(0,0,0,.4)}
+.exm-pen{position:absolute;right:13%;top:-6%;width:22px;height:3px;border-radius:2px;background:#c9a45c;transform:rotate(-28deg);animation:exPen 1.1s ease-in-out infinite alternate}
+@keyframes exPen{from{transform:rotate(-28deg) translateX(-3px)}to{transform:rotate(-22deg) translateX(4px)}}
+.exm-dots{display:flex;justify-content:center;gap:8px;padding:12px 0 10px}
+.exm-dots i{width:24px;height:4px;border-radius:2px;background:rgba(212,174,98,.16);transition:background .3s}
+.exm-dots i.on{background:var(--brass-hi)}.exm-dots i.done{background:rgba(212,174,98,.55)}
+.exm-card{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:14px 15px 13px;border-radius:14px;border:1px solid rgba(212,174,98,.28);background:linear-gradient(180deg,#1e140c,#130c08);cursor:pointer}
+.exm-who{min-height:15px;font:700 12.5px var(--f-ui);letter-spacing:.05em;color:var(--brass-hi)}
+.exm-who small{margin-left:7px;font-weight:500;letter-spacing:0;color:var(--mute)}
+.exm-q{font:400 17px/1.52 var(--f-body);color:var(--ink)}
+.exm-q.nar{font-style:italic;color:#e6d1a4}
+.exm-ops{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.exm-o{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:11px 13px;border-radius:12px;border:1px solid rgba(212,174,98,.3);background:rgba(212,174,98,.06);color:var(--ink);font:600 15px/1.35 var(--f-ui);cursor:pointer;opacity:0;transform:translateY(8px);animation:exOp .35s calc(var(--i) * .08s) forwards;transition:background .25s,border-color .25s,opacity .3s}
+.exm-o b{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font:700 12px var(--f-ui);color:#1a120b;background:linear-gradient(#f3dc9c,#c9a45c)}
+.exm-o:active{background:rgba(212,174,98,.16)}
+.exm-o.pick{border-color:var(--brass-hi);background:rgba(212,174,98,.2)}
+.exm-o.off{opacity:.3!important}
+@keyframes exOp{to{opacity:1;transform:none}}
+.exm-nx{align-self:flex-end;font:600 12.5px var(--f-ui);letter-spacing:.06em;color:var(--brass);animation:splPulse 1.9s ease-in-out infinite}
+.exm-q.res{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:6px 0 4px;font-style:normal}
+.exm-rl{font:700 11px var(--f-ui);letter-spacing:.2em;color:var(--mute)}
+.exm-n{font:700 64px/1 var(--f-disp);color:var(--brass-hi);text-shadow:0 0 24px rgba(212,174,98,.3)}
+.exm-as{font:500 14.5px/1.45 var(--f-ui);color:var(--ink-2)}
+.exm-as small{color:var(--mute);font-size:12.5px}
+.exm-stamp{position:absolute;right:5%;top:34%;padding:5px 12px;border:3px solid #b8312f;border-radius:6px;color:#c23a35;font:800 19px var(--f-ui);letter-spacing:.14em;transform:rotate(-12deg) scale(2.4);opacity:0;mix-blend-mode:screen}
+.exm-stamp.in{animation:exStamp .32s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes exStamp{to{transform:rotate(-12deg) scale(1);opacity:.92}}
+.ov-exam.fade .exm-stage{filter:brightness(.4) blur(1px);transition:filter 1.4s}
+html.tab-l .exm,html.tab-p .exm{max-width:620px}
+html.tab-l .exm-stage{height:min(40vh,320px)}
 </style>
 </head>
 <body>
@@ -4309,6 +4386,7 @@ function applyDiff(k) { const D = DIFF[k] || DIFF.normal; G.diff = k; G.dm = D.d
 
 /* ---------- achievements, kept across games ---------- */
 const ACH = [
+  ['mars', 'Mars\'a müzekkere', 'Mülakatta paneli kahkahaya boğ.'],
   ['ilk', 'İlk hüküm', 'İlk davanı sonuçlandır.'],
   ['vicdan', 'Zorunluluk hâli', 'Mama davasında ceza vermekten vazgeç.'],
   ['masum', 'Parmak izinin öbür yüzü', 'Vitrindeki İz\'de masum bir adamı kurtar.'],
@@ -4621,6 +4699,152 @@ async function shopView() {
   await applyFx({ para: -it.p });
   if (it.buy) await it.buy(); else { await applyFx(it.fx); if (it.after) it.after(); toast(it.msg, it.icon, 'le'); }
   save();
+}
+
+/* ---------- açılış ekranı ve hâkimlik mülakatı ---------- */
+function splashEmblem() {
+  return `<svg class="spl-em" viewBox="0 0 160 160" aria-hidden="true"><defs><linearGradient id="splg" gradientUnits="userSpaceOnUse" x1="20" y1="10" x2="140" y2="150"><stop offset="0" stop-color="#f6e3a8"/><stop offset=".5" stop-color="#d4ae62"/><stop offset="1" stop-color="#8f6a2c"/></linearGradient></defs>
+  <circle class="d" pathLength="1" cx="80" cy="80" r="74"/><circle class="d l2" pathLength="1" cx="80" cy="80" r="66" style="stroke-width:.9"/>
+  <path class="d l2" pathLength="1" d="M80 34V122"/><path class="d l2" pathLength="1" d="M60 126H100"/><path class="d l3" pathLength="1" d="M38 50H122"/>
+  <path class="d l3" pathLength="1" d="M42 50L30 84M42 50L54 84M118 50L106 84M118 50L130 84"/>
+  <path class="f" d="M26 84H58Q56 97 42 97Q28 97 26 84ZM102 84H134Q132 97 118 97Q104 97 102 84Z"/><circle class="f" cx="80" cy="31" r="4.5"/>
+  <polygon class="f" points="${star8(80, 80, 6, 3)}" style="opacity:0"/></svg>`;
+}
+async function splash() {
+  if (AUTO) return;
+  const d = overlay(`<div class="spl" role="dialog" aria-label="Hüküm"><div class="spl-glow"></div>${splashEmblem()}<h1 class="spl-logo" data-t="HÜKÜM">${[...'HÜKÜM'].map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</h1><p class="spl-sub">BİR HÂKİMİN OTUZ GÜNÜ</p><div class="spl-bar"><i></i></div><p class="spl-tap">Başlamak için dokun</p><p class="spl-ver">Kurgudur · Sürüm 3</p></div>`, 'ov-spl');
+  const t0 = performance.now();
+  try { await Promise.race([document.fonts.ready, sleep(2600)]); } catch (e) {}
+  await sleep(Math.max(0, 2700 - (performance.now() - t0)));
+  d.classList.add('ready');
+  await new Promise(res => {
+    const go = () => { d.removeEventListener('pointerdown', go); removeEventListener('keydown', go); res(); };
+    d.addEventListener('pointerdown', go); addEventListener('keydown', go);
+  });
+  Sfx.init(); Sfx.stamp();
+  d.classList.add('out'); await sleep(620); await closeOv(d);
+}
+
+const EXAM = {
+  rifat: { name: 'Rıfat Aksoy', role: 'Panel başkanı', p: { skin: SK.light, hair: { s: 'balding', c: HC.white }, glasses: 'thin', age: 3, jaw: 'square', outfit: { t: 'suit', c: '#2b2a30', tie: '#6b1d24' } } },
+  leman: { name: 'Prof. Leman Eke', role: 'Üye', p: { skin: SK.pale, hair: { s: 'bun', c: HC.salt }, glasses: 'round', age: 2, outfit: { t: 'blazer', c: '#3b2733' } } },
+  ucuncu: { name: 'Üçüncü üye', role: 'Kendini tanıtmadı', p: { skin: SK.light, hair: { s: 'short', c: HC.black }, outfit: { t: 'suit', c: '#151515' } } }
+};
+const EXAM_WORD = { kapat: 'Sert.', dinle: 'Uygun.', ihbar: 'Tehlikeli.' };
+const EXAM_HOOK = {
+  kapat: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta telefonu kapatacağınızı söylemiştiniz. Bakalım bu şehirde de kapatabilecek misiniz?',
+  dinle: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta “dinlerim” demiştiniz. Biz de konuşmayı severiz.',
+  ihbar: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta kimi arayacağınızı söylemiştiniz. Unutmadık. Kurul\'da da dostlarımız var.'
+};
+async function exam() {
+  const SKIP = { skip: 1 };
+  const d = overlay(`<div class="exm" role="dialog" aria-label="Hâkimlik mülakatı"><div class="exm-top"><span class="exm-k">YİRMİ YIL ÖNCE · ADALET AKADEMİSİ</span><button class="exm-skip">Atla ›</button></div>
+    <div class="exm-stage"><div class="exm-em">${sirkiyeEmblem()}</div><div class="exm-p p1"></div><div class="exm-p p2"></div><div class="exm-p p3"></div><div class="exm-table"><span>BAŞKAN</span><span>ÜYE</span><span>ÜYE</span><i class="exm-pen"></i></div></div>
+    <div class="exm-dots">${'<i></i>'.repeat(4)}</div>
+    <div class="exm-card"><div class="exm-who"></div><div class="exm-q"></div><div class="exm-ops"></div></div></div>`, 'ov-exam');
+  $('#hud').classList.add('off');
+  const q$ = s => d.querySelector(s);
+  const card = q$('.exm-card'), who = q$('.exm-who'), q = q$('.exm-q'), ops = q$('.exm-ops');
+  const pp = { rifat: q$('.p1'), leman: q$('.p2'), ucuncu: q$('.p3') };
+  const face = (k, expr) => { pp[k].innerHTML = portrait(EXAM[k].p, { expr: expr || 'neutral', sil: k === 'ucuncu' }); };
+  face('rifat', 'calm'); face('leman'); face('ucuncu');
+  let skipR; const skipP = new Promise(r => { skipR = r; });
+  q$('.exm-skip').addEventListener('click', e => { e.stopPropagation(); Sfx.click(); skipR(SKIP); });
+  const race = p => Promise.race([p, skipP]).then(v => { if (v === SKIP) throw SKIP; return v; });
+  const focus = k => Object.entries(pp).forEach(([x, n]) => { n.classList.toggle('on', x === k); n.classList.toggle('dim', !!k && x !== k); });
+  const dot = n => $$('.exm-dots i', d).forEach((x, i) => { x.className = i < n - 1 ? 'done' : i === n - 1 ? 'on' : ''; });
+  let finish = null, doneAt = 0;
+  card.addEventListener('click', () => { if (finish) finish(); });
+  const type = text => new Promise(res => {
+    if (AUTO) { q.textContent = text; return res(); }
+    let i = 0; q.textContent = '';
+    const t = setInterval(() => { i++; q.textContent = text.slice(0, i); if (i % 3 === 0) Sfx.tick(); if (i >= text.length) finish(); }, Settings.fast ? 13 : 26);
+    finish = () => { clearInterval(t); q.textContent = text; finish = null; doneAt = performance.now(); res(); };
+  });
+  const tapNext = () => new Promise(res => {
+    if (AUTO) return res();
+    const f = () => { if (finish || performance.now() - doneAt < 160) return; card.removeEventListener('click', f); Sfx.click(); res(); };
+    card.addEventListener('click', f);
+  });
+  const head = (k, expr, fk) => {
+    if (EXAM[k] && expr) face(k, expr);
+    focus(fk || (EXAM[k] ? k : null));
+    who.innerHTML = EXAM[k] ? `${EXAM[k].name}<small>${EXAM[k].role}</small>` : '';
+    q.classList.toggle('nar', !EXAM[k]); q.classList.remove('res');
+  };
+  async function say(k, text, expr, fk) {
+    head(k, expr, fk); ops.innerHTML = '<span class="exm-nx">Devam ›</span>';
+    await race(type(fmt(text))); await race(tapNext());
+  }
+  async function ask(k, text, opts, expr) {
+    head(k, expr); ops.innerHTML = '';
+    await race(type(fmt(text)));
+    ops.innerHTML = opts.map((o, i) => `<button class="exm-o" style="--i:${i}"><b>${'ABC'[i]}</b><span>${fmt(o.t)}</span></button>`).join('');
+    const b = await race(waitPick(ops, '.exm-o'));
+    $$('.exm-o', ops).forEach(x => x.classList.add(x === b ? 'pick' : 'off'));
+    await sleep(520);
+    return opts[$$('.exm-o', ops).indexOf(b)];
+  }
+  const R = { p: 0, v: 0, fx: {} };
+  const take = o => { R.p += o.p || 0; R.v += o.v || 0; for (const k of MKEYS) if (o[k]) R.fx[k] = (R.fx[k] || 0) + o[k]; };
+  let tel = null, full = false;
+  try {
+    await say('nar', 'Yirmi yıl önce. Yazılı sınavdan 82 almışsın. Önünde tek bir kapı kaldı: mülakat. Koridordaki saat 10.40\'ı gösteriyor.');
+    const g = await ask('nar', 'Görevli listeden adını okuyup kapıyı aralıyor:', [{ t: '“Aday Hanım, buyurun.”', g: 'k' }, { t: '“Aday Bey, buyurun.”', g: 'e' }]);
+    G.g = g.g;
+    await say('rifat', 'Oturun {hitap}, rahat olun. Dört soru soracağız, sonra gidebilirsiniz. Kimse sizi yemeyecek.', 'calm');
+    await say('nar', 'Masada üç kişi var. Başkan gülümsüyor, ortadaki profesör gözlüğünü düzeltiyor. En sağdaki adam kendini tanıtmıyor. Sadece yazıyor.', null, 'ucuncu');
+    dot(1);
+    let a = await ask('leman', 'İlk soru benden. Sanığın suçlu olduğundan eminsiniz ama elinizde yarım bir delil var, o kadar. Kararınız?', [
+      { t: 'Beraat. Şüpheden sanık yararlanır.', p: 10, v: 2, r: ['leman', 'Doğru. Bunu yirmi yıl sonra da hatırlayın. O gün gelecek.', 'happy'] },
+      { t: 'Mahkûmiyet. Vicdani kanaatim yeter.', p: 2, v: -1, r: ['leman', 'Vicdani kanaat delile dayanır, sezgiye değil. Not ediyorum.', 'stern'] },
+      { t: 'Eksik delili kendim araştırırım, karar sonra.', p: 8, r: ['leman', 'İyi. Mahkeme araştırır. Ama dosya sonsuza kadar bekleyemez, unutmayın.', 'calm'] }
+    ], 'neutral');
+    take(a); await say(...a.r);
+    dot(2);
+    a = await ask('rifat', 'Şimdi benden. Bir akşam telefonunuz çalıyor. Arayan adını vermiyor; “yukarıdan” arıyormuş. Bir dosyanızı soruyor. Ne yaparsınız?', [
+      { t: 'Kapatırım. Dosya hakkında kimseyle konuşmam.', tel: 'kapat', p: 7, kamuoyu: 3, devlet: -3, r: ['rifat', 'Hm. Söylemesi kolay. İnşallah yapması da kolay olur.', 'calm'] },
+      { t: 'Dinlerim. Dinlemek suç değil, karar yine benim.', tel: 'dinle', p: 5, devlet: 4, kamuoyu: -1, r: ['rifat', 'Gerçekçisiniz. Bu meslekte bazen o da bir erdemdir.', 'neutral'] },
+      { t: 'Konuşmayı kaydeder, Kurul\'a bildiririm.', tel: 'ihbar', p: 6, kamuoyu: 2, devlet: -2, v: 1, r: ['rifat', 'Cesur. Belki biraz fazla cesur.', 'stern'] }
+    ], 'neutral');
+    take(a); tel = a.tel; await say(...a.r);
+    await say('nar', 'En sağdaki adam ilk kez başını kaldırıp sana bakıyor. Sonra defterine uzun bir şey yazıyor.', null, 'ucuncu');
+    dot(3);
+    a = await ask('leman', 'Biraz gevşeyelim. Duruşmada sanık ayağa kalkıyor: “Ben o gece Mars\'taydım.” İlk işiniz?', [
+      { t: 'Mars\'a müzekkere yazarım.', p: 3, mars: 1, r: ['rifat', 'Hah! Puan veremem ama yirmi yıldır bu kadar gülmemiştim.', 'happy'] },
+      { t: 'Tanığı var mı, ona bakarım.', p: 7, r: ['leman', 'Usulen kusursuz. Tanık çıkarsa ben de dinlemek isterim.', 'calm'] },
+      { t: 'Adli Tıp\'tan akıl sağlığı raporu isterim.', p: 8, r: ['leman', 'Yerinde. Ceza sorumluluğu her şeyden önce gelir.', 'happy'] }
+    ], 'calm');
+    take(a); if (a.mars) ach('mars'); await say(...a.r);
+    dot(4);
+    a = await ask('rifat', 'Son soru. Neden hâkim olmak istiyorsunuz? Dürüst olun; bugün herkes “adalet” dedi.', [
+      { t: 'Yine de: adalet.', p: 5, kamuoyu: 1, r: ['rifat', 'Herkes öyle diyor. Umarım siz dediğiniz gibisinizdir.', 'neutral'] },
+      { t: 'Düzenli maaş, güvence. Bir de annemin hayali.', p: 6, aile: 3, para: 3, r: ['rifat', 'Bugün duyduğum ilk dürüst cevap. Anneniz gurur duysun.', 'happy'] },
+      { t: 'Bir zamanlar haksızlığa uğradım. Başkasına olmasın.', p: 7, kamuoyu: 2, v: 1, r: ['leman', 'Bunu bugün ilk kez biri gözüme bakarak söyledi.', 'calm'] }
+    ], 'calm');
+    take(a); await say(...a.r);
+    $$('.exm-dots i', d).forEach(x => { x.className = 'done'; });
+    const score = 60 + R.p;
+    head('nar'); q.classList.add('res'); focus(null);
+    q.innerHTML = `<span class="exm-rl">MÜLAKAT NOTU</span><b class="exm-n">0</b><span class="exm-as">İlk görev yeri: Karaburun Asliye Ceza<br><small>Frigya'nın en uzak ilçesi</small></span><div class="exm-stamp">ATANDIN</div>`;
+    ops.innerHTML = '<span class="exm-nx">Devam ›</span>';
+    const n = q$('.exm-n');
+    if (!AUTO) { for (let i = 0; i <= 24; i++) { n.textContent = Math.round(score * i / 24); await sleep(30); } }
+    n.textContent = score;
+    await sleep(250); q$('.exm-stamp').classList.add('in'); Sfx.stamp();
+    await race(tapNext());
+    await say('nar', `Çıkarken göz ucuyla üçüncü üyenin defterine bakıyorsun. Adının yanında tek bir kelime yazıyor: “${EXAM_WORD[tel]}”`, null, 'ucuncu');
+    d.classList.add('fade');
+    await say('nar', 'Yirmi yıl geçti.');
+    full = true;
+    G.exam = { tel, puan: score, word: EXAM_WORD[tel] };
+    for (const k of MKEYS) if (R.fx[k]) G.m[k] = k === 'para' ? G.m[k] + R.fx[k] : clamp(G.m[k] + R.fx[k], 5, 95);
+    G.vicdan = clamp(G.vicdan + R.v, 0, 100);
+  } catch (e) { if (e !== SKIP) throw e; }
+  store.set('hk_exam', 1);
+  $('#hud').classList.remove('off');
+  await closeOv(d);
+  return full;
 }
 
 /* ---------- state ---------- */
@@ -4942,9 +5166,10 @@ async function evening(prevId) {
   await A.lines([['ic', home ? pick(EVE_INTRO) : pick(LATE_INTRO)]]);
   if (G.day === 1 && !G.flags.hook) {
     G.flags.hook = 1;
-    await notify({ from: 'bilinmeyen', msgs: ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?'] });
-    logMsg('bilinmeyen', ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
-    await A.lines([['ic', '“Bu şehirde herkesin bir fiyatı var. Sizinki ne?” Numara gizli.'], ['ic', 'Telefonu ters çeviriyorsun. Uyuyamıyorsun.']]);
+    const hm = G.exam && EXAM_HOOK[G.exam.tel], ms = (hm ? [hm, 'Bu şehirde herkesin bir fiyatı var. Sizinki ne?'] : ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
+    await notify({ from: 'bilinmeyen', msgs: ms });
+    logMsg('bilinmeyen', ms);
+    await A.lines(hm ? [['ic', 'Yirmi yıl önceki mülakat. En sağdaki adam. Defterindeki o tek kelime.'], ['ic', 'Numara gizli. Telefonu ters çeviriyorsun. Uyuyamıyorsun.']] : [['ic', '“Bu şehirde herkesin bir fiyatı var. Sizinki ne?” Numara gizli.'], ['ic', 'Telefonu ters çeviriyorsun. Uyuyamıyorsun.']]);
   }
   if (isPay(G.day)) { tip('pay', 'Cuma akşamları maaş yatar, giderler düşer. Kasa iki hafta üst üste ekside kalırsa icra gelir. Paranı menüdeki Harcamalar\'da kullanabilirsin.'); await payday(); }
   for (const e of pickEvents(prevId, 1)) {
@@ -4966,13 +5191,14 @@ async function evening(prevId) {
 async function prologue() {
   Scene.court(); Scene.tone('morning'); Scene.audience(.12, 3); Scene.lawyer(null); Scene.complainant(null); Scene.detained(false); Scene.clock(540);
   await Scene.stand(null); chip(''); tools(false); renderTime(true);
-  G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
+  const ex = await exam();
+  if (!G.g) G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
   await A.lines([
-    ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
+    ex ? ['ic', 'O mülakattan çıktığında annen kapıda ağlıyordu. “Adaletli ol,” demişti, “gerisi gelir.” Aradan yirmi yıl, dört şehir ve binlerce dosya geçti.'] : ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
     ['ic', 'Bugün Boğazkent\'teki yeni görev yerinde ilk günün. Frigya\'nın en kalabalık şehri, en ağır dosyaları.'],
     ['@stand', 'katip', 'happy'],
     ['katip', 'Hoş geldiniz Başkanım. Ben zabıt kâtibiniz Zeynep. Çayınızı koydum.', { e: 'happy' }],
-    ['katip', 'Duruşmalarımız salı ve perşembe. Sabahları önce seri dosyalar, sonra günün büyük davası.'],
+    ['katip', 'Her sabah önce seri dosyalar gelir, sonra günün büyük davası. Hafta sonları adliye kapalı, Allah\'tan.'],
     ['katip', 'Bir şey daha... Bu adliyede telefonlar çok çalar. Bazıları hiç iyi haber getirmez.', { e: 'neutral' }],
     ['ic', 'Maaşın haftalık 30 bin ₺. Kira, faturalar, mutfak, Ada\'nın servisi, kredi taksiti... Her hafta ucu ucuna.'],
     ['ic', 'Masanda dosyalar, ince belli bir bardakta çay ve ekranı kararmış bir telefon. Dört şeyi dengede tutman gerekecek: kasanı, aileni, devletle aranı ve kamuoyunu.']
@@ -5026,6 +5252,7 @@ async function main(data) {
   if (data && data.m) store.set(SAVE, data);
   Scene.court(); Scene.tone('noon'); Scene.audience(.45, 5); Scene.clock(600);
   try { if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => (G ? JSON.parse(JSON.stringify(G)) : {})); } catch (e) {}
+  await splash();
   for (;;) {
     const a = await titleScreen();
     if (!(a === 'cont' && load())) { await disclaimer(); newGame(); applyDiff(await pickDiff()); renderMeters(); await prologue(); }

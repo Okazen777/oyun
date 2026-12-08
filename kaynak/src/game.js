@@ -317,9 +317,10 @@ async function evening(prevId) {
   await A.lines([['ic', home ? pick(EVE_INTRO) : pick(LATE_INTRO)]]);
   if (G.day === 1 && !G.flags.hook) {
     G.flags.hook = 1;
-    await notify({ from: 'bilinmeyen', msgs: ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?'] });
-    logMsg('bilinmeyen', ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
-    await A.lines([['ic', '“Bu şehirde herkesin bir fiyatı var. Sizinki ne?” Numara gizli.'], ['ic', 'Telefonu ters çeviriyorsun. Uyuyamıyorsun.']]);
+    const hm = G.exam && EXAM_HOOK[G.exam.tel], ms = (hm ? [hm, 'Bu şehirde herkesin bir fiyatı var. Sizinki ne?'] : ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
+    await notify({ from: 'bilinmeyen', msgs: ms });
+    logMsg('bilinmeyen', ms);
+    await A.lines(hm ? [['ic', 'Yirmi yıl önceki mülakat. En sağdaki adam. Defterindeki o tek kelime.'], ['ic', 'Numara gizli. Telefonu ters çeviriyorsun. Uyuyamıyorsun.']] : [['ic', '“Bu şehirde herkesin bir fiyatı var. Sizinki ne?” Numara gizli.'], ['ic', 'Telefonu ters çeviriyorsun. Uyuyamıyorsun.']]);
   }
   if (isPay(G.day)) { tip('pay', 'Cuma akşamları maaş yatar, giderler düşer. Kasa iki hafta üst üste ekside kalırsa icra gelir. Paranı menüdeki Harcamalar\'da kullanabilirsin.'); await payday(); }
   for (const e of pickEvents(prevId, 1)) {
@@ -341,13 +342,14 @@ async function evening(prevId) {
 async function prologue() {
   Scene.court(); Scene.tone('morning'); Scene.audience(.12, 3); Scene.lawyer(null); Scene.complainant(null); Scene.detained(false); Scene.clock(540);
   await Scene.stand(null); chip(''); tools(false); renderTime(true);
-  G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
+  const ex = await exam();
+  if (!G.g) G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
   await A.lines([
-    ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
+    ex ? ['ic', 'O mülakattan çıktığında annen kapıda ağlıyordu. “Adaletli ol,” demişti, “gerisi gelir.” Aradan yirmi yıl, dört şehir ve binlerce dosya geçti.'] : ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
     ['ic', 'Bugün Boğazkent\'teki yeni görev yerinde ilk günün. Frigya\'nın en kalabalık şehri, en ağır dosyaları.'],
     ['@stand', 'katip', 'happy'],
     ['katip', 'Hoş geldiniz Başkanım. Ben zabıt kâtibiniz Zeynep. Çayınızı koydum.', { e: 'happy' }],
-    ['katip', 'Duruşmalarımız salı ve perşembe. Sabahları önce seri dosyalar, sonra günün büyük davası.'],
+    ['katip', 'Her sabah önce seri dosyalar gelir, sonra günün büyük davası. Hafta sonları adliye kapalı, Allah\'tan.'],
     ['katip', 'Bir şey daha... Bu adliyede telefonlar çok çalar. Bazıları hiç iyi haber getirmez.', { e: 'neutral' }],
     ['ic', 'Maaşın haftalık 30 bin ₺. Kira, faturalar, mutfak, Ada\'nın servisi, kredi taksiti... Her hafta ucu ucuna.'],
     ['ic', 'Masanda dosyalar, ince belli bir bardakta çay ve ekranı kararmış bir telefon. Dört şeyi dengede tutman gerekecek: kasanı, aileni, devletle aranı ve kamuoyunu.']
@@ -401,6 +403,7 @@ async function main(data) {
   if (data && data.m) store.set(SAVE, data);
   Scene.court(); Scene.tone('noon'); Scene.audience(.45, 5); Scene.clock(600);
   try { if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => (G ? JSON.parse(JSON.stringify(G)) : {})); } catch (e) {}
+  await splash();
   for (;;) {
     const a = await titleScreen();
     if (!(a === 'cont' && load())) { await disclaimer(); newGame(); applyDiff(await pickDiff()); renderMeters(); await prologue(); }

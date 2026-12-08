@@ -13,6 +13,7 @@ function applyDiff(k) { const D = DIFF[k] || DIFF.normal; G.diff = k; G.dm = D.d
 
 /* ---------- achievements, kept across games ---------- */
 const ACH = [
+  ['mars', 'Mars\'a müzekkere', 'Mülakatta paneli kahkahaya boğ.'],
   ['ilk', 'İlk hüküm', 'İlk davanı sonuçlandır.'],
   ['vicdan', 'Zorunluluk hâli', 'Mama davasında ceza vermekten vazgeç.'],
   ['masum', 'Parmak izinin öbür yüzü', 'Vitrindeki İz\'de masum bir adamı kurtar.'],
