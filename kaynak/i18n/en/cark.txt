@@ -1,0 +1,314 @@
+@@Sb7ca734
+'bought at a kiosk on the street with the Council\'s staff housing.'
+@@S2e61a97
+'bought at a kiosk in the arcade full of law offices opposite the courthouse.'
+@@Sa4cb95b
+'bought at a kiosk on the back street of Police Headquarters.'
+@@Se5fc367
+'That unknown number messages everyone; you, the prosecutors. A prepaid line. I chased it down: the line was '
+@@S5e9502a
+'Remember I said I traced the line... {HINT} Don\'t tell anyone. I haven\'t.'
+@@Sd54da45
+'Lale · The Wheel'
+@@Sb02b4c8
+'The seafront club, downstairs'
+@@Sb565688
+'The one who brings the envelopes'
+@@S1d41e3b
+'The Erbil family'
+@@S213441d
+'The Midnight case'
+@@S9f60b4a
+'The Silent Partner case'
+@@S6117445
+'The bridge, the tenders'
+@@Sf8944b7
+'Flash'
+@@S5df3447
+'The Lale\'s back door'
+@@S97f8ba8
+'Your court clerk'
+@@S297d531
+'Kiosk trail'
+@@S71f5138
+'Runs it'
+@@S7949607
+'Tipped off before the raid?'
+@@S986bce0
+'Necmi\'s lawyer'
+@@Sd7e0140
+'Money flows'
+@@Sc2f94e3
+'“His son is sensitive”'
+@@S0bc1262
+'“Our teams worked hard”'
+@@S1689ab8
+'“His name won\'t come up”'
+@@Sb9cd6b1
+'Has the photo'
+@@Sf23212a
+'The line\'s trail'
+@@Sfc5d5c2
+'Envelope and phone call on the same day'
+@@S6c36d89
+'Asked for the schedules'
+@@S2fc6e8d
+'Recording: “our friends at the Lale”'
+@@Se21055e
+'All the threads lead to the same table. Does that count as proof? Maybe.'
+@@S92fa3b4
+'Ask the right questions in hearings, talk to the right people in the evenings. The threads will pull tight on their own.'
+@@Saf6e6bb
+'So there are still judges in this country.'
+@@S28d85f2
+'Respect. First time a verdict made me happy.'
+@@S11370ae
+'Both the law and conscience got their due.'
+@@Se1bdbde
+'I\'m framing this.'
+@@S8571815
+'Is this justice? Shameful.'
+@@Saf9506d
+'Wonder where that phone call came from?'
+@@Sb25229d
+'I\'d like to know who wrote that verdict.'
+@@S5d822ea
+'We won\'t forget this judge\'s name.'
+@@S35067f9
+'News'
+@@Sa46b7cd
+'Bird\'s-eye'
+@@Sd848d14
+'Ada\'s drawings'
+@@Sb3d8271
+'Contacts'
+@@S0f9ab92
+'Board'
+@@S13cd290
+`<div class="phone hub" role="dialog" aria-label="Phone"><div class="ph-in"><div class="ph-sb"><span>${dayDate(G.day).day}</span><span>${Math.max(9, 78 - G.day * 7)}%</span></div><div class="hub-b"></div><button class="hub-x">Put the phone down</button></div></div>`
+@@S8cf9523
+`<div class="hub-m"><div class="hub-av">${c.av || (c.icon ? ICON[c.icon] : c.name[0])}</div><div><b>${c.name}</b><small>Day ${x.day}</small>${x.msgs.map(t => `<p>${fmt(t)}</p>`).join('')}${x.reply ? `<p class="me">${fmt(x.reply)}</p>` : ''}</div></div>`
+@@S41dd831
+'<p class="hub-e">No messages.</p>'
+@@S4bd1b6a
+`<div class="hub-n"><small>Day ${x.day} · ${x.kick || 'Courthouse'}</small><b>${x.head}</b></div>`
+@@S8d4de20
+'<p class="hub-e">No paper out yet.</p>'
+@@S3151e2d
+`<div class="red"><span>Debt to the Wheel (with interest)</span><b>${TL(G.borc)}</b></div>`
+@@S40acd87
+'<p class="hub-w2">Debt collection warning active.</p>'
+@@S344b93b
+'A judge under investigation is still hearing cases. How does that work?'
+@@Sa434807
+'<p class="hub-e">Nobody is talking about you yet.</p>'
+@@S6d483b3
+`<div class="hub-gal">${ADA_ART.map((a, i) => { const open = G.day >= a.day && (a.day === 1 || G.m.aile >= 35); return `<figure class="${open ? '' : 'lk'}">${open ? a.svg() : '<div class="lkx">Ada henüz çizmedi</div>'}<figcaption>${open ? fmt(a.t) : 'After day ' + a.day}</figcaption></figure>`; }).join('')}</div>`
+@@Sf70424d
+`<figure class="${open ? '' : 'lk'}">${open ? a.svg() : '<div class="lkx">Ada henüz çizmedi</div>'}<figcaption>${open ? fmt(a.t) : 'After day ' + a.day}</figcaption></figure>`
+@@S375c5ed
+'<div class="lkx">Ada hasn\'t drawn this yet</div>'
+@@S492ad83
+'US'
+@@S0c08965
+`<circle cx="100" cy="16" r="9" fill="#f2c23a"/><path d="M14 60V44L28 32L42 44V60Z" fill="#4a7ac9"/><path d="M11 45L28 30L45 45" stroke="#d24a3a" stroke-width="3" fill="none"/>${fig(62, 60, 1)}${fig(78, 61, .95)}${fig(92, 64, .7)}<text x="8" y="82" font-size="11" font-weight="700" fill="#c24a6a" font-family="InterH,sans-serif">US</text>`
+@@S97c0153
+'Judge {ebv}'
+@@Sc935ac8
+'It snowed'
+@@S92dc98b
+'New Year'
+@@S6d40a0f
+'{ebv} and me'
+@@S35076e6
+`${g.flags.photo ? 'Fotoğrafların hâlâ bende. ' : ''}${g.borc >= 40 ? `You owe Necmi ${TL(g.borc)}. ` : ''}${g.flags.bribes ? 'Zarfların da kayıtlı. ' : ''}Stand on the right side in the Ilgaz case. We\'ll forget the rest.`
+@@S7a1b705
+'I still have your photos. '
+@@S616707c
+`You owe Necmi ${TL(g.borc)}. `
+@@Sdc98aef
+'Your envelopes are on record too. '
+@@S065770f
+'The phone screen went dark. Something inside you went dark too.'
+@@Saa38442
+'Never text me again'
+@@S27cf716
+'No reply. Next morning there was no one at your door. That was even more frightening.'
+@@S8713426
+'The last night'
+@@Se1f73ec
+'Tonight. Upstairs at the Lale. Come alone.'
+@@S292dcf5
+'Unknown Number. The voice that has been texting you, calling you, “asking favours” for weeks. This time it gives an address.'
+@@S39ea3cc
+'You think of the threads on your board. They all led to the same table. Maybe it\'s time to sit at that table.'
+@@Sb1e2279
+'A few loose threads, that\'s all you have. You go anyway.'
+@@S55ab50e
+'Lale · upstairs'
+@@Sb90cadf
+'Judge. This way please, they\'re expecting you.'
+@@Sac875a0
+'The door opens. In a leather armchair, holding that same phone, someone is sitting.'
+@@S8d6fbdf
+'Sit. Don\'t act surprised; I always kept my phone face down at dinner.'
+@@S7dfbac2
+'On the Council, in the police, in this city\'s big families... There\'s a bit of me everywhere. So the Wheel keeps turning.'
+@@S84c222e
+'I brought the envelopes and I sent the messages. Law, Judge, is the art of communication.'
+@@Sc0d80d1
+'Erbil, Sezer, Karahan... All my clients. Their money gets cleaned on this floor, at this table.'
+@@S32abe97
+'The unknown number was me. I leaked the raid too. Surprised?'
+@@S0864807
+'You can\'t live in this city on a policeman\'s salary, Judge. You can\'t live on yours either; I know.'
+@@S11e5130
+'First, let me show you something.'
+@@S92b837e
+'He puts an old brown notebook on the table. Its edges are worn.'
+@@S57539e0
+'Hamdi Bey\'s notebook. The man on the far right at your interview twenty years ago. On the Council today; higher tomorrow.'
+@@S0b0bb19
+`He turns the page. Next to your name, in faded ink, a single word: “${G.exam.word}”`
+@@S864ecc6
+'We got you through that day. Debts grow with interest, Judge.'
+@@S197174f
+'We didn\'t choose you that day, but we didn\'t fail you either. We watched. Twenty years.'
+@@S26b72be
+'The Ilgaz case won\'t end, because the money leads back to this room. You\'ve seen that too.'
+@@S254ffd2
+'My offer is simple: work with us. ₺150k a week. Your grade, your promotion, Ada\'s school... all taken care of.'
+@@Sf258432
+'your photos'
+@@S24474e3
+'the envelopes you took'
+@@S193284f
+`If you refuse, ${lev.join(', ')} will be on the inspector\'s desk tomorrow morning. Know that too.`
+@@Sc6e02a2
+'Go to the prosecutor'
+@@S66750d7
+'Not enough evidence in hand'
+@@Sf4f3b52
+'Your own envelopes are in the file too; so be it'
+@@Sea75534
+'Tell them everything on the board'
+@@S21948e9
+'Give it all to Cem'
+@@S1d4b05a
+'Cem is in prison; by your ruling'
+@@S93c6342
+'Not enough for a story'
+@@S35a552a
+'Let it be tomorrow\'s headline'
+@@S302b040
+'Keep quiet and leave'
+@@S54f509f
+'You saw nothing'
+@@Sea7ff9e
+'Shake his hand'
+@@Sae5721b
+'Become a cog in the Wheel'
+@@Sac0e986
+'The offer is on the table. The phone is on the table. What will you do?'
+@@S6866c48
+'The courthouse before dawn. A light is on in the duty prosecutor\'s office.'
+@@S77654c4
+'Your Honour? At this hour... Sit down. Tell me.'
+@@Sb55009f
+'You tell him. Every thread on the board, every envelope, every message. Including that single word in the notebook.'
+@@S7ab8a22
+'I\'ll take this file. I won\'t hand it to anyone. At dawn we\'re at the Lale\'s door.'
+@@S584093e
+'The Wheel is broken'
+@@Sec1c54d
+`Dawn raid on the Lale: ${nm} in custody`
+@@S601d6e6
+'The casino under the club was sealed in an operation that began with a judge\'s statement to prosecutors.\nCompanies linked to the Erbil, Sezer and Karahan families were also seized.'
+@@Sd23385a
+'City Post exclusive'
+@@S2859495
+'Secrets of the Wheel'
+@@Sa9b6fc5
+`By Cem Arslan: the unknown number belongs to ${nm}`
+@@S67ec80d
+'Documents obtained by this paper show the money of the city\'s big families being laundered under the Lale.\nAn unnamed judge is cited as a “source”.'
+@@Sa271196
+'New Year\'s party at the Lale'
+@@Se49c13c
+'Nightclub owner Necmi Turan: “This city deserves some fun”'
+@@S75a5b75
+'The Lale on the seafront was the place to see in the New Year.\nClaims about the club\'s basement again went unanswered.'
+@@S7e2d872
+'New appointments from the Council'
+@@Se18b3b9
+'The head of the 4th Criminal Court among those promoted'
+@@S2535a48
+'In the Council\'s latest decree, several names from Boğazkent were moved up.\nNo statement was made about the decree.'
+@@Sd75a893
+'You stand up. You put your phone on the table, next to his. A recording icon glows on the screen.'
+@@Se34f383
+'As you go down the stairs, Necmi isn\'t smiling any more.'
+@@S154e7a8
+'Three days later, a dawn raid. A week later, an indictment. And the file... on your desk.'
+@@S204f5ec
+'You smile and walk out. In the car you text Cem one word: “Come.”'
+@@Sfc4cb22
+'Two days after the headline, the prosecutor\'s office had to act. The case landed in your court.'
+@@S4bd6d49
+'A smart one. I knew it.'
+@@S6c3e526
+'The stairs lead down again. You wanted to go up.'
+@@S22a27e6
+'You shake his hand. A warm hand. Necmi raises a glass at the door.'
+@@Sa2d2093
+'Welcome. From Monday, certain files will reach you marked.'
+@@Sd621940
+'The Wheel Broken'
+@@S485d1fb
+'You went to the prosecutor'
+@@Sdef36d1
+'You gave statements for three days. Every thread on the board became a file, every file an operation. The Lale was sealed; for the first time the big families came to court in handcuffs, not with their lawyers. The Ilgaz case? Still going. But now everyone knows where the money went.'
+@@Sc9a2f72
+'The Wheel Broken, and You With It'
+@@Sc650368
+'You went to the prosecutor, with your own envelopes'
+@@S294d8f4
+'You told them everything; your own envelopes, your debt, your photos too. The Wheel broke, the Lale was sealed. You were dismissed from the bench. In the court corridor Deniz held your hand: “You did wrong. But in the end you did right.” Sometimes both live in the same person.'
+@@Se356dfa
+'Headline'
+@@Scc1d913
+'You gave everything to Cem'
+@@S9f5fa15
+'Next morning the whole city read the same headline. The source wasn\'t named, but the Council knew who it was: a week later you were posted to a remote district. As you packed, Cem called: “Three more papers ran it. They can\'t stop it now.” He was right.'
+@@S356e166
+'Silence'
+@@S554ad87
+'You kept quiet'
+@@S3af23de
+'Nothing happened. The Wheel kept turning, Ilgaz stayed in custody, Necmi raised his glass again at New Year. On the first of every month a one-word message arrives from an unknown number: “Thanks.” You never reply. But you never delete it either.'
+@@S0f157c2
+'A Cog in the Wheel'
+@@S70d13dd
+'You shook his hand'
+@@Sfa619ac
+'The money came in, you moved up a grade, Ada went to private school. Files arrive on your desk pre-marked; you only sign. One day Ada asked: “Do judges punish bad people?” This time you had no answer.'
+@@F1a88795
+Board of connections
+@@F52270fb
+Connections
+@@Fa41c69f
+Current account
+@@F24abb8f
+Rent
+@@F2243145
+Bills
+@@F47c8229
+Groceries
+@@F4f26c79
+School bus
+@@Fbdbe408
+Loan instalment
+@@F65b58d1
+Debt to the Wheel (with interest)
+@@F529b406
+Debt collection warning active.

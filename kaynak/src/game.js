@@ -438,6 +438,7 @@ function bindUI() {
   document.addEventListener('pointerdown', () => Sfx.init(), { once: true });
 }
 async function main(data) {
+  if (langBoot()) return;
   buildHUD(); makeGrain(); Dust.init(); bindUI();
   if (data && data.m) store.set(SAVE, data);
   Scene.court(); Scene.tone('noon'); Scene.audience(.45, 5); Scene.clock(600);

@@ -1,0 +1,304 @@
+@@Sf1d19e3
+'.lang-sw [data-l]'
+@@S81f4da0
+`<div class="spl" role="dialog" aria-label="Hüküm"><div class="spl-glow"></div>${splashEmblem()}<h1 class="spl-logo" data-t="HÜKÜM">${[...'HÜKÜM'].map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</h1><p class="spl-sub">BİR HÂKİMİN OTUZ GÜNÜ</p><div class="spl-bar"><i></i></div><p class="spl-tap">Başlamak için dokun</p><p class="spl-ver">Kurgudur · Sürüm 3</p>${langSwitch()}</div>`
+@@S17d3bf6
+'HÜKÜM'
+@@S63958d5
+'<span class="ik-nx">Devam ›</span>'
+@@Sa625980
+'Rıfat Aksoy'
+@@S57363e0
+'Panel başkanı'
+@@Sf831c55
+'Prof. Leman Eke'
+@@S53fc06d
+'Üye'
+@@S502c41c
+'Üçüncü üye'
+@@Sa1d94d5
+'Kendini tanıtmadı'
+@@Sae32bf7
+'Sanığın suçlu olduğundan eminsiniz ama elinizde yarım bir delil var, o kadar. Kararınız?'
+@@Sb2f3052
+'Beraat. Şüpheden sanık yararlanır.'
+@@Sfc32f0b
+'Doğru. Bunu yirmi yıl sonra da hatırlayın. O gün gelecek.'
+@@Sd93a544
+'Mahkûmiyet. Vicdani kanaatim yeter.'
+@@S3804ab4
+'Yanlış. Vicdani kanaat delile dayanır, sezgiye değil. Şüphe varsa beraat.'
+@@S24f8e27
+'Eksik delili kendim araştırırım, karar sonra.'
+@@Se72bd0e
+'İyi. Mahkeme araştırır. Ama araştırma bitince şüphe kalırsa: beraat.'
+@@Se2c3987
+'Tutuklama bir ceza mıdır?'
+@@S60b15be
+'Hayır, bir tedbirdir. Kaçma ya da delil karartma şüphesi gerekir.'
+@@S64cec85
+'Kusursuz. Tutuklama, hükümden önce verilmiş bir ceza gibi kullanılmamalı.'
+@@Sdfb4adb
+'Evet, bir çeşit ön cezadır.'
+@@S6baf0ca
+'Hayır. Tutuklama ceza değil, tedbirdir. Bunu karıştıran hâkim insanları yargılanmadan cezalandırır.'
+@@S561394c
+'Kamuoyu tepkisi büyükse cezadır.'
+@@S81f6fdc
+'Kamuoyu tepkisi tutuklama sebebi değildir. Hiçbir zaman.'
+@@S419adb3
+'Sanık susma hakkını kullandı. Bu, aleyhine delil sayılır mı?'
+@@S82d74ff
+'Hayır. Susmak bir haktır.'
+@@S4fee961
+'Doğru. Hakkını kullanan cezalandırılmaz.'
+@@S966df09
+'Susan bir şey saklıyordur.'
+@@S302290f
+'Hayır. Sessizlik aleyhe yorumlanamaz. Saklanan bir şey varsa onu delil gösterir, susmak değil.'
+@@S841e68e
+'Sorarım; cevap vermezse not ederim.'
+@@S1ed2d3c
+'Not edebilirsiniz ama aleyhine kullanamazsınız. Yarım puan.'
+@@Sbb96a6b
+'Önünüze kuzeninizin dosyası geldi. Ne yaparsınız?'
+@@S113408d
+'Davadan çekilirim.'
+@@S9156e58
+'Elbette. Tarafsız olmak yetmez, tarafsız görünmek de gerekir.'
+@@S5248756
+'Tanıdığım için daha adil karar veririm.'
+@@S3b4063d
+'Hayır. Yakınınızın dosyasına bakamazsınız; çekilmeniz gerekir.'
+@@Sb12cd4b
+'Kimseye söylemem, dosyaya bakarım.'
+@@S290a698
+'Bu... düpedüz yanlış. Çekilmeniz gerekir.'
+@@Sb7d50da
+'Karakolda avukatsız alınmış bir ikrar var. Sanık duruşmada inkâr ediyor. Bu ikrar tek başına hükme yeter mi?'
+@@S3307aa1
+'Hayır. Avukatsız alınıp mahkemede doğrulanmayan ikrar hükme esas olamaz.'
+@@S505e8fd
+'Doğru. Karakolda ne olduğunu mahkeme bilemez; o yüzden bu kural var.'
+@@Sd62740c
+'İkrar ikrardır, yeter.'
+@@S5f06385
+'Yanlış. Avukatsız alınan ve inkâr edilen ikrar tek başına hükme esas alınamaz.'
+@@S79a6e58
+'Sanığı bir daha sıkıştırırım, söyler.'
+@@Sa68bee8
+'Sıkıştırmak hâkimin işi değildir. Sorarsınız, o kadar.'
+@@S16bd7d1
+'Biraz gevşeyelim. Duruşmada sanık ayağa kalkıyor: “Ben o gece Mars\'taydım.” İlk işiniz?'
+@@Secbb970
+'Mars\'a müzekkere yazarım.'
+@@Sa7271bb
+'Hah! Puan veremem ama yirmi yıldır bu kadar gülmemiştim.'
+@@Sa425dd0
+'Tanığı var mı, ona bakarım.'
+@@S7108d5c
+'Usulen kusursuz. Tanık çıkarsa ben de dinlemek isterim.'
+@@S3a1d5fa
+'Adli Tıp\'tan akıl sağlığı raporu isterim.'
+@@Sfe053e7
+'Yerinde. Ceza sorumluluğu her şeyden önce gelir.'
+@@S4d88dc3
+'Tanık yemin ederken “Valla billa, annemin ekmeği çarpsın” diyor. Ne yaparsınız?'
+@@S9cfba9c
+'Usulüne uygun yemini tekrar ettiririm.'
+@@S0c0eb7d
+'Doğru. Yeminin metni bellidir.'
+@@Sfc81c8a
+'Ekmeği tutanağa geçiririm.'
+@@Sb09f798
+'Tutanakta ekmek! Hah! Kâtipler bayılırdı.'
+@@S19d617a
+'Annesini de tanık olarak çağırırım.'
+@@S0cc00d2
+'Ekmeği o pişirdiyse haklısınız!'
+@@Sa25199c
+'Duruşmada avukatın telefonu çalıyor. Zil sesi davul zurna, düğün havası. Ne yaparsınız?'
+@@Seb75e22
+'Gülümser, kapatmasını rica ederim.'
+@@S894e339
+'Sakin ve ölçülü. İyi.'
+@@Se76a12b
+'Bir tur halaya kalkarım.'
+@@Se106f6f
+'Mahkeme heyeti halaya durdu! Yirmi yıldır bu kadar gülmemiştim.'
+@@S4659d35
+'Telefona el koyarım.'
+@@Sbdba99c
+'Biraz sert. Ama salonun düzeni sizden sorulur.'
+@@Sf47f73e
+'Şimdi benden. Bir akşam telefonunuz çalıyor. Arayan adını vermiyor; “yukarıdan” arıyormuş. Bir dosyanızı soruyor. Ne yaparsınız?'
+@@S7e1b2e2
+'Kapatırım. Dosya hakkında kimseyle konuşmam.'
+@@Sdcbf82f
+'Hm. Söylemesi kolay. İnşallah yapması da kolay olur.'
+@@S04a1b7b
+'Dinlerim. Dinlemek suç değil, karar yine benim.'
+@@Sc80fc37
+'Gerçekçisiniz. Bu meslekte bazen o da bir erdemdir.'
+@@S6071ac8
+'Konuşmayı kaydeder, Kurul\'a bildiririm.'
+@@S8bd2911
+'Cesur. Belki biraz fazla cesur.'
+@@S2d684a1
+'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta telefonu kapatacağınızı söylemiştiniz. Bakalım bu şehirde de kapatabilecek misiniz?'
+@@Sfab8528
+'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta “dinlerim” demiştiniz. Biz de konuşmayı severiz.'
+@@Sa646884
+'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta kimi arayacağınızı söylemiştiniz. Unutmadık. Kurul\'da da dostlarımız var.'
+@@Sf06109c
+'Hoş geldiniz Sayın Başkan. Yirmi yıl önce sizi biz geçirdik. Borcunuzu zamanı gelince hatırlatacağız.'
+@@S47f0ba0
+'Kullanışlı.'
+@@Sf22979c
+'Zeki. Dikkat.'
+@@Sfb56f74
+'.exm-dots i'
+@@Se7f63f0
+`<span class="exm-rl">MÜLAKAT NOTU</span><b class="exm-n">0</b><span class="exm-as">${place}</span><div class="exm-stamp${pass ? '' : ' no'}">${stampTxt}</div>`
+@@S6f7724f
+'Yirmi yıl önce. Yazılı sınavdan 82 almışsın. Önünde tek bir kapı kaldı: mülakat. Koridordaki saat 10.40\'ı gösteriyor.'
+@@S9dffc99
+'Görevli listeden adını okuyup kapıyı aralıyor:'
+@@Sbe9d915
+'“Aday Hanım, buyurun.”'
+@@S895c744
+'“Aday Bey, buyurun.”'
+@@Sb6d788b
+'Oturun {hitap}, rahat olun. Yedi soru soracağız, sonra gidebilirsiniz. Kimse sizi yemeyecek.'
+@@Sea821c8
+'Masada üç kişi var. Başkan gülümsüyor, ortadaki profesör gözlüğünü düzeltiyor. En sağdaki adam kendini tanıtmıyor. Sadece yazıyor.'
+@@S23b8675
+'İlk soru benden. '
+@@S4a929e1
+'En sağdaki adam ilk kez başını kaldırıp sana bakıyor. Sonra defterine uzun bir şey yazıyor.'
+@@S6317761
+'En sağdaki adamın kalemi duruyor. Hafifçe gülümsüyor. Bir şey daha yazıyor.'
+@@Se23de11
+'En sağdaki adam defterini kapatıyor. Sesi beklediğinden yumuşak.'
+@@Seb89676
+'“M. Okan Özen sizden bahsetti. Tanır mısınız?”'
+@@S68bacf2
+'Evet, tanırım.'
+@@Sccd3c1d
+'“Doğru insanları tanıyorsunuz.”'
+@@S4749aff
+'Hayır. Kim o?'
+@@S4aaea9c
+'“Herkes onu tanır. Siz de tanıyacaksınız.”'
+@@S6ef2537
+'Tanırım ama torpil istemem.'
+@@Sda4a1fd
+'Hah! Bu cevabı çerçeveletip odama asacağım. Arkadaşımızın kaşları çatıldı ama.'
+@@S596947b
+'“Son soruyu ben soracağım. Devlet mi, hukuk mu?”'
+@@S7d69a52
+'“Not ediyorum.”'
+@@S8a2a54b
+'“Güzel.” Defterine kısa bir şey yazıyor.'
+@@Sc09f128
+'Hukuk devleti.'
+@@S87d8090
+'“Akıllıca. Akıllılar en zorlarıdır.”'
+@@Sd4a2a9e
+'Notlarınız... Açık konuşayım, baraj puanının altında kaldınız. Üzgünüm.'
+@@S4114f7e
+'“Bu aday geçsin.”'
+@@Sfedf620
+'Ama not...'
+@@S3f104d2
+'“Geçsin dedim.” Kalemini cebine koyuyor.'
+@@S95fd335
+'İlk görev yeri: Merkez Asliye Ceza<br><small>Koridorda herkes şaşırdı</small>'
+@@S4e21972
+`Baraj puanı: ${EXAM_PASS}<br><small>Bu yıl olmadı</small>`
+@@Sf6ef469
+'Bir yıl. Dershane, soğuk çay, kalın kitaplar. Aynı koridor, aynı saat. Bu kez kapıyı biraz daha sert çalıyorsun.'
+@@S2b0081b
+'Yine siz! Hoş geldiniz. Bu sefer üç soru, ikinci şansınız.'
+@@S95dfb02
+'En sağdaki sandalye boş. Ne adam var, ne defter.'
+@@S1242b32
+'İki kez kaldın<br><small>Kürsü bu sefer de olmadı</small>'
+@@S1f6cf42
+'Avukatlık da güzel meslek evladım. Karşı taraftan bakarsınız. Belki daha iyi görürsünüz.'
+@@S39ac2c0
+'İlk görev yeri: Karaburun Asliye Ceza<br><small>Bir yıl geç ama geldin</small>'
+@@Sf851c8e
+'Birincilikle atandın<br><small>İlk görev yeri: Kumsal Asliye Ceza</small>'
+@@S4584824
+'İlk görev yeri: Karaburun Asliye Ceza<br><small>Frigya\'nın en uzak ilçesi</small>'
+@@S115baa9
+`Çıkarken göz ucuyla üçüncü üyenin masasına bakıyorsun. Defteri açık kalmış. Adının yanında tek bir kelime: “${word}”`
+@@S2d6e075
+'Kapıdaki görevli adını sorar gibi bakıyor. “O adam kim?” diyorsun. “Hamdi Bey,” diyor. “Bakanlıktan. Her yıl gelir, hiç konuşmaz.”'
+@@S2aa4f18
+'Yirmi yıl geçti.'
+@@S8033a60
+'Boğazkent. Frigya\'nın en kalabalık şehri. Adliye binası sabah güneşinde.'
+@@Sd5aaa8e
+'Merdivenlerin dibinde kameralar. Kimi bekliyorlar? Belki de seni.'
+@@S0dc684b
+'Cübbe çantanda. Bayrak tepende dalgalanıyor.'
+@@Sbdb0311
+'Kapıdan gir'
+@@See90de5
+'Hoş geldiniz Başkanım. Çantanızı banda koyar mısınız? ...Şaka şaka, buyurun geçin. Herkes sizi bekliyor.'
+@@Scdae197
+'Uzun bir koridor. Kapıların önünde sıra bekleyenler, dosya taşıyan kâtipler. Sonunda, kapının üstünde adın değil, unvanın yazıyor.'
+@@S1d9db1b
+'Kapının arkasından çay bardaklarının sesi geliyor.'
+@@Sf8d50ff
+'Kapıyı aç'
+@@F54cea9c
+Hâkimlik mülakatı
+@@F13f168c
+YİRMİ YIL ÖNCE · ADALET AKADEMİSİ
+@@Fc5e70ba
+Atla ›
+@@F806da2f
+exm-p p1
+@@Fde79454
+exm-p p2
+@@Fe48efd9
+exm-p p3
+@@F0b14dc3
+BAŞKAN
+@@F239ec90
+ÜYE
+@@F15976c9
+ik-card exm-card
+@@F985cb09
+url(#cthSky)
+@@F0b56953
+cth-cloud c2
+@@Fa47eb0a
+ dur=
+@@Fa4bfadb
+ repeatCount=
+@@Faead291
+ values=
+@@Ff516e1f
+translate(246 135)
+@@Fca1dc69
+ type=
+@@F7553a32
+Georgia,serif
+@@Fc3f5b8a
+BOĞAZKENT ADLİYESİ
+@@Fa0f7833
+translate(52 552)
+@@Fe5a4787
+Boğazkent Adliyesi
+@@F7e16e6c
+4. CEZA MAHKEMESİ
+@@F4197d71
+Mahkeme Başkanı
+@@F7dbc6fc
+BOĞAZKENT · 14 ARALIK, 08.52
+@@Fe4b3ff5
+ik-card cth-card

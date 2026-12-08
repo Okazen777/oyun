@@ -1,0 +1,42 @@
+@@S930a0d1
+`${t.agm > 1 ? t.agm + ' × ' : ''}aggravated life imprisonment`
+@@S0f1c679
+`${t.mu > 1 ? t.mu + ' × ' : ''}life imprisonment`
+@@S61bb794
+`${y ? y.toLocaleString('tr-TR') + (y === 1 ? ' year' : ' years') : ''}${y && m ? ' ' : ''}${m ? m + (m === 1 ? ' month' : ' months') : ''}`
+@@S209af9c
+' years'
+@@S67f46b5
+'aggravated life imprisonment'
+@@Se06ecc8
+'life imprisonment'
+@@S6933ad1
+`${o.y ? o.y + (o.y === 1 ? ' year' : ' years') : ''}${o.y && o.m ? ' ' : ''}${o.m ? o.m + (o.m === 1 ? ' month' : ' months') : ''}`
+@@S5a59b12
+'Strong evidence'
+@@Sf28a239
+`The appeals court partly overturned the verdict (${out.bad}/${out.all} counts): `
+@@S2c0ebeb
+'The appeals court overturned the verdict: '
+@@S6758889
+`<div class="cn-l">${ct.law}${(ct.n || 1) > 1 ? ` · ${ct.n} separate counts, a sentence for each` : ''}</div>`
+@@Sd7de9ae
+` · ${ct.n} separate counts, a sentence for each`
+@@Sba55d4c
+`<button class="btn ghost dly">${ICON.hour} Interim ruling: adjourn the hearing<small>${c.celse2.why}</small></button>`
+@@S4234a9f
+`${ci + 1}- for ${ct.t.toLocaleLowerCase('tr')}: ${isConv(o) ? `SENTENCED TO ${n > 1 ? n + ' × ' : ''}${optSent(o).toLocaleUpperCase('tr')} ${o.agm || o.mu ? '' : 'IMPRISONMENT'}` : o.id === 'ber' || !isConv(o) ? (o.dtext || 'ACQUITTED') : ''}`
+@@Sefac605
+`SENTENCED TO ${n > 1 ? n + ' × ' : ''}${optSent(o).toLocaleUpperCase('tr')} ${o.agm || o.mu ? '' : 'IMPRISONMENT'}`
+@@Saf345af
+'IMPRISONMENT'
+@@Safffa6d
+'ACQUITTED'
+@@S63ccba6
+`Defendant ${CH[b.key].name}: ${parts.join('; ')}.${isConv({ y: t.y, m: t.m, agm: t.agm, mu: t.mu }) ? ` Total: ${sentStr(t, true)}.` : ''}`
+@@S337b23f
+`<div class="rv" role="dialog" aria-label="The verdict is read"><div class="rv-k">The verdict is read</div><div class="rv-l"></div><div class="tapc">Tap to continue</div></div>`
+@@Sba4f288
+'Defendant '
+@@Fbac86f8
+Each count is judged separately and sentences add up. A wrong ruling on one count gets that part of the verdict overturned.

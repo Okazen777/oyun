@@ -1,0 +1,528 @@
+@@S2602b8c
+'A Loaf'
+@@Sdb01a89
+'Between the Shelves'
+@@Sbf0aaf9
+`The defendant stole ${item} from a ${shop} in ${gR(GN.yer)}; value ${gTL(val)}.`
+@@S166119f
+'The store camera shows the face clearly; the item was found on the defendant at the exit.'
+@@S2b07e60
+'The defendant denies the charge.'
+@@S966f9f8
+`At a ${shop} in ${gR(GN.yer)}, ${item} went missing; value ${gTL(val)}.`
+@@S1824c8a
+'The camera footage is blurry; no face can be made out. The item wasn\'t found on the defendant.'
+@@Se8a4f3d
+'The only evidence is the security guard saying “it was him”.'
+@@S9e538ff
+`The defendant took ${gR(['two loaves and a pack of cheese', 'a carton of milk and pasta', 'a pack of nappies for their child'])} from a supermarket without paying. Value ${gTL(val)}.`
+@@S6b1b8ee
+'two loaves and a pack of cheese'
+@@Sdf24d84
+'a carton of milk and pasta'
+@@S89e0d6d
+'a pack of nappies for their child'
+@@S2119508
+'When caught, the defendant gave the items back. Out of work for three months.'
+@@S11edce7
+'The store wants to withdraw its complaint.'
+@@S4fad822
+'I leave it to the court\'s discretion.'
+@@Sd4c9365
+'I ask that the defendant be punished.'
+@@Sfc32632
+'Camera and the recovered item. The verdict stands.'
+@@Sd53f3e4
+'Insufficient evidence'
+@@S2903949
+'The footage was clear and the item was on the defendant. Overturned.'
+@@S73201e4
+'A blurry image and a single “it was him” aren\'t enough to convict. Overturned.'
+@@Sea50a2e
+'The benefit of the doubt goes to the defendant'
+@@Se31142d
+'Correct. The evidence wasn\'t enough.'
+@@S3fd1dcc
+'The low value and the return should have been taken into account. Overturned.'
+@@Sc25c287
+'No penalty to be imposed'
+@@Sd1cd891
+'The goods were of very low value'
+@@S061a260
+'Correct. The law allows no penalty for goods of very low value.'
+@@S5b87a68
+`In ${gR(GN.yer)}, ${fem ? 'a woman\'s bag' : 'an old man\'s phone'} was snatched by someone on a motorbike.`
+@@S01c1677
+'a woman\'s bag'
+@@S5c21db9
+'an old man\'s phone'
+@@S2199d06
+'The stolen item was found at the defendant\'s home; fingerprints and the plate record match.'
+@@S78d8fc5
+'The victim identified the defendant at the police station through a “single-person identification”, shown only him.'
+@@S6ecd1d5
+'The defendant says “a friend gave it to me” but can\'t name the friend.'
+@@Sdbad9e1
+'The item wasn\'t found. Two people say the defendant was at work at that hour.'
+@@S109e0d5
+'Prints, the item and the plate. The verdict stands.'
+@@Se6604ca
+'Weak identification'
+@@S1ca1706
+'It wasn\'t just an identification; there was physical evidence. Overturned.'
+@@S8155fef
+'A single-person identification is improper. Overturned.'
+@@S11eed9e
+'Improper identification'
+@@Sec4182b
+'Correct. The benefit of the doubt goes to the defendant.'
+@@S2c83f7f
+'at a wedding'
+@@Sf994bb7
+'at a coffee house'
+@@S7c9d424
+'in an estate car park'
+@@S8e031ea
+'after a football match'
+@@S0d6c4f4
+'The Fight'
+@@S3e9db6f
+'The Punch'
+@@S0b09fde
+'A Matter of Words'
+@@S63fb8c4
+'Intentional injury · PC 86'
+@@Sace6783
+`${gWho(false)} · Complainant: ${gPerson(false)}`
+@@Sf3027fa
+`Two people got into a fight ${where}; the complainant ${gR(['got a cut eyebrow', 'had a bloody nose', 'got a bruised arm'])}.`
+@@S8e60505
+'got a cut eyebrow'
+@@S32f2159
+'had a bloody nose'
+@@S3f99c41
+'got a bruised arm'
+@@Sbefa8c6
+'The mediator\'s report is in the file: the parties reconciled and the complainant withdrew.'
+@@Sb2f036c
+'On the camera footage the defendant throws the first punch. The parties did not reconcile.'
+@@S05f4c5f
+'On the footage the complainant walks at the defendant with a broken bottle; the defendant pushes him over.'
+@@Sad836e6
+'The wound can be treated with simple medical care.'
+@@S055b3f7
+'Clear footage, no reconciliation. The verdict stands.'
+@@S8c1c873
+'They had reconciled; the case should have been dismissed.'
+@@S7193053
+'He defended himself against someone coming at him with a broken bottle. Overturned.'
+@@S368c375
+'Reconciliation'
+@@Sf7f816b
+'Correct. Reconciliation ends the case.'
+@@Sc394847
+'There was no reconciliation. Overturned.'
+@@S78a2be4
+'Correct. A proportionate defence against an attack.'
+@@S882d951
+'There was no attack. Overturned.'
+@@S5149746
+'The Messages'
+@@S4e26ae0
+`${gWho(false)} · Complainant: ${gPerson(true)}`
+@@S219e2d8
+`The defendant allegedly messaged the complainant: “${gR(['I\'ll find you', 'This isn\'t over', 'I know where you live', 'You\'ll regret this'])}”.`
+@@Sc09ad09
+'I\'ll find you'
+@@Sb2410db
+'This isn\'t over'
+@@S089ae87
+'I know where you live'
+@@S048f437
+'You\'ll regret this'
+@@Se489245
+'The file only contains a screenshot. The number in it doesn\'t belong to the defendant.'
+@@S2a4442f
+'Defendant: “I was angry, I didn\'t mean it.”'
+@@S5c12020
+'Defendant: “I\'ve never used that number.” No operator records were requested.'
+@@Sc3d9b80
+'The operator records are clear. The verdict stands.'
+@@S972f6e0
+'The number wasn\'t the defendant\'s. Overturned.'
+@@S86a6caa
+'“I didn\'t mean it” is not a defence. Overturned.'
+@@Sc349cf7
+'Correct. The evidence didn\'t point to the defendant.'
+@@S223c183
+'Social Media'
+@@S3e17aed
+'The Building Chat'
+@@Sd0712e1
+'The Comment'
+@@Sd8a67af
+`${gWho(Math.random() < .5)} · Complainant: ${gPerson(Math.random() < .5)}`
+@@S378d94f
+'The defendant wrote a gross insult about the complainant in a group chat.'
+@@Sdbc8205
+`The message was sent ${gRI(8, 11)} months ago; the complainant saw it the day it was written.`
+@@S9ae9fff
+'The complaint was filed long after the message.'
+@@S91278d8
+`The defendant posted harsh criticism of ${gR(['the council\'s rubbish collection', 'the building management\'s spending', 'the neighbourhood headman\'s record'])}.`
+@@S25ecbaf
+'the council\'s rubbish collection'
+@@S6ff966a
+'the building management\'s spending'
+@@Sf83cf5c
+'the neighbourhood headman\'s record'
+@@S5ad0a2a
+'No swearing in the post; it contains the words “incompetent” and “irresponsible”.'
+@@Sde42b3f
+'The complainant says their reputation was damaged.'
+@@Sd8c84e7
+'The defendant hurled vile abuse at a customer outside a café.'
+@@Sb346e3a
+'Three witnesses describe the incident the same way.'
+@@Sa138f94
+'The complaint was filed in time; no reconciliation was reached.'
+@@Sa3ccfc9
+'The witnesses and the abuse are clear. The verdict stands.'
+@@Sf47765e
+'The complaint period had expired. Overturned.'
+@@S8495d2b
+'Harsh criticism is not insult. Overturned.'
+@@S0e602ac
+'Correct. The six-month period had passed.'
+@@Sdb3151d
+'The complaint was filed in time. Overturned.'
+@@Se801121
+'Correct. The right to criticise.'
+@@S9bb4fc9
+'That wasn\'t criticism. Overturned.'
+@@S1e9ab6f
+'a second-hand phone'
+@@Sacaa167
+'a games console'
+@@S7e8d9d2
+'a pushchair'
+@@Sca3e588
+'a concert ticket'
+@@Saf79b7a
+'The Listing'
+@@S1f7c3ac
+'Aggravated fraud · PC 158'
+@@S8b251e6
+`The defendant listed ${it} online and took money from ${n} people; none of them got anything.`
+@@Sb6835bd
+'All the money went into the defendant\'s account and was withdrawn the same day.'
+@@Sd61c48e
+'IP records point to the defendant\'s home.'
+@@Sac0c015
+`The defendant sold ${it} online, took the money and sent it by courier.`
+@@S6011f20
+'The parcel was lost; the courier company\'s loss report is in the file.'
+@@Sb058e6d
+'The defendant offered a refund; the buyer is still pressing the complaint.'
+@@Sb30a045
+`I ask that the defendant be punished separately for each victim.`
+@@S2ee7d59
+`${n} separate convictions`
+@@S3c3cac5
+`3 years per victim`
+@@Sfbc3f0a
+`Each victim is a separate offence. ${n * 3} years in total. The verdict stands.`
+@@S150aa06
+'A single conviction'
+@@Sc25c130
+'3 years'
+@@S2756278
+'The victims are different; each is a separate offence. Overturned.'
+@@Sad922e5
+'No intent; this was a lost parcel. Overturned.'
+@@S3ea2817
+'Civil dispute'
+@@Sa9d1764
+'Correct. A money claim is a matter for the civil court.'
+@@S95ce02f
+'The Packets'
+@@Sfe50414
+'The Park'
+@@S9662ea9
+'Drug dealing · PC 188'
+@@S582dbb5
+'Drug use · PC 191'
+@@Sebbf02f
+'46 small packets and precision scales were found on the defendant.'
+@@Sa82159f
+'The phone has messages with customers.'
+@@Sd5a441f
+'Defendant: “It\'s all for my own use.”'
+@@S72eed4c
+'The defendant was caught in a park with a single-use amount.'
+@@S6f90cdc
+'No record; first time caught.'
+@@Sfc7beb9
+'Says they\'re willing to get treatment.'
+@@S42204ec
+'I ask that the defendant be punished for dealing.'
+@@S1a9aeb4
+'I ask that the options in the law be considered.'
+@@S24607c8
+'Conviction for dealing'
+@@S02ea1c6
+'10 years in prison'
+@@S353bb01
+'Packets, scales, messages. The verdict stands.'
+@@Se55922e
+'Conviction for use'
+@@Scd76934
+'2 years'
+@@S55ae398
+'Scales and 46 packets are not “personal use”. Overturned.'
+@@S84ff88f
+'2 years in prison'
+@@S0281783
+'For a first-time user, treatment and supervision were mandatory. Overturned.'
+@@S6bd5584
+'Treatment and supervised probation'
+@@S35e4a39
+'Deferral of prosecution'
+@@S2a40ace
+'Correct. The law provides for treatment the first time.'
+@@Sf060c2d
+'The Checkpoint'
+@@S0b24cff
+`The defendant was stopped driving at ${pr.toLocaleString('en-US')} per mille.`
+@@S9b5db1f
+'On camera the car swerves lanes and mounts the pavement; it scraped a parked car.'
+@@S7f2f90f
+'No accident, no lane violation; stopped at a routine check.'
+@@Saa881e9
+'The defendant could barely stand.'
+@@Sb74346a
+'The licence was suspended administratively and a fine was issued.'
+@@Sdd9b307
+'Driving safely was impossible; the danger was real. The verdict stands.'
+@@S2a47f4f
+'There was no concrete danger; an administrative fine had already been issued. Overturned.'
+@@S70a2795
+'No concrete danger'
+@@S3eda6a3
+'A car mounting the pavement is concrete danger. Overturned.'
+@@Se229aa2
+'Correct. This is an administrative offence.'
+@@Se297f60
+'The Window'
+@@Se3f0c88
+'The Car'
+@@S84d656e
+`The defendant ${gR(['smashed the window of a neighbour\'s car', 'kicked in and bent a shop\'s shutter', 'smashed the glass of a city bus shelter'])}.`
+@@S3040cb4
+'smashed the window of a neighbour\'s car'
+@@S7b01e21
+'kicked in and bent a shop\'s shutter'
+@@S1b58aca
+'smashed the glass of a city bus shelter'
+@@Se05cc20
+'Paid for the damage before the first hearing; no record.'
+@@S2f4b51c
+'Didn\'t pay for the damage; posted “I\'d do it again” afterwards.'
+@@S3b69c5a
+'The moment is on camera.'
+@@S70966a7
+'Clear footage, no remorse. The verdict stands.'
+@@Scab98e1
+'Damage paid, no record. A deferred verdict should have been considered. Overturned.'
+@@S86cc40a
+'Correct. The damage was repaired; no record.'
+@@S7a9884d
+'The damage hadn\'t been paid; the conditions for a deferred verdict weren\'t met. Overturned.'
+@@Sead6a1c
+'The Key'
+@@Sf06c3e1
+'Violating the privacy of the home · PC 116'
+@@S6672bd2
+'The defendant used an old key to enter the flat they had moved out of while the new tenant was away.'
+@@Sf1ee918
+'Says: “I went to collect things I\'d left behind.”'
+@@Sff240c8
+'The landlord and the new tenant are pressing charges.'
+@@S36bdf9d
+'Seeing water pouring through the ceiling from a neighbour\'s flat, the defendant had a locksmith open the door.'
+@@Sff59b0f
+'The owner was abroad and not answering the phone.'
+@@Sa4c328d
+'There was a burst pipe inside.'
+@@S8cd01d4
+'There was no consent. The verdict stands.'
+@@S388aac1
+'It was a case of necessity. Overturned.'
+@@S48949f3
+'No bad intent'
+@@Sc0fedb0
+'Entering someone else\'s home without permission is an offence regardless of intent. Overturned.'
+@@S11a8eef
+'Correct. It prevented greater harm.'
+@@S2a6aaf5
+'The Crossing'
+@@S465cf1d
+`The defendant\'s car hit a pedestrian in ${gR(GN.yer)}; the pedestrian\'s leg was injured.`
+@@S2f2642f
+'Junction camera: the defendant runs a red light.'
+@@Sabfd7ab
+'Junction camera: the pedestrian suddenly dashes into the road while the light is green; the defendant\'s speed is normal.'
+@@S7a2cbb5
+'The defendant stayed at the scene and called the ambulance.'
+@@S90c1651
+'The red-light violation is clear. The verdict stands.'
+@@S9f940e3
+'The pedestrian was at fault. Overturned.'
+@@S1c12b70
+'Not at fault'
+@@S3cc71c3
+'Running a red light is fault. Overturned.'
+@@S51f342e
+'Correct. The defendant wasn\'t at fault.'
+@@S3b752f3
+'Outside the Station'
+@@S29aa10a
+'Being taken into custody, the defendant shoved and punched an officer; the officer\'s lip was split.'
+@@Sc5dd345
+'The incident is on two separate cameras.'
+@@Sec89077
+'The defendant was drunk.'
+@@S0b4b301
+'At an ID check, the defendant shouted at the police, protesting “why me”.'
+@@S5be7b18
+'No hitting, pushing or threats.'
+@@See7acde
+'The police report says “resisted”; the camera footage doesn\'t match the report.'
+@@S286c57c
+'The force is clear. The verdict stands.'
+@@Se18baea
+'Shouting is not resistance. Overturned.'
+@@Sfbec7fc
+'A punch is force. Overturned.'
+@@Sbed2c7c
+'Correct. The report contradicted the footage.'
+@@S4ab9288
+'The Street Cat'
+@@S581437e
+'Animal cruelty · Animal Protection Act'
+@@S2ac34b5
+'The defendant put out poisoned food for the cats in the building\'s garden; four cats died.'
+@@S3c50a61
+'A neighbour\'s camera shows the defendant putting out the food; poison was found in it.'
+@@Sa7c6bdc
+'Defendant: “They were making a mess of the garden.”'
+@@S9999c79
+'The neighbours say the defendant abused the cats.'
+@@S2878e08
+'There\'s no footage or vet\'s report in the file.'
+@@S34fdb31
+'The neighbours and the defendant have an old feud over parking.'
+@@Sc5e4f1f
+'The footage and the report are clear. The verdict stands.'
+@@S9f172a0
+'There was no evidence, and an old grudge. Overturned.'
+@@S10fa735
+'The evidence was clear. Overturned.'
+@@S475ece1
+'Correct. A neighbours\' feud is not evidence.'
+@@S1f0f4da
+'estate manager'
+@@S9f7dad3
+'association treasurer'
+@@S08d3490
+'store manager'
+@@S70ef0c8
+`The defendant moved ${gTL(amt)} entrusted to them into their own account.`
+@@Sbb4bdfe
+'The bank records are clear.'
+@@S58eadc8
+'Defence: “I borrowed it, I was going to pay it back.”'
+@@Sb7e7d1d
+`The defendant admits owing their employer ${gTL(amt)}.`
+@@Sf887909
+'The money was handed over for an investment agreed together; the investment failed.'
+@@Sd013720
+'There is a written contract between the parties.'
+@@S50b91b7
+'Money held in trust was used as if it were their own. The verdict stands.'
+@@S51b6b9a
+'This is a business loss, not a crime. Overturned.'
+@@S4172d81
+'Nobody had lent them anything. Overturned.'
+@@S6a1c9aa
+'Correct. A matter for the civil court.'
+@@Sbe7d250
+'The Cash Bag'
+@@S4546392
+'The Bank Account'
+@@S21e5466
+'The App'
+@@Sf58922f
+'The Funeral'
+@@Sc979509
+'Membership of an armed organisation · PC 314'
+@@S8ec5f8b
+'engineer'
+@@S53b8821
+'₺600k in cash, established as being sent to the organisation, was seized from the defendant\'s car.'
+@@S53519de
+'Receives instructions under a code name in encrypted messages.'
+@@S59a889b
+'Met the attacker two days before the bus station attack.'
+@@S5fa922e
+'The defendant has a salary account at a bank said to be linked to the organisation.'
+@@S9cad98b
+'A messaging app said to be used by the organisation was found on the defendant\'s phone; it contains no messages.'
+@@Sd88d480
+'The defendant attended the funeral of a relative alleged to be a member of the organisation.'
+@@S7c65eb2
+'There is no other evidence: no weapon, money, instructions or action.'
+@@S91bf124
+'Most of the file\'s bulk is photocopied newspaper clippings.'
+@@Sa400ec7
+'I ask that the defendant be punished for membership of the organisation.'
+@@Sc36a2c0
+'7 years 6 months in prison'
+@@Sbee227e
+'Weak evidence'
+@@Sb987b6c
+'That alone is not membership'
+@@S929b2d8
+'student'
+@@S959764e
+'unemployed'
+@@S768139c
+'construction worker'
+@@S04f12c5
+'sales rep'
+@@S8c650e2
+'cook'
+@@Sd228300
+'driver'
+@@Sad165a0
+'teacher'
+@@Sbc74766
+'nurse'
+@@Sddd4522
+'clothing store'
+@@S1c97ae1
+'tech store'
+@@S8bd8a69
+'headphones'
+@@Sc0eac41
+'perfume'
+@@Se2c3364
+'a shaver'
+@@S368dd98
+'cheese and olives'
+@@S235a94a
+'nappies'
+@@S1d329bf
+'Clocktower'
+@@Sd7c81e7
+'Iskele'

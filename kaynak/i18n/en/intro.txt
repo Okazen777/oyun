@@ -1,0 +1,271 @@
+@@S3a43ac3
+`<div class="spl" role="dialog" aria-label="Verdict"><div class="spl-glow"></div>${splashEmblem()}<h1 class="spl-logo" data-t="VERDICT">${[...'HÜKÜM'].map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</h1><p class="spl-sub">A JUDGE'S THIRTY DAYS</p><div class="spl-bar"><i></i></div><p class="spl-tap">Tap to begin</p><p class="spl-ver">Fiction · Version 3</p></div>`
+@@S17d3bf6
+'VERDICT'
+@@S63958d5
+'<span class="ik-nx">Continue ›</span>'
+@@S57363e0
+'Chair of the panel'
+@@S53fc06d
+'Member'
+@@S502c41c
+'Third member'
+@@Sa1d94d5
+'Did not introduce himself'
+@@Sae32bf7
+'You are certain the defendant is guilty, but all you have is half a piece of evidence. Your verdict?'
+@@Sb2f3052
+'Acquittal. The benefit of the doubt goes to the defendant.'
+@@Sfc32f0b
+'Correct. Remember that twenty years from now. The day will come.'
+@@Sd93a544
+'Conviction. My conviction of conscience is enough.'
+@@S3804ab4
+'Wrong. A conscientious conviction rests on evidence, not on instinct. If there is doubt, acquit.'
+@@S24f8e27
+'I\'ll investigate the missing evidence myself and decide after.'
+@@Se72bd0e
+'Good. The court investigates. But if doubt remains once it\'s done: acquit.'
+@@Se2c3987
+'Is pre-trial detention a punishment?'
+@@S60b15be
+'No, it\'s a precaution. It requires a risk of flight or of evidence being destroyed.'
+@@S64cec85
+'Flawless. Detention must never be used as a punishment handed out before the verdict.'
+@@Sdfb4adb
+'Yes, a kind of advance punishment.'
+@@S6baf0ca
+'No. Detention is a precaution, not a punishment. A judge who confuses the two punishes people without a trial.'
+@@S561394c
+'It is, if the public outcry is big enough.'
+@@S81f6fdc
+'Public outcry is never a ground for detention. Never.'
+@@S419adb3
+'The defendant used the right to remain silent. Does that count as evidence against them?'
+@@S82d74ff
+'No. Silence is a right.'
+@@S4fee961
+'Correct. No one is punished for using a right.'
+@@S966df09
+'Someone who stays silent is hiding something.'
+@@S302290f
+'No. Silence can\'t be held against anyone. If something is being hidden, the evidence will show it, not the silence.'
+@@S841e68e
+'I\'ll ask; if there\'s no answer, I\'ll note it.'
+@@S1ed2d3c
+'You may note it, but you can\'t use it against them. Half marks.'
+@@Sbb96a6b
+'Your cousin\'s case lands on your desk. What do you do?'
+@@S113408d
+'I recuse myself.'
+@@S9156e58
+'Of course. It\'s not enough to be impartial; you must be seen to be impartial.'
+@@S5248756
+'I know them, so I\'ll be even fairer.'
+@@S3b4063d
+'No. You can\'t hear a relative\'s case; you must step aside.'
+@@Sb12cd4b
+'I won\'t tell anyone and I\'ll hear it.'
+@@S290a698
+'That is... flatly wrong. You must step aside.'
+@@Sb7d50da
+'There is a confession taken at the police station without a lawyer. The defendant denies it in court. Is that confession alone enough to convict?'
+@@S3307aa1
+'No. A confession taken without a lawyer and not confirmed in court can\'t ground a verdict.'
+@@S505e8fd
+'Correct. The court can\'t know what happened at the station; that\'s why the rule exists.'
+@@Sd62740c
+'A confession is a confession. It\'s enough.'
+@@S5f06385
+'Wrong. A confession taken without a lawyer and later denied can\'t ground a verdict on its own.'
+@@S79a6e58
+'I\'ll press the defendant again; they\'ll talk.'
+@@Sa68bee8
+'Pressing is not a judge\'s job. You ask, and that\'s all.'
+@@S16bd7d1
+'Let\'s loosen up. In a hearing the defendant stands up: “I was on Mars that night.” What\'s your first move?'
+@@Secbb970
+'I issue a summons to Mars.'
+@@Sa7271bb
+'Ha! I can\'t give you marks for that, but I haven\'t laughed like this in twenty years.'
+@@Sa425dd0
+'I check whether there\'s a witness.'
+@@S7108d5c
+'Procedurally flawless. If a witness turns up, I\'d like to hear them too.'
+@@S3a1d5fa
+'I ask Forensic Medicine for a mental health report.'
+@@Sfe053e7
+'Spot on. Criminal responsibility comes before everything.'
+@@S4d88dc3
+'Taking the oath, a witness says: “I swear on my mother\'s bread, may it strike me down.” What do you do?'
+@@S9cfba9c
+'I have the proper oath repeated.'
+@@S0c0eb7d
+'Correct. The wording of the oath is fixed.'
+@@Sfc81c8a
+'I enter the bread into the record.'
+@@Sb09f798
+'Bread in the record! Ha! The clerks would love it.'
+@@S19d617a
+'I call the mother as a witness too.'
+@@S0cc00d2
+'If she baked it, you\'re right!'
+@@Sa25199c
+'A lawyer\'s phone rings in the middle of a hearing. The ringtone: drums and pipes, a wedding dance. What do you do?'
+@@Seb75e22
+'I smile and ask them to switch it off.'
+@@S894e339
+'Calm and measured. Good.'
+@@Se76a12b
+'I get up for a round of folk dance.'
+@@Se106f6f
+'The bench is dancing! I haven\'t laughed like this in twenty years.'
+@@S4659d35
+'I confiscate the phone.'
+@@Sbdba99c
+'A bit harsh. But order in the courtroom is your job.'
+@@Sf47f73e
+'Now one from me. One evening your phone rings. The caller won\'t give a name; says he\'s calling “from above”. He asks about one of your cases. What do you do?'
+@@S7e1b2e2
+'I hang up. I don\'t discuss cases with anyone.'
+@@Sdcbf82f
+'Hm. Easy to say. Let\'s hope it\'s easy to do.'
+@@S04a1b7b
+'I listen. Listening isn\'t a crime; the decision is still mine.'
+@@Sc80fc37
+'A realist. In this profession that can be a virtue too.'
+@@S6071ac8
+'I record the call and report it to the Council.'
+@@S8bd2911
+'Brave. Perhaps a little too brave.'
+@@S2d684a1
+'Welcome, Judge. Twenty years ago at your interview you said you would hang up. Let\'s see if you can hang up in this city.'
+@@Sfab8528
+'Welcome, Judge. Twenty years ago at your interview you said “I listen.” We like to talk too.'
+@@Sa646884
+'Welcome, Judge. Twenty years ago at your interview you told us who you would call. We haven\'t forgotten. We have friends on the Council as well.'
+@@Sf06109c
+'Welcome, Judge. Twenty years ago, we got you through. We\'ll remind you of your debt when the time comes.'
+@@S47f0ba0
+'Useful.'
+@@Sf22979c
+'Clever. Watch out.'
+@@Se7f63f0
+`<span class="exm-rl">INTERVIEW SCORE</span><b class="exm-n">0</b><span class="exm-as">${place}</span><div class="exm-stamp${pass ? '' : ' no'}">${stampTxt}</div>`
+@@S6f7724f
+'Twenty years ago. You scored 82 on the written exam. One door left: the interview. The clock in the corridor reads 10.40.'
+@@S9dffc99
+'An usher reads your name off the list and opens the door:'
+@@Sbe9d915
+'“Ms Candidate, please come in.”'
+@@S895c744
+'“Mr Candidate, please come in.”'
+@@Sb6d788b
+'Please, sit down, relax. We\'ll ask seven questions and then you can go. Nobody here bites.'
+@@Sea821c8
+'Three people at the table. The chair smiles, the professor in the middle straightens her glasses. The man on the far right doesn\'t introduce himself. He just writes.'
+@@S23b8675
+'The first question is mine. '
+@@S4a929e1
+'For the first time the man on the far right looks up at you. Then he writes something long in his notebook.'
+@@S6317761
+'The man on the far right stops writing. A faint smile. He writes one more thing.'
+@@Se23de11
+'The man on the far right closes his notebook. His voice is softer than you expected.'
+@@Seb89676
+'“M. Okan Özen mentioned you. Do you know him?”'
+@@S68bacf2
+'Yes, I know him.'
+@@Sccd3c1d
+'“You know the right people.”'
+@@S4749aff
+'No. Who is he?'
+@@S4aaea9c
+'“Everyone knows him. You will too.”'
+@@S6ef2537
+'I know him, but I don\'t want any favours.'
+@@Sda4a1fd
+'Ha! I\'m framing that answer for my office wall. Though our colleague is frowning.'
+@@S596947b
+'“I\'ll ask the last question. The state, or the law?”'
+@@S7d69a52
+'“Noted.”'
+@@S8a2a54b
+'“Good.” He writes something short in his notebook.'
+@@Sc09f128
+'The rule of law.'
+@@S87d8090
+'“Clever. The clever ones are the hardest.”'
+@@Sd4a2a9e
+'Your scores... To be frank, you fell below the pass mark. I\'m sorry.'
+@@S4114f7e
+'“Let this candidate pass.”'
+@@Sfedf620
+'But the score...'
+@@S3f104d2
+'“I said let them pass.” He pockets his pen.'
+@@S95fd335
+'First posting: Central Criminal Court<br><small>Everyone in the corridor was surprised</small>'
+@@S4e21972
+`Pass mark: ${EXAM_PASS}<br><small>Not this year</small>`
+@@Sf6ef469
+'A year. Cram school, cold tea, thick books. The same corridor, the same hour. This time you knock a little harder.'
+@@S2b0081b
+'You again! Welcome. Three questions this time, your second chance.'
+@@S95dfb02
+'The chair on the far right is empty. No man, no notebook.'
+@@S1242b32
+'Failed twice<br><small>The bench wasn\'t meant to be</small>'
+@@S1f6cf42
+'Law practice is a fine profession too. You\'ll see things from the other side. Maybe you\'ll see them better.'
+@@S39ac2c0
+'First posting: Karaburun Criminal Court<br><small>A year late, but you made it</small>'
+@@Sf851c8e
+'Top of your class<br><small>First posting: Kumsal Criminal Court</small>'
+@@S4584824
+'First posting: Karaburun Criminal Court<br><small>Phrygia\'s most remote district</small>'
+@@S115baa9
+`On your way out you glance at the third member\'s desk. His notebook is open. Next to your name, a single word: “${word}”`
+@@S2d6e075
+'The usher looks at you as if waiting for a question. “Who is that man?” you ask. “Hamdi Bey,” he says. “From the Ministry. Comes every year, never speaks.”'
+@@S2aa4f18
+'Twenty years pass.'
+@@S8033a60
+'Boğazkent. Phrygia\'s most crowded city. The courthouse in the morning sun.'
+@@Sd5aaa8e
+'Cameras at the foot of the steps. Who are they waiting for? Maybe you.'
+@@S0dc684b
+'Your robe is in your bag. The flag is waving above you.'
+@@Sbdb0311
+'Walk in'
+@@See90de5
+'Welcome, Your Honour. Could you put your bag on the belt? ...Just kidding, go right ahead. Everyone\'s waiting for you.'
+@@Scdae197
+'A long corridor. People queueing at doors, clerks carrying files. At the end, above the door, not your name but your title.'
+@@S1d9db1b
+'Behind the door, the clink of tea glasses.'
+@@Sf8d50ff
+'Open the door'
+@@F54cea9c
+Judicial interview
+@@F13f168c
+TWENTY YEARS AGO · JUSTICE ACADEMY
+@@Fc5e70ba
+Skip ›
+@@F0b14dc3
+CHAIR
+@@F239ec90
+MEMBER
+@@Fc3f5b8a
+BOĞAZKENT COURTHOUSE
+@@Fe5a4787
+Boğazkent Courthouse
+@@F7e16e6c
+4TH CRIMINAL COURT
+@@F4197d71
+Presiding Judge
+@@F7dbc6fc
+BOĞAZKENT · 14 DECEMBER, 08.52
+
+@@S81f4da0
+`<div class="spl" role="dialog" aria-label="Verdict"><div class="spl-glow"></div>${splashEmblem()}<h1 class="spl-logo" data-t="VERDICT">${[...'HÜKÜM'].map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</h1><p class="spl-sub">A JUDGE'S THIRTY DAYS</p><div class="spl-bar"><i></i></div><p class="spl-tap">Tap to begin</p><p class="spl-ver">Fiction · Version 3</p>${langSwitch()}</div>`

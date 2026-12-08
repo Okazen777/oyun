@@ -1,0 +1,174 @@
+@@Sc5c79c2
+'I got an offer today. Corporate communications at Karahan Construction. ₺8k a week. Rent, school... we\'d breathe easier. What do you think?'
+@@Sb26075f
+'Accept, we\'ll breathe easier'
+@@Sb1f193f
+'Deniz starts on Monday. The Karahan name nags at you, but you say nothing.'
+@@S91d7280
+'Not Karahan; let\'s wait'
+@@S896f4db
+'Deniz says nothing. Just folds the offer letter and puts it in a drawer.'
+@@S179f414
+'It runs tomorrow, so you know: “The bridge case judge\'s spouse works at Karahan Construction.” I can\'t not write it; another paper would have.'
+@@S6b9b25b
+'Deniz should resign'
+@@Sb2c3607
+'That evening Deniz wrote a letter of resignation. Not a word to you.'
+@@S77301f4
+'I won\'t comment'
+@@S7e48312
+'Next morning the headline is you. The Council asked for a “briefing note”.'
+@@S30af321
+'A favour. The Ilgaz file is coming to you, I know. If I could see the hearing date and the first page of the indictment in advance... the public would be prepared.'
+@@Sb2c5614
+'Send it'
+@@Sfd355b3
+'Cem\'s story ran the next day, ahead of everyone. Zeynep the clerk gave you a long look.'
+@@S2a5f7d1
+'No, Cem'
+@@S7b7dc49
+'“Understood,” Cem wrote. A minute later: “Respect.”'
+@@S109acc3
+'Ada cried at school today. A classmate\'s brother was at the bus station. I don\'t want to send her tomorrow.'
+@@S22d59f1
+'I\'ll take her tomorrow'
+@@Sf002cd8
+'All morning Ada wouldn\'t let go of your hand. At the school gate she said: “You catch the bad guys, right?”'
+@@S1d051dd
+'Let her stay home for a day'
+@@Sda033f9
+'Someone at school said you let terrorists go. Is that true? I hit him. The teacher wants to see you.'
+@@S0de92d2
+'Someone at school said you put everyone in jail. Their friend\'s dad too. Is that true?'
+@@Sbdf2dec
+'Go to the school, talk to the teacher'
+@@Sae4106a
+'The teacher was understanding. On the way out Ada said: “Sometimes the right thing is hard, isn\'t it?”'
+@@Se2adb40
+'Have a long talk with Ada tonight'
+@@S54b7a6e
+'Before falling asleep Ada asked: “Have you ever made a wrong decision?” For a long time you couldn\'t answer.'
+@@S68be588
+'Between us: after the Ilgaz verdict you could be brought to the capital, as a rapporteur judge at the Supreme Court. One condition: the verdict has to be the “right” one. Leave the rest to me.'
+@@S3038934
+'I\'ll think about it'
+@@S3e12834
+'“Think,” said Selçuk. “But not for too long.”'
+@@S4a45e1d
+'The verdict will follow the file'
+@@S003e1b7
+'Selçuk laughed. “You were always like this.” He hung up. His voice wasn\'t laughing any more.'
+@@S6479eff
+'You\'ve read the file, haven\'t you, Judge? We\'ve read yours too. What a lovely school Ada goes to.'
+@@S81842f1
+'Leave my family out of this'
+@@Sc0fafec
+'Our Boy'
+@@Sffe96e9
+'Negligent homicide and leaving the scene · PC 85'
+@@Sf3d8a07
+'Onur Karahan, 26 · nephew of Cevdet Karahan'
+@@S5e7ec3c
+'At 03.00 the defendant\'s car hit a courier; the courier died. The defendant drove off without stopping.'
+@@S8fd9918
+'The car was found at a car wash the next day. Camera, plate and paint traces all match.'
+@@Se9dc97e
+'On the file cover, one handwritten word: “Acquit.”'
+@@S010d6ce
+'Those are the instructions'
+@@S0f76fc8
+'The appeals court overturned it, but the file had long since “gone missing.” ₺40k came into your account. The courier\'s mother was waiting on the courthouse steps.'
+@@S6c6a7c8
+'The evidence is clear'
+@@Se34f4b4
+'The verdict stood. Necmi\'s phone rang three times that evening. You didn\'t answer.'
+@@Sb41b7c1
+'Night Story'
+@@Sd135488
+'Detention request · terrorist propaganda'
+@@S3a548db
+`${(G && G.flags.belgelerV === 'mahk') ? 'Sena Ateş, 33, reporter' : 'Cem Arslan, 38, City Post reporter'}`
+@@Sf93bcdc
+'Sena Ateş, 33, reporter'
+@@Se6a63c9
+'The journalist was detained while preparing a story about the Lale\'s ledger.'
+@@Sccc506c
+'The only thing in the file labelled “propaganda” is a column criticising the bus station attack.'
+@@S0db7701
+'Necmi\'s message came in the morning: “Detain the journalist. Or the ledger gets published with your name in it.”'
+@@Sc0e3e51
+'Prosecutor: “There is a risk of flight. I request detention.”'
+@@Sff6c04d
+'The journalist went to prison. The story never ran. ₺60k came into your account.'
+@@S0c04024
+'No evidence'
+@@S384496b
+'The journalist walks free. One word from Necmi: “Fine.”'
+@@Sc01797d
+'Marked file'
+@@Sd94adf1
+'The second file today is our boy. Acquittal.'
+@@S011cbdf
+'Night story'
+@@S1f55a4a
+'A journalist comes in today. Detain the journalist.'
+@@S248d954
+'The Ledger'
+@@Sdfedcda
+'Raid on the Lale: the ledger is seized'
+@@S39117ac
+'The ledger found in Necmi Turan\'s safe contains the names of judges, prosecutors and police chiefs.'
+@@S693a223
+'The operation was led by a prosecutor from the capital, without the Council\'s knowledge.\nThe ledger also lists payments said to belong to the head of the 4th Criminal Court.'
+@@S0da3fa6
+`Your name is in the ledger, Judge. ${good ? 'Ama bazı talimatları uygulamadığınız da defterde yazıyor; Necmi öfkeyle not düşmüş.' : 'Talimatların hepsini uygulamışsınız. Necmi titiz bir adammış.'} Now you have a choice to make.`
+@@Sd5cb908
+'But the ledger also says you ignored some instructions; Necmi noted it angrily.'
+@@S23409be
+'You followed every instruction. Necmi was a meticulous man.'
+@@Sd4112fa
+'Turn witness, tell everything'
+@@S7205fe6
+'Leave the country tonight'
+@@S2ca509c
+'Stay silent, take the blame'
+@@Seb671c3
+'Your Honour, I know you kept quiet. But I still have Bulut\'s recording. Not for my brother any more; for you. Shall we go to the prosecutor together?'
+@@S82d9431
+'I have a copy of the ledger. If I publish alone they\'ll crush me. With a judge beside me they can\'t. I\'m asking for the last time.'
+@@S39eb796
+'You can\'t sleep. I can\'t either. Tell me what you know. Whatever happens, I\'m with you.'
+@@Sd4f00a4
+'Let\'s go to the prosecutor'
+@@S817d6ab
+'No. It\'s over.'
+@@S677bb09
+'The Wheel comes apart'
+@@S9f5359f
+'A judge\'s statement leads to a raid on the Lale'
+@@S0e4c251
+'A judge who had stayed silent for weeks reportedly went to prosecutors and gave a statement. The Lale\'s basement was sealed.\nAn indictment is expected within days.'
+@@Saca2991
+'Next morning you\'re at the prosecutor\'s door. Your hand isn\'t shaking. That surprises you.'
+@@Sb53d859
+'Broken Cog'
+@@Scaafd3c
+'You turned witness'
+@@S94409da
+'For four days you talked: the instructions, the envelopes, the files you thought were closed. Half the Wheel fell with your statement. So did you: dismissal, prosecution, and in every hearing a courier\'s mother sitting in the gallery.'
+@@S1b45913
+'You turned witness; the orders you ignored saved you'
+@@S5d7f0b3
+'The angry notes in the ledger worked in your favour: you hadn\'t obeyed every order of the Wheel. Your statement brought it down; your sentence was suspended. You didn\'t give up the robe. And one day you\'ll be able to tell Ada everything.'
+@@S64b1894
+'Fugitive'
+@@S66a1897
+'The midnight flight'
+@@Sabc98de
+'You took your passport, some cash and one of Ada\'s drawings. Deniz didn\'t come. Now you live in a city whose name you didn\'t know, as someone who changed their name. Sometimes you read the Boğazkent news. The Wheel has found a new judge.'
+@@S8455e23
+'Loyal Cog'
+@@S489e7b8
+'You took the blame'
+@@S568fe62
+'You named no one. You got twelve years. A lawyer was waiting for you at the prison gate: Murat Tekin. “We\'re looking after your family,” he said. You still wonder why that sentence sounded so frightening.'

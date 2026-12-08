@@ -1,0 +1,722 @@
+@@S66784d9
+'Ahmet'
+@@S1f97cad
+'Mehmet'
+@@S5d7f5e1
+'Mustafa'
+@@Sc1d4524
+'Hüseyin'
+@@S91320f5
+'Hasan'
+@@S13e6025
+'İbrahim'
+@@S62b6183
+'Murat'
+@@S93664a8
+'Ömer'
+@@Scd88e95
+'Ali'
+@@S5e9f1fd
+'Yusuf'
+@@S4bcafc5
+'Ramazan'
+@@S74c3dd9
+'Osman'
+@@S23649c7
+'Halil'
+@@Sf802966
+'Süleyman'
+@@Sed81f64
+'Kemal'
+@@S6f95770
+'Serkan'
+@@S83ba9ab
+'Oğuz'
+@@S37e6703
+'Tolga'
+@@S869dc35
+'Burak'
+@@S6cc3380
+'Emre'
+@@Sf31d038
+'Cem'
+@@S02ffbf3
+'Volkan'
+@@Sbd9fbd6
+'Ercan'
+@@S704dd48
+'Sinan'
+@@S8305c91
+'Kadir'
+@@Sf902c37
+'Erdem'
+@@Sdea879a
+'Fatih'
+@@S4ee79f9
+'Gökhan'
+@@S11bbce8
+'Uğur'
+@@Sb6fc0e5
+'Yiğit'
+@@Scc09c94
+'Ayşe'
+@@S72c6c56
+'Fatma'
+@@Sc5d4052
+'Emine'
+@@S1401674
+'Hatice'
+@@Se6819f3
+'Zeynep'
+@@S1089df8
+'Elif'
+@@Se840880
+'Merve'
+@@Sf310ba1
+'Esra'
+@@S3f92edf
+'Büşra'
+@@S03cae79
+'Özlem'
+@@S06a57ad
+'Derya'
+@@Sd779258
+'Sibel'
+@@Seebab81
+'Gül'
+@@Se60d4cd
+'Seda'
+@@S607f861
+'Pınar'
+@@Sc9512a2
+'Tuğba'
+@@Sc007c70
+'Hülya'
+@@S406037e
+'Nur'
+@@S0d2dc34
+'Ebru'
+@@Sd2ff356
+'Aslı'
+@@S9800d39
+'Dilek'
+@@S6c48fbc
+'Gamze'
+@@S3148dd6
+'Songül'
+@@S6ba9518
+'Meltem'
+@@Sf479e6f
+'Ceren'
+@@Sdf478dd
+'Yılmaz'
+@@Seda8e92
+'Kaya'
+@@S3cccf79
+'Demir'
+@@S013c07c
+'Şahin'
+@@Sc1203e6
+'Çelik'
+@@Sc1b9673
+'Yıldız'
+@@Sc7cc858
+'Yıldırım'
+@@S4eabf19
+'Öztürk'
+@@S95b79ba
+'Aydın'
+@@S2b3e876
+'Özdemir'
+@@Sea1ed0d
+'Arslan'
+@@S1212d38
+'Doğan'
+@@Sf8ec4be
+'Kılıç'
+@@Se26b069
+'Aslan'
+@@S700b1c2
+'Çetin'
+@@S2943f14
+'Kara'
+@@Sbe8dd4d
+'Koç'
+@@S2534719
+'Kurt'
+@@Sf56b82f
+'Özkan'
+@@S58aebeb
+'Şimşek'
+@@S4ba91e0
+'Polat'
+@@S105e202
+'Erdoğdu'
+@@Sf234302
+'Tekin'
+@@Sa8edabc
+'Uysal'
+@@S61adf68
+'Gündoğdu'
+@@Saf7e394
+'Bozkurt'
+@@Sce41b8b
+'Karaca'
+@@Sa707150
+'Akın'
+@@S085b4be
+'Taş'
+@@Se701e44
+'Altun'
+@@S1896eae
+'Kıyıbaşı'
+@@Sda1c2b6
+'Sarıyar'
+@@S9ab8e1f
+'Tepeüstü'
+@@S60c2ae0
+'Yeniköprü'
+@@S68d3c44
+'Eskiliman'
+@@Sbf69b45
+'Kuleönü'
+@@S7e1c8fa
+'Çınaraltı'
+@@S39906af
+'Dereboyu'
+@@S09ba069
+'Karakaya'
+@@S1d329bf
+'Saat Kulesi'
+@@S4fe2630
+'Balıkpazarı'
+@@S2c22f75
+'Yokuşbaşı'
+@@S0b7e415
+'Fenerlik'
+@@Sd7c81e7
+'İskele'
+@@S929b2d8
+'öğrenci'
+@@S959764e
+'işsiz'
+@@S768139c
+'inşaat işçisi'
+@@S04f12c5
+'satış temsilcisi'
+@@S8c650e2
+'aşçı'
+@@Sd228300
+'şoför'
+@@Sad165a0
+'öğretmen'
+@@Sbc74766
+'hemşire'
+@@Sddd4522
+'giyim mağazasında'
+@@S1c97ae1
+'teknoloji mağazasında'
+@@S8bd8a69
+'kulaklık'
+@@Sc0eac41
+'parfüm'
+@@Se2c3364
+'tıraş makinesi'
+@@S368dd98
+'peynir ve zeytin'
+@@S235a94a
+'bebek bezi'
+@@S2602b8c
+'Bir Somun'
+@@Sdb01a89
+'Raf Arası'
+@@Sbf0aaf9
+`Sanık ${gR(GN.yer)}'daki bir ${shop} ${item} çaldı; değeri ${gTL(val)}.`
+@@S166119f
+'Mağaza kamerası yüzü net gösteriyor; ürün çıkışta üzerinde bulundu.'
+@@S2b07e60
+'Sanık suçlamayı kabul etmiyor.'
+@@S966f9f8
+`${gR(GN.yer)}'daki bir ${shop} ${item} kayboldu; değeri ${gTL(val)}.`
+@@S1824c8a
+'Kamera kaydı bulanık; yüz seçilmiyor. Ürün sanıkta bulunmadı.'
+@@Se8a4f3d
+'Tek delil, güvenlik görevlisinin “bu adamdı” sözü.'
+@@S9e538ff
+`Sanık bir markette ${gR(['iki ekmek ve bir paket peynir', 'bir kutu süt ve makarna', 'çocuğu için bir paket bez'])} aldı, parasını ödemedi. Değeri ${gTL(val)}.`
+@@S6b1b8ee
+'iki ekmek ve bir paket peynir'
+@@Sdf24d84
+'bir kutu süt ve makarna'
+@@S89e0d6d
+'çocuğu için bir paket bez'
+@@S2119508
+'Yakalanınca ürünleri iade etti. Üç aydır işsiz.'
+@@S11edce7
+'Mağaza şikâyetini geri çekmek istiyor.'
+@@S4fad822
+'Takdire bırakıyorum.'
+@@Sd4c9365
+'Sanığın cezalandırılmasını talep ederim.'
+@@Sfc32632
+'Kamera ve ele geçen ürün. Karar yerinde.'
+@@Sd53f3e4
+'Delil yetersiz'
+@@S2903949
+'Görüntü netti, ürün üzerindeydi. Bozuldu.'
+@@S73201e4
+'Bulanık görüntü ve tek bir “bu adamdı” mahkûmiyete yetmez. Bozuldu.'
+@@Sea50a2e
+'Şüpheden sanık yararlanır'
+@@Se31142d
+'Doğru. Delil yetmiyordu.'
+@@S3fd1dcc
+'Değerin azlığı ve iade gözetilmeliydi. Bozuldu.'
+@@Sc25c287
+'Ceza verilmesine yer olmadığı'
+@@Sd1cd891
+'Malın değeri çok az'
+@@S061a260
+'Doğru. Kanun çok düşük değerli mallarda ceza vermemeye izin verir.'
+@@S5b87a68
+`${gR(GN.yer)}'da ${fem ? 'bir kadının çantası' : 'bir yaşlı adamın telefonu'} motosikletli biri tarafından kapıldı.`
+@@S01c1677
+'bir kadının çantası'
+@@S5c21db9
+'bir yaşlı adamın telefonu'
+@@S2199d06
+'Çalınan eşya sanığın evinde bulundu; parmak izi ve plaka kaydı eşleşiyor.'
+@@S78d8fc5
+'Mağdur, sanığı karakolda yalnızca ona bakarak “tek kişilik teşhis”le tanıdı.'
+@@S6ecd1d5
+'Sanık “arkadaşım verdi” diyor; arkadaşın adını veremiyor.'
+@@Sdbad9e1
+'Eşya bulunamadı. Sanığın o saatte iş yerinde olduğunu iki kişi söylüyor.'
+@@S109e0d5
+'İz, eşya ve plaka. Karar yerinde.'
+@@Se6604ca
+'Teşhis zayıf'
+@@S1ca1706
+'Teşhis değil, maddi deliller vardı. Bozuldu.'
+@@S8155fef
+'Tek kişilik teşhis usulsüzdür. Bozuldu.'
+@@S11eed9e
+'Teşhis usulsüz'
+@@Sec4182b
+'Doğru. Şüpheden sanık yararlanır.'
+@@S2c83f7f
+'bir düğünde'
+@@Sf994bb7
+'bir kahvehanede'
+@@S7c9d424
+'site otoparkında'
+@@S8e031ea
+'maç çıkışında'
+@@S0d6c4f4
+'Kavga'
+@@S3e9db6f
+'Yumruk'
+@@S0b09fde
+'Bir Laf Meselesi'
+@@S63fb8c4
+'Kasten yaralama · CK 86'
+@@Sace6783
+`${gWho(false)} · Müşteki: ${gPerson(false)}`
+@@Sf3027fa
+`İki kişi ${where} kavga etti; müştekinin ${gR(['kaşı açıldı', 'burnu kanadı', 'kolu morardı'])}.`
+@@S8e60505
+'kaşı açıldı'
+@@S32f2159
+'burnu kanadı'
+@@S3f99c41
+'kolu morardı'
+@@Sbefa8c6
+'Uzlaştırma raporu dosyada: Taraflar uzlaştı, müşteki şikâyetinden vazgeçti.'
+@@Sb2f036c
+'Kamera kaydında ilk yumruğu sanık atıyor. Taraflar uzlaşmadı.'
+@@S05f4c5f
+'Kamera kaydında müşteki elinde kırık bir şişeyle sanığa yürüyor; sanık onu iterek düşürüyor.'
+@@Sad836e6
+'Yara basit tıbbi müdahaleyle giderilebilecek düzeyde.'
+@@S055b3f7
+'Kayıt açık, uzlaşma yok. Karar yerinde.'
+@@S8c1c873
+'Uzlaşma gerçekleşmişti; dava düşmeliydi.'
+@@S7193053
+'Kırık şişeyle gelen birine karşı kendini savundu. Bozuldu.'
+@@S368c375
+'Uzlaşma'
+@@Sf7f816b
+'Doğru. Uzlaşma davayı düşürür.'
+@@Sc394847
+'Uzlaşma yoktu. Bozuldu.'
+@@S78a2be4
+'Doğru. Saldırıya karşı orantılı bir savunma.'
+@@S882d951
+'Saldırı yoktu. Bozuldu.'
+@@S5149746
+'Mesajlar'
+@@S4e26ae0
+`${gWho(false)} · Müşteki: ${gPerson(true)}`
+@@S219e2d8
+`Sanığın müştekiye “${gR(['Seni bulurum', 'Bu iş burada bitmez', 'Evini biliyorum', 'Pişman olacaksın'])}” diye mesaj attığı iddia ediliyor.`
+@@Sc09ad09
+'Seni bulurum'
+@@Sb2410db
+'Bu iş burada bitmez'
+@@S089ae87
+'Evini biliyorum'
+@@S048f437
+'Pişman olacaksın'
+@@Se489245
+'Dosyada yalnızca ekran görüntüsü var. Görüntüdeki numara sanığa ait değil.'
+@@S2a4442f
+'Sanık: “Sinirliydim, ciddi değildim.”'
+@@S5c12020
+'Sanık: “O numarayı hiç kullanmadım.” Operatör kaydı istenmemiş.'
+@@Sc3d9b80
+'Operatör kaydı açık. Karar yerinde.'
+@@S972f6e0
+'Numara sanığa ait değildi. Bozuldu.'
+@@S86a6caa
+'“Ciddi değildim” savunma değildir. Bozuldu.'
+@@Sc349cf7
+'Doğru. Delil sanığı göstermiyordu.'
+@@S223c183
+'Sosyal Medya'
+@@S3e17aed
+'Apartman Grubu'
+@@Sd0712e1
+'Yorum'
+@@Sd8a67af
+`${gWho(Math.random() < .5)} · Müşteki: ${gPerson(Math.random() < .5)}`
+@@S378d94f
+'Sanık, müşteki hakkında bir mesaj grubunda ağır bir hakaret yazdı.'
+@@Sdbc8205
+`Mesajın tarihi ${gRI(8, 11)} ay öncesi; müşteki mesajı yazıldığı gün görmüş.`
+@@S9ae9fff
+'Şikâyet dilekçesi mesajdan çok sonra verilmiş.'
+@@S91278d8
+`Sanık, ${gR(['belediyenin çöp hizmeti', 'apartman yönetiminin harcamaları', 'mahalle muhtarının icraatı'])} hakkında sert bir paylaşım yaptı.`
+@@S25ecbaf
+'belediyenin çöp hizmeti'
+@@S6ff966a
+'apartman yönetiminin harcamaları'
+@@Sf83cf5c
+'mahalle muhtarının icraatı'
+@@S5ad0a2a
+'Paylaşımda küfür yok; “beceriksiz” ve “sorumsuz” kelimeleri var.'
+@@Sde42b3f
+'Müşteki itibarının zedelendiğini söylüyor.'
+@@Sd8c84e7
+'Sanık, müşteriye kafe önünde ağır küfürler etti.'
+@@Sb346e3a
+'Üç tanık olayı aynı şekilde anlatıyor.'
+@@Sa138f94
+'Şikâyet zamanında yapılmış; uzlaşma sağlanamadı.'
+@@Sa3ccfc9
+'Tanıklar ve küfür açık. Karar yerinde.'
+@@Sf47765e
+'Şikâyet süresi geçmişti. Bozuldu.'
+@@S8495d2b
+'Sert eleştiri hakaret değildir. Bozuldu.'
+@@S0e602ac
+'Doğru. Altı aylık süre geçmişti.'
+@@Sdb3151d
+'Şikâyet zamanında yapılmıştı. Bozuldu.'
+@@Se801121
+'Doğru. Eleştiri hakkı.'
+@@S9bb4fc9
+'Bu bir eleştiri değildi. Bozuldu.'
+@@S1e9ab6f
+'ikinci el telefon'
+@@Sacaa167
+'oyun konsolu'
+@@S7e8d9d2
+'çocuk arabası'
+@@Sca3e588
+'konser bileti'
+@@Saf79b7a
+'İlan'
+@@S1f7c3ac
+'Nitelikli dolandırıcılık · CK 158'
+@@S8b251e6
+`Sanık internette ${it} ilanı verip ${n} kişiden para aldı; hiçbirine ürün göndermedi.`
+@@Sb6835bd
+'Paraların hepsi sanığın hesabına yattı ve aynı gün çekildi.'
+@@Sd61c48e
+'IP kayıtları sanığın evini gösteriyor.'
+@@Sac0c015
+`Sanık internette sattığı ${it} için para aldı ve kargoya verdi.`
+@@S6011f20
+'Kargo kayboldu; kargo şirketinin kayıp tutanağı dosyada.'
+@@Sb058e6d
+'Sanık parayı iade etmeyi teklif etmiş; alıcı yine de şikâyetçi.'
+@@Sb30a045
+`Sanığın her mağdur için ayrı ayrı cezalandırılmasını talep ederim.`
+@@S2ee7d59
+`${n} ayrı mahkûmiyet`
+@@S3c3cac5
+`Her mağdur için 3 yıl`
+@@Sfbc3f0a
+`Her mağdur ayrı suç. Toplam ${n * 3} yıl. Karar yerinde.`
+@@S150aa06
+'Tek mahkûmiyet'
+@@Sc25c130
+'3 yıl'
+@@S2756278
+'Mağdurlar farklı; her biri ayrı suç. Bozuldu.'
+@@Sad922e5
+'Kast yok; bu bir kargo kaybı. Bozuldu.'
+@@S3ea2817
+'Hukuki uyuşmazlık'
+@@Sa9d1764
+'Doğru. Alacak meselesi hukuk mahkemesinin işi.'
+@@S95ce02f
+'Paketler'
+@@Sfe50414
+'Park'
+@@S9662ea9
+'Uyuşturucu ticareti · CK 188'
+@@S582dbb5
+'Uyuşturucu kullanma · CK 191'
+@@Sebbf02f
+'Sanığın üzerinde 46 küçük paket ve hassas terazi bulundu.'
+@@Sa82159f
+'Telefonunda müşterilerle yazışmalar var.'
+@@Sd5a441f
+'Sanık: “Hepsi benim kullanımım için.”'
+@@S72eed4c
+'Sanık parkta, üzerinde tek kullanımlık miktarla yakalandı.'
+@@S6f90cdc
+'Sabıkası yok; ilk kez yakalanıyor.'
+@@Sfc7beb9
+'Tedaviye istekli olduğunu söylüyor.'
+@@S42204ec
+'Sanığın ticaretten cezalandırılmasını talep ederim.'
+@@S1a9aeb4
+'Kanundaki imkânların değerlendirilmesini talep ederim.'
+@@S24607c8
+'Ticaretten mahkûmiyet'
+@@S02ea1c6
+'10 yıl hapis'
+@@S353bb01
+'Paketler, terazi, yazışmalar. Karar yerinde.'
+@@Se55922e
+'Kullanmaktan mahkûmiyet'
+@@Scd76934
+'2 yıl'
+@@S55ae398
+'Terazi ve 46 paket “kişisel kullanım” değildir. Bozuldu.'
+@@S84ff88f
+'2 yıl hapis'
+@@S0281783
+'İlk kez yakalanan kullanıcı için tedavi ve denetim zorunluydu. Bozuldu.'
+@@S6bd5584
+'Tedavi ve denetimli serbestlik'
+@@S35e4a39
+'Kovuşturmanın ertelenmesi'
+@@S2a40ace
+'Doğru. Kanun ilk seferde tedaviyi öngörür.'
+@@Sf060c2d
+'Çevirme'
+@@S0b24cff
+`Sanık ${pr.toLocaleString('tr-TR')} promil alkollüyken araç kullanırken durduruldu.`
+@@S9b5db1f
+'Kamera kaydında araç şerit değiştirip kaldırıma çıkıyor; bir park hâlindeki aracı sıyırmış.'
+@@S7f2f90f
+'Kaza yok, şerit ihlali yok; sıradan bir kontrolde durduruldu.'
+@@Saa881e9
+'Sanık kendini zor ayakta tutuyormuş.'
+@@Sb74346a
+'Ehliyetine idari olarak el konuldu ve para cezası kesildi.'
+@@Sdd9b307
+'Güvenli sürüş imkânı yoktu; tehlike somuttu. Karar yerinde.'
+@@S2a47f4f
+'Somut tehlike yoktu; idari ceza verilmişti. Bozuldu.'
+@@S70a2795
+'Somut tehlike yok'
+@@S3eda6a3
+'Kaldırıma çıkan araç somut tehlikedir. Bozuldu.'
+@@Se229aa2
+'Doğru. Bu bir idari kabahat.'
+@@Se297f60
+'Cam'
+@@Se3f0c88
+'Araba'
+@@S84d656e
+`Sanık ${gR(['komşusunun arabasının camını kırdı', 'bir dükkânın kepengini tekmeleyip büktü', 'belediye otobüs durağının camını kırdı'])}.`
+@@S3040cb4
+'komşusunun arabasının camını kırdı'
+@@S7b01e21
+'bir dükkânın kepengini tekmeleyip büktü'
+@@S1b58aca
+'belediye otobüs durağının camını kırdı'
+@@Se05cc20
+'Zararı ilk duruşmadan önce ödedi; sabıkası yok.'
+@@S2f4b51c
+'Zararı ödemedi; olaydan sonra “yine yaparım” diye paylaşım yaptı.'
+@@S3b69c5a
+'Olay anı kamerada.'
+@@S70966a7
+'Kayıt açık, pişmanlık yok. Karar yerinde.'
+@@Scab98e1
+'Zarar ödenmiş, sabıka yok. HAGB değerlendirilmeliydi. Bozuldu.'
+@@S86cc40a
+'Doğru. Zarar giderildi, sabıka yok.'
+@@S7a9884d
+'Zarar ödenmemişti; HAGB şartı yoktu. Bozuldu.'
+@@Sead6a1c
+'Anahtar'
+@@Sf06c3e1
+'Konut dokunulmazlığını ihlal · CK 116'
+@@S6672bd2
+'Sanık, çıktığı evin eski anahtarıyla yeni kiracı yokken eve girdi.'
+@@Sf1ee918
+'“Unuttuğum eşyaları almaya gittim” diyor.'
+@@Sff240c8
+'Ev sahibi ve yeni kiracı şikâyetçi.'
+@@S36bdf9d
+'Sanık, komşusunun dairesinden tavana su aktığını görünce kapıyı çilingire açtırdı.'
+@@Sff59b0f
+'Daire sahibi yurt dışındaydı, telefona çıkmıyordu.'
+@@Sa4c328d
+'İçeride patlamış bir boru vardı.'
+@@S8cd01d4
+'Rıza yoktu. Karar yerinde.'
+@@S388aac1
+'Zorunluluk hâli vardı. Bozuldu.'
+@@S48949f3
+'Kötü niyet yok'
+@@Sc0fedb0
+'Başkasının evine izinsiz girmek niyetten bağımsız suçtur. Bozuldu.'
+@@S11a8eef
+'Doğru. Daha büyük bir zararı önledi.'
+@@S2a6aaf5
+'Yaya Geçidi'
+@@S465cf1d
+`Sanığın aracı ${gR(GN.yer)}'da bir yayaya çarptı; yaya bacağından yaralandı.`
+@@S2f2642f
+'Kavşak kamerası: Sanık kırmızı ışıkta geçiyor.'
+@@Sabfd7ab
+'Kavşak kamerası: Yaya, yeşil yanarken aniden yola fırlıyor; sanığın hızı normal.'
+@@S7a2cbb5
+'Sanık olay yerinden ayrılmadı, ambulansı kendisi çağırdı.'
+@@S90c1651
+'Kırmızı ışık ihlali açık. Karar yerinde.'
+@@S9f940e3
+'Kusur yayadaydı. Bozuldu.'
+@@S1c12b70
+'Kusur yok'
+@@S3cc71c3
+'Kırmızı ışıkta geçmek kusurdur. Bozuldu.'
+@@S51f342e
+'Doğru. Sanığın kusuru yoktu.'
+@@S3b752f3
+'Karakol Önü'
+@@S29aa10a
+'Sanık, gözaltına alınırken polisi itip yumrukladı; polisin dudağı patladı.'
+@@Sc5dd345
+'Olay iki ayrı kamerada.'
+@@Sec89077
+'Sanık alkollüymüş.'
+@@S0b4b301
+'Sanık, kimlik kontrolünde polise bağırdı, “neden ben” diye itiraz etti.'
+@@S5be7b18
+'Vurma, itme ya da tehdit yok.'
+@@See7acde
+'Polis tutanağında “direndi” yazıyor; kamera kaydı tutanakla uyuşmuyor.'
+@@S286c57c
+'Cebir açık. Karar yerinde.'
+@@Se18baea
+'Bağırmak direnme değildir. Bozuldu.'
+@@Sfbec7fc
+'Yumruk cebirdir. Bozuldu.'
+@@Sbed2c7c
+'Doğru. Tutanak kayıtla çelişiyordu.'
+@@S4ab9288
+'Sokak Kedisi'
+@@S581437e
+'Hayvana eziyet · Hayvanları Koruma Kanunu'
+@@S2ac34b5
+'Sanık, apartman bahçesindeki kedilere zehirli yem koydu; dört kedi öldü.'
+@@S3c50a61
+'Komşunun kamerası sanığı yemi koyarken gösteriyor; yemde zehir tespit edildi.'
+@@Sa7c6bdc
+'Sanık: “Bahçeyi kirletiyorlardı.”'
+@@S9999c79
+'Komşular, sanığın kedilere eziyet ettiğini söylüyor.'
+@@S2878e08
+'Dosyada görüntü ya da veteriner raporu yok.'
+@@S34fdb31
+'Komşularla sanık arasında eski bir otopark kavgası var.'
+@@Sc5e4f1f
+'Görüntü ve rapor açık. Karar yerinde.'
+@@S9f172a0
+'Delil yoktu; eski bir husumet vardı. Bozuldu.'
+@@S10fa735
+'Deliller açıktı. Bozuldu.'
+@@S475ece1
+'Doğru. Komşu kavgası delil değildir.'
+@@S1f0f4da
+'site yöneticisi'
+@@S9f7dad3
+'dernek saymanı'
+@@S08d3490
+'mağaza müdürü'
+@@S70ef0c8
+`Sanık, kendisine emanet edilen ${gTL(amt)}'yi kendi hesabına aktardı.`
+@@Sbb4bdfe
+'Banka kayıtları açık.'
+@@S58eadc8
+'Savunma: “Borç aldım, geri ödeyecektim.”'
+@@Sb7e7d1d
+`Sanık, işverenine ${gTL(amt)} borçlu olduğunu kabul ediyor.`
+@@Sf887909
+'Para bir yatırım için birlikte kararlaştırılarak verilmiş; yatırım batmış.'
+@@Sd013720
+'Taraflar arasında yazılı sözleşme var.'
+@@S50b91b7
+'Emanet para kendi malı gibi kullanıldı. Karar yerinde.'
+@@S51b6b9a
+'Bu bir ticari zarar; suç değil. Bozuldu.'
+@@S4172d81
+'Kimse ona borç vermemişti. Bozuldu.'
+@@S6a1c9aa
+'Doğru. Hukuk mahkemesinin işi.'
+@@Sbe7d250
+'Para Çantası'
+@@S4546392
+'Banka Hesabı'
+@@S21e5466
+'Uygulama'
+@@Sf58922f
+'Cenaze'
+@@Sc979509
+'Silahlı örgüt üyeliği · CK 314'
+@@S8ec5f8b
+'mühendis'
+@@S53b8821
+'Sanığın arabasında örgüte gönderildiği tespit edilen 600 bin ₺ nakit yakalandı.'
+@@S53519de
+'Şifreli yazışmalarda kod adıyla talimat alıyor.'
+@@S59a889b
+'Otogar saldırısından iki gün önce saldırganla görüşmüş.'
+@@S5fa922e
+'Sanığın, örgütle bağlantılı olduğu söylenen bir bankada maaş hesabı var.'
+@@S9cad98b
+'Sanığın telefonunda örgütün kullandığı söylenen bir mesajlaşma uygulaması bulundu; içinde mesaj yok.'
+@@Sd88d480
+'Sanık, örgüt üyesi olduğu iddia edilen bir akrabasının cenazesine katıldı.'
+@@S7c65eb2
+'Başka bir delil yok: Silah, para, talimat ya da eylem yok.'
+@@S91bf124
+'Dosya kalınlığının çoğu fotokopi gazete küpürü.'
+@@Sa400ec7
+'Örgüt üyeliğinden cezalandırılmasını talep ederim.'
+@@Sc36a2c0
+'7 yıl 6 ay hapis'
+@@Sbee227e
+'Delil zayıf'
+@@Sb987b6c
+'Tek başına bu, üyelik değildir'

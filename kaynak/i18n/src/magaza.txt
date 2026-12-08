@@ -1,0 +1,62 @@
+@@Sa0f5d58
+'Dava paketleri'
+@@S026799a
+'Liman Davaları'
+@@S42f90ee
+'5 büyük dava, tek bir kaçakçılık ağı: kör geçen konteynerler, bir balıkçı teknesi, dondurucu bir tır ve limanın müdürü. Yeni oyunda başlar.'
+@@S290e725
+'Boğazkent\'te Seçim'
+@@S1115d95
+'Seçim haftası: sandık, oy pusulası, bir aday ve senin kürsün.'
+@@Sad594d2
+'Yeni şehir: Kumsal'
+@@Sd747609
+'Başka bir şehirde yeni bir 30 gün, yeni bir örgüt.'
+@@S85ca789
+'Kürsü teması'
+@@S0c29bac
+'Pirinç'
+@@S73b0bc9
+'Varsayılan tema'
+@@S871e955
+'Gümüş'
+@@S8a0cdac
+'Soğuk ve sakin bir kürsü'
+@@S895b297
+'Zümrüt'
+@@S15504b6
+'Eski bir kütüphane yeşili'
+@@S4fcdbdc
+'Bordo'
+@@S3a23c2c
+'Kadife perde, ağır karar'
+@@Sbd04c35
+'Karar mührü'
+@@S57c4ce7
+'Kırmızı mühür'
+@@S33a6360
+'Varsayılan'
+@@Sb2b3a83
+'Altın mühür'
+@@S43ff6a0
+'Kararların altın yaldızla'
+@@S78237e5
+'Lacivert mühür'
+@@Saf2829d
+'Mürekkep mavisi'
+@@S024f8e4
+'Satın alma Android uygulamasında açılacak'
+@@Sca7aced
+'<span class="mg-soon">Yakında</span>'
+@@S90c1437
+'<span class="mg-on">Kullanılıyor</span>'
+@@S2a0e23b
+`<button class="mg-b buy" data-buy="${it.id}">${NATIVE ? 'Satın al' : 'Android\'de'}</button>`
+@@Sb670424
+'Satın al'
+@@S407c06e
+`<div class="mag" role="dialog" aria-label="Mağaza"><h3>Mağaza</h3><p class="mg-n">Oyunun tamamı ücretsiz. Buradakiler isteğe bağlı: yeni dava paketleri ve görünüm.</p><div class="mg-l">${render()}</div><button class="btn">Kapat</button></div>`
+@@Se599ca0
+'Satın alındı: '
+@@S854bdf3
+' · yeni oyunda başlar'

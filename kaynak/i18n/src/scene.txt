@@ -1,0 +1,166 @@
+@@S1eff464
+`<polygon points="${top}" fill="#5a3824"/><polygon points="${front}" fill="url(#cTab)"/><path d="M${L ? 0 : 400} 406L${L ? 122 : 278} 400" stroke="#8a5a36" stroke-width="1.2" opacity=".7"/><rect x="${L ? 18 : 318}" y="384" width="30" height="13" fill="#efe6d1" transform="rotate(${L ? -4 : 5} ${L ? 33 : 333} 390)"/><rect x="${L ? 56 : 300}" y="386" width="24" height="11" fill="#e2d6bc" transform="rotate(${L ? 7 : -6} ${L ? 68 : 312} 391)"/><rect x="${L ? 44 : 316}" y="416" width="40" height="11" rx="1.5" fill="url(#cBrass)"/><text x="${L ? 64 : 336}" y="424.2" text-anchor="middle" font-size="6" font-weight="700" fill="#3a2810" font-family="InterH,sans-serif">${L ? 'MÜDAFİ' : 'KATILAN'}</text>`
+@@Sa10c5f5
+'MÜDAFİ'
+@@S541dc1d
+` class="aud" style="animation-delay:-${(r() * 8).toFixed(2)}s"`
+@@Saa9ea70
+`<svg x="-7.5" y="-29.5" width="15" height="15" color="${col}" `
+@@S5323131
+'Selçuk\'un köşkü'
+@@S5c5d3ca
+'Cem · meyhane'
+@@S3ee3a36
+'Adliye · mesai, nöbet'
+@@Sff09dc3
+'Lale · alt kat'
+@@Scc91de8
+'Ev'
+@@Fdd0d7fc
+ preserveAspectRatio=
+@@Fba863db
+xMidYMax slice
+@@Fbe88ff8
+ xmlns=
+@@F46943cf
+http://www.w3.org/2000/svg
+@@F29e40ee
+ aria-label=
+@@Fd642cb5
+Duruşma salonu, kürsüden görünüm
+@@Ffcc1aa3
+ stop-color=
+@@Ff2a64c4
+ stop-opacity=
+@@F8b88d16
+url(#cWall)
+@@F01bcc54
+url(#cLampG)
+@@Fe8e9bbb
+url(#cBrass)
+@@Fa49f361
+url(#cBloom)
+@@Ff713d63
+translate(200 150)
+@@F153ed81
+4. DURUŞMA SALONU
+@@F7a3a2d0
+url(#cDoor)
+@@Fdab56de
+url(#cWain)
+@@Ff589fdd
+ points=
+@@Fdf61b2b
+url(#cBeam)
+@@F044c212
+url(#cBeam2)
+@@Fcfea177
+url(#cRail)
+@@F46e4d12
+url(#cFloor)
+@@F9466c28
+url(#flc)
+@@F2efb6d3
+url(#cSpot)
+@@F7d7880a
+url(#cLec)
+@@Fa142beb
+ transform=
+@@F09c9434
+rotate(-30 203.5 394)
+@@F0ac83ab
+url(#cDesk)
+@@Fc95f25f
+translate(152 474) rotate(-2)
+@@Fbab4cc4
+rotate(4 58 24)
+@@F3869024
+translate(236 500) rotate(-28)
+@@Fc3887ad
+translate(318 468) rotate(4)
+@@F46a6aa8
+CardoH,serif
+@@F2dd4e49
+FRİGYA CEZA
+@@Fc0eb26d
+url(#cTea)
+@@F0b2af58
+rgba(255,255,255,.55)
+@@F380a83f
+rgba(255,255,255,.6)
+@@F454e68c
+rgba(255,255,255,.3)
+@@Fa7eea5c
+steam s2
+@@Fcebed07
+rgba(255,255,255,.26)
+@@F27932d0
+url(#cGlow)
+@@Fb7cad84
+translate(108 492) rotate(-12)
+@@F78109bc
+Ev, gece
+@@F7fb1d9e
+url(#hWall)
+@@F00b0e8b
+url(#hSky)
+@@F8ed7c89
+url(#hwin)
+@@F7253e8e
+url(#hMoon)
+@@F457b947
+url(#hLamp)
+@@Fdf9bef5
+translate(18 300) rotate(-4)
+@@F2def47a
+BİZ
+@@Fe197a75
+url(#hSofa)
+@@Feda52f2
+ stroke-opacity=
+@@F1ce41a1
+ stroke-dasharray=
+@@F7da90d0
+translate(150 440) rotate(-4)
+@@Fcc79964
+translate(110 430)
+@@F1eeb0d4
+xMidYMid slice
+@@F7a47863
+Hâkim kürsüsü
+@@F170d5ae
+url(#tWall)
+@@Fbf313e7
+url(#tGold)
+@@F47154d0
+translate(352 238) scale(.9)
+@@Ff09648d
+url(#tFlag)
+@@F36e9734
+translate(-33 88)
+@@F532f664
+url(#tBeam)
+@@F987f5b4
+url(#tBench)
+@@F35dde81
+translate(200 478)
+@@Fe44f54a
+url(#tFloor)
+@@Fd8d634f
+Boğazkent, gece
+@@F3a499db
+url(#cySky)
+@@F9be99c9
+url(#cyWater)
+@@F7298bcd
+ class=
+@@Ffdae672
+url(#cyNeon)
+@@F03ac76b
+AntonH,Impact,sans-serif
+@@F08bd55f
+url(#cyGold)
+@@Fbc56af4
+rgba(190,205,255,.18)
+@@F3c7bb96
+url(#cyVig)

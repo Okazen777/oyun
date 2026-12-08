@@ -951,3 +951,9 @@ html.tab-l .exm-stage{height:min(40vh,320px)}
 @keyframes hit{0%{filter:brightness(1.35)}100%{filter:none}}
 #stage:not([data-mode=court]) #rays{opacity:0}
 #sc-stand{filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+
+.lang-sw{position:absolute;top:calc(14px + env(safe-area-inset-top));right:14px;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(20,14,10,.55);border:1px solid rgba(201,164,92,.35);z-index:3}
+.lang-sw button{all:unset;cursor:pointer;font:600 11px var(--f-ui);letter-spacing:.12em;padding:6px 11px;border-radius:999px;color:rgba(236,220,190,.7)}
+.lang-sw button.on{background:linear-gradient(#e6c574,#b8913e);color:#2a1d0e}
+.ttl .lang-sw{top:calc(12px + env(safe-area-inset-top))}
+html[lang=en] .logo{font-size:clamp(44px,14.2vw,96px);letter-spacing:.02em}

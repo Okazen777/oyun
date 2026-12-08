@@ -1,0 +1,84 @@
+@@S80f442d
+'Dedektif raporu: Lale\'nin alt katında her gece rulet dönüyor. Polis biliyor, dokunmuyor.'
+@@S8ba6667
+'Dedektif raporu: Lale\'nin sahibi Necmi Turan. Avukatı Murat Tekin; ikisi her hafta aynı lokantada.'
+@@S0500218
+'Dedektif raporu: Lale baskınlarından önce Necmi\'ye haber veriliyor. Baskın tutanaklarında hep aynı imza: Komiser T. Bulut.'
+@@S0ee17d5
+'Dedektif raporu: Karahan Yapı\'nın ihaleleri hep en yakın teklifin bin lira altında. Biri zarfları önceden açıyor.'
+@@S8511c49
+'Dedektif raporu: Belediye ihale memuru Karahan\'a teklifleri e-postayla sızdırmış. Kayıtlar elimde.'
+@@S077446c
+'Dedektif raporu: Bulut\'un eşinin hesabına her ay Lale Eğlence\'den “danışmanlık” ödemesi yatıyor.'
+@@S3ab8f19
+'Dedektif raporu: Erbil, Sezer ve Karahan şirketleri Lale\'ye “kayıp” göstererek para yatırıyor. Rulet bir çamaşırhane.'
+@@S6185916
+'Dedektif raporu: Bilinmeyen numara ön ödemeli bir hat. Hattın alındığı bayiyi buldum.'
+@@Sdc9ee09
+'Özel dedektif'
+@@Scbec8ae
+'Çark hakkında yeni bir ip bulur; panoya eklenir'
+@@Sab53d2e
+'Panoya ekle'
+@@S3782510
+'Anonim ihbar'
+@@Se9e8810
+'Kısa bir reklam izle; panoya bir ip eklensin'
+@@S56e832a
+'Zarfın içinde imzasız bir not: '
+@@S7268344
+'Deniz\'e hediye'
+@@S81fabf5
+'Aile +4'
+@@Sb7264ea
+'Deniz hediyeyi açınca güldü. Uzun zamandır görmediğin bir gülüş.'
+@@S407d09f
+'Hafta sonu kaçamağı'
+@@S33ccc72
+'Aile +8 · yorgunluk geçer'
+@@S4cbdc2a
+'İki gün telefonsuz, dosyasız. Ada denizi ilk kez kışın gördü.'
+@@S4d6e38b
+'Ada\'nın özel okulu'
+@@S8c2c7a8
+'Aile +10 · bir kez'
+@@S3d0c7a9
+'Ada yeni okulunda ilk gün bir resim çizdi: Üç kişi, bir terazi, kocaman bir güneş.'
+@@S073e45e
+'Basın danışmanı'
+@@Sa0ca958
+'Kamuoyu +8 · şüphe biraz artar'
+@@S6bec295
+'Danışman iki köşe yazısı ayarladı: “Boğazkent\'in vicdanlı hâkimi.”'
+@@Sf7729c9
+'Kurul\'da bir dost'
+@@Sc426b7a
+'Devlet +8 · şüphe +15'
+@@S0b6190a
+'Bir telefon, bir öğle yemeği, bir zarf. Adın “güvenilirler” listesine yazıldı.'
+@@S98ccb70
+'Ev peşinatı'
+@@S60fb2ae
+'Kira biter (konut kredisi +6/hafta) · Aile +12'
+@@Sf2d196b
+'Hâkim maaşıyla ev? Şüphe arttı'
+@@S2e711ca
+'Anahtarı Ada\'ya verdin. Kapıyı o açtı. “Burası artık bizim mi?”'
+@@Sd3500f9
+'Rauf Ekici'
+@@Sfc7f242
+'Alındı'
+@@S9664319
+'Bu hafta alındı'
+@@S859083b
+'Bulunacak bir şey kalmadı'
+@@S9509301
+'Kasa yetmiyor'
+@@S4998657
+`<div class="shop" role="dialog" aria-label="Harcamalar"><h3>Harcamalar <small>Kasa: ${TL(G.m.para)}</small></h3><div class="sh-l">${SHOP.map(it => { const why = shopAvail(it); return `<button class="sh-i" data-id="${it.id}" ${why ? 'disabled' : ''}><i>${ICON[it.icon]}</i><span><b>${it.t}</b><small>${why || it.s}</small></span><em>${it.ad ? (NATIVE ? 'Reklam' : 'Ücretsiz') : TL(it.p)}</em></button>`; }).join('')}</div><button class="btn x">Kapat</button></div>`
+@@S1d1ca8e
+`<button class="sh-i" data-id="${it.id}" ${why ? 'disabled' : ''}><i>${ICON[it.icon]}</i><span><b>${it.t}</b><small>${why || it.s}</small></span><em>${it.ad ? (NATIVE ? 'Reklam' : 'Ücretsiz') : TL(it.p)}</em></button>`
+@@Se4dbff5
+'Reklam'
+@@S51b9349
+'Ücretsiz'

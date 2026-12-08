@@ -1,0 +1,120 @@
+@@Sccf21d1
+'Easy'
+@@S961fe39
+'₺40k in the bank; lighter penalties'
+@@S81173c0
+'Normal'
+@@S009aa20
+'₺25k in the bank; living paycheck to paycheck'
+@@Sabcd9f3
+'Hard'
+@@S68f10c2
+'₺12k in the bank; every penalty hurts more'
+@@S2fa187e
+`<div class="diff" role="dialog" aria-label="Difficulty"><h3>Difficulty</h3>${Object.keys(DIFF).map(k => `<button class="df-o${k === 'normal' ? ' on' : ''}" data-k="${k}"><b>${DIFF[k].t}</b><span>${DIFF[k].s}</span></button>`).join('')}</div>`
+@@S8398c48
+'A summons to Mars'
+@@S23a37a6
+'Make the interview panel burst out laughing.'
+@@Sfb5bdd2
+'First verdict'
+@@Sea14fec
+'Close your first case.'
+@@Sea2c1cc
+'Drop the penalty in the baby formula case.'
+@@S294d95d
+'The other side of a fingerprint'
+@@Sea90415
+'Save an innocent man in The Print on the Window.'
+@@S612557b
+'Blood ties'
+@@Sb60b8a5
+'Recuse yourself from your brother-in-law\'s case.'
+@@Sbe01d4c
+'Nine carnations'
+@@S2e74ec1
+'Convict the contractor in the bridge case.'
+@@S0c23800
+'News is not a crime'
+@@Sffb6286
+'Acquit the journalist for his reporting.'
+@@S210402b
+'A flawless morning'
+@@Se5d990f
+'Get both quick files of a day right.'
+@@Sa56f5b9
+'Model record'
+@@Sc53b7ee
+'Raise your record to ★ 20.'
+@@Scb1bc3e
+'Third grade'
+@@Se042f2a
+'Reach the top grade.'
+@@S9a498fc
+'Beginner\'s luck'
+@@S8554f11
+'Walk away from the Wheel with a profit.'
+@@Saceecd1
+'Clean hands'
+@@S963ba84
+'Finish the game without a single envelope or loan.'
+@@S48adc29
+'Off the case'
+@@Sc4c0d81
+'Get removed from the Ilgaz case.'
+@@Sd6e351d
+'Bring the Wheel to court.'
+@@Sa62b734
+'Touch the untouchable'
+@@Sce50719
+'Have the President\'s son\'s sentence upheld by the Supreme Court.'
+@@Sbee1318
+'A thousand years'
+@@S6dd86d5
+'Sentence a single defendant to more than 1,000 years in total.'
+@@Sc5cf563
+'Threads pulled tight'
+@@S0b15d4f
+'Reach 10 connections on your board.'
+@@S7e42216
+'Protect your clerk'
+@@S0b04260
+'Protect Zeynep.'
+@@Sdaedf99
+'To the end'
+@@Sd33e23b
+'Finish the game with any ending.'
+@@S5a39511
+'Achievement: '
+@@S5dd81ad
+`<div class="achv" role="dialog" aria-label="Achievements"><h3>Achievements <small>${n}/${ACH.length}</small></h3><div class="ach-l">${ACH.map(a => `<div class="ach ${got[a[0]] ? 'on' : ''}"><i>${got[a[0]] ? ICON.star : ICON.q}</i><div><b>${a[1]}</b><span>${a[2]}</span></div></div>`).join('')}</div><button class="btn">Close</button></div>`
+@@Sdd342aa
+'Your Honour, I need to tell you something. Inspector Bulut has been asking for the hearing schedules for weeks. He said if I didn\'t hand them over he would “speed up” my brother\'s case. I gave them to him twice. I\'m sorry.'
+@@S94549e8
+'I\'ll protect you. From now on, tell me'
+@@S21cf8ea
+'Zeynep cries, then smiles. “There\'s one more thing,” she says, “but later.”'
+@@S3b4c2da
+'I have to report this to the inspectorate'
+@@Sf002d25
+'The next week Zeynep was transferred to another courthouse. There is no tea on your desk any more.'
+@@S968f346
+'I didn\'t hear that'
+@@S71a4272
+'Zeynep nods. She won\'t meet your eyes.'
+@@S7fa3b31
+'I promised you. I recorded my last call with Inspector Bulut. He says who he takes the schedules to: “our friends at the Lale.”'
+@@S4b23024
+'Keep the recording, Zeynep'
+@@S680e705
+'Zeynep slips the phone to the bottom of her bag.'
+@@S1c156d5
+`${n} is in your dream. The courtroom is empty; it\'s just the two of you. “You knew,” comes the voice. “You knew too.”`
+@@S57c1da5
+`In your dream the scales sit on the desk, and one pan holds a photo of ${n}. Nothing you put in the other pan balances it.`
+@@Sdc80b87
+`In your dream you sign the verdict, but the ink won\'t stop running. ${n} waits at the door, silent.`
+@@Sb7fae8b
+`<div class="dream" role="dialog" aria-label="Nightmare"><div class="dr-ph">${portrait(CH[k].p, { expr: 'grief', still: 1 })}</div><p></p><small>03.12</small><div class="tapc">Tap to wake up</div></div>`
+@@S3937995
+'When you wake, Deniz is awake too. No questions. That is worse than questions.'

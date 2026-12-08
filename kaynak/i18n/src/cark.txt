@@ -1,0 +1,318 @@
+@@Sb7ca734
+'Kurul lojmanlarının olduğu sokaktaki bir bayiden alınmış.'
+@@S2e61a97
+'Adliyenin karşısındaki, avukat bürolarıyla dolu pasajdaki bir bayiden alınmış.'
+@@Sa4cb95b
+'Emniyet Müdürlüğü\'nün arka sokağındaki bir bayiden alınmış.'
+@@Se5fc367
+'O bilinmeyen numaradan herkese mesaj gidiyor; sana da, savcılara da. Ön ödemeli bir hat. Peşine düştüm: Hat, '
+@@S5e9502a
+'Hattın izini buldum dedim ya... {HINT} Bunu kimseye söyleme. Ben de söylemedim.'
+@@Sd54da45
+'Lale · Çark'
+@@Sb02b4c8
+'Sahildeki kulüp, alt kat'
+@@Sb565688
+'Zarfları getiren'
+@@S1d41e3b
+'Erbil ailesi'
+@@S213441d
+'Gece Yarısı davası'
+@@S9f60b4a
+'Sessiz Ortak davası'
+@@S6117445
+'Köprü, ihaleler'
+@@Sf8944b7
+'Flaş'
+@@S5df3447
+'Lale\'nin arka kapısı'
+@@S97f8ba8
+'Zabıt kâtibin'
+@@S297d531
+'Bayi izi'
+@@S71f5138
+'İşletiyor'
+@@S7949607
+'Baskından önce haber?'
+@@S986bce0
+'Necmi\'nin avukatı'
+@@Sd7e0140
+'Para trafiği'
+@@Sc2f94e3
+'“Oğlu hassas”'
+@@S0bc1262
+'“Ekiplerimiz emek verdi”'
+@@S1689ab8
+'“Adı geçmeyecek”'
+@@Sb9cd6b1
+'Fotoğraf onda'
+@@Sf23212a
+'Hattın izi'
+@@Sfc5d5c2
+'Zarf ve telefon aynı gün'
+@@S6c36d89
+'Takvimleri istedi'
+@@S2fc6e8d
+'Kayıt: “Lale\'deki dostlar”'
+@@Se21055e
+'İplerin hepsi aynı masaya çıkıyor. Kanıt sayılır mı? Belki.'
+@@S92fa3b4
+'Duruşmalarda doğru soruları sor, akşamları doğru insanlarla konuş. İpler kendiliğinden gerilir.'
+@@Saf6e6bb
+'Bu ülkede hâlâ hâkim var demek.'
+@@S28d85f2
+'Helal olsun, ilk kez bir karara sevindim.'
+@@S11370ae
+'Kanun da vicdan da yerini buldu.'
+@@Se1bdbde
+'Bunu çerçeveletip asacağım.'
+@@S8571815
+'Bu mu adalet? Ayıp.'
+@@Saf9506d
+'Telefon nereden geldi acaba?'
+@@Sb25229d
+'Kararı kim yazdı, onu merak ediyorum.'
+@@S5d822ea
+'Hâkimin adını unutmayacağız.'
+@@S35067f9
+'Haberler'
+@@Sa46b7cd
+'Kuşbakışı'
+@@Sd848d14
+'Ada\'nın çizimleri'
+@@Sb3d8271
+'Kişiler'
+@@S0f9ab92
+'Pano'
+@@S13cd290
+`<div class="phone hub" role="dialog" aria-label="Telefon"><div class="ph-in"><div class="ph-sb"><span>${dayDate(G.day).day}</span><span>%${Math.max(9, 78 - G.day * 7)}</span></div><div class="hub-b"></div><button class="hub-x">Telefonu bırak</button></div></div>`
+@@Se40c685
+`<div class="hub-w">${dayDate(G.day).s}<b>${CITY}</b></div><div class="hub-g">${apps.map(a => `<button data-app="${a[0]}"><i style="background:${a[3]}">${ICON[a[2]]}</i><span>${a[1]}</span></button>`).join('')}</div>`
+@@S8cf9523
+`<div class="hub-m"><div class="hub-av">${c.av || (c.icon ? ICON[c.icon] : c.name[0])}</div><div><b>${c.name}</b><small>${x.day}. gün</small>${x.msgs.map(t => `<p>${fmt(t)}</p>`).join('')}${x.reply ? `<p class="me">${fmt(x.reply)}</p>` : ''}</div></div>`
+@@S41dd831
+'<p class="hub-e">Mesaj yok.</p>'
+@@S4bd1b6a
+`<div class="hub-n"><small>${x.day}. gün · ${x.kick || 'Adliye'}</small><b>${x.head}</b></div>`
+@@S8d4de20
+'<p class="hub-e">Henüz gazete çıkmadı.</p>'
+@@S3151e2d
+`<div class="red"><span>Çark\'a borç (faizli)</span><b>${TL(G.borc)}</b></div>`
+@@S40acd87
+'<p class="hub-w2">İcra uyarısı aktif.</p>'
+@@S344b93b
+'Soruşturma geçiren hâkim hâlâ dava bakıyor. Bu nasıl iş?'
+@@Sa434807
+'<p class="hub-e">Henüz kimse senden bahsetmiyor.</p>'
+@@S6d483b3
+`<div class="hub-gal">${ADA_ART.map((a, i) => { const open = G.day >= a.day && (a.day === 1 || G.m.aile >= 35); return `<figure class="${open ? '' : 'lk'}">${open ? a.svg() : '<div class="lkx">Ada henüz çizmedi</div>'}<figcaption>${open ? fmt(a.t) : a.day + '. günden sonra'}</figcaption></figure>`; }).join('')}</div>`
+@@Sf70424d
+`<figure class="${open ? '' : 'lk'}">${open ? a.svg() : '<div class="lkx">Ada henüz çizmedi</div>'}<figcaption>${open ? fmt(a.t) : a.day + '. günden sonra'}</figcaption></figure>`
+@@S375c5ed
+'<div class="lkx">Ada henüz çizmedi</div>'
+@@S1f72d76
+'. günden sonra'
+@@S492ad83
+'BİZ'
+@@S0c08965
+`<circle cx="100" cy="16" r="9" fill="#f2c23a"/><path d="M14 60V44L28 32L42 44V60Z" fill="#4a7ac9"/><path d="M11 45L28 30L45 45" stroke="#d24a3a" stroke-width="3" fill="none"/>${fig(62, 60, 1)}${fig(78, 61, .95)}${fig(92, 64, .7)}<text x="8" y="82" font-size="11" font-weight="700" fill="#c24a6a" font-family="InterH,sans-serif">BİZ</text>`
+@@S97c0153
+'Hâkim {ebv}'
+@@Sc935ac8
+'Kar yağdı'
+@@S92dc98b
+'Yeni yıl'
+@@S6d40a0f
+'{ebv} ve ben'
+@@S35076e6
+`${g.flags.photo ? 'Fotoğrafların hâlâ bende. ' : ''}${g.borc >= 40 ? `Necmi\'ye ${TL(g.borc)} borcun var. ` : ''}${g.flags.bribes ? 'Zarfların da kayıtlı. ' : ''}Ilgaz dosyasında doğru tarafta dur. Gerisini unuturuz.`
+@@S7a1b705
+'Fotoğrafların hâlâ bende. '
+@@S616707c
+`Necmi\'ye ${TL(g.borc)} borcun var. `
+@@Sdc98aef
+'Zarfların da kayıtlı. '
+@@S065770f
+'Telefon ekranı karardı. İçinde bir şey de karardı.'
+@@Saa38442
+'Bana bir daha yazma'
+@@S27cf716
+'Yanıt gelmedi. Ertesi sabah kapının önünde kimse yoktu. Bu daha da korkutucuydu.'
+@@S8713426
+'Son gece'
+@@Se1f73ec
+'Bu gece. Lale\'nin üst katı. Yalnız gel.'
+@@S292dcf5
+'Bilinmeyen Numara. Haftalardır sana yazan, seni arayan, “rica” eden ses. Bu kez bir adres veriyor.'
+@@S39ea3cc
+'Panodaki ipleri düşünüyorsun. Hepsi aynı masaya çıkıyordu. Belki de o masaya oturmanın vakti geldi.'
+@@Sb1e2279
+'Elinde birkaç kopuk ip var, hepsi bu. Yine de gidiyorsun.'
+@@S55ab50e
+'Lale · üst kat'
+@@Sb90cadf
+'Sayın Başkan. Buyurun, sizi bekliyorlar.'
+@@Sac875a0
+'Kapı açılıyor. Deri koltukta, elinde aynı telefonla, biri oturuyor.'
+@@S8d6fbdf
+'Otur. Şaşırmış gibi yapma; yemeklerde telefonumu hep ters çeviriyordum.'
+@@S7dfbac2
+'Kurul\'da, emniyette, bu şehrin büyük ailelerinde... Her yerde biraz ben varım. Çark dönsün diye.'
+@@S84c222e
+'Zarfları ben getiriyordum, mesajları da ben atıyordum. Avukatlık, Sayın Başkan, iletişim sanatıdır.'
+@@Sc0d80d1
+'Erbil, Sezer, Karahan... Hepsi müvekkilim. Paraları bu katta, bu masada temizleniyor.'
+@@S32abe97
+'Bilinmeyen numara bendim. Baskını da ben sızdırdım. Şaşırdın mı?'
+@@S0864807
+'Polis maaşıyla bu şehirde yaşanmıyor, Başkan. Senin maaşınla da yaşanmıyor; biliyorum.'
+@@S11e5130
+'Önce bir şey göstereyim.'
+@@S92b837e
+'Masaya eski, kahverengi bir defter bırakıyor. Kenarları yıpranmış.'
+@@S57539e0
+'Hamdi Bey\'in defteri. Yirmi yıl önce mülakatında en sağda oturan adam. Bugün Kurul\'da; yarın daha yukarıda.'
+@@S0b0bb19
+`Sayfayı çeviriyor. Adının yanında, solmuş mürekkeple tek kelime: “${G.exam.word}”`
+@@S864ecc6
+'Seni o gün biz geçirdik. Borç faiziyle büyür, Başkan.'
+@@S197174f
+'Seni o gün seçmedik ama elemedik de. İzledik. Yirmi yıl.'
+@@S26b72be
+'Ilgaz dosyası bitmeyecek, çünkü paranın ucu bu odaya çıkıyor. Bunu sen de gördün.'
+@@S254ffd2
+'Teklifim basit: Bizimle çalış. Haftada 150 bin. Kademen, terfin, Ada\'nın okulu... hepsi halledilir.'
+@@Sf258432
+'fotoğrafların'
+@@S24474e3
+'aldığın zarflar'
+@@S193284f
+`Reddedersen ${lev.join(', ')} yarın sabah müfettişin masasında olur. Bunu da bil.`
+@@Sc6e02a2
+'Savcılığa git'
+@@S66750d7
+'Elinde yeterli kanıt yok'
+@@Sf4f3b52
+'Kendi zarfların da dosyada; olsun'
+@@Sea75534
+'Panodaki her şeyi anlat'
+@@S21948e9
+'Her şeyi Cem\'e ver'
+@@S1d4b05a
+'Cem cezaevinde; senin kararınla'
+@@S93c6342
+'Haber için yeterli değil'
+@@S35a552a
+'Yarın manşet olsun'
+@@S302b040
+'Sus ve çık'
+@@S54f509f
+'Hiçbir şey görmedin'
+@@Sea7ff9e
+'Elini sık'
+@@Sae5721b
+'Çark\'ın bir dişlisi ol'
+@@Sac0e986
+'Teklif masada. Telefon masada. Ne yapacaksın?'
+@@S6866c48
+'Sabaha karşı adliye. Nöbetçi savcının odasında ışık yanıyor.'
+@@S77654c4
+'Başkanım? Bu saatte... Oturun, anlatın.'
+@@Sb55009f
+'Anlatıyorsun. Panodaki her ip, her zarf, her mesaj. Defterdeki o tek kelime dahil.'
+@@S7ab8a22
+'Bu dosyayı ben alırım. Kimseye vermem. Şafakta Lale\'nin kapısındayız.'
+@@S584093e
+'Çark kırıldı'
+@@Sec1c54d
+`Lale\'ye şafak operasyonu: ${nm} gözaltında`
+@@S601d6e6
+'Bir hâkimin savcılığa verdiği ifadeyle başlayan operasyonda kulübün alt katındaki kumarhane mühürlendi.\nErbil, Sezer ve Karahan ailelerine bağlı şirketlere de el konuldu.'
+@@Sd23385a
+'Şehir Postası özel'
+@@S2859495
+'Çark\'ın sırları'
+@@Sa9b6fc5
+`Cem Arslan yazdı: Bilinmeyen numaranın sahibi ${nm}`
+@@S67ec80d
+'Gazetemizin ulaştığı belgeler, şehrin büyük ailelerinin parasının Lale\'nin alt katında aklandığını ortaya koyuyor.\nİsmi açıklanmayan bir hâkim “kaynak” olarak gösteriliyor.'
+@@Sa271196
+'Lale\'de yılbaşı partisi'
+@@Se49c13c
+'Gece kulübünün sahibi Necmi Turan: “Bu şehir eğlenmeyi hak ediyor”'
+@@S75a5b75
+'Sahil\'deki Lale kulübü yeni yıl kutlamalarının adresi oldu.\nKulübün alt katına dair iddialar ise yine yanıtsız kaldı.'
+@@S7e2d872
+'Kurul\'dan yeni atamalar'
+@@Se18b3b9
+'4. Ceza\'nın başkanı da terfi edenler arasında'
+@@S2535a48
+'Kurul\'un son kararnamesinde Boğazkent\'ten birçok isim üst görevlere taşındı.\nKararname hakkında açıklama yapılmadı.'
+@@Sd75a893
+'Kalkıyorsun. Telefonunu masaya, onun telefonunun yanına koyuyorsun. Ekranda bir kayıt simgesi yanıyor.'
+@@Se34f383
+'Merdivenleri inerken Necmi\'nin yüzündeki gülümseme yok.'
+@@S154e7a8
+'Üç gün sonra şafak operasyonu. Bir hafta sonra iddianame. Ve dosya... senin masanda.'
+@@S204f5ec
+'Gülümseyip çıkıyorsun. Arabada Cem\'e tek kelime yazıyorsun: “Gel.”'
+@@Sfc4cb22
+'Manşetten iki gün sonra savcılık harekete geçmek zorunda kaldı. Dosya senin mahkemene düştü.'
+@@S4bd6d49
+'Akıllı insan. Biliyordum.'
+@@S6c3e526
+'Merdivenler yine aşağı iniyor. Sen yukarı çıkmak istiyordun.'
+@@S22a27e6
+'Elini sıkıyorsun. Sıcak bir el. Necmi kapıda kadeh kaldırıyor.'
+@@Sa2d2093
+'Hoş geldin. Pazartesiden itibaren bazı dosyalar sana işaretli gelecek.'
+@@Sd621940
+'Çark Kırıldı'
+@@S485d1fb
+'Savcılığa gittin'
+@@Sdef36d1
+'Üç gün boyunca ifade verdin. Panodaki her ip bir dosyaya, her dosya bir operasyona dönüştü. Lale mühürlendi; büyük aileler ilk kez avukatlarıyla değil, kelepçeyle adliyeye girdi. Ilgaz dosyası mı? O hâlâ sürüyor. Ama artık paranın nereye gittiğini herkes biliyor.'
+@@Sc9a2f72
+'Çark Kırıldı, Sen de'
+@@Sc650368
+'Savcılığa gittin, kendi zarflarınla'
+@@S294d8f4
+'Her şeyi anlattın; kendi zarflarını, borcunu, fotoğraflarını da. Çark kırıldı, Lale mühürlendi. Sen de meslekten ihraç edildin. Deniz mahkeme koridorunda elini tuttu: “Yanlış yaptın. Ama sonunda doğruyu yaptın.” Bazen ikisi aynı insanda olur.'
+@@Se356dfa
+'Manşet'
+@@Scc1d913
+'Her şeyi Cem\'e verdin'
+@@S9f5fa15
+'Ertesi sabah bütün şehir aynı manşeti okudu. Kaynağın adı yazılmadı, ama Kurul kimin olduğunu bildi: Bir hafta sonra uzak bir ilçeye atandın. Valizini toplarken Cem aradı: “Üç gazete daha yazdı. Artık durduramazlar.” Haklıydı.'
+@@S356e166
+'Sessizlik'
+@@S554ad87
+'Sustun'
+@@S3af23de
+'Hiçbir şey olmadı. Çark dönmeye devam etti, Ilgaz tutuklu kaldı, Necmi yılbaşında yine kadeh kaldırdı. Her ayın ilk günü bilinmeyen bir numaradan tek kelimelik bir mesaj geliyor: “Teşekkürler.” Hiç yanıt vermiyorsun. Ama silmiyorsun da.'
+@@S0f157c2
+'Çarkın Dişlisi'
+@@S70d13dd
+'Elini sıktın'
+@@Sfa619ac
+'Kasa doldu, kademe atladın, Ada özel okula geçti. Dosyalar masana önceden işaretlenmiş geliyor; sen yalnızca imzalıyorsun. Bir gün Ada sordu: “Hâkimler kötü insanları mı cezalandırır?” Bu kez cevap veremedin.'
+@@F1a88795
+Bağlantılar panosu
+@@F52270fb
+Bağlantılar
+@@Fa41c69f
+Vadesiz hesap
+@@F24abb8f
+Kira
+@@F2243145
+Faturalar
+@@F47c8229
+Mutfak
+@@F4f26c79
+Okul servisi
+@@Fbdbe408
+Kredi taksiti
+@@F65b58d1
+Çark\'a borç (faizli)
+@@F529b406
+İcra uyarısı aktif.

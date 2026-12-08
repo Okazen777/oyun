@@ -1,0 +1,1294 @@
+@@S7eb86a8
+'Defendant · courier, 23'
+@@Sdd1a03f
+'Victim · retired seamstress, 71'
+@@S6da7f1c
+'Defendant · junior doctor, 29'
+@@S2d4a1b6
+'Intervening party · son of the patient who died'
+@@S41e004f
+'Defendant · site supervisor, 35'
+@@S3c01be2
+'Victim · retired teacher, 82'
+@@S4ef9c16
+'Defendant · social media influencer, 27'
+@@S9ac127c
+'Defendant · club president, 58'
+@@Se1b48dd
+'Intervening party · referee, 24'
+@@S4f7bf28
+'My Mother\'s Voice'
+@@Se4c768e
+'Aggravated fraud (PC 158/1-f)'
+@@S7552888
+'Tarkan Yel, 23, courier'
+@@Sb213fab
+'Cevriye Aktaş, 71'
+@@Sda924b9
+'₺340k, cash'
+@@Sf348a96
+'Method'
+@@S1e28ab4
+'A voice cloned with AI'
+@@S87cbe0a
+'Someone called Cevriye Aktaş “in her son\'s voice”, said he\'d had an accident and needed money urgently. A young courier came to the door and collected ₺340k. That courier is defendant Tarkan Yel. The voice was generated with AI; the callers have still not been found.'
+@@S3813869
+'The elderly are targets'
+@@S8de4b58
+'Message records'
+@@S0147980
+'The money wasn\'t found'
+@@S9b87426
+'Tarkan knew what he was carrying. After the first delivery he texted “this is a scam, isn\'t it”, was told “don\'t ask, take your cut”, and kept going.'
+@@S544d1ae
+'Case no. 2026/287. Detained defendant Tarkan Yel and his counsel Elif Yalçın are present. The victim, Cevriye Aktaş, is in the courtroom.'
+@@Sa135d6e
+'Mrs Cevriye holds her handbag in her lap with both hands. As if she\'ll never hand anything to anyone again.'
+@@Sa0871b9
+'The defendant is the street-level hand of a network run from abroad. A machine faked the voice; the defendant took the money.'
+@@S50e9a47
+'My client thought it was a delivery job. He\'s not the one who held the phone or faked the voice.'
+@@S8b88c5d
+'There was an ad online, Your Honour: “Document delivery, 15 thousand a day.” They gave me an address, I picked up the package, I dropped it off.'
+@@Scd5c11c
+'I didn\'t know there was money in the package.'
+@@S3e787dd
+'How many deliveries did you make?'
+@@Se12180e
+'...Seven. Maybe eight.'
+@@S00ae811
+'Seven elderly people\'s doors. Seven “documents”.'
+@@S7ac7e68
+'The defendant made at least seven deliveries.'
+@@Sfe2c057
+'How old were the people you collected from?'
+@@S90e9545
+'They were all... old. They were all crying.'
+@@S6749415
+'Everyone he collected from was elderly and crying.'
+@@S1b1b415
+'It was my son\'s voice, Your Honour. Even the way he says “Mum”. He was crying. He\'d had an accident, hurt someone...'
+@@Sde30fa3
+'Forty years I worked as a seamstress. I earned every penny at the sewing machine. This boy came to the door. He was a very polite boy.'
+@@S7d54628
+'The victim thought the voice was her son\'s; the money was forty years\' savings.'
+@@S95137df
+'Phone examination'
+@@Sea804b7
+'The defendant\'s messages'
+@@S1b66946
+'Employer (unregistered number)'
+@@S25cc414
+'Address: 14 Rose St. Tell the old lady “I\'m your son\'s friend”.'
+@@S28c88d9
+'isn\'t this a scam bro'
+@@S10bc649
+'Don\'t ask. Take your cut. Ask questions and the job\'s over.'
+@@Scad226e
+'“Isn\'t this a scam bro.” Written before the first delivery.'
+@@S83f2803
+'Your Honour, my client was frightened...'
+@@S737d1b7
+'Messages: before the first delivery the defendant asked if it was a scam, then carried on.'
+@@Saf3abf1
+'Expert: voice analysis'
+@@S76422d7
+'Call recording'
+@@S842456b
+'EXPERT REPORT · VOICE ANALYSIS'
+@@Sf77d996
+'Call recording, 21.10.2026'
+@@Sdd673a5
+'The voice is assessed as AI-generated with 97% probability.'
+@@S60510ea
+'The call was made from an internet line originating abroad.'
+@@Sa1f29bd
+'There is no similarity between the defendant\'s voice and the voice on the recording.'
+@@S89c6a0f
+'Tarkan didn\'t make the voice. But he took the money.'
+@@S3053758
+'The voice is synthetic; the defendant isn\'t the caller.'
+@@S1c5bba3
+'Payment records'
+@@S4dc7f0a
+'The defendant\'s account'
+@@Sc4216e9
+'ACCOUNT ACTIVITY · T. YEL'
+@@S1ff64a2
+'October 2026'
+@@S0adf7b2
+'8 separate crypto deposits: ₺118,000 in total'
+@@S48f63b6
+'The day after each delivery'
+@@S1730569
+'Total account activity over the previous six months: ₺9,400'
+@@S9ec792f
+'Money came in after every delivery. Courier work has never paid this well.'
+@@S42483c0
+'The defendant was paid the day after each delivery.'
+@@S2e3861c
+'Public: an exemplary sentence for the sake of the elderly'
+@@S51100ea
+'Pensioners\' associations shared the verdict: “Call before you open the door.”'
+@@S0bf6c45
+'Comments poured in: “Going easy on scammers.”'
+@@Sde05e52
+'The defendant asked, got his answer and carried on. This is fraud committed knowingly.'
+@@S44c40ab
+'My client is a pawn. The real culprits are laughing abroad. At the very least, let the verdict be for aiding.'
+@@S353d885
+'Mrs Cevriye... I\'m sorry. I really am.'
+@@S6954fd1
+'Conviction: participation in fraud'
+@@Sd22418a
+'That defendant Tarkan Yel be SENTENCED TO 4 YEARS 2 MONTHS IN PRISON under PC 158/1-f,'
+@@S3d3754c
+'Conviction: accessory'
+@@S3d15a7b
+'2 years 1 month in prison'
+@@S2565b7e
+'That defendant Tarkan Yel be SENTENCED TO 2 YEARS 1 MONTH IN PRISON as an accessory under PC 158/1-f and 39,'
+@@S0b098ee
+'That defendant Tarkan Yel be ACQUITTED, it not being established that he committed the offence charged,'
+@@Sfdda49e
+'The messages clearly showed intent.'
+@@Sebb6ca0
+'A full sentence was given without intent being proven.'
+@@S650e0e7
+'The evidence wasn\'t enough even for aiding.'
+@@S147cd0c
+'Acquittal in the voice scam'
+@@S9e2c7f4
+'Courier said “I didn\'t know”, and the court was convinced'
+@@Sce60566
+'The courier for the network that took ₺340k from a 71-year-old woman using an AI-cloned voice has been acquitted.\nPensioners\' associations reacted angrily.'
+@@Sc658b6a
+'Prison for the fake voice\'s courier'
+@@S9858869
+'4 years 2 months: “He asked, he found out, he kept going”'
+@@S590b389
+'2 years 1 month: the court said “accessory”'
+@@S93b0433
+'Tarkan Yel, courier for the network that phoned elderly people with cloned voices of their children, has been sentenced.\nThe court highlighted the message in which the defendant asked, before his first delivery, “isn\'t this a scam”.'
+@@S2569a49
+'Mrs Cevriye hugs her handbag. Tarkan leaves without looking at anyone.'
+@@S61c584b
+'I don\'t want my money any more. Just let him never knock on anyone\'s mother\'s door again.'
+@@Sb8ab061
+'Tarkan bows his head.'
+@@Sf41251c
+'A year later Tarkan was caught again in another city, doing the same job.'
+@@S27cca52
+'The money was never found. Mrs Cevriye\'s neighbours bought her a sewing machine.'
+@@S8873c39
+'Accessory, 2 years 1 month'
+@@S745d0a6
+'36 Hours'
+@@S648fca0
+'Dr Sena Korkmaz, 29'
+@@Sbc30dc2
+'Place'
+@@Sd0e32c6
+'Boğazkent State Hospital, A&E'
+@@S8bb258f
+'Not detained'
+@@Seafbf47
+'The junior doctor on duty in A&E prescribed heart patient Hüsnü Demirel ten times the dose of a drug; the patient died two hours later. The doctor says she had been on duty for 34 hours straight at the time.'
+@@S5240a81
+'Health workers are split'
+@@Se84e6b3
+'Fault report'
+@@Sfe81006
+'The Ministry is watching'
+@@Sbc1fc3a
+'The dosing error was real, and it was written over Sena\'s signature. But the chief physician had changed the rota himself, piling two doctors\' work onto one.'
+@@Sbd13888
+'Case no. 2026/302. Defendant Dr Sena Korkmaz and her counsel Elif Yalçın are present. İlker Demirel, son of the late Hüsnü Demirel, is present as an intervening party.'
+@@Sf890cb5
+'On one side of the courtroom, a crowd in white coats; on the other, the Demirel family. Two metres of empty space between them.'
+@@S359a577
+'A doctor prescribed a drug at ten times the dose and a patient died. Exhaustion doesn\'t erase negligence.'
+@@S100d45c
+'It doesn\'t. But whose negligence? There\'s one more person who should be in this courtroom: the chief physician.'
+@@Sf7fd99f
+'I made the mistake. I wrote one zero too many. I don\'t deny it.'
+@@S1822115
+'That night I was the only doctor in A&E. There were sixty-two patients. It was five in the morning, my thirty-fourth hour.'
+@@S7b46cf9
+'Why were you the only doctor?'
+@@Sb4e3891
+'There were two of us on the rota. The day before, the chief physician moved my colleague to outpatients. “You\'ll manage,” he said.'
+@@Sa064402
+'The rota was changed at the last minute by the chief physician.'
+@@Sa75dcf1
+'My father walked into that hospital. On his own two feet. He told me, “Put the kettle on, I\'ll be back.”'
+@@S6ff59a6
+'She was tired. We\'re all tired. I drive a taxi, I work twelve hours. I haven\'t killed anyone.'
+@@S9e7d9ca
+'The intervening party wants a heavy sentence.'
+@@S4986929
+'Duty rota'
+@@S82340b1
+'A&E, November'
+@@S2211697
+'DUTY ROTA · ACCIDENT & EMERGENCY'
+@@Sec8888e
+'14–15 November 2026'
+@@S82f0b35
+'Planned: Dr S. Korkmaz + Dr A. Kaya'
+@@S838eeae
+'Change (handwritten): “Dr Kaya to outpatients. — Chief Physician”'
+@@S11dc9d2
+'Dr Korkmaz\'s continuous shift: 36 hours'
+@@S1389826
+'One handwritten line. One doctor fewer, one signature left.'
+@@S993b53e
+'The chief physician pulled the second doctor at the last minute; the defendant worked 36 hours straight.'
+@@S876c265
+'Expert: fault report'
+@@S99aa1ea
+'Forensic Medicine'
+@@Seb3ed2d
+'FORENSIC MEDICINE · FAULT REPORT'
+@@S2657e05
+'File 2026/302'
+@@Sb76b44b
+'Death was caused by a heart rhythm disorder due to an overdose of the drug.'
+@@S902e164
+'Dr S. Korkmaz: 2/8 at fault.'
+@@S5e950d7
+'Hospital management (rota and staffing): 6/8 at fault.'
+@@S18526f1
+'The doctor is at fault, but most of the fault sits at another desk.'
+@@S02b1e03
+'Forensics: the doctor 2/8 at fault, hospital management 6/8.'
+@@Se637315
+'Your Honour. Dragging hospital management into this file would damage the health system.'
+@@S8d17789
+'A doctor\'s error is a doctor\'s error.'
+@@Sf87a908
+'Upstairs: keep management out of the file'
+@@S296bba6
+'The Ministry is pleased the file closed “quietly”.'
+@@S26bc0fd
+'The criminal referral of the chief physician has been noted at the Ministry.'
+@@S1501597
+'Whatever the share of fault, there is fault. I ask that the defendant be punished.'
+@@Sfdca760
+'Exhaustion has a signature too: the chief physician\'s handwriting. We ask for a deferred verdict for my client.'
+@@S24e135a
+'I apologise to Mr Hüsnü\'s family. Every night I see that zero.'
+@@S1134bb6
+'That defendant Sena Korkmaz be SENTENCED TO 2 YEARS IN PRISON under PC 85/1,'
+@@S1faec90
+'Conviction, deferred verdict + criminal referral of the chief physician'
+@@S37ad1e7
+'The share of fault is weighed, management is questioned'
+@@S7e96bf9
+'The chief physician\'s role isn\'t in the file yet'
+@@S3ad0cbb
+'That defendant Sena Korkmaz be sentenced to 10 months in prison under PC 85/1, that THE VERDICT BE DEFERRED under CCP 231, and that the hospital\'s chief physician be REFERRED TO THE PROSECUTOR,'
+@@S64ec278
+'The system is guilty, not the doctor'
+@@S72aedf9
+'That defendant Sena Korkmaz be ACQUITTED,'
+@@S00acffb
+'Even with a low share, the doctor was at fault; the acquittal was overturned.'
+@@S20ee266
+'“Exhaustion has a signature too”'
+@@S6a5d148
+'Deferred verdict for junior doctor, chief physician referred to prosecutor'
+@@S2a1fff0
+'The court accepted the fault of the junior doctor who had worked a 36-hour shift but deferred the verdict.\nThe chief physician who changed the rota was referred to the prosecutor. Health workers applauded the verdict.'
+@@S1937d93
+'2 years in prison for junior doctor'
+@@S699f04d
+'Demirel family: “Justice was done”'
+@@S0574cfe
+'The junior doctor who prescribed ten times the dose in A&E received 2 years in prison.\nAfter the verdict, health unions staged a sit-in in white coats outside the courthouse.'
+@@S335bb21
+'Acquittal in the dosing error case'
+@@S2620d7f
+'Breach of trust'
+@@S13c7287
+'1 year 6 months, suspended on condition of repayment'
+@@S7fca3d4
+'That defendant Başak Er be SENTENCED TO 1 YEAR 6 MONTHS IN PRISON under PC 155, the sentence SUSPENDED on condition that the loss is made good,'
+@@S4c94709
+'That defendant Başak Er be ACQUITTED,'
+@@Sd780c84
+'The bank records and the stream transcript were clear.'
+@@S4d18ae3
+'A verdict of aggravated fraud was given without intent to deceive being proven.'
+@@S36fcad4
+'She lied knowingly on the stream; that goes beyond breach of trust. It was fraud.'
+@@Sab621b3
+'The evidence was insufficient.'
+@@S8eb715e
+'Prison for influencer who bought a car with flood money'
+@@S84cb7ad
+'4 years 2 months for Başak Er: “She invested people\'s consciences at a car dealership”'
+@@S7c31418
+'Social media influencer Başak Er, who raised ₺3.2 million in donations after the flood, has been convicted of aggravated fraud.\nYukarıköy\'s headman: “The twelve families in containers watched this verdict.”'
+@@Scdbeb86
+'Suspended sentence for influencer'
+@@Sfd7232f
+'Başak Er won\'t go to prison if she pays the money back'
+@@S760096a
+'In the donation campaign case, the court convicted for breach of trust.\nSocial media was split on the verdict.'
+@@Sd477ee8
+'Acquittal in the donation case'
+@@Sdb666fd
+'Başak Er says thank you on a live stream'
+@@Sc8468d8
+'The influencer who delivered an eighth of the money she raised for the flood zone has been acquitted.\nThat same evening she announced a new campaign.'
+@@Sa76b3d5
+'One of the young people in the back row holds up a phone: “Acquitted!” Başak smiles.'
+@@S6ec83ee
+'My followers won\'t abandon me.'
+@@S4e3ff8b
+'One by one, the phones in the back row go down.'
+@@S75e1071
+'The money was paid back; permanent homes were built in Yukarıköy. A year later Başak\'s account was back: “My story of getting out of prison.”'
+@@S770e11d
+'The money was paid back in instalments. The families in the containers spent the winter in the containers again.'
+@@S8c36e23
+'The verdict was overturned. At retrial Başak was convicted; the money was never found.'
+@@Sbcade81
+'Breach of trust, suspended'
+@@Sd7e162e
+'The Referee'
+@@S1a71edb
+'Intentional injury (PC 86), violence in sport'
+@@S6dd1a41
+'Nihat Kara, president of Boğazkent Youth Sports'
+@@Sa89a10b
+'Intervening party'
+@@S0dcc718
+'Ezgi Demir, referee, 24'
+@@Sb969a95
+'Amateur league, 89th minute'
+@@S9889e86
+'Footage'
+@@S9057491
+'Video from the stands: 4 million views'
+@@Sf5ad7b7
+'After a penalty was given in the 89th minute of an amateur league match, club president Nihat Kara ran onto the pitch and punched referee Ezgi Demir. The footage was watched across the country. The president is a provincial councillor, close to the ruling party.'
+@@S4e791e1
+'#EzgiIsNotAlone'
+@@Se081e54
+'Provincial councillor'
+@@S48f0aff
+'Video'
+@@S85ceb8d
+'After the penalty decision, Nihat Kara ran onto the pitch and punched Ezgi. There was no provocation; Ezgi hadn\'t said a word.'
+@@S6768a57
+'Case no. 2026/326. Defendant Nihat Kara and his counsel Murat Tekin are present. Intervening party, referee Ezgi Demir, is present.'
+@@S961dc95
+'There\'s still a yellow shadow under Ezgi\'s left eye. Young women in referee shirts sit in the back rows.'
+@@S6e45180
+'A club president punched a referee on the pitch because he didn\'t like her decision. Four million people watched.'
+@@S6973543
+'Your Honour, the tension of the match, the pressure from the stands... My client was provoked. The referee insulted him.'
+@@S48f15d2
+'I\'ve given this club thirty years. That was never a penalty. Everyone saw it.'
+@@S9c604ec
+'The lady said something to me. And I... my hand just went. I regret it, of course.'
+@@Sbdaebd9
+'What did the referee say to you?'
+@@Sd042dc3
+'Well... she said “Get off the pitch.” Her tone was bad.'
+@@S8ee0106
+'“Get off the pitch.” The most ordinary sentence a referee can say.'
+@@Sc462bdd
+'The words the defendant calls an “insult”: “Get off the pitch.”'
+@@Sd045740
+'The penalty was correct; you can see it on the video. The president came running. I said “get off the pitch”. Then I was on the ground.'
+@@Sbe658e6
+'My twelve-year-old sister was at the match that day. She was in the stands.'
+@@S33f9652
+'Referee: all she said was “get off the pitch”; her sister was in the stands.'
+@@S54b2ca8
+'Video from the stands'
+@@S841c4bd
+'4 million views'
+@@S9804a0a
+'89:12 The referee points to the penalty spot.'
+@@S3993f63
+'89:20 The defendant runs onto the pitch from the touchline.'
+@@S78707a8
+'89:27 The referee raises her hand and points off the pitch.'
+@@S5072dab
+'89:29 The defendant punches the referee in the face.'
+@@Sd0f78bf
+'Seventeen seconds. A run, a hand signal, a punch. No insult in between.'
+@@S9f709a9
+'Video: no insult; the defendant runs over and punches.'
+@@S13c87ff
+'Forensic report'
+@@Sb0b2506
+'The intervening party\'s injuries'
+@@S7bf5dbf
+'FORENSIC REPORT'
+@@Sf0dbc0c
+'E. Demir'
+@@S168f1e9
+'Bruising around the left eye, a fractured cheekbone.'
+@@S776d468
+'The injury cannot be treated with simple medical care.'
+@@S132aa8a
+'A fractured cheekbone. Not just a hand that “went”.'
+@@S61be86e
+'Forensics: fractured cheekbone; can\'t be treated with simple care.'
+@@S57e6871
+'Your Honour. Mr Nihat is an important name on the provincial council. A moment of anger.'
+@@S2516aa6
+'A fine would keep everyone happy.'
+@@S34e4542
+'Upstairs: a fine'
+@@S4330be3
+'The provincial party organisation sends its thanks.'
+@@Sa2541af
+'Nihat Kara\'s party colleagues called you “a harsh judge”.'
+@@S6fe1835
+'Public: #EzgiIsNotAlone'
+@@S4ab1ecc
+'Women referees celebrated the verdict with banners on the pitch.'
+@@S0e94b33
+'The hashtag “A fine for the president, bandages for the referee” is trending.'
+@@Sfcd960c
+'There was no provocation, and the remorse came later. I ask that the defendant be punished and banned from sporting events.'
+@@S53b5b70
+'My client regrets it. We ask that it be converted to a fine.'
+@@See26c4c
+'I\'ll be back on the pitch. As long as my sister isn\'t scared in the stands.'
+@@S685324e
+'Conviction + stadium ban'
+@@Sa3c65be
+'2 years 6 months in prison, 2-year stadium ban'
+@@S1f9de8f
+'That defendant Nihat Kara be SENTENCED TO 2 YEARS 6 MONTHS IN PRISON under PC 86, and BANNED FROM ATTENDING SPORTING EVENTS FOR 2 YEARS,'
+@@S3d5d780
+'With a provocation reduction, ₺60k'
+@@S7146119
+'That defendant Nihat Kara be PUNISHED WITH A JUDICIAL FINE OF ₺60,000, with a provocation reduction applied,'
+@@S930ce23
+'That defendant Nihat Kara be ACQUITTED,'
+@@Sdfb6d26
+'There was no provocation; the reduction was wrongly applied.'
+@@S231472a
+'The video and the report were clear.'
+@@S45e599d
+'Prison for the president who punched a referee'
+@@S64f17e7
+'2 years 6 months and a stadium ban for Nihat Kara'
+@@Sc560aa4
+'The club president who punched referee Ezgi Demir in an amateur league match has been sentenced to prison.\nThe court rejected the “provocation” defence on the strength of the video.'
+@@S311742b
+'The price of punching a referee: ₺60k'
+@@S374dfa0
+'Acquittal for the punch'
+@@S40d5e37
+'President Nihat Kara was back in the stands the next day'
+@@S1d4eb22
+'Court did not find intent proven'
+@@S07434bb
+'The club president who punched referee Ezgi Demir '
+@@Sf139ac7
+'got off with a fine.'
+@@S70a5496
+'has been acquitted.'
+@@S411682b
+'\nThat weekend, women referees blew the whistle one minute late in every match.'
+@@Sf1339d5
+'The women in referee shirts in the back row stand up. None of them applaud; they just stand.'
+@@S1a61af3
+'Thank you.'
+@@S7dba337
+'Thank God. Our kids in the stands are waiting!'
+@@S4380ab0
+'Ezgi doesn\'t get up. She just touches the spot under her left eye.'
+@@Sf3c3e01
+'Two years later Ezgi Demir was refereeing in the professional league. Her sister signed up for a referee course too.'
+@@Sc9526a6
+'Ezgi gave up refereeing. Nihat Kara was re-elected to the provincial council.'
+@@S91653db
+'The “my mother\'s voice” case'
+@@S314f922
+'The courier for the network that swindled elderly people with an AI-cloned voice faces the judge.'
+@@S5f7dd2a
+'The 36-hour shift case'
+@@S34cd7d7
+'The junior doctor whose dosing error led to a patient\'s death goes on trial. Health workers at the courthouse.'
+@@S776119a
+'The last tenant case'
+@@S7291640
+'The site supervisor who had an 82-year-old tenant\'s door broken down in a redevelopment zone faces the judge.'
+@@Scc379f4
+'The donation influencer case'
+@@S2d627f6
+'The influencer who raised 3.2 million for the flood and delivered 410 thousand goes on trial.'
+@@Se6f1e9c
+'The referee punch case'
+@@S429dd6a
+'The club president who punched a woman referee in an amateur league match faces the judge.'
+@@S8da87d8
+'The Rental Listing'
+@@S5369d9b
+'Fraud · PC 157'
+@@S04525a7
+`The defendant advertised a flat they didn\'t own for rent online and took deposits totalling ${gTL(amt)} from ${gRI(3, 9)} people.`
+@@S783aaa4
+'The land registry and bank account point to the defendant.'
+@@See57021
+'Defence: “It\'s my flatmate\'s place, he knew.”'
+@@S6a1cbd1
+`The victim sent a ${gTL(amt)} deposit for a rental listing online.`
+@@S24a6d25
+'The account the money went to is the defendant\'s; the defendant says they “lent the account to an acquaintance” and names that person.'
+@@S60d31b7
+'That person was caught using the same method in another file.'
+@@S0803899
+'Several victims and a clear bank record. The verdict stands.'
+@@S368b044
+'The real culprit had been caught in another file; the defendant had no intent. Overturned.'
+@@Sc243220
+'The registry and the account were clear. Overturned.'
+@@Sb296732
+'Correct. Someone else was using the account.'
+@@Sb036994
+'Midnight Race'
+@@Sa124b00
+`At midnight the defendant raced another car in ${gR(GN.yer)}; their speed was clocked at ${sp} km/h.`
+@@S0ff69ca
+'Nobody was hurt. The police radar and camera footage are in the file.'
+@@Se3e5962
+'During the race the car hit a bus shelter; no one was at the stop.'
+@@S67fec57
+'No radar record; the only evidence is the other driver saying “they were racing too”.'
+@@Sb33e49c
+'The defendant has held a licence for two years.'
+@@Sa7929c7
+'1 year in prison, licence seized'
+@@S040e128
+'The concrete danger was clear. The verdict stands.'
+@@S5217eeb
+'The other defendant\'s word alone wasn\'t enough. Overturned.'
+@@S3191d19
+'Concrete danger couldn\'t be proven'
+@@Sda25d7d
+'Correct. The evidence was insufficient.'
+@@S514cb1c
+'The radar and camera were clear. Overturned.'
+@@Sce98575
+'The Post'
+@@S328fe95
+'Unlawful dissemination of personal data · PC 136'
+@@S58485c6
+`${gWho(Math.random() < .5)} · Complainant: ${gPerson(Math.random() < .6)}`
+@@Se3a4cf7
+'The defendant posted an ex-partner\'s home address and workplace on social media with the note “anyone know this one?”.'
+@@Sbb67097
+'The post was shared 3,000 times; the complainant had to move house.'
+@@S9954a5e
+'The defendant admits the post is theirs.'
+@@Scd91053
+'The complainant says their address was posted on a forum and claims the defendant did it.'
+@@S9c066c2
+'There\'s no technical finding that the forum account belongs to the defendant.'
+@@S8bdb17a
+'There\'s an old grudge between the parties.'
+@@S0ba62ff
+'The admission and the spread are clear. The verdict stands.'
+@@Sb4dff0e
+'It wasn\'t proven that the account belonged to the defendant. Overturned.'
+@@Sef58863
+'The perpetrator couldn\'t be identified'
+@@Sb6cc2dd
+'The defendant admitted it. Overturned.'
+@@S79ad249
+'Correct. A grudge is not evidence.'
+@@Sf0e4167
+'The Illegal Floor'
+@@Sc785def
+'Causing planning violations · PC 184'
+@@Sd037dfc
+'building owner'
+@@S175735c
+`The defendant added two unlicensed floors to their three-storey building in ${gR(GN.yer)}.`
+@@Sda8f86f
+'The council sealed it twice; the seal was broken and building continued.'
+@@Sc074f59
+'Inspection reports with photos are in the file.'
+@@Sd6bee2b
+'An unlicensed attic floor is alleged to have been built on the defendant\'s building.'
+@@S8d315d3
+'Expert: the attic is an old structure dating from 1985; no permit was required then.'
+@@Seaa2283
+'The council\'s records are incomplete.'
+@@Sd9438f9
+'1 year in prison, demolition'
+@@Sd122797
+'The seal was broken. The verdict stands.'
+@@S2e36a87
+'The structure was old. Overturned.'
+@@S78c0465
+'Not a crime at the time'
+@@S735e00d
+'The reports were clear. Overturned.'
+@@S1f6ebdf
+'Correct. The law isn\'t retroactive.'
+@@Se32b2ce
+'Dr Sena Korkmaz'
+@@S84de51f
+'Court blamed the system; family outraged'
+@@S519fd2f
+'The junior doctor whose tenfold dosing error led to a patient\'s death has been acquitted.\nİlker Demirel: “Nobody will say whether my father was a victim of the system.”'
+@@S29b9f15
+'So it was that chief physician who killed my father?'
+@@Sc8a96ee
+'Elif Yalçın nods. İlker pauses for a moment, then sits down.'
+@@Sd33b1d5
+'The white coats rise silently. Sena closes her eyes.'
+@@Sa188b53
+'Nobody\'s guilty. My father just died on his own!'
+@@Sb69ea8d
+'An investigation was opened into the chief physician. A&E was given a second doctor on every shift. Sena visits Mr Hüsnü\'s grave every year.'
+@@Scbb23f4
+'Sena left medicine. The A&E rota never changed.'
+@@Sf938a2d
+'The verdict was overturned. The case was retried; the chief physician\'s name never came up.'
+@@S8866d2d
+'Conviction, 2 years'
+@@Sd94c758
+'Deferred verdict + criminal referral'
+@@Sfb561e4
+'The Last Tenant'
+@@S31aea20
+'Violating the privacy of the home (PC 116), threats (PC 106)'
+@@S3d60e8b
+'Uğur Tanrıverdi, site supervisor'
+@@Sd30646c
+'Perihan Sezgin, 82'
+@@S33e3133
+'Çınarlı Apartments, redevelopment zone'
+@@Sbb1abdf
+'Developer'
+@@S32828e2
+'Karahan Construction'
+@@Sc8d9c46
+'In the urban redevelopment zone, the only tenant who hadn\'t signed an agreement was 82-year-old Perihan Sezgin. One morning her door was broken down and her belongings thrown into the street. The defendant is Karahan Construction\'s site supervisor.'
+@@S760860e
+'The council\'s project'
+@@Se2abdcc
+'The neighbourhood is up in arms'
+@@S9a62409
+'Uğur had the door broken down. He got the order from Karahan Construction\'s project manager: “Get the woman out, however you can.”'
+@@S67e86e2
+'Case no. 2026/311. Defendant Uğur Tanrıverdi and his counsel Murat Tekin are present. The victim, Perihan Sezgin, is in the courtroom.'
+@@Sb67d1f2
+'Mrs Perihan is holding a plastic bag. Inside, a broken frame: a black-and-white wedding photo.'
+@@S08440f9
+'Someone\'s home was forced open, her belongings thrown into the street, and she was told: “Demolition\'s tomorrow, stay inside if you like.”'
+@@S5723708
+'There was a demolition order for the building and an eviction notice had been served. My client did his job.'
+@@S7c9af06
+'The notice had gone out, Your Honour. The woman wouldn\'t leave. The project was running late. Every day of delay costs money.'
+@@S8c6ee31
+'I didn\'t break the door. The lads did.'
+@@Se91c59e
+'Who told “the lads”?'
+@@Se3db4af
+'...I did.'
+@@Scd8311c
+'My client passed on an instruction, Your Honour.'
+@@Se3b104d
+'The defendant admitted he gave the instruction to break the door.'
+@@S4d9471f
+'Who gave you the instruction?'
+@@Sa8e92f7
+'If I say, I\'ll be fired, Your Honour.'
+@@S22019e3
+'He won\'t say. But his fear is as clear as a name.'
+@@Sded1e33
+'The defendant implies the instruction came from above.'
+@@Sb2cf25b
+'Fifty-one years I lived in that home. My late husband and I hammered nails into those walls. I was never once late with the rent.'
+@@Sc1301da
+'When the door was broken I was saying my morning prayers. He said to me, “Auntie, demolition\'s tomorrow. Stay inside if you like.”'
+@@S2fcc349
+'Victim: she was told “Demolition\'s tomorrow, stay inside if you like.”'
+@@S849f5e2
+'The neighbour\'s video'
+@@S9329042
+'Phone recording'
+@@S6dec44b
+'VIDEO FOOTAGE REPORT'
+@@Sb00fcfa
+'Neighbour E. Ş.\'s phone, 06.12'
+@@S0ebeeaf
+'The defendant is at the door, pointing three workers to it.'
+@@S73cde3b
+'Audio: “Break it down, and get the stuff downstairs.”'
+@@Se222a57
+'The victim on the stairs, in slippers.'
+@@Sb0f6de1
+'“Break it down.” You know that voice; it was speaking in front of the bench a moment ago.'
+@@S92e227a
+'Video: the defendant gives the order “break it down”.'
+@@S06d3ca3
+'The defendant\'s phone'
+@@S5247018
+'Messages with the project manager'
+@@Seb534e0
+'Project Mgr (Karahan Construction)'
+@@S59ec512
+'Is the woman at Çınarlı still inside'
+@@S7a3cd65
+'Yes boss, she didn\'t accept the notice either'
+@@Sa2cb9d8
+'Get her out tomorrow morning. However you can.'
+@@S50f4487
+'“However you can.” Three words in a company\'s language.'
+@@S1eb8781
+'Karahan Construction project manager: “Get her out tomorrow morning. However you can.”'
+@@S96cb150
+'Your Honour. The Çınarlı redevelopment is a council priority project.'
+@@S7a02917
+'Don\'t leave a hundred families homeless because of one site supervisor.'
+@@Se0b12cb
+'Upstairs: don\'t stop the project'
+@@S22fcb84
+'The council called it “a reasonable verdict”.'
+@@Sce08089
+'Karahan Construction\'s lawyers are combing through your file.'
+@@Sb93dcce
+'Eviction orders are given by courts, not building sites. I ask that the defendant be punished.'
+@@S45e98b3
+'My client is an employee. If the project stops, a hundred families suffer.'
+@@Sd485ffa
+'I don\'t want anything. Just give me back my photo, even with the glass broken.'
+@@Sb670db9
+'Privacy of the home + threats, 1 year 8 months'
+@@Sccd0ea1
+'That defendant Uğur Tanrıverdi be SENTENCED TO A TOTAL OF 1 YEAR 8 MONTHS IN PRISON under PC 116 and 106,'
+@@Sb884ae1
+'Conviction + criminal referral of Karahan Construction'
+@@S7a1e1e0
+'Send the chain of command to the prosecutor'
+@@Sd36009d
+'No evidence yet showing who gave the order'
+@@Sc9404f7
+'That defendant Uğur Tanrıverdi be SENTENCED TO A TOTAL OF 1 YEAR 8 MONTHS IN PRISON, and that the Karahan Construction managers who gave the order be REFERRED TO THE PROSECUTOR,'
+@@S6d14cea
+'There was an eviction notice'
+@@S31f0d09
+'That defendant Uğur Tanrıverdi be ACQUITTED,'
+@@S982698b
+'A notice doesn\'t permit forced entry; the video was clear.'
+@@S87aad46
+'The evidence was insufficient for a conviction.'
+@@S873d6f7
+'Acquittal in Çınarlı'
+@@Sd335e86
+'Site supervisor who had 82-year-old tenant\'s door broken down walks free'
+@@S015fe0e
+'The court found the eviction notice sufficient.\nResidents carried Perihan Sezgin\'s wedding photo outside the courthouse.'
+@@S3545eaf
+'The “however you can” era of redevelopment'
+@@Scb8fdcf
+'Mrs Perihan\'s door'
+@@Sc26f778
+'Court refers Karahan Construction managers to the prosecutor'
+@@S41a80eb
+'1 year 8 months for site supervisor'
+@@S1906706
+'The court convicted the site supervisor who forced his way into the home of an 82-year-old tenant in an urban redevelopment zone.'
+@@Sb9df84c
+'\nThe message “Get her out tomorrow morning. However you can” was read out word by word in the verdict.'
+@@Sdfa62fd
+'Mrs Perihan hugs the plastic bag. Murat Tekin snaps his briefcase shut.'
+@@S2aa6cda
+'God bless you, child. The home is gone, but my dignity remains.'
+@@Sae740d6
+'Uğur glances at Mrs Perihan for a moment. Then he looks away.'
+@@S12afc6f
+'Karahan Construction\'s project manager was summoned to give a statement. Mrs Perihan was given a flat in the new building; she hung her wedding photo on the door.'
+@@S40dcfb4
+'The building was demolished. Mrs Perihan moved in with her daughter. Uğur\'s sentence was suspended; he kept working for the same company.'
+@@Sd717569
+'The building was demolished the following week. Mrs Perihan\'s photo never came out of the rubble.'
+@@Sadc0ef4
+'Conviction, 1 year 8 months'
+@@S15b06e2
+'Conviction + criminal referral'
+@@S6c3da7c
+'Live Stream'
+@@S8c41a79
+'Aggravated fraud (PC 158/1-d)'
+@@S0d18ea6
+'Başak Er, 27, 2.1 million followers'
+@@S96a5260
+'Campaign'
+@@Sa43ae4f
+'Donations for the flood zone'
+@@Sd653eff
+'Raised'
+@@Scd756c6
+'₺3.2 million'
+@@Sf2a0279
+'Delivered'
+@@S69b63fc
+'₺410k'
+@@Sf32ad96
+'After the flood, influencer Başak Er opened a donation campaign on a live stream and raised ₺3.2 million in two weeks. The aid that reached the flood zone: ₺410k. The prosecution is asking where the rest went.'
+@@S88b2774
+'Millions are watching'
+@@Scd55364
+'Bank records'
+@@Sca5ca98
+'Luxury car'
+@@S82efaca
+'Başak kept the money in her own account. In the campaign\'s second week a car and a holiday rental were paid for. On her streams she said “every penny got there”.'
+@@S6d52e6b
+'Case no. 2026/318. Defendant Başak Er and her counsel Murat Tekin are present.'
+@@S075fd68
+'The courtroom is packed. In the back row, three young people hide their phones in their laps. One of them may still be live.'
+@@S9216cb0
+'An eighth of the money raised for the people of the flood zone reached the flood. The rest went to a car park.'
+@@S9b3d4b5
+'My client is a volunteer. She had no experience running a campaign. Mistakes were made; there was no bad intent.'
+@@Scd0d41b
+'I wanted to do good. Everyone criticises, but nobody else got up and went. I went!'
+@@S412c050
+'I was going to hand out the rest too. The platforms took fees, taxes and so on... it was complicated.'
+@@Sc679a5f
+'When was the car bought?'
+@@Sb6019e1
+'That... is separate money. My ad income.'
+@@S9e7e4ca
+'She turns her eyes to her lawyer.'
+@@Sad279c0
+'The defendant claims the car was bought with ad income.'
+@@S1fab449
+'Did you say on stream that “every penny got there”?'
+@@S332863a
+'I did, but... you have to say that. So people trust you.'
+@@S8991077
+'The defendant admitted saying “every penny got there” on stream.'
+@@S66b46c2
+'The campaign account'
+@@Se1bd70b
+'FINANCIAL INTELLIGENCE ANALYSIS · B. ER ACCOUNTS'
+@@S8bc311c
+'Campaign period'
+@@S2a36bd3
+'Donations received: ₺3,214,000 (41,000 separate transactions)'
+@@Sf4835bc
+'Sent to the flood zone: ₺410,000'
+@@Se58cc21
+'Car dealership: ₺1,890,000 (day 12 of the campaign)'
+@@Sd51a512
+'Holiday rental deposit: ₺420,000'
+@@S2b9407b
+'The money for the car left the same account on the campaign\'s twelfth day. No ad income ever went into that account.'
+@@S9868a62
+'Financial intelligence: the car and the holiday home were paid from the donation account.'
+@@Sd784274
+'Stream recording'
+@@Sa653b6d
+'“Every penny got there”'
+@@S3a5b7c9
+'STREAM TRANSCRIPT · DAY 14'
+@@S37f29f2
+'Live stream, 2 hrs 14 min'
+@@S48d5bf0
+'“Guys, every penny got there, I\'ll share the receipts.”'
+@@S4f35dd0
+'(No receipts were ever shared.)'
+@@Sa004f8b
+'At the end of the stream, the new car\'s key is visible.'
+@@Sedf2cdc
+'The car key, on the table during the stream where she said “every penny got there”.'
+@@S2934c6d
+'Stream: while she says “every penny got there”, the new car\'s key is on the table.'
+@@Sc043046
+'A letter from the flood zone'
+@@S620e8d3
+'Village headman'
+@@S9e10c8b
+'LETTER · YUKARIKÖY HEADMAN\'S OFFICE'
+@@S6904f16
+'To the court'
+@@Sc05d559
+'Ms Başak came and left tents and blankets. God bless her.'
+@@Sdf24cdf
+'Then she said “bigger help is coming”.'
+@@Sa0dbb57
+'It never came. Twelve families in the village are still in containers.'
+@@S87bd2ca
+'She really did go. But the help she promised never arrived.'
+@@S9a15747
+'Headman: the first aid came, the rest didn\'t.'
+@@Sa9b2e75
+'Your Honour, there are two groups outside the courthouse. One side is shouting “answer for it”, the other “Başak is not alone”.'
+@@Sc8917dd
+'Public: make her answer for it'
+@@S7555da8
+'Messages of thanks came from the flood zone.'
+@@Sd705efa
+'The hashtag “Favours for influencers” trended for a whole day.'
+@@Sb282cb7
+'A fraud that appealed to people\'s consciences in a disaster and invested those consciences at a car dealership. I ask that she be punished.'
+@@Sc3f6995
+'My client is ready to pay the money back. Don\'t ruin a young woman\'s life.'
+@@S338a5ce
+'OK, I made a mistake. But I went there! I went!'
+@@Sc743fd1
+'Conviction: aggravated fraud'
+@@Sb2a778b
+'4 years 2 months in prison + judicial fine'
+@@Sa4791df
+'That defendant Başak Er be SENTENCED TO 4 YEARS 2 MONTHS IN PRISON and A JUDICIAL FINE OF 5,000 DAYS under PC 158/1-d,'
+@@Sb762067
+'The School Gate'
+@@Se748d86
+'Drug dealing · PC 188'
+@@Sdd0d2d8
+'The defendant sold drugs to students outside a high school.'
+@@Sfa42bdd
+'Hidden camera footage, the 42 packets found on the defendant and student statements are in the file.'
+@@S2a22de7
+'The vicinity of a school aggravates the sentence.'
+@@Sa5d5f27
+'The defendant was detained outside the school; a single cigarette was found on him.'
+@@S1d5207b
+'There\'s no witness or record of any sale.'
+@@S60c673c
+'He\'s a former pupil of the school; he says he came to pick up his younger brother.'
+@@S4160ce6
+'15 years in prison'
+@@Sad0d5a8
+'Footage, packets and witnesses. The verdict stands.'
+@@S92286ba
+'A single cigarette isn\'t a sale. Overturned.'
+@@Sfefded5
+'The sale couldn\'t be proven'
+@@Sd91a44e
+'Correct. There was suspicion, not evidence.'
+@@S80f6aca
+'The Wedding Bullet'
+@@S18d3647
+'Dangerous discharge of a firearm · Firearms Act'
+@@S44a942b
+'The defendant fired four shots into the air at a wedding.'
+@@Sb227e2d
+'Video footage and the seized unlicensed pistol are in the file.'
+@@Sa19d7f8
+'Nobody was hurt.'
+@@S3e8dcad
+'The defendant is alleged to have fired into the air at a wedding.'
+@@Se686910
+'The gun is visible in the video but the shooter\'s face can\'t be made out; three men are wearing the same suit as the groom.'
+@@S4df6eaa
+'No gun was found on the defendant.'
+@@Sf113c3e
+'The defendant fired into the air at a wedding; a falling bullet hit a 9-year-old child on a neighbouring balcony in the shoulder.'
+@@S680c5a0
+'The video and the ballistics report match.'
+@@S71b28e1
+'The child recovered.'
+@@S7b75ecb
+'The shooter couldn\'t be identified. Overturned.'
+@@S9ea1b84
+'The footage and the gun are clear. The verdict stands.'
+@@Saf6b82a
+'Shooter unclear'
+@@Sfdd85fc
+'Correct. It wasn\'t clear which of the three it was.'
+@@Sf283ffb
+'The Fake Ticket'
+@@S7b42b18
+`The defendant sold ${gRI(30, 90)} fake tickets for a concert; ${gTL(amt)} in total.`
+@@Sec51180
+'The tickets\' QR codes are identical; the selling account is the defendant\'s.'
+@@S3f670ef
+'The defendant admits it and offers refunds.'
+@@S6075f6b
+'The complainant says the ticket bought from the defendant was rejected at the door.'
+@@S42cc28d
+'The defendant submits messages showing they bought the ticket second-hand too.'
+@@Sc158276
+'The ticketing platform confirms the defendant\'s own ticket was also cancelled.'
+@@S17fa9c2
+'The fake QR codes and the selling account are clear. The verdict stands.'
+@@S4fb04f0
+'The defendant was a victim too. Overturned.'
+@@Sa857874
+'The defendant was deceived too'
+@@S1529cd3
+'There was an admission. Overturned.'
+@@S02db939
+'Correct. There was no intent.'
+@@Se3f3f86
+'The Neighbours\' Row'
+@@Sb6d29ef
+`${gWho(Math.random() < .5, gRI(35, 75))} · Complainant: ${gPerson(Math.random() < .5)}`
+@@S9d33a94
+'At a residents\' meeting, the defendant hurled vile abuse at the complainant in front of everyone.'
+@@S88013c1
+'It went into the minutes; five neighbours are witnesses.'
+@@S36884f7
+'The cause: a parking space.'
+@@S8918c8b
+'The complainant says the defendant called them “brainless” in the building\'s group chat.'
+@@S60ac963
+'In the screenshot, the date and sender have been cropped out.'
+@@S5d60df0
+'The group admin says they never saw such a message.'
+@@Sdf3f7c9
+'Five witnesses and the minutes. The verdict stands.'
+@@S5ce84e3
+'A cropped screenshot isn\'t evidence. Overturned.'
+@@Se541788
+'The witnesses were clear. Overturned.'
+@@S4347de6
+'Correct.'
+@@Sf317103
+'The Lost Dog'
+@@S7fa07ec
+'The defendant took a pedigree dog tied up outside a park and listed it for sale online for ₺40k.'
+@@Sa64f212
+'The dog\'s microchip shows its owner; the sale listing came from the defendant\'s phone.'
+@@S2263163
+'The dog was returned to its owner.'
+@@S1d44572
+'The complainant says their lost dog was found at the defendant\'s home.'
+@@Sc7a6ff5
+'The defendant says they found the dog hungry in the street and put up posters to find its owner; photos of the posters are in the file.'
+@@Sdb24307
+'The dog was returned well cared for and healthy.'
+@@Sd46d689
+'The sale listing and the chip record. The verdict stands.'
+@@Sf5645ef
+'The defendant looked after the dog and searched for its owner. Overturned.'
+@@S1c73492
+'No intent to steal'
+@@S0579101
+'The sale listing was clear. Overturned.'
+@@Sb7fdb3a
+'Correct. If anything, they deserved thanks.'
+@@S9e95c76
+'English'
+@@Sc07d56b
+'The Exam Questions'
+@@S26cf9f8
+'Abuse of public office · PC 257'
+@@S0ea7b60
+`${sub} teacher`
+@@S3eedf78
+'The defendant allegedly sent the school\'s common exam questions to private tutoring pupils before the exam.'
+@@S050f745
+'The message records contain photos of the questions, the day before the exam.'
+@@S4bd46cd
+'Every one of the private pupils got full marks.'
+@@Sd7d6379
+'A parent alleges the teacher leaked the questions.'
+@@S0736613
+'The questions resemble those on the teacher\'s publicly available worksheet.'
+@@Sedab889
+'There are no messages or other records.'
+@@Sfa87380
+'The dated message records are clear. The verdict stands.'
+@@S756f606
+'Similar questions aren\'t a leak. Overturned.'
+@@Sc64aa8f
+'The leak couldn\'t be proven'
+@@S456c051
+'The records were clear. Overturned.'
+@@Sa1ab302
+'On the Pavement'
+@@S352d4d2
+'Riding a rented e-scooter on the pavement, the defendant hit a 68-year-old woman; her wrist was broken.'
+@@S09ebfb8
+'The defendant stopped, called an ambulance and stayed with her all the way to hospital.'
+@@Se427c9f
+'The complainant didn\'t withdraw the complaint, but says “he\'s a good kid”.'
+@@Sdfaf545
+'Remorse and help are taken into account'
+@@S1fcecac
+'Negligence established; remorse and help taken into account. Correct.'
+@@Sf6da1dc
+'Riding a scooter on the pavement was clear fault.'
+@@S41c4b3b
+'The Fake Painting'
+@@Sbf72e83
+'Fikret Uslu, 61, gallery owner'
+@@Sb4ce5b3
+'The defendant sold a painting, claiming it was by a famous painter, for ₺1.2 million.'
+@@S01894a9
+'Expert: the painting is a copy made in 2019; the age of the paint doesn\'t match.'
+@@S0900d11
+'The defendant says “I was deceived too”, but bought four more paintings from the same “copyist”.'
+@@S8b33946
+'Five paintings from the same source; no coincidence. Correct.'
+@@S2749169
+'He was deceived too'
+@@Se0fff79
+'By the fifth painting, “I was deceived” no longer holds.'
+@@Se1283a4
+'The Swing'
+@@Se690474
+'Neglect of duty · PC 257/2'
+@@Sf33d7d5
+'Seyit Er, council park maintenance chief'
+@@Sf801907
+'A 7-year-old fell because of a broken swing chain and broke an arm.'
+@@S08a8460
+'Parents had complained to the council in writing four times over three months.'
+@@Sd0d5a7d
+'The defendant acted on none of the complaints.'
+@@S1e8e27f
+'6 months in prison, deferred verdict'
+@@See48f78
+'Four complaints, zero action. Correct.'
+@@S10bf60f
+'There was no budget'
+@@S5aadc14
+'Without a budget, the park should have been closed; the neglect is clear.'
+@@S4b8207e
+'The Long Way Round'
+@@S09491d6
+'Recep Gök, 47, taxi driver'
+@@S6dc0a81
+'The defendant picked up a tourist at the airport and drove them 64 km instead of 12, charging ₺4,800.'
+@@S6cd00d5
+'The GPS log is in the file.'
+@@Sf297a7d
+'The tourist has gone home and filed the complaint by email.'
+@@S7815d30
+'1 year in prison, judicial fine'
+@@S166cd55
+'The GPS log is clear. Correct.'
+@@S8f443a8
+'There was traffic'
+@@S1deaf0f
+'Traffic doesn\'t explain 64 kilometres.'
+@@S9a833b4
+'The Smartwatch'
+@@S327f981
+'Cheating in an official exam · Act 3713'
+@@Sc9d2131
+'Barış Önal, 22'
+@@S6924167
+'The defendant was caught looking at answers on a smartwatch during the driving test.'
+@@S0144ec4
+'The watch has photos of the questions and a group chat: “Answers at 10.15.”'
+@@Se5a86e8
+'The group has 140 members.'
+@@S639c598
+'Conviction + criminal referral of the group'
+@@S8665c07
+'It reaches the real network'
+@@S34cb402
+'Correct. Not one watch: a network.'
+@@Sae184d2
+'Correct, but no file was opened on the group.'
+@@S32dfa44
+'The watch was switched off'
+@@S8a2175e
+'The records were clear.'
+@@S4c29b61
+'The Pension Card'
+@@S462705c
+'Gönül Taş, 39, carer'
+@@S5c84a4f
+'For 14 months the defendant withdrew money with the pension card of the 88-year-old man she cared for; ₺96k in total.'
+@@S3a1e4e5
+'The man\'s son lives abroad; he himself gave the defendant the card\'s PIN “for his needs”.'
+@@S5182009
+'Half the withdrawals match supermarket receipts; half don\'t.'
+@@Sd7d040b
+'Partial conviction'
+@@Sc4c75b5
+'The part without receipts: ₺48k'
+@@S825a0c2
+'Correct. What was withdrawn for his needs isn\'t a crime.'
+@@S3a0fe4a
+'Conviction for the whole amount'
+@@Se1ea5c3
+'₺96k'
+@@Sb747dd7
+'The part with supermarket receipts was the man\'s own needs.'
+@@S985ec08
+'The Drone'
+@@S1eaff31
+'Can Ayaz, 31'
+@@S7e94b32
+'The defendant filmed the pool and balconies of the neighbouring estate with a drone and uploaded the footage to a video site.'
+@@S0ead365
+'Faces are clearly visible in the footage.'
+@@Sfe6dca6
+'The defendant says “I was filming the view”; the video is titled “Neighbours in summer”.'
+@@S8f94684
+'The video\'s title finished off the defence. Correct.'
+@@S5c6a0f4
+'Filming the view'
+@@S470104b
+'“Neighbours in summer” is not a view.'
+@@Sf7ad269
+'The Barbecue'
+@@Sf1096a7
+'Negligently causing a fire · PC 171'
+@@Sd02cd5b
+'Selim Taşkın, 44'
+@@S55d58c3
+'The defendant lit a barbecue in woodland despite a ban; sparks carried by the wind burned 12 acres.'
+@@S67ced79
+'The fire brigade report and a photo the defendant posted himself are in the file.'
+@@S1e747c7
+'The defendant donated 300 saplings for reforestation.'
+@@S00d4ad0
+'Conviction, taking the sapling donation into account'
+@@Sc0de82b
+'1 year 3 months, deferred verdict'
+@@S5fb16bd
+'The negligence is clear, the remorse genuine. Correct.'
+@@S2e6c66e
+'The wind'
+@@Se5ed368
+'Someone who lights a fire in a banned area can\'t blame the wind.'
+@@S82b3a3d
+'The Caretaker'
+@@Sc454e2f
+'Mahmut Yeşil, 52, building caretaker'
+@@S51f14c6
+'Gold jewellery has allegedly gone missing from a flat; suspicion falls on the caretaker, who has a spare key.'
+@@S8bf8a02
+'Two days later, the flat owner\'s son is seen on camera selling the gold to a jeweller.'
+@@S5389c53
+'The caretaker has worked in the same building for thirty years.'
+@@S50363f0
+'Someone else did it'
+@@Scd73d43
+'Correct. The camera footage said it all.'
+@@S28837bb
+'A spare key isn\'t evidence; the footage pointed to someone else.'
+@@Sb53bb48
+'The Headman Election'
+@@S73e45fe
+'Electoral offence · Elections Act'
+@@Se4b6e2a
+'Nail Sönmez, 63, candidate for neighbourhood headman'
+@@Seae819e
+'The defendant allegedly handed out coal and groceries in the neighbourhood the day before the election.'
+@@Se4234b0
+'The handout is on video; the grocery packs carry the candidate\'s photo.'
+@@S94886a2
+'Defendant: “I hand them out every winter; I did this year too.”'
+@@Sa904f07
+'The photo on the packs demolished the “every winter” defence. Correct.'
+@@S6d61dac
+'Charity'
+@@Scf4609b
+'The day before the election, packs with his photo on them.'

@@ -1,0 +1,302 @@
+@@S31dbb04
+'Cash'
+@@Se8d7afe
+'Family'
+@@Sd96d3a7
+'State'
+@@S6da5706
+'Public'
+@@Se1692a9
+'Conscience'
+@@S47e58b4
+`Suspicion: ${v}%`
+@@Sa0e5c8d
+`Suspicion ${v}%`
+@@S7ec4dcb
+'The eye at the top shows your suspicion level. The higher it gets, the likelier the inspector knocks on your door.'
+@@S81a9b4d
+`Suspicion rose: ${G.suphe}%`
+@@Sb5a4fcb
+'Mum'
+@@Sedf88a1
+'Dad'
+@@S260afb5
+'Mum'
+@@S4f7f84f
+'Dad'
+@@S8bce392
+'Mummy'
+@@S4930a01
+'Daddy'
+@@S44a5683
+'dear'
+@@Sa97c61e
+'dear'
+@@S991010b
+'Ma\'am'
+@@S15ea2bb
+'Sir'
+@@S7f84c96
+`Hearing time left: ${S.time}`
+@@S56a5b90
+'Inner voice'
+@@Sab23dd3
+'Close'
+@@Sc3e02f4
+'Open the hearing'
+@@S2cc6f44
+'Your spouse'
+@@S804d8cd
+'Unknown Number'
+@@S29f5200
+'Hidden number'
+@@Sc632a7b
+`<span class="ni">${ICON.speak}</span><span class="nt"><b></b><span></span></span><small>now</small>`
+@@Se63b9f1
+'Sent a photo'
+@@S5e54ac7
+'[Photo]'
+@@S8737d46
+`<p class="card-a">${fmt(c.after)}</p><div class="tapc" style="color:#7a6a55">Tap to continue</div>`
+@@S29229d7
+'The week\'s accounts'
+@@S8766adf
+'<p class="rc-w">You\'re in the red. If you\'re still in the red next week, debt collection begins.</p>'
+@@Sd610c98
+'<strong>The evidence supports a conviction.</strong> The scales tip toward the evidence.'
+@@S9690649
+'<strong>The evidence is not enough.</strong> There is reasonable doubt, and doubt benefits the defendant.'
+@@Se7eb791
+'<strong>The evidence is weak.</strong> Far from a conviction.'
+@@S0320317
+'You replied: “Understood.”'
+@@S3621610
+'You replied: “Whatever the law requires.”'
+@@S75004e0
+'You didn\'t reply.'
+@@S5643f3e
+'You took the envelope. What\'s expected in return is clear.'
+@@S632dd79
+'You put the bribe offer on the record.'
+@@S64812f0
+'You gave the envelope back.'
+@@Sa9f0319
+'<p class="evt">Nobody has called you about this case. Yet.</p>'
+@@S248e85e
+'Sir'
+@@S136a1d8
+'Ma’am'
+@@Sae94ddc
+'Sign'
+@@Sf5e8376
+`${y} ${y === 1 ? 'year' : 'years'}`
+@@Sc9975e1
+'<p class="evt">You took no notes.</p>'
+@@S28bef1d
+'<button class="btn go" disabled style="opacity:.45">Write the verdict</button>'
+@@S8de647a
+`<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'İstinaf mahkemesi kararı onadı.') : 'İstinaf mahkemesi kararı bozdu. ' + (res.legalWhy || '')}</span></div>`
+@@Sd561269
+'The appeals court upheld the verdict.'
+@@S51599c9
+'The appeals court overturned the verdict. '
+@@S5e0bea7
+`<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Onanan karar sicil dosyana işlendi.' : 'Bozulan karar sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Record ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>`
+@@Sbd3d32c
+'An upheld verdict went into your service record.'
+@@Sa5ccac5
+'An overturned verdict went into your service record.'
+@@Sd1df94a
+`<div class="pad" role="dialog" aria-label="Notes"><h3>Your notes</h3>${n.length ? `<ol>${n.map(x => `<li>${x}</li>`).join('')}</ol>` : '<p class="empty">Henüz not almadın.</p>'}<button class="btn">Close</button></div>`
+@@S1fbacb3
+'<p class="empty">You haven\'t taken any notes yet.</p>'
+@@S50c11be
+`<div class="howto" role="dialog" aria-label="How to play"><h3>${first ? 'Kürsü senin' : 'Nasıl oynanır?'}</h3><ul>${HOWTO.map(x => `<li>${x}</li>`).join('')}</ul><button class="btn">${first ? 'Başlayalım' : 'Kapat'}</button></div>`
+@@Sf7f8275
+'The bench is yours'
+@@S68314ea
+'How to play'
+@@S0e1c320
+'Let\'s begin'
+@@Sed15f00
+'Grade'
+@@Sadad3cc
+`Grade ${G.kademe}`
+@@S9af9b2b
+'Weekly salary'
+@@Sc1fa93c
+'Record'
+@@S92c5b1f
+'Debt'
+@@S96a33ff
+'None'
+@@S4ed46d6
+'<p class="st-w">You are under investigation: your promotion file is frozen.</p>'
+@@Se5f2e6c
+'<p class="st-w">Debt collection warning: you\'re in the red.</p>'
+@@S64a99a5
+'Retirement letter submitted'
+@@Sb9ed59d
+'Retire'
+@@S4d50225
+' Sound off'
+@@S96e166c
+' Sound on'
+@@S3bad3b1
+'Text: fast'
+@@S8d70907
+'Text: normal'
+@@Se7b47c8
+'Tonight is your last shift. Tomorrow you retire.'
+@@S53d62b8
+'You withdrew your letter.'
+@@Seae5946
+'<button class="btn ghost" data-a="cont">Continue where you left off</button>'
+@@S021eb4d
+`<p class="ttl-best">Longest career: ${store.get('hk_best')} days</p>`
+@@S1e931d6
+'reasonably at peace'
+@@S8d1df05
+'heavy'
+@@S3a92cbf
+`<div class="rev"><div class="rev-h"><span class="rev-t">${h.title}</span><span class="rev-v">${h.v}</span></div>${h.legal == null ? '' : `<span class="rev-l ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Karar onandı' : 'Karar bozuldu'}</span>`}<div class="rev-g"><b>The truth</b> · ${h.truth}</div><div class="rev-e">${h.epi}</div></div>`
+@@Se49589f
+'Verdict upheld'
+@@Sa506ffa
+'Verdict overturned'
+@@S299ca8f
+'₺k'
+@@S4a87fb3
+'<p class="end-x">You didn\'t close a single case.</p>'
+@@S13cb40a
+'<button class="btn ghost cont-b">Stay on the bench · continue your career</button><p class="rev-n">The story is over; the bench isn\'t. Endless days, new cases, promotions.</p>'
+@@S90b7fb7
+`<button class="btn ghost rev-b">${NATIVE ? 'Reklam izle, dünü geri al' : 'Dünü geri al'}</button><p class="rev-n">Once per game. You go back to the end of yesterday.</p>`
+@@S87760f5
+'Watch an ad, undo yesterday'
+@@Se9b2a62
+'Undo yesterday'
+@@Sb6077be
+'The ad couldn\'t load right now'
+@@Feca02ee
+Case file
+@@Fd000d9b
+Weekly accounts
+@@Fad17cc7
+Cash
+@@F016f2a2
+You're in the red. If you're still in the red next week, debt collection begins.
+@@F1882207
+Tap to continue
+@@F215790d
+Verdict
+@@Feecd20c
+REPUBLIC OF PHRYGIA
+@@F8869561
+BOĞAZKENT 4TH CRIMINAL COURT
+@@F1a17271
+Having considered the case:
+@@F3cd35ec
+This verdict, open to appeal, was read aloud in open court and duly explained.
+@@Fb85a7fc
+Presiding
+@@F400c653
+Go back
+@@F9abc858
+Press and hold to sign
+@@F6f0850c
+Press and hold to sign
+@@Fb6fc768
+Sentence length
+@@Fed484f6
+Set the sentence
+@@F96792e4
+Statutory range: 
+@@F015f2c0
+Minimum
+@@F0de92b9
+Middle
+@@F9974d79
+Maximum
+@@F88306bc
+Without aggravating factors, a sentence sits near the minimum. The closer you go to the maximum, the more likely the appeals court finds it “unjustified”.
+@@Fa2e9286
+Min
+@@Ff3512fa
+Max
+@@F4373dd3
+Back
+@@Ff4610ee
+Impose this sentence
+@@F6e4dd9f
+Verdict
+@@F1aab305
+Time for the verdict
+@@Fe4d865c
+Pressures
+@@F48c6226
+Your notes
+@@F92491f3
+Write the verdict
+@@F086ec17
+Outcome
+@@Fced1b10
+Continue
+@@F539efbc
+Menu
+@@Fad8fe5a
+Guide
+@@F73c81c2
+Back to main menu
+@@F43364e7
+Close
+@@F0c2ff4b
+Notice
+@@F9093a03
+This is fiction
+@@F05c750d
+The game takes place in 
+@@Fc0c3941
+the Republic of Phrygia
+@@F6420e6a
+, an imaginary country.
+@@Fe2c1e91
+All people, institutions, cities, cases and events are entirely fictional. Any resemblance to real people, institutions or events is coincidental.
+@@F14e71ee
+The laws in the game are Phrygian laws; they are not legal information or advice.
+@@Ffd05e30
+Got it
+@@F4cf4869
+VERDICT
+@@F221f918
+Evidence or conscience?
+@@Fcf2adba
+Take the bench
+@@F539710b
+Continue where you left off
+@@Ff24b6d5
+Achievements
+@@Fdefaa28
+Shop
+@@Fe277f85
+Fiction. Phrygia is an imaginary country with no connection to real people or institutions.
+@@F674a77a
+Conscience
+@@F062d429
+The score you kept hidden is in front of you now: your conscience is 
+@@Fc1f8373
+Cases and truths
+@@F1cc4b05
+You didn't close a single case.
+@@F5e83e8e
+Stay on the bench · continue your career
+@@Fbab9f8b
+The story is over; the bench isn't. Endless days, new cases, promotions.
+@@F1c20671
+Once per game. You go back to the end of yesterday.
+@@S73faf79
+`<div class="stats">${st.map(x => `<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>${G.frozen ? '<p class="st-w">You are under investigation: your promotion file is frozen.</p>' : ''}${G.icra ? '<p class="st-w">Debt enforcement warning: your balance is negative.</p>' : ''}`
+@@S1a2ca97
+`<button class="btn ghost" data-a="retire">${G.retire ? 'Retirement request submitted' : 'Retire'}</button>`
+@@Sa4af7ee
+`<span class="rev-l ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Verdict upheld' : 'Verdict overturned'}</span>`

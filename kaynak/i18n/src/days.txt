@@ -1,0 +1,390 @@
+@@S9d8e7be
+'Başkanım, seri dosya hazır. Önce onu bitirelim.'
+@@S82e0c80
+'Günaydın Başkanım. Büyük davadan önce kısa bir dosya.'
+@@S16d4923
+'Çayınız masada. Seri dosyayla başlayalım mı?'
+@@S7506768
+`<div class="wk"><div class="wk-n">${G.day}. gün · ${dt.day}</div><div class="wk-d">${dt.s} · ${dt.week}. hafta</div><div class="wk-t">${c.title}</div><div class="wk-c">${c.crime}</div><div class="wk-l">${n ? `<span>${ICON.doc}${n} seri dosya</span>` : ''}${G.pending ? `<span>${ICON.hour}Ertelenen dava: 2. celse</span>` : ''}<span>${ICON.gavel}Günün davası</span>${G.day % 2 === 0 ? `<span>${ICON.coin}Maaş günü</span>` : ''}</div><div class="wk-r"></div></div>`
+@@S11764b1
+`<span>${ICON.doc}${n} seri dosya</span>`
+@@S26625d8
+`<span>${ICON.hour}Ertelenen dava: 2. celse</span>`
+@@S83b5296
+`<span>${ICON.coin}Maaş günü</span>`
+@@S530f526
+'Dünkü karar'
+@@S27ad421
+'onandı'
+@@Se22081b
+`TAKVİM · ${dayDate(CASES.indexOf(x) + 1).day}: ${TEASER[x.id].head}`
+@@Sceb25f9
+'Adliye muhabirimiz bildiriyor: Takvimdeki dosyalar tamamlandı.'
+@@S795490f
+`<div class="gd"><div class="gd-ph">${portrait(CH[gd.who].p, { expr: CH[gd.who].expr, still: 1, sil: CH[gd.who].sil })}</div><div><b class="tk">Gündem · Büyükşehir soruşturması</b><h4></h4><p></p></div></div>`
+@@S8212374
+`<div class="today"><b class="tk">Bugün adliyede</b><h4></h4><p></p>${nextC ? `<div class="nx">Sırada · ${dayDate(CASES.indexOf(nextC) + 1).day}: ${TEASER[nextC.id].head}</div>` : '<div class="nx">Takvimdeki son büyük dosya.</div>'}</div>`
+@@S1aa2272
+`<div class="nx">Sırada · ${dayDate(CASES.indexOf(nextC) + 1).day}: ${TEASER[nextC.id].head}</div>`
+@@Sf15976b
+'<div class="nx">Takvimdeki son büyük dosya.</div>'
+@@Sf588ee4
+`<div class="rib"><b>${G.day}. gün</b><span>Bugün: ${seriToday().length ? seriToday().length + ' seri dosya · ' : ''}${G.pending ? 'ertelenen dava · ' : ''}${c.title}</span></div>`
+@@S3ec8d0f
+' seri dosya · '
+@@S3035b14
+'ertelenen dava · '
+@@Sf48f3c0
+'.today h4'
+@@Sf521de0
+'.today p'
+@@S71855eb
+'Gündem'
+@@S81a2e4b
+`${ICON.moon}Nöbetçi hâkimlik`
+@@S54669da
+`Seri dosya ${i + 1}/${n}`
+@@Sdb88d4c
+` · Esas no. ${f.no}`
+@@S5b7d53f
+'<button class="sr-later">Yarına ertele</button>'
+@@Sa5b2c5a
+'.sr-o button'
+@@Sdf4af23
+'İstinaf kararı bir haftada onadı. Yukarısı memnun.'
+@@Sd3ba5ef
+' Vicdanın o kadar değil.'
+@@S6804352
+'İstinaf kararı bozdu: “eksik inceleme.” Kimse asıl gerekçeyi yazmadı. Ama sen doğruyu yaptın.'
+@@S3d53988
+'Taraflar itiraz etmedi; karar kesinleşti. Doğru muydu? Bunu belki hiç öğrenmeyeceksin.'
+@@S7ec7dda
+'İtiraz yok'
+@@Seebfa6e
+'İstinaf incelemesi'
+@@S34ecb9e
+'KESİNLEŞTİ'
+@@S6eb0c98
+'Eve dön'
+@@S3b56114
+'Sıradaki dosya'
+@@S7727898
+'Duruşma salonuna geç'
+@@S878a5e1
+`Başkanım, bugün ${files.length} kısa dosyamız var. Okuyup hükmü yazacaksınız; yetişmeyeni yarına erteleyebiliriz.`
+@@S562522c
+`Başkanım, bugün ${files.length} dosya var. Yoğun bir gün.`
+@@S86f6ae0
+'Dosya yarına ertelendi'
+@@S7c98baa
+`<div class="cl-wk">${dt.week}. hafta</div>`
+@@S2120f45
+'<span class="cl-b no">El çektirildi</span>'
+@@Sadba111
+'<span class="cl-b">Kesinleşti</span>'
+@@S2aef5e5
+'<span class="cl-b">İstinafta</span>'
+@@S7ffc237
+`<span class="cl-b">${c.id.startsWith('ilgaz') ? 'Sürüyor' : 'Çekildin'}</span>`
+@@S31a5724
+'Sürüyor'
+@@Sfc8e460
+'Çekildin'
+@@S85ff320
+`<span class="cl-b ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Onandı' : 'Bozuldu'}</span>`
+@@Sa72da04
+'Onandı'
+@@S17daaa6
+'Bozuldu'
+@@S036ad97
+'<span class="cl-b now">Bugün</span>'
+@@S0b279ae
+`<div class="cl-t">${c.title}</div><div class="cl-v">${seri.length ? 'Kısa dosyalar görüldü' : 'Kısa dosyalar'}</div>`
+@@Sc7fa8a4
+'Kısa dosyalar görüldü'
+@@Sd1d361f
+'Kısa dosyalar'
+@@Sded7435
+`<div class="cl-t">${c.title}</div><div class="cl-v">Dosya başka heyette. Sen yoksun.</div>`
+@@Se73814d
+`<div class="cl-t">${i <= G.caseIdx + 2 ? tz.head : 'Dosya henüz gelmedi'}</div><div class="cl-v">${c.crime}</div>`
+@@S2bf2b38
+'Dosya henüz gelmedi'
+@@S32b3ba5
+`<div class="cl-s">${seri.map(ok => `<i class="${ok ? 'ok' : 'no'}"></i>`).join('')}<span>seri</span></div>`
+@@S188c37c
+`<div class="cl-r ${st}"><div class="cl-d"><b>${dt.d.getDate()}</b><span>${dt.day.slice(0, 3)}</span></div><div class="cl-n"></div><div class="cl-c">${badge}${body}${dots}${isPay(day) ? `<div class="cl-pay">${ICON.coin}Maaş günü</div>` : ''}</div></div>`
+@@S9137808
+`<div class="cl-pay">${ICON.coin}Maaş günü</div>`
+@@S210c8db
+`<div class="cal" role="dialog" aria-label="Duruşma takvimi"><h3>Duruşma takvimi</h3><div class="cl-sum"><span><b>${okN}</b>onanan</span><span><b>${badN}</b>bozulan</span><span><b>${G.seri.ok}/${G.seri.ok + G.seri.bad}</b>seri dosya</span><span><b>★ ${G.sicil}</b>sicil</span></div><div class="cl-list">${rows}</div><button class="btn">Kapat</button></div>`
+@@S8522271
+'Eve döndüğünde saat biri geçiyordu. Ada çoktan uyumuştu.'
+@@Sfafb9f2
+'Anahtarı sessizce çeviriyorsun. Salonun ışığı açık; Deniz kanepede uyuyakalmış.'
+@@Sda9dff1
+'Ev karanlık. Mutfak masasında streç filmle kapatılmış bir tabak yemek seni bekliyor.'
+@@S5f7c38c
+'Lale\'yi bilir misin? Sahildeki kulüp. Alt katında bütün gece rulet dönüyor. Polis biliyor, ama dokunmuyor. Neden dokunmuyor, onu bul.'
+@@S3cbf1dc
+'Lale\'nin sahibi Necmi Turan. Kâğıt üstünde gece kulübü işletiyor. Kasası ise bir bankanınki kadar kalın.'
+@@Se937b7b
+'Karahan Yapı\'nın ihalelerine bak. Hepsi en yakın teklifin bin lira altında. Bin lira! Ya müneccimler ya da biri zarfları açıyor.'
+@@S9ff06a1
+'Lale baskınında Necmi\'ye haberi kim verdi biliyor musun? Baskını yöneten komiserin adı Tarık Bulut. Tanıdık geldi mi?'
+@@Sae2017b
+'Bir şey söyleyeyim mi? Erbil\'ler, Sezer\'ler, Karahan\'lar... Hepsinin parası bir yerde aynı masada dönüyor. O masa bir rulet masası.'
+@@Sd78bda5
+'Eve git'
+@@Saaeab85
+'Ada uyumadan yetiş · Aile +3'
+@@S0be6073
+'Mesaiye kal'
+@@S7fd5d8b
+'Dosya çalış · Sicil +1, yarın +1 süre · Aile −5'
+@@S5c608b8
+'Nöbetçi hâkimlik'
+@@Sbfdd8c9
+`+${TL(4)} · Gece bir tutuklama dosyası · Yarın yorgunsun`
+@@Sacf4429
+'Selçuk\'un yemeği'
+@@S2106776
+'Kurul\'dan önemli isimler · Devlet +6 · Aile −4'
+@@Sdd8e40c
+'Gazeteci Cem\'le meyhane'
+@@Sea02c1b
+'Kulis bilgisi · Kamuoyu +4 · Devlet −4'
+@@S3172b1f
+'Kafe Kürsü'
+@@Se31ed7f
+'Durmuş\'un yersiz esprileri · Kafa dağıt'
+@@Sfde235e
+'Lale\'nin alt katı'
+@@S1c95c60
+'Kaçak kumarhane · Çark dönüyor'
+@@S60960a6
+'Neredesin? Ada seni bekledi.'
+@@S9e28e78
+'Yemek soğudu. Yine mi geç?'
+@@Sed6b36d
+'Ada “{ebv} nerede” diye sordu. Ne diyeyim?'
+@@Sf50c4a7
+'Başkanım, siz de mi kaldınız? Ben de yarının dosyalarını hazırlıyorum. Çay taze.'
+@@S302b0bb
+'Gece yarısına kadar dosya okudun. Yarın salonda bir adım öndesin.'
+@@Sece19db
+'Sicil +1 · Yarın +1 duruşma süresi'
+@@S9434119
+'Adliye gece başka bir yer. Koridorda ayak sesin yankılanıyor. Telefon çalıyor: savcılık, bir tutuklama talebi.'
+@@S444f2b3
+'Gel bakalım! Masada Kurul\'dan Hamdi Bey var, Bakanlık\'tan iki müsteşar yardımcısı. Sen sadece gülümse, gerisini ben hallederim.'
+@@Se1cafe3
+'Yemek uzun sürdü. Kimse dava konuşmadı; herkes dava konuşuyordu.'
+@@S74ea94c
+'Selçuk\'un telefonu yine masada titredi. Ekranda kayıtlı olmayan bir numara. Bu kez telefonu cebine koydu.'
+@@Sb15e1a4
+'Tatlı gelirken Selçuk\'un telefonu masada titredi. Ekranda kayıtlı olmayan bir numara. Hızla ters çevirdi.'
+@@S63a75c5
+'Selçuk bütün akşam telefonuna bir kez bile bakmadı. “Yemekte telefon ayıp,” dedi.'
+@@S568ca7d
+'Masada biri Komiser Bulut\'tan, biri Av. Murat Tekin\'den bahsetti. Selçuk konuyu hemen değiştirdi.'
+@@S7f8a9de
+'Hâkimler basına konuşmaz, biliyorum. Ben konuşurum, sen dinlersin.'
+@@S1492f5f
+'Rakı bitti, soru kaldı.'
+@@S2039140
+'Lale\'nin arka kapısı. Bir koruma seni süzüyor, sonra kenara çekiliyor. Merdivenler aşağıya, gürültüden uzağa iniyor.'
+@@S7e49f20
+'Sayın Başkan! Sizi burada görmek ne büyük şeref. Merak etmeyin, burada kimse kimseyi tanımaz.'
+@@Se65d131
+'İlk fişler bizden. Şansınız bol olsun.'
+@@Seca6100
+'Merdivenler yine aşağıya iniyor. Necmi uzaktan kadehini kaldırıyor.'
+@@S0f3e1a2
+'Yeşil çuha, duman, fişlerin tıkırtısı. Burada saat yok.'
+@@S87df221
+'Kırmızı'
+@@Se1da891
+'Siyah'
+@@S741d00b
+'Tek'
+@@S760c622
+'Çift'
+@@S79f8c56
+'1. düzine'
+@@Sb585958
+'2. düzine'
+@@Sfce3f3f
+'3. düzine'
+@@S585c470
+'.cas-chips button'
+@@S33bde52
+`<div class="rl">${wheelSVG()}<div class="rl-n">${lastNum == null ? '' : `<b class="${lastNum === 0 ? 'z' : RED.has(lastNum) ? 'r' : 'k'}">${lastNum}</b>`}</div></div><div class="bets">${BETS.map(b => `<button class="bet ${b[0]}" data-b="${b[0]}">${b[1]}<small>${b[2] === 2 ? '2:1' : '1:1'}</small></button>`).join('')}</div>`
+@@S1f151fe
+'Top dönüyor...'
+@@S13fa1bc
+`${n} ${n === 0 ? 'yeşil' : RED.has(n) ? 'kırmızı' : 'siyah'}! ${lbl[1]} kazandı: +${TL(pay - bet)}`
+@@S29e159b
+'yeşil'
+@@Sb9b2cdb
+'kırmızı'
+@@S2ede1b1
+`${n} ${n === 0 ? 'yeşil' : RED.has(n) ? 'kırmızı' : 'siyah'}. Kasa kazandı: −${TL(bet)}`
+@@S9877105
+'<button class="bet deal" data-x="deal">Dağıt</button>'
+@@Se6d5d31
+'<button class="bet" data-x="hit">Kart çek</button><button class="bet" data-x="stand">Dur</button>'
+@@Sf3f6ec5
+`${pv}: Battın. −${TL(bj.bet)}`
+@@Sc1248e2
+`Yirmi bir! +${TL(delta - bj.bet)}`
+@@S12e5228
+`Krupiye battı (${dv}). +${TL(bj.bet)}`
+@@S1fbf31a
+`${pv} – ${dv}. Kazandın: +${TL(bj.bet)}`
+@@S5ad76d6
+`${pv} – ${dv}. Berabere, fişin geri.`
+@@S2fd7830
+`${pv} – ${dv}. Kasa kazandı: −${TL(bj.bet)}`
+@@S5404132
+'Kart çek ya da dur.'
+@@S9f67e90
+'.cas-tabs button'
+@@Sd8c52cf
+'Necmi kulağına eğiliyor: “Sizin için hesap açtım. Acelesi yok.”'
+@@Sb13a2eb
+`Necmi gülümsüyor: “Hesabınız ${TL(G.borc)} oldu Sayın Başkan.”`
+@@S4443661
+`Borcun ${TL(G.borc)}'e indi.`
+@@S4485553
+'Borcun kapandı. Necmi seni alkışlıyor.'
+@@S1807cc3
+`Merdivenleri çıkarken cebin ${TL(net)} daha kalın. Kalbin hâlâ hızlı atıyor.`
+@@Sf13dd96
+`Merdivenleri çıkarken ${TL(-net)} eksiksin. “Bir dahakine,” diyor içinden bir ses. O sesi tanımıyorsun.`
+@@S01e5448
+'Merdivenleri çıkarken ne kazandın ne kaybettin. Yalnızca birkaç saat.'
+@@S1a0b2fc
+`Çark\'a borcun: ${TL(G.borc)}. Her hafta yüzde on faiz işliyor.`
+@@S00ef91a
+'Arka kapıdan çıkarken karşı kaldırımda bir flaş patlıyor. Döndüğünde kimse yok.'
+@@Sb08fa06
+`Maaş · ${G.kademe}. kademe`
+@@Sea1429a
+'Deniz\'in maaşı'
+@@S973105c
+'Kira'
+@@Sbbbe06e
+'Faturalar'
+@@S1bad771
+'Mutfak'
+@@Sc45237f
+'Okul servisi'
+@@S38bf327
+'Kredi taksiti'
+@@S20cc5d5
+'Çark\'a borç'
+@@See156db
+`${dayDate(G.day).week}. hafta · maaş yattı`
+@@S821e8a9
+`Kısa bir reklam izle: +${TL(10)} ikramiye`
+@@S302713b
+'İsteğe bağlı'
+@@S18ee2a6
+'Web sürümünde ücretsiz'
+@@Scaada5c
+'Geç'
+@@Sb457dd9
+'Adliye lokalinde bir duyuru: “Hafta sonu ikramiyesi için kısa bir tanıtım filmi izleyin.”'
+@@S0c0037d
+'Kurul: Biriken dosyalar sicile işlendi (−3)'
+@@Sdfaf2fb
+'Terfi listesi yayımlandı. Adın yok. Hakkındaki soruşturma sürdükçe dosyan donduruldu.'
+@@S765d4cb
+`Terfi listesi yayımlandı. Adın yok. Sicilin ★ ${G.sicil}. Gerekçe yazılmadı; yazılmasına gerek de yoktu.`
+@@S2671845
+`Terfi listesi yayımlandı. Adın yok. Kurul\'a göre sicilin yetersiz: ★ ${G.sicil} / ${need}.`
+@@S5be84a9
+`Kararname yayımlandı: ${G.kademe}. kademeye yükseldin. Yeni maaşın haftalık ${TL(G.maas)}.${din ? ' Selçuk\'un yemeklerinde adın birkaç kez anılmış.' : ''}`
+@@S09ec282
+' Selçuk\'un yemeklerinde adın birkaç kez anılmış.'
+@@Sfd6adb4
+'Deniz\'e haber ver'
+@@S0e5a5fc
+'Telefonu bırak'
+@@Sf9a2eb4
+'Yine biz. Bu kez elimizde banka kayıtları ve fotoğraflar var. Yarın sabah gazeteler de yazacak.'
+@@S9a98f29
+'Hakkınızda soruşturma izni verildi. Hesaplarınızdaki nakit hareketleri ve bazı gece ziyaretlerinizi açıklamanız gerekecek. Yarın sabah gazeteler de yazacak.'
+@@Scc2d6e4
+`Avukat tut (−${TL(40)})`
+@@Sf1c3b6d
+'Yine inkâr et'
+@@S21595b6
+'Her şeyi inkâr et'
+@@Se0b0031
+'İtiraf et'
+@@Sc89de46
+'Harcamaların göze batıyor'
+@@S66a4459
+`Kasan ekside: ${TL(G.m.para)}. Haftaya hâlâ ekside olursan maaşına haciz konacak ve Kurul durumu öğrenecek.`
+@@Sa0f939e
+'Bir yolunu bulacağım'
+@@Sc199128
+'Necmi\'den borç iste (+20 bin)'
+@@F101c78b
+Gazete
+@@F63123bf
+Şehir Postası
+@@Ffaa2cd4
+Kısa kısa
+@@F9a6d269
+SON DAKİKA
+@@Faaa3e1d
+Yarına ertele
+@@F7d3e7b0
+btn sm
+@@F4a449aa
+Kumarhane
+@@Fc4cd0ff
+ÇARK
+@@F51a6ee8
+Lale · alt kat
+@@F09c21fe
+Borç
+@@Fc3f00cb
+Rulet
+@@F5926123
+Yirmi Bir
+@@F45916ac
+Fiş
+@@F092d9c6
+bin ₺
+@@F4f6ab01
+ aria-live=
+@@Fa3ee885
+Bir oyun seç, fişini koy.
+@@F3e72a25
+Kredi iste
+@@Fae1fd30
++20 bin · Necmi\'den
+@@F374e7ec
+Borcu öde
+@@Fa3b1bc5
+Kalk
+@@Ff6ad41f
+ cardHTML(c, k === 1 && !bj.done)).join('') : '
+@@Fcee840c
+pc ghost
+@@Fac0aa92
+ cardHTML(c)).join('') : '
+@@F2f236b9
+bet deal
+@@Fade9553
+ data-x=
+@@F7b0abb8
+Dağıt
+@@F3efb589
+Kart çek
+@@F9a4cf97
+Dur

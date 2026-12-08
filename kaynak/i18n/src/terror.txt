@@ -1,0 +1,252 @@
+@@Se2e09fa
+'Harun Tekeli'
+@@S81c3793
+'Sanık · örgüt mensubu, 31'
+@@Saf2da4a
+'Furkan Tekeli'
+@@S4f56290
+'Sanık · Harun\'un kuzeni, 20'
+@@Sc1c2625
+'Semra Karaca'
+@@Sbbabf92
+'Katılan · oğlunu kaybetti'
+@@S7b9aec7
+'Bülent Arı'
+@@Sb4140bc
+'Terörle Mücadele · bilirkişi'
+@@S7909167
+'Otogarda patlama: 9 ölü'
+@@S19e3b2d
+'Boğazkent Otogarı\'nda sabah saatlerinde patlama. 31 kişi yaralandı. Saldırıyı Kızıl Şafak üstlendi.'
+@@Sf4fbe5b
+'Boğazkent Otogarı'
+@@S8600d40
+'Patlama, peronların en kalabalık olduğu 08.10\'da meydana geldi. Ölenler arasında iki öğrenci ve bir otobüs şoförü var.\nCumhurbaşkanı Varol: “Bu kanlı saldırının hesabı sorulacak.” Şehirde üç günlük yas ilan edildi.'
+@@S35e6cb7
+'“Hesabı sorulacak”'
+@@S19e7e5d
+'Cumhurbaşkanı Varol, otogar saldırısının ardından “terörle mücadelede hiçbir hassasiyet tanınmayacak” dedi. Şehre giriş çıkışlarda kontrol noktaları kuruldu.'
+@@Sc26a1fa
+'Otogarda ölenler toprağa verildi'
+@@S2bb83f6
+'Cenazelerde binlerce kişi vardı. Semra Karaca, 19 yaşındaki oğlunun tabutu başında: “Bunu yapanların yüzünü görmek istiyorum.”'
+@@Se1b1efa
+'Şafak operasyonları: 212 gözaltı'
+@@Sbf19e0c
+'Otogar saldırısının ardından düzenlenen operasyonlarda gözaltı sayısı 212\'ye çıktı. Gözaltına alınanlar arasında öğretmenler ve öğrenciler de var.'
+@@S42f2aab
+'“Delil değil, liste”'
+@@Sfef4796
+'Baro: “Örgüt üyeliği dosyalarının bir kısmında banka hesabı ve uygulama dışında delil yok.” Bakanlık: “Kimse teröre kalkan olamaz.”'
+@@Sb5a6b1d
+'Otogar yeniden açıldı'
+@@Sc1e631a
+'Peronların yanına ölenlerin isimlerinin yazılı olduğu bir anıt konuldu. Semra Karaca her sabah oraya bir karanfil bırakıyor.'
+@@Scbe2ddf
+'Otogar'
+@@S71f9026
+'Kasten öldürme (9), öldürmeye teşebbüs (31), silahlı örgüt üyeliği'
+@@S7d71230
+'Harun Tekeli, saldırının lojistikçisi'
+@@S15204cc
+'Furkan Tekeli, saldırganı otogara bıraktı'
+@@S49c27ad
+'Saldırganın kendisi olay yerinde öldü. Savcılığa göre Harun Tekeli saldırının hazırlığını yaptı, aracı kiraladı, saldırganı barındırdı. Kuzeni Furkan ise saldırganı sabah otogara arabayla bıraktı. Furkan “ne yaptığını bilmiyordum” diyor.'
+@@S53ce858
+'Terör davası'
+@@S866405d
+'Şehir yasta, öfkeli'
+@@Sf1e37cd
+'Kamera, telefon, tanık'
+@@S5c3493d
+'Harun saldırının beyniydi. Furkan da biliyordu: Bir gece önce kuzeniyle örgütün videolarını izlemiş, “yarın büyük gün” mesajını o göndermişti.'
+@@Sc26e1c1
+'Harun saldırının beyniydi. Furkan ise hiçbir şey bilmiyordu; kuzeninin memlekete gideceğini sanmış, onu sabah otogara bırakıp işe gitmişti.'
+@@Se2878be
+'2027/077 esas. Tutuklu sanıklar Harun Tekeli ve Furkan Tekeli, müdafii Av. Kerem Uslu hazır. Katılan aileler adına Semra Karaca hazır.'
+@@S0ffa77e
+'Salonun yarısı siyah giyinmiş. Ön sırada dokuz fotoğraf, dokuz isim.'
+@@S7a6ce81
+'Sanıklar, dokuz insanın hayatını bir sabah peronda bitirdi. Her ölüm için ayrı ceza talep ediyorum.'
+@@Sa9fbb0f
+'Harun Tekeli için söyleyecek sözüm yok, Sayın Başkan. Ama Furkan\'ı onunla aynı terazide tartmayın.'
+@@S2ba4b58
+'Oğlum Doruk, on dokuz yaşındaydı. Üniversiteye dönüyordu. Annem dedi, “Bir gün daha kalsaydı.”'
+@@Sfab96f4
+'Ben bir şey istemiyorum. Sadece bunu yapanlar bir daha güneşi görmesin.'
+@@S2128c3f
+'Furkan Tekeli için ne düşünüyorsunuz?'
+@@S0d5dc23
+'...Onun da annesi salonda. Gördüm. Bilmiyorum, Başkanım. Gerçekten bilmiyorum.'
+@@S71ae1b0
+'Semra Karaca, Furkan hakkında emin değil.'
+@@S9d1d434
+'Bu mahkemeyi tanımıyorum.'
+@@S6bb0bd5
+'Başka bir şey söylemiyor. Bakışları salonun arka duvarında.'
+@@Sdb9ebf7
+'Furkan planı biliyor muydu?'
+@@S0c2ceec
+'Furkan davaya inanır. Herkes kendi payını taşır.'
+@@S7f40a4d
+'Abi, yapma!'
+@@S26c2ba5
+'...Furkan bir şey bilmez. O çocuk tavuk bile kesemez.'
+@@Sd2c0984
+'İlk kez Harun\'un sesi değişiyor.'
+@@Se54d572
+'Harun: “Furkan davaya inanır.”'
+@@Sd05290f
+'Harun: “Furkan bir şey bilmez.”'
+@@S68f0dc3
+'Abim “memlekete gidiyorum, beni otogara bırak” dedi. Bıraktım. Sonra işe gittim. Haberleri iş yerinde duydum.'
+@@Sbd1168d
+'Dokuz kişi... Ben onu oraya götürdüm. Bunu hiç unutmayacağım.'
+@@S93be1c2
+'Bir gece önce ne yaptınız?'
+@@S8a15c81
+'...Abimdeydim. Film izledik.'
+@@S470d5e9
+'Gözlerini kaçırıyor.'
+@@S5b191e0
+'Gece vardiyasındaydım. Fabrikanın kart kayıtlarında var.'
+@@S247315a
+'Furkan, önceki geceyi geçiştirdi.'
+@@Se3776a5
+'Furkan: Önceki gece vardiyadaymış; kart kaydı var.'
+@@S7166f46
+'Bilirkişiyi dinle'
+@@Se59b934
+'Terörle Mücadele'
+@@Sf386491
+'Aracı Harun Tekeli kiraladı. Saldırgan üç hafta onun evinde kaldı. Evde patlayıcı kalıntısı bulundu.'
+@@Sadbe470
+'Harun\'un örgütle bağlantısı yazışmalarla sabit.'
+@@Sc5899f8
+'Bilirkişi: Harun\'un hazırlığı ve örgüt bağı sabit.'
+@@S291fd90
+'Otogar kamerasını izle'
+@@Sd607166
+'Peron 7'
+@@Sf9bbfc5
+'Furkan\'ın arabası perona yanaşıyor. Saldırgan iniyor, sırt çantasını alıyor. Furkan el sallıyor, gidiyor.'
+@@S7d6fbbc
+'El sallamak. Bir veda mı, sıradan bir sabah mı?'
+@@S59a13dd
+'Kamera: Furkan saldırganı bırakıp el sallayarak gitmiş.'
+@@S808291b
+'Sayın Başkan. Ülke bu kararı izliyor.'
+@@S4ac13b9
+'İkisine de en ağır ceza. Bunun tartışması olmaz.'
+@@S2b745d5
+'Yukarısı: iki sanığa da en ağır ceza'
+@@S80382ea
+'Yukarısı memnun: “Terörle mücadelede taviz yok.”'
+@@Sa268f15
+'“Teröriste merhamet eden hâkim” diye anılıyorsun.'
+@@S13994bf
+'Başkanım, adliye önünde yüzlerce kişi var. Ellerinde ölenlerin fotoğrafları.'
+@@Sc7758f9
+'Aileler karara başını eğip teşekkür etti.'
+@@S814b9ff
+'“Dokuz can, bir de bu karar.” Sosyal medya alev alev.'
+@@Sb88b2b9
+'Furkan\'ın telefonu için dijital inceleme raporu'
+@@S92739d1
+'Furkan\'ın telefonu inceleniyor. Bir çocuğun hayatı birkaç mesaja bağlı.'
+@@S3727f06
+'Ara karar: Furkan\'ın telefonu için dijital inceleme raporu beklenecek.'
+@@S27b4c41
+'Otogar davası'
+@@Saf69b0f
+'Otogar davası ertelendi'
+@@S1d43607
+'Mahkeme, kuzenin telefonunu inceletiyor'
+@@S115171e
+'Otogar saldırısı davası, ikinci sanık Furkan Tekeli\'nin telefonunun incelenmesi için ertelendi.\nAileler kararı sessizce karşıladı.'
+@@Sa4a6e6a
+'2027/077 esas, ikinci celse. Dijital inceleme raporu dosyada, Başkanım.'
+@@Sdb894ad
+'Dijital inceleme raporu'
+@@Sde96c19
+'Furkan\'ın telefonu'
+@@Sbb4c692
+'Harun Abi'
+@@S11e51c2
+'Yarın büyük gün. Sabah 7.30\'da kapıdayım.'
+@@S9a4994f
+'Tamam abi. Hazırım.'
+@@Sd0545bf
+'Telefonu yarın kapat.'
+@@S1424eb1
+'Sabah beni otogara bırakır mısın? Memlekete gidiyorum.'
+@@S5d94f9b
+'Tamam abi, işe giderken bırakırım. Teyzeme selam söyle'
+@@S5547898
+'Söylerim.'
+@@Sc513eb0
+'“Yarın büyük gün.” “Telefonu kapat.” Furkan biliyordu.'
+@@S24bb438
+'“Teyzeme selam söyle.” Furkan, kuzeninin memlekete gittiğini sanıyordu.'
+@@S4b2258a
+'Telefon: Furkan saldırıyı biliyordu.'
+@@S07b7323
+'Telefon: Furkan, kuzeninin memlekete gittiğini sanıyordu.'
+@@Sdbb5a21
+'Dokuz ölüm, otuz bir yaralı. Her biri için ayrı ceza talep ediyorum.'
+@@S4c10f51
+'Harun için bir şey istemiyorum. Furkan için yalnızca şunu: Bilmediği bir suçun cezasını çekmesin.'
+@@S76378a1
+'Ne ceza verirseniz verin. Ama ben bilmiyordum. Annem duysun diye söylüyorum.'
+@@S361ba5b
+'Kasten öldürme (terör amacıyla)'
+@@S3927712
+'CK 82 · her ölüm ayrı suç'
+@@S8f2c003
+'Öldürmeye teşebbüs'
+@@Saa5844a
+'CK 82, 35 · her yaralı ayrı suç'
+@@Sd5299d3
+'Silahlı örgüt üyeliği'
+@@Sf7502b2
+'Kasten öldürmeye katılma'
+@@S79707f7
+'CK 82, 37/39 · 9 ölüm'
+@@Se560471
+'Müşterek fail'
+@@Se0d35e1
+'Yardım eden'
+@@S9500e0f
+'İndirimli'
+@@S4e0efa3
+'Bilmiyordu'
+@@S972d83b
+'saldırganı taşıdı ama eylemi yapan o değildi; yardım eden'
+@@S2813b90
+'bildiği sabit; beraat olamaz'
+@@S6c866da
+'bildiği ispatlanamadı'
+@@S78de4d2
+`Harun Tekeli\'ye ${J.defs.harun.str}`
+@@S28c6ebb
+`Kuzen Furkan Tekeli: ${J.defs.furkan.str === 'ceza yok' ? 'beraat' : J.defs.furkan.str}`
+@@S049ab07
+'Dokuz kişinin öldüğü otogar saldırısı davasında karar açıklandı. Mahkeme her ölüm için ayrı ceza verdi.\nSemra Karaca kararı ayakta dinledi, sonra oğlunun fotoğrafını göğsüne bastırdı.'
+@@Sff3f977
+'Furkan yere çöküyor. Arka sırada bir kadın hıçkırıyor; onun annesi. Semra Karaca o kadına uzun uzun bakıyor.'
+@@Sab7e097
+'Furkan\'ın annesi bayılıyor. Harun hiçbir şey hissetmiyormuş gibi tavana bakıyor.'
+@@Sa489398
+'Furkan çıktığı gün ortadan kayboldu. İki yıl sonra adı başka bir dosyada geçti.'
+@@S047ef7c
+'Furkan cezaevinde ilk kez Semra Karaca\'ya bir mektup yazdı. Semra Hanım okumadan sakladı.'
+@@S3c3d545
+'Furkan bir yıl boyunca evden çıkamadı. Sonra her ayın 15\'inde otogardaki anıta bir karanfil bırakmaya başladı; Semra Hanım\'ınkinin yanına.'
+@@S22bb995
+'Furkan bilmediği bir suçun cezasını çekti. Annesi her hafta cezaevinin önünde bekledi.'
+@@Sa714443
+`Harun: ${J.defs.harun.str} · Furkan: ${J.defs.furkan.str === 'ceza yok' ? 'beraat' : J.defs.furkan.str}`
+@@S36c7d7a
+'Otogar davası başlıyor'
+@@Saf1b6c4
+'Dokuz kişinin öldüğü saldırıda iki sanık hâkim karşısında. Biri saldırganın kuzeni, 20 yaşında.'

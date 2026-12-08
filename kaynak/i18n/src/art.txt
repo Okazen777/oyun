@@ -1,0 +1,78 @@
+@@Saa0955e
+`<path d="${head}" fill="${skin}"/><g clip-path="url(#${id}hc)"><rect x="50" y="40" width="100" height="132" fill="url(#${id}sh)"/>${sil ? '' : `<ellipse cx="80" cy="129" rx="9" ry="5" fill="#d9705f" opacity=".11"/><ellipse cx="120" cy="129" rx="9" ry="5" fill="#d9705f" opacity=".08"/>` + ageSVG(p.age || 0, sk3)}<path d="M56 146Q100 192 144 146L144 176L56 176Z" fill="rgba(0,0,0,.07)"/>${p.fat ? `<path d="M74 162Q100 178 126 162" stroke="${sk3}" stroke-width="1.2" fill="none" opacity=".4"/>` : ''}</g>`
+@@S36c57c2
+` style="animation-delay:-${(Math.random() * 5).toFixed(2)}s"`
+@@Se8b29e6
+` style="animation-delay:-${(Math.random() * 4).toFixed(2)}s"`
+@@S5278023
+`<div class="lu">${f.map((p, i) => `<div class="${p ? 'g' : ''}"><span>${i + 1}</span>${portrait(p || CH.emre.p, { expr: p ? 'neutral' : 'scared', still: 1 })}</div>`).join('')}</div>`
+@@Sc8c1a3a
+'Baz no. 2241'
+@@Sa44f9d4
+'İstanbul'
+@@S16a2319
+'22.14 kapandı'
+@@Scdc64bb
+'Göl kıyısı'
+@@S78ad977
+'02.51 açıldı'
+@@Sf697c30
+'Şüphe'
+@@Sefbfceb
+'Delil'
+@@F5152a75
+ aria-hidden=
+@@F99221cd
+ height=
+@@F69e97ec
+ fill=
+@@F1fd47ff
+ stroke=
+@@Fb855d3a
+ stroke-width=
+@@F1d2841b
+ opacity=
+@@Fc3705f0
+ font-size=
+@@Ff40637e
+ font-family=
+@@F3e4bbf3
+InterH,sans-serif
+@@Fbf0c82a
+ font-weight=
+@@F9633bb2
+Sahil Yolu
+@@Fb9d278a
+Deniz
+@@Fa9b2171
+translate(132 118)
+@@F1a1740c
+Olay yeri 01.10
+@@Fde83e86
+Göl
+@@Fc2e0231
+translate(140 96)
+@@F4c08d89
+ width=
+@@Fad3bcfb
+Villa
+@@Fbf1a579
+ text-anchor=
+@@Fe840420
+İLKOKULU
+@@Fa0ac2a6
+translate(112 104)
+@@Fc541652
+ui-monospace,monospace
+@@Fbe3518b
+ viewBox=
+@@Fdb615c7
+ stroke-linecap=
+@@Fd41de55
+ style=
+@@Fc6968cd
+transform-origin:120px 22px
+@@Fb4554c7
+ letter-spacing=
+@@F7c8f00c
+FRİGYA CUMHURİYETİ • 4. CEZA MAHKEMESİ •

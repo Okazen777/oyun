@@ -1,0 +1,48 @@
+@@Sf3f0adb
+`Eşin. ${g.m.aile >= 60 ? 'Aranız iyi.' : g.m.aile >= 30 ? 'Son zamanlarda gergin.' : 'Ev buz gibi.'}`
+@@Sd1e9956
+'Aranız iyi.'
+@@S8ac0953
+'Son zamanlarda gergin.'
+@@S9ec8f52
+'Ev buz gibi.'
+@@Sc2ffa1e
+'Kızın, 9 yaşında. Çizimleri telefonunda.'
+@@S9120883
+'Zabıt kâtibin. Ona söz verdin; o da sana bir kayıt borçlu.'
+@@S0e6ed38
+'Zabıt kâtibin. Çayını o koyar, dosyaları o bilir.'
+@@S4370e02
+'Cumhuriyet savcısı. Sert ama düzgün; itirazlarını hep zamanında yapar.'
+@@S36aa906
+`Kurul\'daki eski dönem arkadaşın. Yemekleri meşhur.${g.flags.selcukDin ? ' Telefonunu hep ters çeviriyor.' : ''}`
+@@Sd5917b0
+' Telefonunu hep ters çeviriyor.'
+@@S730c587
+`Şehir Postası muhabiri. ${g.flags.belgelerV === 'mahk' ? 'Şu an cezaevinde. Senin kararınla.' : 'Her şeyi bilir, yarısını yazar.'}`
+@@S77770ef
+'Şu an cezaevinde. Senin kararınla.'
+@@Sf78413e
+'Her şeyi bilir, yarısını yazar.'
+@@S4b02d62
+'Avukat. Pahalı takım elbiseler, kalın zarflar.'
+@@Sd3a3682
+'Lale\'nin sahibi. Alt katta Çark dönüyor.'
+@@Sf06a43a
+`Komiser. ${g.flags.cark1 || g.flags.cark2 ? 'Lale baskınının imzası onun.' : 'Sert, sessiz.'}`
+@@S4738aec
+'Lale baskınının imzası onun.'
+@@Sb78c399
+'Sert, sessiz.'
+@@S2b1964b
+'Karahan Yapı\'nın sahibi. Her dönemin müteahhidi.'
+@@Se06e0ab
+'Boğazkent Büyükşehir Belediye Başkanı. Tutuklu. Dava bitmiyor.'
+@@Sf3195b3
+'Frigya Cumhurbaşkanı. Yüzünü hiç görmedin; sesini her gün duyuyorsun.'
+@@Sc36aeb3
+`Kim olduğunu bilmiyorsun. ${g.flags.hint ? 'Ama hattın izi bir yere çıkıyor.' : 'Henüz.'}`
+@@Scbaefd6
+'Ama hattın izi bir yere çıkıyor.'
+@@S6f4652c
+'Henüz.'

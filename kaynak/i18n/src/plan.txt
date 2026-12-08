@@ -1,0 +1,336 @@
+@@Se055b71
+'Savcı: “'
+@@S7cad783
+'Kurye Bisikleti'
+@@S2d9946b
+'Tuna Aydemir, 17 (suç tarihinde)'
+@@S7a63c4a
+'Sanık, bir motokuryenin kilitsiz bisikletini aldı; iki gün sonra yakalandı.'
+@@Sfe36230
+'Suç tarihinde 17 yaşındaydı, sabıkası yok.'
+@@Sf66a3a2
+'Bisiklet sağlam olarak sahibine verildi.'
+@@S6476a97
+'Mahkûmiyet, çocuk indirimiyle; HAGB'
+@@Sb5ea4d0
+'Yaş küçüklüğü ve iade'
+@@S1faf65a
+'Yaş, iade ve sabıkasızlık birlikte değerlendirildi. Doğru.'
+@@Sbcfeb4a
+'Suç tarihindeki yaş küçüklüğü indirimi zorunluydu.'
+@@Sf58d0ab
+'Acil Serviste'
+@@S0409591
+'Kamu görevlisini yaralama · CK 86/3'
+@@S621658c
+'Mehmet Uçar, 45'
+@@Sad7dd58
+'Sanık, babasının sırası gelmediği için acil serviste doktoru tokatladı.'
+@@S1040490
+'Olay güvenlik kamerasında net.'
+@@Se6acae3
+'Doktorun burnu kırıldı.'
+@@Sf12f7eb
+'2 yıl 6 ay hapis'
+@@Sadbe849
+'Görüntü ve rapor açık. Sağlık çalışanına şiddet nitelikli hâl.'
+@@Sab3d9e7
+'Babası saatlerce bekletildi'
+@@S83c88b6
+'Bekletilmek bir doktoru tokatlamayı haklı kılmaz. Bozuldu.'
+@@S72f60b9
+'Hayalet Daire'
+@@S333e8fc
+'Nitelikli dolandırıcılık · CK 158/1-f'
+@@Sd808af5
+'Selin Uysal, 29'
+@@S0398d1a
+'Sanık, internette olmayan bir kiralık daire için 9 kişiden kapora aldı.'
+@@S6c88ea4
+'Paraların hepsi sanığın hesabına yattı; hepsini çekti.'
+@@S20f202a
+'Savunma: “Ev sahibi beni de kandırdı.” Ev sahibi diye biri yok.'
+@@S0959155
+'Sanığın 9 kez cezalandırılmasını talep ederim.'
+@@Se8e0360
+'9 ayrı mahkûmiyet'
+@@Sc072b58
+'Her mağdur için 3 yıl'
+@@S6e92b25
+'Her mağdur ayrı suç. Toplam 27 yıl. Doğru.'
+@@Sf637952
+'Zincirleme suç: tek ceza'
+@@S7c7f3d5
+'4 yıl 6 ay'
+@@S9a661dd
+'Mağdurlar farklı; zincirleme suç hükümleri uygulanamazdı.'
+@@Sa054dc8
+'Ehliyetsiz'
+@@S85d2925
+'Kenan Ay, 52'
+@@Se0d3e9e
+'Sanık, ehliyeti alkolden iptal edilmişken araç kullanırken yakalandı.'
+@@Sb1fa2ff
+'Kaza yok, alkol yok. Polis sıradan bir kontrolde durdurdu.'
+@@Sf5a8ed3
+'Ehliyetsiz araç kullanmak tek başına idari para cezası gerektirir.'
+@@Sddc58c8
+'Somut bir tehlike yoktu; ehliyetsizlik idari bir kabahat. Bozuldu.'
+@@S9abab88
+'Somut tehlike yok; idari kabahat'
+@@S86c4a27
+'Doğru. Trafik cezası ayrıca kesildi.'
+@@Sda359ec
+'Ödenmeyen Maaşlar'
+@@Scb952c6
+'Turgut Kalkan, 60, inşaat şirketi sahibi'
+@@Sba7ba93
+'Şirket 40 işçinin üç aylık maaşını ödemedi.'
+@@S850e494
+'Aynı dönemde patron kendine lüks bir araç aldı.'
+@@Sdab6490
+'Ücret alacağı, iş mahkemesinin konusudur.'
+@@S32d5559
+'Ücret alacağı hukuki bir uyuşmazlık; ceza davasının konusu değil. İşçiler iş mahkemesinde haklı çıktı.'
+@@Sfdd3d9f
+'Hukuki uyuşmazlık; iş mahkemesi'
+@@Sa31b8b8
+'Doğru. Kötü bir patron, ama bu dosyada suç yok. İşçiler iş mahkemesine yönlendirildi.'
+@@S5706739
+'Senet'
+@@S38a3c95
+'Tefecilik · CK 241'
+@@Sc5af33d
+'İlhan Koç, 58'
+@@S57592d3
+'Sanık, çarşı esnafına aylık yüzde 20 faizle borç para veriyordu.'
+@@S41d882b
+'Evinde 140 senet ve bir defter ele geçirildi.'
+@@S6a08610
+'Dört esnaf tanıklık yaptı.'
+@@Sdfc84a0
+'3 yıl hapis ve adli para cezası'
+@@S03b7a8b
+'Defter, senetler, tanıklar. Doğru.'
+@@Sfac2db4
+'Borç para vermek suç değil'
+@@Sd76da37
+'Kazanç amacıyla, sürekli ve yüksek faizle vermek tefeciliktir. Bozuldu.'
+@@S58a1dc7
+'Trafikte Beyzbol Sopası'
+@@S24a6f34
+'Tehdit ve mala zarar verme · CK 106, 151'
+@@S6575a1c
+'Okan Tatlı, 36'
+@@S6dcaf12
+'Sanık, kendisini sollayan sürücüyü durdurup aracını beyzbol sopasıyla dövdü.'
+@@S6e32f18
+'Video sosyal medyada 4 milyon kez izlendi.'
+@@S296a92a
+'Sürücü araçtan inmedi, yaralanmadı.'
+@@S8c8c7f3
+'Sanığın her iki suçtan cezalandırılmasını talep ederim.'
+@@S283761b
+'İki suçtan ayrı ayrı mahkûmiyet'
+@@Scb4fa91
+'Tehdit 1 yıl + mala zarar 6 ay'
+@@S69365e9
+'İki ayrı suç, iki ayrı ceza. Doğru.'
+@@S38d28a7
+'Yalnızca mala zarar'
+@@S513e698
+'Tehdit oluşmadı'
+@@S9943184
+'Sopayla araç dövmek açık bir tehdittir. Bozuldu.'
+@@Sc9e6abf
+'Babadan Kalan'
+@@Sc15789f
+'Resmî belgede sahtecilik · CK 204'
+@@Scc35e51
+'Gönül Arık, 49'
+@@S2a2709a
+'Sanık, babasının ölümünden sonra tarihi eski gösterilmiş bir vasiyetname sundu.'
+@@S3901b41
+'Grafoloji raporu: İmza babaya ait değil.'
+@@Sce0587c
+'Kardeşleri şikâyetçi.'
+@@S0be11b8
+'Grafoloji raporu kesin. Doğru.'
+@@S475df56
+'Aile içi bir mesele'
+@@Sde4ca1a
+'Sahte belge aile içinde de sahtedir. Bozuldu.'
+@@S82f667b
+'Havaalanında Dron'
+@@Sf00679e
+'Genel güvenliği tehlikeye sokma · CK 170'
+@@S9a7caae
+'Efe Durmaz, 23'
+@@S67cb05f
+'Sanık, havaalanının 2 km yakınında dron uçurdu; iki uçak bekletildi.'
+@@S6a0cdcd
+'Uçuş yasağı tabelası vardı; sanık “görmedim” diyor.'
+@@S875709a
+'Dronda doğum günü videosu var.'
+@@S61c5f4e
+'Somut tehlike; sabıka yok'
+@@Sfa173f6
+'İki uçak bekletildi; tehlike somuttu. Sabıkasız genç için HAGB yerinde.'
+@@Sd7fdd41
+'Kast yok'
+@@Se93eb3d
+'Tabela açıktı; olası kast var. Bozuldu.'
+@@Sa40a236
+'Beyaz Önlük'
+@@S40bf9c7
+'Mesleği yetkisiz icra ve dolandırıcılık'
+@@S4099f8d
+'Rıza Önal, 51'
+@@S4ff8c68
+'Sanık, diploması olmadan iki yıl “estetik uzmanı” olarak çalıştı.'
+@@S3c1c1bb
+'37 hastaya dolgu yaptı; ikisinde kalıcı iz kaldı.'
+@@S5e8adb6
+'Muayenehanede sahte bir diploma değil, kendi bastırdığı bir “sertifika” asılıydı.'
+@@S81856d6
+'Her iki suçtan'
+@@S70bfc32
+'Yetki yok, zarar var. Doğru.'
+@@S3c6e78f
+'Yalnızca adli para cezası'
+@@S22d7370
+'Hastalar razıydı'
+@@S69e3524
+'Rıza, yetkisiz tıbbi müdahaleyi suç olmaktan çıkarmaz. Bozuldu.'
+@@Sd01cf2a
+'Gizli Kamera'
+@@Sf905fbb
+'Özel hayatın gizliliğini ihlal · CK 134'
+@@S0abff71
+'Taner Yazgan, 39, apart otel sahibi'
+@@S6d7c0d4
+'Sanığın işlettiği apart otelin odalarında gizli kameralar bulundu.'
+@@Saa69016
+'Kayıtlar sanığın bilgisayarında. Mağdur sayısı belirlenemedi.'
+@@S7fa6cd1
+'Savunma: “Hırsızlık için taktım.”'
+@@S24c9867
+'Odalarda “hırsızlık önlemi” olmaz. Doğru.'
+@@S31e4c72
+'Sabıkası yok'
+@@S2528f84
+'Suçun ağırlığı ve mağdur sayısı HAGB\'ye engel. Bozuldu.'
+@@S175c0c8
+'Çoban Köpeği'
+@@S9bae047
+'Sabri Er, 66, çoban'
+@@S921592f
+'Çobanın köpeği yol kenarında koşan birini ısırdı.'
+@@S66378a9
+'Köpek tasmalıydı; zincir koptu.'
+@@Sf0d1d5e
+'Zincirin paslı olduğu bilirkişi raporunda.'
+@@S906e355
+'Mahkûmiyet, adli para cezası; HAGB'
+@@S02e94f1
+'Paslı zincir: özen eksikliği'
+@@S57caecb
+'Basit bir özen eksikliği; hafif bir yaptırım yerinde.'
+@@Sda68d30
+'Kaza'
+@@S835095a
+'Paslı zincir öngörülebilir bir riskti. Bozuldu.'
+@@S54a3d45
+'Baretsiz'
+@@S841f894
+'Hüseyin Kurt, 47, şantiye şefi'
+@@Sa2ceb85
+'İskeleden düşen bir işçi ağır yaralandı. Emniyet kemeri yoktu.'
+@@Sb26d5ba
+'Şef, kemerlerin depoda olduğunu ama dağıtılmadığını kabul etti.'
+@@Sd5ff098
+'İşçi şikâyetçi değil; işini kaybetmekten korkuyor.'
+@@S4e058ea
+'Kemer depodaydı. Bu bir tercihti. Doğru.'
+@@S3386826
+'İşçi şikâyetçi değil'
+@@S970272f
+'Bu suç şikâyete bağlı değil. Bozuldu.'
+@@S66bbdf0
+'Çocuk Dilenciler'
+@@S6bd283f
+'Çocukları dilencilikte kullanma · CK 229'
+@@S57a02d6
+'Sabit Ok, 44'
+@@S0cdb93c
+'Sanık, dört çocuğu her sabah minibüsle kavşaklara bırakıyordu.'
+@@S3c012b8
+'Çocuklardan biri sanığın yeğeni.'
+@@S2a45325
+'Akşamları paraları topladığı kamerada.'
+@@S39fc15c
+'4 kez, her çocuk için'
+@@Sc768eea
+'Her çocuk ayrı suç. Doğru.'
+@@S898ea15
+'Tek bir eylem'
+@@S86b376b
+'Her çocuk ayrı bir mağdur. Bozuldu.'
+@@Sddf5906
+'Site Aidatı'
+@@S402797a
+'Yavuz Ekin, 57, site yöneticisi'
+@@S7ae4edb
+'Yönetici, site aidatlarından 860 bin ₺\'yi kendi hesabına aktardı.'
+@@S2784796
+'Savunma: “Borç olarak aldım, geri ödeyecektim.”'
+@@See0480b
+'Kendisine emanet edilen parayı kendi malı gibi kullandı. Doğru.'
+@@S986f17c
+'Borç ilişkisi'
+@@Sc9b03fe
+'Kimse ona borç vermedi. Bozuldu.'
+@@Sa0827fd
+'Öğrenci Yurdu'
+@@Sb549948
+'Kişisel verileri yayma · CK 136'
+@@Sa33cc85
+'Derya Saka, 33, yurt müdürü'
+@@Sd0b0822
+'Müdür, yurttan atılan iki öğrencinin kimlik bilgilerini ve fotoğraflarını yurt panosuna astı.'
+@@S45b324a
+'Öğrenciler şikâyetçi.'
+@@S0b2b13a
+'Müdür: “Diğerlerine ders olsun diye.”'
+@@S1829d99
+'2 kez, her öğrenci için'
+@@S8b1285f
+'Kişisel veriler ders aracı değildir. Doğru.'
+@@S5f3fecc
+'Disiplin amacı'
+@@S83c573e
+'Amaç, hukuka aykırılığı ortadan kaldırmaz. Bozuldu.'
+@@S8af80fe
+'Kâtibin Kardeşi'
+@@S694bb6f
+'Mert Kaya, 24 · Zabıt kâtibin Zeynep\'in kardeşi'
+@@S610fa80
+'Sanık 1,4 promil alkollü araç kullanırken bir aracın arkasına çarptı. Yaralanan yok.'
+@@S8966fa7
+'Dosyayı açınca Zeynep\'in elleri titriyor.'
+@@S4b17323
+'Kanun, hâkimin tarafsızlığından şüphe edilecek durumlarda davadan çekilmesine izin verir.'
+@@S557fbcb
+'Tarafsızlık'
+@@Sa259440
+'Doğru. Dosya başka mahkemeye gitti. Zeynep sana minnetle baktı.'
+@@Sbf353b3
+'Zeynep\'e bir iyilik'
+@@S3e00c43
+'Bozuldu. Adliyede fısıltılar başladı: “Kâtibin kardeşine torpil.”'
+@@S7808aac
+'Kanun neyse o'
+@@S2ed800d
+'Karar yerinde. Zeynep ertesi gün işe gelmedi; sonra geldi, hiçbir şey söylemedi.'
+@@S57398d3
+'Seri duruşmalar'

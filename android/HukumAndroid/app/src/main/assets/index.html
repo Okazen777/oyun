@@ -966,6 +966,12 @@ html.tab-l .exm-stage{height:min(40vh,320px)}
 @keyframes hit{0%{filter:brightness(1.35)}100%{filter:none}}
 #stage:not([data-mode=court]) #rays{opacity:0}
 #sc-stand{filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+
+.lang-sw{position:absolute;top:calc(14px + env(safe-area-inset-top));right:14px;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(20,14,10,.55);border:1px solid rgba(201,164,92,.35);z-index:3}
+.lang-sw button{all:unset;cursor:pointer;font:600 11px var(--f-ui);letter-spacing:.12em;padding:6px 11px;border-radius:999px;color:rgba(236,220,190,.7)}
+.lang-sw button.on{background:linear-gradient(#e6c574,#b8913e);color:#2a1d0e}
+.ttl .lang-sw{top:calc(12px + env(safe-area-inset-top))}
+html[lang=en] .logo{font-size:clamp(44px,14.2vw,96px);letter-spacing:.02em}
 </style>
 </head>
 <body>
@@ -2112,7 +2118,7 @@ async function titleScreen() {
   if (AUTO) return 'new';
   const has = !!(store.get(SAVE) || {}).m;
   if (has && store.get('hk_autocont')) { store.del('hk_autocont'); $('#hud').classList.remove('off'); return 'cont'; }
-  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Rehber</button><button class="btn ghost sm" data-a="ach">Başarımlar</button><button class="btn ghost sm" data-a="mag">Mağaza</button></div>${store.get('hk_best') ? `<p class="ttl-best">En uzun kariyer: ${store.get('hk_best')} gün</p>` : ''}<p class="ttl-foot">Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
+  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div>${langSwitch()}<div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Rehber</button><button class="btn ghost sm" data-a="ach">Başarımlar</button><button class="btn ghost sm" data-a="mag">Mağaza</button></div>${store.get('hk_best') ? `<p class="ttl-best">En uzun kariyer: ${store.get('hk_best')} gün</p>` : ''}<p class="ttl-foot">Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title'); bindLang(d);
   for (;;) {
     const b = await waitPick(d, '[data-a]'); const a = b.dataset.a; Sfx.init();
     if (a === 'how') { await howto(); continue; }
@@ -5821,9 +5827,23 @@ function splashEmblem() {
   <path class="f" d="M26 84H58Q56 97 42 97Q28 97 26 84ZM102 84H134Q132 97 118 97Q104 97 102 84Z"/><circle class="f" cx="80" cy="31" r="4.5"/>
   <polygon class="f" points="${star8(80, 80, 6, 3)}" style="opacity:0"/></svg>`;
 }
+/* ---------- dil: TR ana sürüm, EN alt klasörde ---------- */
+const LANG = document.documentElement.lang === 'en' ? 'en' : 'tr';
+function langURL(l) { return l === LANG ? null : (LANG === 'tr' ? 'en/index.html' : '../index.html'); }
+function setLang(l) { store.set('hk_lang', l); const u = langURL(l); if (u) location.href = u + location.search; }
+function langBoot() {
+  if (AUTO) return false;
+  let want = store.get('hk_lang');
+  if (!want) { want = /^tr/i.test(navigator.language || 'tr') ? 'tr' : 'en'; store.set('hk_lang', want); }
+  if (want !== LANG && langURL(want)) { location.replace(langURL(want) + location.search); return true; }
+  return false;
+}
+const langSwitch = () => `<div class="lang-sw" role="group" aria-label="Dil / Language"><button data-l="tr" class="${LANG === 'tr' ? 'on' : ''}">TR</button><button data-l="en" class="${LANG === 'en' ? 'on' : ''}">EN</button></div>`;
+function bindLang(d) { d.querySelectorAll('.lang-sw [data-l]').forEach(b => b.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); setLang(b.dataset.l); })); }
+
 async function splash() {
   if (AUTO) return;
-  const d = overlay(`<div class="spl" role="dialog" aria-label="Hüküm"><div class="spl-glow"></div>${splashEmblem()}<h1 class="spl-logo" data-t="HÜKÜM">${[...'HÜKÜM'].map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</h1><p class="spl-sub">BİR HÂKİMİN OTUZ GÜNÜ</p><div class="spl-bar"><i></i></div><p class="spl-tap">Başlamak için dokun</p><p class="spl-ver">Kurgudur · Sürüm 3</p></div>`, 'ov-spl');
+  const d = overlay(`<div class="spl" role="dialog" aria-label="Hüküm"><div class="spl-glow"></div>${splashEmblem()}<h1 class="spl-logo" data-t="HÜKÜM">${[...'HÜKÜM'].map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</h1><p class="spl-sub">BİR HÂKİMİN OTUZ GÜNÜ</p><div class="spl-bar"><i></i></div><p class="spl-tap">Başlamak için dokun</p><p class="spl-ver">Kurgudur · Sürüm 3</p>${langSwitch()}</div>`, 'ov-spl'); bindLang(d);
   const t0 = performance.now();
   try { await Promise.race([document.fonts.ready, sleep(2600)]); } catch (e) {}
   await sleep(Math.max(0, 2700 - (performance.now() - t0)));
@@ -6530,6 +6550,7 @@ function bindUI() {
   document.addEventListener('pointerdown', () => Sfx.init(), { once: true });
 }
 async function main(data) {
+  if (langBoot()) return;
   buildHUD(); makeGrain(); Dust.init(); bindUI();
   if (data && data.m) store.set(SAVE, data);
   Scene.court(); Scene.tone('noon'); Scene.audience(.45, 5); Scene.clock(600);

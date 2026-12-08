@@ -1,0 +1,120 @@
+@@Sccf21d1
+'Kolay'
+@@S961fe39
+'Kasada 40 bin ₺; cezalar daha hafif'
+@@S81173c0
+'Normal'
+@@S009aa20
+'Kasada 25 bin ₺; hayat ucu ucuna'
+@@Sabcd9f3
+'Zor'
+@@S68f10c2
+'Kasada 12 bin ₺; her ceza daha ağır'
+@@S2fa187e
+`<div class="diff" role="dialog" aria-label="Zorluk"><h3>Zorluk</h3>${Object.keys(DIFF).map(k => `<button class="df-o${k === 'normal' ? ' on' : ''}" data-k="${k}"><b>${DIFF[k].t}</b><span>${DIFF[k].s}</span></button>`).join('')}</div>`
+@@S8398c48
+'Mars\'a müzekkere'
+@@S23a37a6
+'Mülakatta paneli kahkahaya boğ.'
+@@Sfb5bdd2
+'İlk hüküm'
+@@Sea14fec
+'İlk davanı sonuçlandır.'
+@@Sea2c1cc
+'Mama davasında ceza vermekten vazgeç.'
+@@S294d95d
+'Parmak izinin öbür yüzü'
+@@Sea90415
+'Vitrindeki İz\'de masum bir adamı kurtar.'
+@@S612557b
+'Kan bağı'
+@@Sb60b8a5
+'Kayınbiraderinin davasından çekil.'
+@@Sbe01d4c
+'Dokuz karanfil'
+@@S2e74ec1
+'Köprü davasında müteahhidi mahkûm et.'
+@@S0c23800
+'Haber suç değildir'
+@@Sffb6286
+'Gazeteci davasında haberden beraat ver.'
+@@S210402b
+'Kusursuz sabah'
+@@Se5d990f
+'Bir günün iki seri dosyasını da doğru bil.'
+@@Sa56f5b9
+'Örnek sicil'
+@@Sc53b7ee
+'Sicilini ★ 20\'ye çıkar.'
+@@Scb1bc3e
+'Üçüncü kademe'
+@@Se042f2a
+'En üst kademeye yüksel.'
+@@S9a498fc
+'İlk gece şansı'
+@@S8554f11
+'Çark\'tan kârla çık.'
+@@Saceecd1
+'Temiz eller'
+@@S963ba84
+'Tek zarf almadan ve hiç kredi çekmeden oyunu bitir.'
+@@S48adc29
+'Dosyadan alındın'
+@@Sc4c0d81
+'Ilgaz dosyasından el çektiril.'
+@@Sd6e351d
+'Çark\'ı mahkemeye taşı.'
+@@Sa62b734
+'Dokunulmaza dokun'
+@@Sce50719
+'Cumhurbaşkanının oğlunun cezası Yargıtay\'da onansın.'
+@@Sbee1318
+'Bin yıl'
+@@S6dd86d5
+'Tek bir sanığa toplam 1.000 yıldan fazla ceza ver.'
+@@Sc5cf563
+'İpler gerildi'
+@@S0b15d4f
+'Panoda 10 bağlantıya ulaş.'
+@@S7e42216
+'Kâtibini koru'
+@@S0b04260
+'Zeynep\'i koru.'
+@@Sdaedf99
+'Sonuna kadar'
+@@Sd33e23b
+'Oyunu herhangi bir sonla bitir.'
+@@S5a39511
+'Başarım: '
+@@S5dd81ad
+`<div class="achv" role="dialog" aria-label="Başarımlar"><h3>Başarımlar <small>${n}/${ACH.length}</small></h3><div class="ach-l">${ACH.map(a => `<div class="ach ${got[a[0]] ? 'on' : ''}"><i>${got[a[0]] ? ICON.star : ICON.q}</i><div><b>${a[1]}</b><span>${a[2]}</span></div></div>`).join('')}</div><button class="btn">Kapat</button></div>`
+@@Sdd342aa
+'Başkanım, size bir şey söylemem lazım. Komiser Bulut haftalardır duruşma takvimlerini istiyor. Vermezsem kardeşimin dosyasını “hızlandıracağını” söyledi. İki kez verdim. Özür dilerim.'
+@@S94549e8
+'Seni koruyacağım. Bundan sonra bana söyle'
+@@S21cf8ea
+'Zeynep ağlıyor, sonra gülümsüyor. “Bir şey daha var,” diyor, “ama onu sonra.”'
+@@S3b4c2da
+'Bunu müfettişe bildirmeliyim'
+@@Sf002d25
+'Ertesi hafta Zeynep başka bir adliyeye tayin edildi. Masanda çay yok artık.'
+@@S968f346
+'Duymamış olayım'
+@@S71a4272
+'Zeynep başını sallıyor. Gözlerini senden kaçırıyor.'
+@@S7fa3b31
+'Söz vermiştim. Komiser Bulut\'la son konuşmamı telefonuma kaydettim. Takvimleri kime götürdüğünü söylüyor: “Lale\'deki dostlarımıza.”'
+@@S4b23024
+'Kaydı sakla, Zeynep'
+@@S680e705
+'Zeynep telefonu çantasının en dibine koyuyor.'
+@@S1c156d5
+`${n} rüyanda. Salon boş, yalnızca ikiniz varsınız. “Biliyordunuz,” diyor. “Siz de biliyordunuz.”`
+@@S57c1da5
+`Rüyanda terazi masanın üstünde ve kefelerden birinde ${n}\'ın fotoğrafı var. Öbür kefeye ne koysan dengelemiyor.`
+@@Sdc80b87
+`Rüyanda karar tutanağını imzalıyorsun, ama mürekkep durmadan akıyor. ${n} kapıda bekliyor; hiç konuşmuyor.`
+@@Sb7fae8b
+`<div class="dream" role="dialog" aria-label="Kâbus"><div class="dr-ph">${portrait(CH[k].p, { expr: 'grief', still: 1 })}</div><p></p><small>Saat 03.12</small><div class="tapc">Uyanmak için dokun</div></div>`
+@@S3937995
+'Uyandığında Deniz de uyanık. Hiçbir şey sormuyor. Bu, sormasından daha kötü.'

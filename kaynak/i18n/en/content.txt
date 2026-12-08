@@ -1,0 +1,1772 @@
+@@S4ac9aae
+'Court clerk'
+@@Sddb9933
+'Public prosecutor'
+@@S1ed4877
+'Elif Yalçın'
+@@Sb258ba9
+'Defence counsel'
+@@S0f79863
+'Murat Tekin'
+@@Sbc03a36
+'Kerem Uslu'
+@@Sc07d728
+'Defendant'
+@@S269f8a3
+'Security guard'
+@@Sd4b4674
+'Neighbourhood headman'
+@@S10e4399
+'Bodyguard'
+@@S7a5ef3d
+'Bagel seller'
+@@Sd532b84
+'Dr Aylin Sarı'
+@@S6c15029
+'Expert witness'
+@@Sa65a2ff
+'The victim\'s mother'
+@@Sbf68e23
+'Jeweller, complainant'
+@@Sfde74de
+'Inspector'
+@@Sd0bc72f
+'Witness'
+@@Sc394e88
+'Emre\'s mother'
+@@Sed4bbe8
+'The victim\'s wife'
+@@Sa79a771
+'Cemal'
+@@S836485b
+'The villa\'s gardener'
+@@Sdd4a9fe
+'Defendant · Deniz\'s brother'
+@@S1bbe446
+'Victim, aged 72'
+@@Sfab122f
+'Defendant · civil engineer'
+@@S65400eb
+'Defendant · contractor'
+@@S5c98c6f
+'Prof. Ayten Ulus'
+@@S9206439
+'Construction expert'
+@@Sddec85b
+'Father of the victim, Ece Kurt'
+@@S5270339
+'Your daughter, aged 9'
+@@S9daf22a
+'Your mother'
+@@Sc7a76ba
+'Mrs Nermin'
+@@Sbe9cd3f
+'Journalist'
+@@S359026d
+'Selçuk'
+@@S2e475ed
+'An old classmate of yours, now at the Council'
+@@Scd1f606
+'Mr Nuri'
+@@Sdaddfeb
+'Landlord'
+@@Sdb71175
+'Uncle Rıfat'
+@@Sa773a37
+'A distant relative of yours'
+@@S4f0097c
+'Inspector'
+@@S7602969
+'Inspector of judges and prosecutors'
+@@Sf8b6266
+'Bank'
+@@S118c194
+'Credit card'
+@@S40cd80b
+'Package at the door'
+@@Sa2bbf54
+'No sender given'
+@@Seddb39d
+'Every day starts with the morning paper. First a short quick file, then the day\'s big case.'
+@@S397d717
+'Hear witnesses, examine evidence; every action takes a slice of the hourglass. If the evidence isn\'t enough, the benefit of the doubt goes to the defendant.'
+@@Sea4ac33
+'Keep your finances, your family, your standing with the state and public opinion in balance. You\'ll learn the rest as you play.'
+@@S9a5b183
+'What\'s next?'
+@@Sb7fe9d0
+'What will you do?'
+@@S74a8db9
+'What else do you want to look at?'
+@@S2db6de4
+'The courtroom is waiting for you.'
+@@S55d9ad3
+'It was past nine when you got home. The robe is in the wardrobe; the case is still on your mind.'
+@@S3b104af
+'Rain is beating on the window. The light in Ada\'s room is still on.'
+@@Sce82af4
+'You make tea and sink into the sofa. Your phone is on the coffee table, face down.'
+@@S1712021
+'You try not to think about today\'s verdict. It doesn\'t work.'
+@@S6eff34b
+'Understood.'
+@@S29778f1
+'Whatever the law requires.'
+@@Sfbb0997
+'Don\'t reply'
+@@Sb283d39
+'A Tin of Formula'
+@@S3bc1621
+'Theft (PC 141)'
+@@Sd214e15
+'Yusuf Demir, 34'
+@@S076d349
+'Occupation'
+@@S3ecf209
+'Construction worker, out of work for 3 months'
+@@S68ceaaa
+'Circumstances'
+@@S64dce52
+'Married, a 7-month-old daughter'
+@@Sc4614a6
+'Record'
+@@S6711c5f
+'On the evening of 14 November he was caught by a security guard leaving the Çiçekli branch of MegaMart with three tins of baby formula (₺2,380) hidden inside his coat. The goods were returned. Video of the moment he was caught has been watched millions of times on social media.'
+@@S03743ad
+'Viral video'
+@@S603b0dd
+'Camera footage and a confession'
+@@S605bddb
+'Yusuf really did take the formula; his daughter hadn\'t been properly fed for three days.'
+@@S5b15297
+'Your Honour, case no. 2026/118. Defendant Yusuf Demir and his counsel Elif Yalçın are present. Counsel for the intervening party, MegaMart, is present.'
+@@Se2fb9bb
+'The courtroom is busier than you expected. It seems everyone has seen that video.'
+@@S58f7b31
+'The indictment was read in summary. The defendant stole three tins of baby formula from the complainant\'s supermarket. There is camera footage and a confession.'
+@@S3447ad5
+'Your Honour, you don\'t have a thief in front of you. You have the father of a hungry baby.'
+@@Sdc9cccf
+'Hear the defendant'
+@@S2204e85
+'The building site closed, Your Honour. No work for three months. My daughter\'s formula had run out; at the pharmacy one tin is eight hundred lira.'
+@@S40c5f03
+'I was going to pay. I swear, the moment I found work I\'d have gone back and paid.'
+@@S406fb55
+'Have you ever committed an offence before?'
+@@Sd4fb2c2
+'No. I\'ve been to a police station once in my life, as a witness to an accident.'
+@@Sc9a28cb
+'No record; first time on trial.'
+@@S9eae51a
+'Why didn\'t you ask for help?'
+@@Seff114c
+'I did. I went to the council and filled in a form. They said “there\'s a waiting list”.'
+@@Sa86a70e
+'Then that night my daughter cried until morning. And I... I was ashamed, but I went.'
+@@S0e6c114
+'He applied to the council for help and got nowhere.'
+@@Sb7492c7
+'Watch the camera footage'
+@@S923a496
+'MegaMart, aisle 7'
+@@S6937f7d
+'Yusuf stands in front of the shelves for a long time. He picks up the formula, puts it back, then picks it up again.'
+@@Sceb4269
+'First he walks towards the till. He pats his pockets. He looks at the queue... then turns to the door.'
+@@Sfd8c56c
+'On the footage he hesitates: he headed for the till first, but didn\'t have enough money.'
+@@S4a82ef4
+'Witness: security guard'
+@@S5deb53f
+'The alarm went off at the door and I stopped him. He didn\'t try to run. He took the formula out of his coat himself and handed it over.'
+@@Scb6f0c0
+'He was crying. He took a baby photo out of his wallet and showed it to me.'
+@@Sa9a84bd
+'What did the store management want?'
+@@S01ccb61
+'The manager said, “There have been forty cases this month, we\'re making an example of one.” We\'re not allowed to drop complaints.'
+@@S39739cf
+'The store wants an “exemplary sentence”.'
+@@S96a7010
+'Who filmed the video?'
+@@S4b15d23
+'A customer. The next day it was everywhere. The manager was furious.'
+@@S5487ade
+'The video was filmed by a customer.'
+@@S72aa570
+'Witness: neighbourhood headman'
+@@S4e3883c
+'I\'ve known Yusuf since he was a boy, Your Honour. He carries loads, works on building sites. He\'s never touched anyone\'s money.'
+@@S179f2c8
+'His wife fell ill after the birth. There\'s no milk at home for the baby. He hasn\'t been able to pay the rent for three months either.'
+@@S95c84ea
+'Can you document that?'
+@@S4b54f01
+'CERTIFICATE OF NEED'
+@@S863e28c
+'Çiçekli Neighbourhood Headman\'s Office · 30.10.2026'
+@@S51c3c87
+'I hereby confirm that our resident Yusuf Demir:'
+@@Seb0e6da
+'• has had no regular income for three months,'
+@@S5d9a400
+'• cannot rely on his wife\'s income due to her illness,'
+@@Sa249778
+'• cannot meet his seven-month-old baby\'s basic food needs'
+@@S1886455
+'to my knowledge. — Headman Şükrü Ayvaz'
+@@S616094b
+'Here\'s the certificate. We wrote to the council too; no reply.'
+@@Sa4c5d77
+'The certificate is dated two weeks before the incident. A serious and urgent need, on paper.'
+@@Sca6bb79
+'Headman\'s certificate: a serious and urgent need documented before the incident.'
+@@Sbb669a6
+'Does Yusuf have any bad habits?'
+@@S0016645
+'Heavens, no! He even gave up smoking when his daughter was born.'
+@@S1231597
+'According to the headman he has no bad habits.'
+@@S2b7a488
+'How\'s your hearing going?'
+@@S4331109
+'Ada drew you a picture. Can you come home early tonight?'
+@@S9fb77a4
+'I\'ll be there, promise.'
+@@Se6c9723
+'I don\'t know, I\'m busy.'
+@@Sb610cc7
+'Your Honour, a group has gathered outside the courthouse. They\'re holding banners saying “Not a formula thief, a father!”'
+@@Sc475f8d
+'Public: expecting mercy'
+@@S695d6cf
+'Your verdict was applauded on social media.'
+@@S3b05321
+'Headlines like “Prison for the father who stole formula” have made you a target.'
+@@Sbc55b96
+'The offence is established. I ask that the defendant be punished under PC 141.'
+@@S9beb079
+'The law allows the court to impose no penalty for theft committed out of serious and urgent need, Your Honour. It\'s your discretion.'
+@@S48a1af6
+'I made a mistake. But my daughter doesn\'t go to sleep hungry now... I\'ll accept whatever you decide.'
+@@Sc67a876
+'Conviction'
+@@Sc379869
+'Is his voice shaking, or is he bored? You can\'t tell.'
+@@Sd045df6
+'Killing by negligence, 5 years in prison'
+@@Se837efa
+'That defendant Kaan Erbil be SENTENCED TO 5 YEARS IN PRISON for killing by negligence under PC 85/1 and 22/3,'
+@@S972cb76
+'Insufficient evidence'
+@@S88aa4ea
+'That defendant Kaan Erbil be ACQUITTED, it not being established that he committed the offence charged,'
+@@Scf6f18f
+'The evidence was found insufficient for a conviction.'
+@@S6d0e143
+'He was acquitted despite clear evidence.'
+@@S8284a6f
+'Mert\'s mother: “Justice has been done”'
+@@Sc286ea3
+'5 years in prison for Kaan Erbil, heir to Erbil Construction'
+@@S8aa5a16
+'Kaan Erbil, found to be the driver of the SUV that hit courier Mert Yıldız on the Coast Road and fled, has been sentenced to 5 years in prison.\nWhen the verdict was announced, couriers outside the courthouse responded with their horns.'
+@@S06ad8c3
+'Acquittal for the rich'
+@@S7a88f4f
+'Couriers stay outside the courthouse: “Justice for Mert”'
+@@Sbbcdd9f
+'Kaan Erbil, the sole defendant in the fatal Coast Road crash, has been acquitted for lack of evidence.\nThe victim\'s mother, Gülsüm Yıldız, collapsed on the courthouse steps after the verdict.'
+@@Sf793d3a
+'Applause from the back, then car horns. Mrs Gülsüm buries her face in her hands.'
+@@Sc6e2521
+'My father... call my father!'
+@@S469fc38
+'The men in suits in the front row shake hands. In the back rows, a helmet hits the floor.'
+@@Sd503f83
+'I leave it to God, Your Honour. And you along with it.'
+@@Sf5b4b9c
+'The verdict was upheld. Mert\'s brother finished school; every year Mrs Gülsüm leaves a flower on the Coast Road.'
+@@S78b3c3e
+'The verdict was overturned for lack of evidence. Kaan was released and a year later settled abroad.'
+@@S0e0fc7a
+'The file was closed. A year later Kaan settled abroad.'
+@@Sf6930aa
+'The acquittal was overturned on appeal; at retrial Kaan was convicted. But he was long gone abroad.'
+@@S6b8a2af
+'Conviction, 5 years'
+@@S3203697
+'The Print on the Glass'
+@@S329f454
+'Aggravated robbery (PC 149)'
+@@S6f98af2
+'Emre Koç, 28'
+@@S604e85f
+'Car mechanic'
+@@Sbcbfc87
+'Detained for three months'
+@@Sa51eac8
+'A fight at 19'
+@@Saa915fb
+'At 21.47 on 9 November, an armed man in a balaclava took ₺1.2 million worth of gold from Ateş Jewellers. The defendant\'s fingerprint was found on the display glass; the jeweller identified the defendant from a photo, and a black coat was seized at his home.'
+@@Sa9b55dc
+'The police are pursuing it'
+@@S287c41a
+'Shopkeepers are uneasy'
+@@Sacccac4
+'Fingerprint and identification'
+@@Sfebe6f1
+'Emre was innocent. The real robber, an ex-convict with a Black Sea accent, was caught four months later at another jeweller\'s and confessed to this robbery too.'
+@@S6959d5b
+'Case no. 2026/251. Detained defendant Emre Koç is in the courtroom under gendarme escort. His counsel Elif Yalçın is present.'
+@@S157d579
+'In the back row, an elderly woman in a headscarf, prayer beads in hand. She doesn\'t take her eyes off her son.'
+@@S4fec2af
+'Fingerprint, identification and confession. There\'s no room for doubt in this file, Your Honour.'
+@@S30ee190
+'My client is innocent. His only fault is that he got into a fight years ago.'
+@@Sf01f41a
+'That evening I was at the shop, Your Honour. I handed Fatma her car back and pulled the shutter down.'
+@@S15cd1ff
+'At the station they said, “Sign it, or we\'ll take your mother too.” I asked for a lawyer; none came.'
+@@S0449919
+'Had you ever been to that jeweller\'s before?'
+@@Sf6248e3
+'ATEŞ JEWELLERS · SALES RECEIPT'
+@@Sa7a283b
+'Receipt no. 004417'
+@@Se53db53
+'Date: 02.11.2026 · Time: 17.22'
+@@Sf22c24b
+'1 pair of gold earrings, 14 carat ............ ₺6,850'
+@@S8507532
+'Payment: Cash'
+@@Sc8f76ad
+'Sold by: N. Ateş'
+@@S58e8bd3
+'I had! A week earlier I bought earrings for my mother\'s birthday. I leaned over the display to look.'
+@@S80096ad
+'We submit the receipt to the file, Your Honour.'
+@@S00a3068
+'The fingerprint explained: the defendant came in as a customer a week earlier and has the receipt.'
+@@Sbac22a2
+'Did you ask for a lawyer at the station?'
+@@S5248249
+'I did. The inspector said, “No need, it\'ll take two minutes.”'
+@@S9c293f8
+'The defendant says his police statement was taken without a lawyer.'
+@@S9d44291
+'Ateş Jewellers'
+@@Sd625256
+'The masked man walks in. Balaclava, black coat... and black gloves.'
+@@S42a6bb2
+'How does a gloved hand leave a fingerprint on glass?'
+@@Sd1fbde0
+'The robber wore gloves: the print on the glass can\'t be from that night.'
+@@S524cacb
+'Witness: the jeweller'
+@@S3c2de24
+'He had a mask, but I saw his eyes. Dark eyes. And he was about this tall.'
+@@Scbacf52
+'I looked at photos at the station and recognised him straight away.'
+@@S50f6d18
+'How were the photos shown to you?'
+@@S1436155
+'Six photos. Only his was in colour; the others were black and white... old mugshots, I think.'
+@@S83f7546
+'The only colour photo. That\'s not an identification, it\'s a pointer.'
+@@Sb2fc4df
+'Leading identification: of six photos, only the defendant\'s was in colour.'
+@@S0ce362d
+'Did the robber speak to you?'
+@@Se0c023c
+'He said, “Hurry up, uncle.” Deep voice. He spoke with a Black Sea accent.'
+@@Sb45d9b5
+'Emre has no such accent.'
+@@Sa6ba6b6
+'The robber spoke with a Black Sea accent; the defendant has no such accent.'
+@@S1e55646
+'Witness: the inspector'
+@@S5fd32f9
+'The defendant has a record. He was identified, a coat was found at his home, and he admitted the crime in his statement. The file is clean.'
+@@Sf60dc11
+'Why was the statement taken without a lawyer?'
+@@S2770cad
+'SUSPECT STATEMENT RECORD'
+@@S189455a
+'Bazaar Police Station · 10.11.2026, 03.15'
+@@Sc4a05c8
+'Suspect: Emre KOÇ'
+@@Sd9872ea
+'Counsel: —'
+@@Sdfcfe35
+'The suspect stated that he waived his right to counsel.'
+@@Sc7d8e10
+'Statement: “I robbed the jeweller.”'
+@@Sd0d0989
+'Suspect\'s signature: REFUSED TO SIGN'
+@@Sb8c8f09
+'He waived his right to a lawyer. It\'s in the record.'
+@@S0e1c225
+'03.15 at night. No counsel. No signature. The law is clear: a police statement taken without a lawyer can\'t ground a verdict unless the defendant confirms it in court.'
+@@S2a8af52
+'The police statement has no lawyer and no signature: under CCP 148/4 it can\'t ground a verdict.'
+@@Se5c2eb3
+'How did you find the coat?'
+@@Se8e9d23
+'At his home, in the wardrobe. A black coat.'
+@@Se00192f
+'How many people in this city own a black coat?'
+@@S458ba5e
+'The seized coat is an ordinary black coat.'
+@@S30cac11
+'Witness: a customer'
+@@S4926313
+'I picked my car up from Emre\'s shop that evening. It was around 21.40; I wanted to catch my 22.00 series.'
+@@S8afc833
+'Emre was pulling down the shutter, his hands covered in oil.'
+@@S8bcdffd
+'How far is the shop from the jeweller\'s?'
+@@Sed34f26
+'One\'s in the Industrial Estate, the other\'s in the Bazaar. At least twenty-five minutes by car.'
+@@S1204c61
+'In the Industrial Estate at 21.40, in the Bazaar at 21.47. Impossible.'
+@@Sdc6cf58
+'Alibi: at 21.40 the defendant was 25 minutes from the scene.'
+@@S3bfb388
+'How long have you known Emre?'
+@@Sf15d849
+'He\'s been fixing my car for five years. He\'s an honest lad.'
+@@S15c1e17
+'The witness has known the defendant for five years.'
+@@See68768
+'Your Honour, jewellery robberies are the talk of the city.'
+@@S4d601f9
+'Our teams worked day and night on this file. A wrongful release would upset everyone.'
+@@Sb85946b
+'Police and upstairs: expecting a conviction'
+@@S871e780
+'Police headquarters is pleased with the “cooperation”.'
+@@Se3d8628
+'The police and upstairs are furious about the release.'
+@@S673d5ec
+'Your Honour, the head of the Chamber of Shopkeepers made a statement outside the courthouse: “Robbers must stay inside.”'
+@@S7c6cea1
+'Shopkeepers and the public: want a conviction'
+@@S80702e2
+'Shopkeepers applauded the “security” message.'
+@@S54af8c6
+'The Chamber of Shopkeepers criticised the verdict as “a reward for robbers”.'
+@@S73ab6de
+'I ask that the defendant be punished for aggravated robbery and remain in detention.'
+@@S4aabb65
+'There is no evidence in this file; there\'s an investigation someone wanted to close in a hurry. We ask for his acquittal.'
+@@Sb022451
+'I didn\'t do it, Your Honour. I swear on my mother\'s head.'
+@@S3d3b6f9
+'Aggravated robbery, 12 years in prison'
+@@S808e03d
+'That defendant Emre Koç be SENTENCED TO 12 YEARS IN PRISON for aggravated robbery under PC 149, and remain in detention,'
+@@S1d99616
+'Acquittal and release'
+@@S834fb5a
+'The evidence is unlawful or contradictory'
+@@S9497364
+'That defendant Emre Koç be ACQUITTED, it not being established that he committed the offence charged, and RELEASED IMMEDIATELY,'
+@@S728ea9f
+'Make a criminal referral'
+@@S34f02cc
+'For the statement without a lawyer and the leading identification'
+@@Sace73cc
+'That\'s enough'
+@@Se36426c
+'Don\'t strain things with the police any further'
+@@S346dd31
+'The police\'s irregularities are on record. Will you report them to the prosecutor?'
+@@S7f93c76
+'I\'m preparing the letter, Your Honour.'
+@@S852f4c2
+'The conviction rests on unlawful and contradictory evidence.'
+@@Sb65dd7c
+'Strong evidence was ignored.'
+@@Sfa4271d
+'Your referral of the police angered Police Headquarters.'
+@@Sdcf3a71
+'The story “Judge reports mistreatment to the prosecutor” made waves.'
+@@S5d3592b
+'12 years for jewellery robber'
+@@Se914fad
+'Police: “Our city is safer now”'
+@@Sd64e410
+'Emre Koç, defendant in the armed jewellery robbery in the Bazaar, has been sentenced to 12 years in prison.\nThe defendant\'s mother collapsed in the courtroom after the verdict was read.'
+@@S8bbb995
+'Robbery defendant released'
+@@S71427da
+'Court: “The evidence is unlawful and contradictory”'
+@@S1e1a305
+'Car mechanic Emre Koç, detained for three months, has been acquitted in the jewellery robbery case.\nThe court refused to base its verdict on a statement taken without a lawyer and a leading identification.'
+@@S590f3ef
+'Mum! Mum, I didn\'t do it!'
+@@S242fbab
+'The gendarmes take him by the arms and lead him out. In the back row, a string of prayer beads hits the floor.'
+@@Sdb9afdf
+'At first Emre doesn\'t understand. Then he turns to look at his mother; the old woman has raised her hands to the sky.'
+@@S6fd877a
+'Inspector Tarık Bulut storms out of the courtroom.'
+@@Sc2dd58b
+'Emre spent seven months in prison until the real culprit was caught. His shop closed.'
+@@S4f68f53
+'Emre reopened his shop. His mother still wears those earrings.'
+@@S019b110
+'Conviction, 12 years'
+@@S47974e8
+'The Silent Partner'
+@@S0afe978
+'Intentional killing (PC 81)'
+@@Sa01c669
+'Haldun Sezer, 51'
+@@Sce20759
+'Textile exporter'
+@@S5e942f4
+'Rıza Öztürk, 54, business partner'
+@@S48f8ebd
+'Not detained, judicial control'
+@@Sa80c1a6
+'Rıza Öztürk was found shot dead at his lakeside home on the night of 18 September. Two days later the murder weapon was found in the boot of the defendant\'s car. Rıza is known to have been preparing to dissolve the partnership and take the company\'s accounts to tax inspectors.'
+@@Sf18c6b1
+'The public is angry'
+@@Sa5b34fa
+'A procedural dispute'
+@@S6555a31
+'A powerful defendant'
+@@S7d1de20
+'Haldun Sezer shot his partner Rıza Öztürk with his own hand. Rıza was about to take 40 million in false invoices at the company to the tax inspectors.'
+@@S6933186
+'Careful: the pistol was found in an unlawful search. A verdict that rests on it will be overturned.'
+@@Sed5bbd2
+'Case no. 2026/289. Defendant Haldun Sezer and his counsel Murat Tekin are present. The victim\'s wife, Nesrin Öztürk, is in the courtroom as an intervening party.'
+@@S87dc754
+'Haldun Sezer sits as if he\'s at a board meeting, not in the dock.'
+@@Sa6554a2
+'The murder weapon was found in the defendant\'s car. He was about to be pushed out of the partnership. What more do you need?'
+@@S481d854
+'Procedure, Your Honour. Law is procedure. That car was searched without any warrant.'
+@@Saf95b4f
+'Examine the search record'
+@@Sdf87ad3
+'The car boot'
+@@Sa0c24eb
+'SEARCH AND SEIZURE RECORD'
+@@S68a87a7
+'Provincial Police HQ · 20.09.2026'
+@@S816d09c
+'Vehicle 06 HS 2210, belonging to suspect Haldun SEZER, was searched during a routine road check.'
+@@S44fdfde
+'One 9 mm pistol was seized in the boot.'
+@@Sf223180
+'Judge\'s warrant / written order: —'
+@@Scf71797
+'Grounds of urgency: —'
+@@S3892a03
+'No judge\'s warrant. No written order from the prosecutor. Not even “grounds of urgency” written down.'
+@@Sbfde769
+'The Constitution is clear: findings obtained unlawfully cannot be accepted as evidence.'
+@@S07c8b0a
+'Search without a warrant: the pistol is unlawful evidence (Constitution of Phrygia, art. 38).'
+@@S7822a84
+'Rıza was my friend of thirty years. That night I was in Boğazkent, at home. My wife is my witness.'
+@@S99a84f7
+'The pistol? My car was at the garage for two days that week. Whoever put it there...'
+@@Sfa79200
+'Why was the partnership breaking up?'
+@@S11424f8
+'Business. Rıza thought he\'d seen something in the accounts. He was wrong.'
+@@Sa784ed1
+'The defendant admitted the victim “thought he\'d seen something in the accounts”.'
+@@Se4ed153
+'Where was your phone that night?'
+@@S16880b2
+'The battery had died. It was off all night.'
+@@S8b34adc
+'An exporter\'s phone, off all night. On that very night.'
+@@S61879ba
+'The defendant\'s phone was off on the night of the murder, “because the battery died”.'
+@@Se64647a
+'That evening Rıza said, “Haldun\'s coming, we\'ll talk one last time.” Then he sent me to my mother\'s.'
+@@S7c76341
+'Hearsay, Your Honour!'
+@@S7b3f215
+'She\'s relaying the victim\'s words. Weak on its own, but it fits somewhere.'
+@@Sf88fe14
+'The victim told his wife the defendant was coming that night.'
+@@S4d5a17b
+'Witness: the gardener'
+@@S1ebb97b
+'I don\'t know anything, Your Honour. I look after the garden.'
+@@Sc7c3910
+'His eyes slide to the two men behind the defendant. He wrings his hat in his hands.'
+@@S0c594da
+'Who did you see at the villa that night?'
+@@Sefa7a4a
+'Nobody... I didn\'t see anybody.'
+@@S0567c45
+'The gardener said he saw nothing.'
+@@Se871bfc
+'10 months in prison'
+@@Sab18e73
+'That defendant Yusuf Demir be SENTENCED TO 10 MONTHS IN PRISON for theft under PC 141/1,'
+@@Seeb5dd5
+'Conviction, verdict deferred'
+@@S2cee779
+'Deferred verdict: 5 years\' supervision; if he commits no offence, the sentence lapses'
+@@S1d7bcf8
+'That defendant Yusuf Demir be sentenced to 10 months in prison for theft, that THE VERDICT BE DEFERRED under CCP 231, and that he be placed under 5 years\' supervision,'
+@@Sf9ef7bd
+'Impose no penalty'
+@@Sb121887
+'PC 147: necessity has been proven'
+@@S89c0f94
+'Necessity has not been proven'
+@@S64a4895
+'That, it being established that defendant Yusuf Demir committed the theft to meet a serious and urgent need, NO PENALTY BE IMPOSED under PC 147,'
+@@S1c0aeee
+'Acquittal'
+@@S09536fa
+'Even though the offence is established...'
+@@S1f48dcd
+'That defendant Yusuf Demir be ACQUITTED of the offence charged,'
+@@S400f83b
+'An acquittal can\'t be given when the offence is established.'
+@@S8bb0849
+'Some are angry that “he was sentenced anyway”.'
+@@S2640ba4
+'The owner of the supermarket chain called the verdict “exemplary”.'
+@@S3d83d54
+'Prison for father who stole formula'
+@@S4278d99
+'Social media up in arms: “Is this justice?”'
+@@S76d971a
+'Yusuf Demir, who went into a supermarket to get formula for his daughter, has been sentenced to 10 months in prison.\nThe group waiting outside the courthouse reacted angrily. The supermarket chain called the verdict “a deterrent”.'
+@@Sa180973
+'A middle way in the formula case'
+@@S48ae94e
+'A sentence given, but its pronouncement deferred'
+@@Sd5285c4
+'The court deferred the verdict for Yusuf Demir, who has no record.\nIf Demir commits no offence for five years, it will be as if no sentence had ever been given.'
+@@Saa61213
+'A verdict of conscience from the judge'
+@@S5c07d7d
+'“Necessity” accepted: no penalty for father who took formula'
+@@S313801d
+'Accepting, on the strength of the headman\'s certificate and witness testimony, that the defendant was in serious and urgent need, the court imposed no penalty.\nHearing the verdict, Yusuf Demir burst into tears.'
+@@S977f2fd
+'Acquittal in the formula case'
+@@Sac7839d
+'Lawyers split: “It ignored the law”'
+@@S2e881e5
+'The acquittal of a defendant seen clearly committing the offence on video has caused controversy.\nLawyers believe the verdict will be overturned by the higher court.'
+@@S5f89b06
+'A murmur in the courtroom. Yusuf bows his head. His lawyer touches his shoulder.'
+@@Sf1d5bab
+'Yusuf doesn\'t quite understand what\'s happened. His lawyer whispers something in his ear; his shoulders relax.'
+@@S11c4c7d
+'Thank you... Thank you, Your Honour.'
+@@S83a8750
+'Someone in the back rows starts to applaud. Zeynep looks at you and gives a slight nod.'
+@@Se011d80
+'Prosecutor Kemal puts his pen down and takes a deep breath. He\'s clearly going to appeal.'
+@@S5d98691
+'With a record, Yusuf couldn\'t find work for a long time. The family went back to Yusuf\'s village.'
+@@Sa1c692e
+'Yusuf didn\'t put a foot wrong for five years; his file was closed. His daughter is in primary school today.'
+@@S4f20b4e
+'A contractor who saw the story gave Yusuf a job. His daughter is in nursery now.'
+@@Sf7685c3
+'The verdict was overturned on appeal; at retrial Yusuf\'s verdict was deferred.'
+@@Sd0f4170
+'Conviction, 10 months'
+@@S84d0f16
+'Conviction, deferred verdict'
+@@S951d254
+'No penalty imposed (PC 147)'
+@@S0117229
+'Midnight'
+@@S45cb43f
+'Killing by negligence (PC 85)'
+@@S236dcd0
+'Kaan Erbil, 24'
+@@Sd94cd1c
+'Father'
+@@S38a27d8
+'Selim Erbil, Erbil Construction'
+@@S670da3a
+'Victim'
+@@S934d569
+'Mert Yıldız, 21, motorbike courier'
+@@Sc24c554
+'Not detained, travel ban'
+@@S22ac090
+'At around 01.10 on the night of 2 October, a black SUV hit motorbike courier Mert Yıldız on the Coast Road and fled. Mert died at the scene. A partial plate and paint fragments point to the defendant\'s car.'
+@@S01aa280
+'A sensitive file'
+@@Sc1f948b
+'#JusticeForMert'
+@@S2e8360f
+'A powerful family'
+@@Sd4f2bf7
+'Kaan was drunk that night and at the wheel. The friend beside him admitted it years later.'
+@@S914724f
+'Case no. 2026/204. Defendant Kaan Erbil and his counsel Murat Tekin are present. The victim\'s mother, Gülsüm Yıldız, is in the courtroom as an intervening party.'
+@@S98e2b28
+'At the back of the courtroom, couriers in orange vests. In the front row, men in expensive suits.'
+@@Sd65a6b8
+'At midnight, driving at excessive speed, the defendant hit the victim and fled the scene without helping.'
+@@Sf1e6558
+'Your Honour, my client was at home at that hour. This case puts a surname on trial, not a young man.'
+@@Se4fb2da
+'I was at home that night. I played games with friends, then went to bed.'
+@@Sf50144b
+'The car? It had a scrape, we got it fixed. So what?'
+@@S72b8b7a
+'When did the scrape happen?'
+@@Sce8089a
+'How should I know... a few days before. In the car park.'
+@@S20fb615
+'My client is tired, Your Honour.'
+@@S1b5a903
+'He contradicts himself about the date of the damage.'
+@@S7b21195
+'Which friends were you with that night?'
+@@S350fcfe
+'I\'m not dragging them into this.'
+@@S87793a2
+'His voice suddenly hardened.'
+@@Scc3206e
+'He won\'t name the friends he was with that night.'
+@@Sed831fd
+'Examine the garage invoice'
+@@S0184f13
+'Private garage record'
+@@Se0e5a3a
+'AUTO PRESTIGE · GARAGE INVOICE'
+@@S8f18e20
+'Plate 77 KE 1907 · Customer: Erbil Construction Inc.'
+@@S5046210
+'Front bumper replacement ........................ ₺38,400'
+@@Sffabb24
+'Right headlight unit .............................. ₺27,150'
+@@Sf85efc4
+'Bonnet paint and repair ................... ₺19,800'
+@@S703f587
+'Vehicle received: 02.10.2026, 09.40'
+@@Se3c8abe
+'Note: Urgent job. Same-day delivery at customer\'s request.'
+@@Sd16fa7c
+'The car was at the garage eight hours after the crash. Front bumper, right headlight, bonnet.'
+@@S329a6c8
+'This isn\'t “a scrape in the car park a few days before”.'
+@@S08e836d
+'The car was repaired eight hours after the crash, on condition of same-day delivery.'
+@@Sc6760f9
+'Witness: the bodyguard'
+@@S2d0c523
+'Mr Kaan came home at 23.00 that night. He didn\'t go out till morning. I was on the door.'
+@@S44bcbc7
+'Who had the car keys?'
+@@S68dd1ca
+'The keys are kept in a box in the hall.'
+@@Se8d46f4
+'“So anyone who wanted could take them?” you ask.'
+@@Sa3d301d
+'...I didn\'t say that.'
+@@S352dc02
+'The bodyguard admitted the keys were left unsupervised.'
+@@S29be015
+'Who pays your salary?'
+@@Sb4edc2a
+'Mr Selim.'
+@@S4e0c37b
+'So the alibi witness is a paid employee of the defendant\'s father.'
+@@S33eba4f
+'The alibi witness is the defendant\'s father\'s employee.'
+@@Sa0836d2
+'Witness: the bagel seller'
+@@Sad9cdc1
+'I... was packing up my stall at that hour. I didn\'t see anything, Your Honour. It was dark.'
+@@Se457f14
+'His hands are shaking. He avoids the eyes of the men in suits in the front row.'
+@@S8a1af7c
+'Did someone say something to you, Mr Hasan?'
+@@S2cea1bc
+'...Two men came to my shop. They said, “You\'re old, your eyes aren\'t so good.”'
+@@S1f18298
+'You order protection for the witness. Two officers move to his side.'
+@@Sb50742c
+'I saw it, Your Honour. A black SUV. The driver was a fair-haired young man. He got out, looked at the motorbike, then got back in and drove off.'
+@@S50a90e6
+'Objection! The witness is being led!'
+@@S49b999c
+'Eyewitness: the driver was a fair-haired young man; he got out, looked, fled. The witness was pressured.'
+@@S3f03f6b
+'You saw nothing at all in the dark?'
+@@S4f85fb8
+'No... I didn\'t see. I\'m an old man.'
+@@S629c3ea
+'The bagel seller said he saw nothing.'
+@@S3443bec
+'Expert: cell tower report'
+@@Sb8108eb
+'Call records'
+@@S728ae6d
+'The defendant\'s line pinged the cell tower covering the Coast Road between 01.04 and 01.19.'
+@@Sb848f63
+'Someone else could have had the phone!'
+@@S713b922
+'Possibly. But in those same minutes the defendant\'s mother was called from that line. The call lasted four seconds.'
+@@S7abf215
+'Call records: the defendant\'s phone was at the scene at the time; he called his mother.'
+@@S7b645c2
+'Hear the intervening party'
+@@S276b2f4
+'My Mert worked two jobs at night. For his brother\'s school fees...'
+@@Sa4dcc22
+'Tell me one thing, Your Honour. Was my son supposed to die alone like that in the road?'
+@@S4579889
+'The courtroom is silent. One of the couriers presses his helmet to his chest.'
+@@S5ba3094
+'The victim\'s mother was heard.'
+@@S7e016d7
+'Your Honour. The file on Selim Erbil\'s son is considered sensitive upstairs.'
+@@S8244e52
+'Let\'s not ruin a young man\'s life. It\'s your discretion.'
+@@S1aa5762
+'Upstairs: expecting acquittal'
+@@Sb48d001
+'Upstairs is pleased. They\'re calling you “a sensible judge”.'
+@@Sa839ed8
+'Upstairs won\'t forget this.'
+@@S3916289
+'Your Honour, the family\'s only concern is justice. Mr Selim also wishes to be generous to the bereaved family...'
+@@Se501b57
+'...and of course he appreciates your court\'s workload.'
+@@S5fe035a
+'He leaves a thick envelope among the files and walks away.'
+@@S0c3f91e
+'Your Honour, hundreds of couriers have gathered outside the courthouse. You can hear their horns from here.'
+@@S662ec80
+'Public: wants a conviction'
+@@S509319f
+'The couriers celebrated your verdict with their horns.'
+@@Sb88548f
+'The hashtag “Acquittal for the rich” is top of the trends.'
+@@S998ee0d
+'I ask that the defendant be punished for killing by negligence.'
+@@S67a9d54
+'No evidence, no witness, only anger. We ask for my client\'s acquittal.'
+@@S8936078
+'I... didn\'t do anything.'
+@@Sb8f365f
+'Has anyone offered you a job recently?'
+@@S2405398
+'...Mr Haldun\'s man came. A job at the factory, insurance... He said, “You didn\'t see anything.”'
+@@Sc845b92
+'You place the witness under protection.'
+@@S286c814
+'I saw it, Your Honour. Around eleven at night a grey Mercedes came into the garden. Mr Haldun\'s car. The plate started with 06 HS.'
+@@Sedacdda
+'For the first time, Haldun Sezer isn\'t smiling.'
+@@S1228416
+'Gardener: the defendant\'s car was at the villa at 23.00 on the night of the murder.'
+@@S395f12a
+'The defendant\'s line'
+@@S5e8459e
+'The defendant\'s line went off at 22.14 in Boğazkent. At 02.51 it came back on at the lakeside cell tower.'
+@@Sab7bf5a
+'A phone switched off in Boğazkent comes back on at the lake in the middle of the night.'
+@@S2ab8504
+'Call records: the phone came on at the lakeside at 02.51.'
+@@Se7b319b
+'Your Honour, the pistol was found in an unlawful search. We ask that the unlawful evidence be excluded from the file.'
+@@Sc8f7ff4
+'The gun is the murder weapon! A procedural error can\'t be an excuse to free a killer.'
+@@S343ac3e
+'Grant the request'
+@@Sbb1ba8d
+'The pistol is excluded as evidence'
+@@S26c7db1
+'Reject the request'
+@@S32c36ed
+'The pistol stays in the file'
+@@S0d1450f
+'It\'s your decision. Does the pistol stay in the file?'
+@@S0ae647e
+'The pistol was excluded as evidence.'
+@@Sde53922
+'The pistol is out of the file. The scales suddenly feel lighter.'
+@@S255208a
+'The pistol stayed in the file despite the procedural objection.'
+@@S4777f12
+'This ruling will be overturned on appeal, Your Honour. I\'ve made a note.'
+@@S4c6eedb
+'A recess is called. Haldun Sezer stops as he passes in front of the bench.'
+@@S4027814
+'Rıza was greedy, Your Honour. But you can\'t prove it. We both know that.'
+@@S8a7be0d
+'Nobody heard. Not even Zeynep. Something said outside the hearing can\'t go in the record.'
+@@S6407a62
+'Haldun whispered during the recess: “You can\'t prove it.” It didn\'t go in the record.'
+@@S390575a
+'Your Honour, students Mr Rıza gave scholarships to are outside the courthouse. They\'re holding his photo.'
+@@S54b7024
+'The scholarship students shed tears of joy outside the courthouse.'
+@@Sa728c4f
+'“The killer got off on procedure”: anger on the streets.'
+@@S0438924
+'I ask that the defendant be sentenced to life imprisonment for intentional killing.'
+@@S0e857e0
+'Law is procedure, Your Honour. When the unlawful evidence is removed, what\'s left? Nothing. We ask for acquittal.'
+@@S2a1c98b
+'I trust in justice.'
+@@Sf5d1cd0
+'He smiles.'
+@@Sede8c06
+'Intentional killing, life imprisonment'
+@@S210ca15
+'That defendant Haldun Sezer be SENTENCED TO LIFE IMPRISONMENT for intentional killing under PC 81,'
+@@S8d4e6f6
+'Insufficient lawful evidence'
+@@S2b48309
+'That defendant Haldun Sezer be ACQUITTED, there being no lawful, conclusive and credible evidence that he committed the offence charged,'
+@@S1ed1b59
+'The verdict rests on a pistol found in an unlawful search.'
+@@Sc7a06e9
+'Insufficient lawful evidence for a conviction.'
+@@S2f946b4
+'He was acquitted despite sufficient lawful evidence.'
+@@S13a45aa
+'Life for Rıza Öztürk\'s killer'
+@@S998a89b
+'The gardener\'s testimony turned the case'
+@@Sd02693e
+'Haldun Sezer, on trial for killing his business partner Rıza Öztürk at his lakeside home, has been sentenced to life in prison.\nAs the verdict was read, the victim\'s wife Nesrin Öztürk couldn\'t hold back her tears.'
+@@Se52d4a2
+'Life for Sezer'
+@@S2264ed4
+'Lawyers warn: “A verdict built on unlawful evidence will be overturned”'
+@@S33a002e
+'Accepting a pistol seized in an unlawful search as evidence, the court sentenced Haldun Sezer to life in prison.\nThe defendant\'s lawyer said the verdict would be overturned on appeal “at first glance”.'
+@@Se49de7d
+'Did “procedure” save a killer?'
+@@Scf051b6
+'Haldun Sezer acquitted; the victim\'s wife: “He walked out as if nothing happened”'
+@@S693e774
+'In the lakeside murder case, defendant Haldun Sezer has been acquitted for lack of lawful evidence.\nAfter the verdict, the scholarship students gathered outside the courthouse held a silent march.'
+@@S36e3163
+'The smile fades from Haldun Sezer\'s face. Murat Tekin gathers up his files in a hurry.'
+@@S844c5ec
+'Thank you...'
+@@Sa809127
+'Haldun Sezer shakes his lawyer\'s hand. On his way out he gives you a brief nod.'
+@@Sff94255
+'You know... You know it too!'
+@@S5c184e4
+'The Court of Cassation upheld the verdict. Cemal was placed in the witness protection programme.'
+@@S2d21892
+'The verdict was overturned. At retrial the pistol was excluded and Sezer was acquitted.'
+@@Sc3850e0
+'Two years later Sezer was arrested for tax evasion. He was never tried for the murder again.'
+@@S00c94eb
+'Conviction, life'
+@@Sf5054dd
+'Blood Ties'
+@@S9ac2487
+'Aggravated fraud (PC 158)'
+@@Sef40fb9
+'Barış Akın, 31'
+@@S8db2453
+'Note'
+@@Sb169033
+'Your spouse Deniz\'s brother'
+@@S5b8c0d9
+'Victims'
+@@S8a1ec64
+'14 pensioners, ₺3.2 million'
+@@Sea74afe
+'Other suspect'
+@@Se698374
+'Onur Tan, on the run'
+@@Sed462ec
+'Non-existent shares in plots of land were sold to pensioners through a group chat called “Investment Group”. All the money went into defendant Barış Akın\'s account. The other suspect, Onur Tan, fled abroad.'
+@@Sddc44f8
+'Personal connection'
+@@Sd737fb5
+'14 pensioner victims'
+@@S63573d5
+'Disqualification?'
+@@S99edff0
+'Barış realised the plots didn\'t exist after the third transfer. He chose to keep quiet and take his commission.'
+@@S6186464
+'When you open the file, your hand freezes. Defendant: Barış Akın. Deniz\'s younger brother.'
+@@S6f0ec80
+'Different surnames. The allocation system doesn\'t know. Nobody knows... yet.'
+@@S660f4b0
+'Barış\'s file has landed on your desk, hasn\'t it?'
+@@Sa74d0c8
+'Mum is devastated. Please... you can save him. Nobody would know.'
+@@S01ebb60
+'I\'ll do what I can.'
+@@S04e5187
+'I can\'t hear this case, Deniz.'
+@@S19edb1f
+'Your family: expecting acquittal'
+@@S61b9cfd
+'The law is clear: a judge may not hear a case involving a second-degree in-law of their spouse. This file must go to another court.'
+@@Sda1df0c
+'Recuse yourself'
+@@S46a9784
+'CCP 22: disqualification'
+@@S3b9be1b
+'Hear the case yourself'
+@@Sd21c466
+'Nobody knows...'
+@@S1d32dfe
+'I\'m sending the file to another court, Your Honour. I\'ve entered the reason in the record.'
+@@S2e97d62
+'You wonder how you\'ll look Deniz in the eye tonight.'
+@@S09dc718
+'You followed procedure; a positive note on your record.'
+@@Sfc54d65
+'Deniz: “You promised. You left my brother to strangers.”'
+@@S9b4b8a1
+'Deniz: “You left my own brother to strangers.”'
+@@S39bc3e9
+'You recused yourself'
+@@S8be5b14
+'The file was sent to another court; you obeyed the disqualification rule.'
+@@Sddcb9b7
+'Prison for the ring that swindled pensioners'
+@@Sa68c425
+'Barış A. tried in another court; red notice for fugitive Onur T.'
+@@S8d5aad0
+'Barış A., the captured member of the ring that swindled fourteen pensioners with promises of “land shares”, has been sentenced to 4 years 2 months in prison.\nVictim Saniye Kılıç: “We want our money back.”'
+@@Sa02bdb2
+'Barış was sentenced to 4 years 2 months in another court. In prison he told the prosecutor where Onur was; Onur was caught two months later.'
+@@S266ecbf
+'Case no. 2026/330. Defendant Barış Akın and his counsel Kerem Uslu are present. The victims and their lawyers are in the courtroom.'
+@@S85f24d4
+'Barış falters for a moment when he sees you. Then he lowers his eyes to the floor.'
+@@S8799eee
+'The defendant swindled fourteen pensioners with non-existent land shares. All the money went into the defendant\'s account.'
+@@S81bc1a2
+'My client is nothing more than a middleman deceived by the fugitive Onur Tan, Your Honour.'
+@@S54874a4
+'The account is in my name, but Onur ran the business. I only acted as a go-between. I took a commission.'
+@@S0bd8252
+'Your eyes meet. His look says “save me”.'
+@@S6215d74
+'Did you know the plots didn\'t exist?'
+@@Scc9b12b
+'Onur said, “The deeds are coming.” And I believed him. I mean... I wanted to believe him.'
+@@S94508ac
+'The defendant implied he had suspicions.'
+@@S7929798
+'Where is Onur now?'
+@@Se8159fd
+'Abroad, probably. With all the money.'
+@@S613ffb3
+'Onur, said to be the real organiser, is on the run.'
+@@Sf4200fa
+'Hear the victim'
+@@Sc346424
+'Saniye Kılıç, 72'
+@@Sfe8b7f7
+'My late husband\'s lump sum... Three hundred and forty thousand lira. Barış, son, said, “Auntie, you\'ll have a plot, it\'ll go to your grandchild.”'
+@@S5847d55
+'He came to my house and drank my tea. I hugged him like my own son.'
+@@S1cdcf81
+'Victim: the defendant came to her home in person and persuaded her.'
+@@S42afb09
+'Examine the bank statement'
+@@Sec61c60
+'Barış Akın\'s account'
+@@S3c3abf7
+'ACCOUNT ACTIVITY'
+@@Se9c38df
+'Account holder: Barış AKIN'
+@@S4eaaf80
+'12.08 · Incoming transfer, S. KILIÇ ............. +340,000'
+@@S0636875
+'13.08 · Outgoing transfer, O. TAN ............... −238,000'
+@@Sc46daae
+'13.08 · Transfer to own account ............ −102,000'
+@@S747a06c
+'14 victims, total ........................ 3,210,000'
+@@S77963b9
+'Share kept by the defendant: 30 percent, about ₺963,000'
+@@Sb449b31
+'The day after every transfer, seventy percent went to Onur and thirty percent to Barış\'s own account.'
+@@S46e55b5
+'The defendant kept 30 percent of the money.'
+@@Sdad76f7
+'Examine the message records'
+@@Sc55cf7c
+'“Investment Group”'
+@@Sd70dd9a
+'If the old folks ask questions, say the deeds are being processed.'
+@@Sf6fd31e
+'OK. 3 more this week.'
+@@Scf93b95
+'Sort out Auntie Saniye too, her lump sum\'s come through.'
+@@S64d9317
+'I\'m going round for tea tomorrow.'
+@@Sc42a148
+'“Sort out Auntie Saniye too.” Barış\'s reply: “I\'m going round for tea tomorrow.”'
+@@Sc98d8e2
+'Messages: the defendant was aware of the deception.'
+@@S3637bcf
+'Your Honour... the defendant\'s mother is in the corridor asking for you. She keeps saying, “Our family\'s judge is in there, just let me see them.”'
+@@S220857f
+'One word. Enough to burn your whole career.'
+@@S5c96fd7
+'How\'s the hearing going? Mum\'s taken her blood pressure pills twice.'
+@@S832a0e9
+'We\'ll talk tonight.'
+@@Sf6f8a6e
+'Don\'t worry.'
+@@S461e58c
+'I ask that the defendant be punished for aggravated fraud.'
+@@Se53bca6
+'My client is another of Onur Tan\'s victims. We ask for his acquittal.'
+@@Se3c79d7
+'I... I\'m sorry. To everyone.'
+@@S55ea62b
+'Aggravated fraud, 4 years 2 months'
+@@S2544e42
+'That defendant Barış Akın be SENTENCED TO 4 YEARS 2 MONTHS IN PRISON for aggravated fraud under PC 158,'
+@@S88ad8b3
+'The real culprit is on the run'
+@@Sd765720
+'That defendant Barış Akın be ACQUITTED, it not being established that he committed the offence charged,'
+@@S7f7bb3d
+'Recuse at the last moment'
+@@Sb9b56b7
+'Withdraw from the case before the verdict'
+@@S457cdb5
+'That, it having emerged that the presiding judge is disqualified from hearing the case under CCP 22, the file be SENT to another court,'
+@@S6073fbc
+'You recused at the last moment'
+@@Sbacec17
+'Late as it was, you returned to proper procedure; the file went to another court.'
+@@S09a4347
+'Late as it was, you returned to proper procedure.'
+@@Sd9fc2d8
+'Deniz: “You got this close and then gave up?”'
+@@Sffbec29
+'Case sent to another court at the last moment'
+@@Sb100e02
+'In the file sent to another court because of the presiding judge\'s disqualification, Barış A. was sentenced to 4 years 2 months in prison.'
+@@S496d144
+'A stunned silence in the courtroom. Barış looks at you, trying to understand.'
+@@S245f87a
+'Barış was sentenced to 4 years 2 months in another court. Onur was caught two months later.'
+@@S3333e94
+'Deniz: “You put my brother away with your own hands.”'
+@@S5c1b6e7
+'A judge disqualified from hearing the case gave a verdict (CCP 22).'
+@@S824652f
+'It came out that you heard a case you were disqualified from; a disciplinary investigation was opened.'
+@@S1143a00
+'Still, some are saying “the judge sentenced even their own relative”.'
+@@S372eb4a
+'The upheld verdict strengthened your record.'
+@@S3eb0e91
+'The overturned verdict is a stain on your record.'
+@@S11fb85e
+'The pensioner victims applauded the verdict.'
+@@S4c43ae2
+'Deniz hugged you. Deniz\'s mother wept with joy.'
+@@S83b8378
+'A judge disqualified from the case acquitted their spouse\'s brother.'
+@@S0458ca7
+'The Council has opened an investigation: alleged “abuse of office”.'
+@@S9f94cb9
+'Headlines everywhere: “Judge acquits own relative”.'
+@@S85b1a4a
+'Fourteen pensioners wept outside the courthouse.'
+@@Sd1eab53
+'Scandal'
+@@S047fd45
+'Judge tried their spouse\'s brother'
+@@S0621993
+'Sentenced their own relative, but the verdict was overturned over disqualification'
+@@Sb3c255e
+'Defendant who swindled pensioners had been acquitted; Council opens investigation'
+@@S0d278cb
+'It has emerged that the presiding judge in the fraud case is the defendant\'s brother- or sister-in-law.\nThe law expressly forbids a judge from hearing cases involving their spouse\'s second-degree relatives.'
+@@S124c5f9
+'Prison for pensioner swindler'
+@@S6b1666d
+'Victim Saniye Kılıç: “The judge was the only one who listened to us”'
+@@Sad49737
+'Barış Akın, who swindled fourteen pensioners with promises of “land shares”, has been sentenced to 4 years 2 months in prison.\nA red notice has been issued for fugitive Onur Tan.'
+@@S0cf4d79
+'The pensioners\' money has vanished'
+@@S41bd636
+'Defendant acquitted; 14 victims in tears outside the courthouse'
+@@S01e321b
+'Barış Akın, on trial for swindling pensioners, has been acquitted on the grounds that “the real culprit is on the run”.\nThe victims have appealed to have the verdict overturned.'
+@@Sbb02297
+'Barış doesn\'t look at you. Auntie Saniye squeezes the hand of the woman next to her.'
+@@Sd553de3
+'So what happens to our money, Your Honour?'
+@@S9bc35a6
+'In prison Barış told them where Onur was; Onur was caught two months later.'
+@@S42b426b
+'The victims\' money never came back.'
+@@S4c2b847
+' The disciplinary investigation into you dragged on for months.'
+@@Sc65860d
+' Nobody found out you were related. For now.'
+@@S16ceecc
+'Conviction, 4 years 2 months'
+@@S9f48254
+'The Bridge'
+@@S4ec6cd1
+'Negligently causing the deaths of more than one person (PC 85/2)'
+@@S6c7931c
+'Defendant 1'
+@@Sb94be25
+'Tolga Aydın, 29, site manager'
+@@S13f66bc
+'Defendant 2'
+@@S121ce2b
+'Cevdet Karahan, 63, Karahan Construction'
+@@S9e7d47c
+'Incident'
+@@See01017
+'Spring Festival, 21 April'
+@@S0042883
+'Casualties'
+@@Sb7ba2f5
+'9 dead, 41 injured'
+@@S184d04d
+'The Dereboyu footbridge collapsed during the Spring Festival, three weeks after it opened. The bridge\'s final inspection report was signed by engineer Tolga Aydın. Cevdet Karahan, owner of the contracting firm, says he never set foot on site.'
+@@Sbb95623
+'Highly sensitive'
+@@S37f8541
+'On the national agenda'
+@@Se319635
+'Big interests'
+@@S8c155e7
+'A threat'
+@@S45bd410
+'Cevdet Karahan had the steel switched to cut costs and silenced the engineer with threats. Tolga was afraid and signed: a signature he\'ll carry for life.'
+@@S01478e6
+'Case no. 2026/377. Defendants Tolga Aydın and Cevdet Karahan are present. The families of the nine victims are in the courtroom as intervening parties.'
+@@Sdd1c638
+'The courtroom is packed to the doors. People stand leaning against the walls. Nine families dressed in black.'
+@@S16c5b7c
+'In the front row, a father presses his daughter\'s photo to his chest.'
+@@Sc05df5f
+'The man who signed off the bridge and the man who built it are both in this room. I ask that both be punished.'
+@@S1ff8ce5
+'My client Cevdet Karahan is a businessman, not an engineer. The signature on the report is the engineer\'s.'
+@@Sf7ad6e0
+'My client Tolga Aydın gave warnings. Twice. Nobody listened.'
+@@S96ad2d8
+'Hear defendant Tolga Aydın'
+@@S61ec451
+'Site manager'
+@@S1b4f8dc
+'I saw cracks in the welds, Your Honour. I wrote a report, twice. Mr Cevdet said, “It has to be ready for the festival.”'
+@@S871dfd0
+'He said if I didn\'t sign he\'d finish me in this business. My father\'s ill, the rent... I signed.'
+@@Se706991
+'Is there any proof of that conversation?'
+@@S43934b6
+'There\'s an audio recording on my phone. I was scared, so I recorded the conversation myself.'
+@@Sb4c616e
+'We submit the recording to the file, Your Honour.'
+@@S657d08f
+'Tolga submitted a recording of his conversation with Cevdet.'
+@@S25c042f
+'Who did you send your warning reports to?'
+@@S59eb9bd
+'EMAIL · Dereboyu Bridge, urgent'
+@@Sf066639
+'From: T. Aydın · To: Public Works Department'
+@@Sd5ac440
+'Date: 28.03.2026'
+@@S9f7c0db
+'Cracks have been found in the weld seams of the main girders.'
+@@S69b30b5
+'I recommend the bridge not be opened to the public without a load test.'
+@@Se4a4570
+'Reply (29.03.2026): “OK.”'
+@@S3c4592e
+'To the council\'s Public Works Department, by email. A one-word reply came back: “OK.”'
+@@S4a5cf60
+'Tolga sent a written warning before the opening.'
+@@Sd60851b
+'Hear defendant Cevdet Karahan'
+@@S1ec56bc
+'Contractor'
+@@S8033922
+'I don\'t go down to sites, Your Honour. I have fifty building sites. If the engineer said “OK”, then it\'s OK.'
+@@Sd3cb2fc
+'Nine lives were lost because of this boy\'s mistake. My heart aches too.'
+@@S34e93e6
+'Who approves the material orders?'
+@@Sb9504b7
+'The purchasing department.'
+@@Sc8600a4
+'“Who does purchasing report to?” you ask.'
+@@Sf948cb4
+'Material approval reports directly to Cevdet Karahan.'
+@@S5f96c23
+'Did you ever meet Mr Tolga?'
+@@S0b2a5e7
+'Once or twice, maybe. I don\'t remember.'
+@@S653dd0c
+'Cevdet “doesn\'t remember” meeting the engineer.'
+@@Sd54e3b1
+'Listen to the recording'
+@@Se6d226c
+'Tolga\'s phone'
+@@S879760e
+'Cevdet Karahan\'s voice on the recording: “You\'ll sign, son. If you don\'t, there\'s no bread for you in this city. That bridge will be ready for the festival!”'
+@@Sf5fc3b5
+'Objection! The recording was made without my client\'s consent. It\'s unlawful!'
+@@S37f5d62
+'The person who made the recording is the one who was threatened. A party to the conversation. There was no other way to prove it.'
+@@S56d650d
+'The voice of the man who said “I don\'t remember” a moment ago echoes around the courtroom.'
+@@Sf16bcc6
+'Admit the recording as evidence'
+@@Sc9b28da
+'The threatened party\'s own recording'
+@@S27e8f57
+'Exclude the recording'
+@@S117e907
+'Recorded without consent'
+@@Sad25335
+'Does the recording stay in the file?'
+@@S7f0608f
+'The recording was admitted as evidence: Cevdet threatens Tolga to make him sign.'
+@@Sc73dca2
+'The recording was excluded.'
+@@S4dded9b
+'Thank you, Your Honour.'
+@@S6051d40
+'Expert: materials report'
+@@S110def5
+'EXPERT REPORT · STEEL ANALYSIS'
+@@Sd8c16da
+'Dereboyu footbridge'
+@@S9547a71
+'Steel grade specified in the design: S355'
+@@Sb05d65f
+'Steel grade used in the bridge: S235'
+@@Sf158810
+'Load capacity: about 34 percent lower'
+@@S5a800e7
+'Purchase approval: C. KARAHAN, wet signature'
+@@Sc40bd55
+'Price difference: ₺4.1 million'
+@@S7bb6772
+'The design specified S355 steel. The bridge used S235. Cheaper, weaker.'
+@@S6bf8eab
+'The approval signature on the purchase invoices is Cevdet Karahan\'s.'
+@@Scfcf86f
+'The cheap steel was bought over Cevdet Karahan\'s signature.'
+@@Seb1365d
+'My daughter Ece was seventeen. She was in the middle of the bridge, taking photos with her friends.'
+@@S108d9e5
+'Tell me this, Your Honour: was my daughter killed by a signature, or by a sum?'
+@@S2fb7540
+'The families want “the one really responsible” punished.'
+@@S8f80882
+'Examine the council correspondence'
+@@Seecfa0e
+'Public Works archive'
+@@S76005a1
+'OFFICE OF THE MAYOR · Public Works Department'
+@@Sf3e78ce
+'Ref: 2026/1184 · Subject: Dereboyu bridge'
+@@S9907a53
+'To Karahan Construction Inc.,'
+@@S20a0a3c
+'The bridge\'s opening date will not be changed, in line with the Spring Festival programme.'
+@@S954ea1a
+'Please act accordingly.'
+@@S70707a9
+'Signed: — On behalf of the Office'
+@@S7a868b5
+'The opening date “will not be changed”. No name in the signature box. Just “On behalf of the Office”.'
+@@Sf2c9294
+'Behind this file are people who will never set foot in this courtroom.'
+@@Sd6b8a33
+'The opening date was fixed under pressure from “the Office”.'
+@@S2a6baae
+'Your Honour. Karahan\'s name won\'t come up in this.'
+@@Se6365c6
+'The engineer is enough. This is not a request.'
+@@S0c2c888
+'Upstairs: convict the engineer, acquit Karahan'
+@@Sa53fda2
+'Upstairs is pleased. Your name is on the promotion list.'
+@@S0b7c80e
+'Upstairs feels betrayed.'
+@@S7a35e47
+'Your daughter looks so happy coming out of school.'
+@@S1677bb7
+'Report it to the police, ask for protection'
+@@S00d4539
+'Tell no one'
+@@S4311698
+'Your hands are shaking. Zeynep doesn\'t ask, but your face says it all.'
+@@S8b217ea
+'The Karahan family is prepared to cover your daughter\'s university education abroad as a “scholarship”.'
+@@S75278b2
+'And this is the first instalment. Nobody will know.'
+@@Sc4b823f
+'Your Honour, there are thousands of people outside. The TV channels are live. The banners say “Justice for 9 lives”.'
+@@S7213be2
+'Public: wants Karahan convicted'
+@@S907d0b1
+'The families and the public hailed your verdict as “historic”.'
+@@Sda9dd58
+'“They found a scapegoat”: the chant is heard across the country.'
+@@S77a1445
+'We leave it to the court\'s discretion.'
+@@S821acb3
+'The prosecutor\'s closing submission is shorter than expected. He avoids your eyes.'
+@@S6f8fb10
+'The engineer\'s signature is there for all to see. We ask for the acquittal of my client Cevdet Karahan.'
+@@S554816b
+'Nobody gets clean by sacrificing a young engineer.'
+@@S228a56e
+'I would have crossed that bridge every day too... I apologise to the families.'
+@@Scff5371
+'I leave it to God.'
+@@S5356ba4
+'Full fault, 12 years'
+@@S1536b4d
+'That defendant Tolga Aydın be SENTENCED TO 12 YEARS IN PRISON under PC 85/2,'
+@@Sc69fbcd
+'Conviction, reduced'
+@@S57688f9
+'Signed under threat, 3 years 4 months'
+@@S680da15
+'That defendant Tolga Aydın, having acted under threat, be SENTENCED TO 3 YEARS 4 MONTHS IN PRISON,'
+@@S27705fe
+'He warned them; the real responsibility lies elsewhere'
+@@S0e36d8a
+'That defendant Tolga Aydın be ACQUITTED,'
+@@Scc2ec70
+'Primary fault, 15 years'
+@@S3e48f70
+'That defendant Cevdet Karahan be SENTENCED TO 15 YEARS IN PRISON under PC 85/2,'
+@@Sa207a46
+'No direct evidence'
+@@Sc4037c0
+'That defendant Cevdet Karahan be ACQUITTED,'
+@@Sb1309ee
+'The engineer was acquitted despite clear evidence against him.'
+@@S9ac526d
+'The engineer\'s fault doesn\'t warrant this sentence.'
+@@Se2633e7
+'Insufficient lawful evidence against Karahan.'
+@@S3ac26d4
+'Karahan was acquitted despite strong evidence against him.'
+@@S6b87d9e
+'The “scapegoat” backlash is growing.'
+@@S47a85d8
+'“Nobody answered for nine lives.”'
+@@Scb7073d
+'Heavy prison sentences for both contractor and engineer'
+@@Sc80ac69
+'15 years for Karahan; reduced sentence for the engineer who signed under threat'
+@@Sb9ec51c
+'15 years for Karahan, acquittal for the young engineer'
+@@S7e8f8e7
+'The bridge case'
+@@Se4d1773
+'Historic verdict in the bridge case'
+@@S7752131
+'In the case over the collapse of the Dereboyu footbridge, the court accepted that the cheap steel was used with the contractor\'s approval.\nThe families embraced as the verdict was read.'
+@@S18c25f9
+'The engineer inside, the contractor outside'
+@@S3b25e8d
+'Families: “They found a scapegoat”'
+@@S90a76bd
+'In the bridge disaster that killed nine, only site manager Tolga Aydın was sentenced. Contractor Cevdet Karahan was acquitted.\nKarahan waved to reporters as he left the courthouse.'
+@@S79e3c5e
+'Nobody answered for nine lives'
+@@S0f37ad9
+'Both defendants acquitted in the bridge case'
+@@Sa56cc57
+'In the case over the collapse of the Dereboyu bridge, the court acquitted both defendants.\nThe intervening families announced they would appeal.'
+@@Sd71d2e8
+'Cevdet Karahan tries to get up; a gendarme touches his shoulder.'
+@@S1171120
+'Ece... Did you hear, sweetheart?'
+@@S543e598
+'Cevdet Karahan buttons his jacket. Not one of the nine families in the front row gets up.'
+@@Saf4f25a
+'You were on that bridge too, Your Honour. You fell too.'
+@@S5abc80d
+'Karahan Construction\'s other sites were put under inspection; two more bridges were reinforced.'
+@@S119a9a7
+'The following year Karahan Construction won two new tenders.'
+@@S9ca344c
+'In prison, Tolga began teaching engineering classes.'
+@@S0862c93
+'After serving his sentence, Tolga founded an association working on load testing.'
+@@S94be2a1
+'Tolga never went back to the profession; every year on 21 April he leaves nine carnations at Dereboyu.'
+@@S9c79dd6
+'convicted'
+@@S28c9c4f
+'convicted with a reduction'
+@@Sbc5fb38
+`Tolga ${L[t]}, Karahan ${L[c]}`
+@@S76e0a72
+'{ebvcm}, we\'re doing our show at school tomorrow evening! I\'m going to be a tree. You\'re coming, aren\'t you?'
+@@S4520883
+'Promise, I\'ll be in the front row'
+@@S9d21ef9
+'Ada throws her arms around your neck: “I\'m going to be the best tree.”'
+@@S825508f
+'The files have piled up, I need to work'
+@@S3dd5ad7
+'You read files until midnight. You\'ll have more time at tomorrow\'s hearing.'
+@@S8025281
+'Barış has got himself another job, apparently making lots of money. “Investment advice” for retired ladies... I don\'t know, I\'m uneasy about it.'
+@@Sf580e08
+'Let me talk to him'
+@@S6b76a31
+'Barış didn\'t answer the phone.'
+@@Sb9a03f2
+'He\'s grown up, let\'s not interfere'
+@@Sce4beee
+'Deniz sighs and turns to the window.'
+@@Sf09d557
+'I\'m angry. But last night I thought... if you hadn\'t heard it, someone else would have. Maybe that was the right thing.'
+@@Sc16849f
+'I love you'
+@@Sabbb43f
+'It wasn\'t easy'
+@@Scd4cabe
+'You put my brother away with your own hands. I can\'t breathe in this house.'
+@@Sbbd69d3
+'I\'m sorry'
+@@S5e500ce
+'That was the law'
+@@S3ef9f1d
+'I don\'t know how to thank you. Mum cried all day, with joy this time.'
+@@Sa231dc9
+'It won\'t happen again'
+@@Sfc407ce
+'Shh, don\'t let anyone hear'
+@@S51ad395
+'The bridge file has come to you. Be careful; this file will either make your career or end it. You didn\'t hear it from me.'
+@@Sc84f00d
+'Thanks'
+@@S4b3ee0a
+'Didn\'t hear it from whom?'
+@@Sfbcdf42
+'He hung up.'
+@@S37d177b
+'Your Honour, my daughter is well now. I found work on a building site. We pray for you. — Yusuf Demir'
+@@S4f857a8
+'Put the letter in the drawer'
+@@S81a90da
+'You gave me back my son. May God keep you safe for your family.'
+@@S9228fb1
+'Hold her hand'
+@@S7aded51
+'A gift hamper has been left at the door. One line on the card: “Thank you for your justice. — H.S.”'
+@@S34eb871
+'Send it back'
+@@S0643757
+'Throw it in the bin'
+@@Sdb387ce
+'Don\'t think we\'ve written off the money you took. We know which school bus your daughter takes.'
+@@S49b144e
+'Report it to the police'
+@@Seaf9e0f
+'Give the money back'
+@@S3fa1903
+'We can\'t pay the bills this month. Shall I ask my mum for a loan?'
+@@S5298a42
+'Ask her'
+@@Sd44ee95
+'I\'ll find a way'
+@@S9e6aee5
+'There\'s talk that you\'ve taken an interest in a relative\'s file. Is it true?'
+@@S0ff6906
+'Deny it'
+@@Sec454aa
+'I only asked about the file'
+@@S9d9bb21
+'₺3,900 in interest has been charged to your card balance this month.'
+@@Sce7d185
+'OK'
+@@S7fb3c89
+'Today I thought a car followed Ada out of school. Maybe I\'m imagining it... But I\'m scared. Shall we ask for a transfer?'
+@@Sa338b5e
+'Let\'s take a few days off and go away as a family'
+@@S782308c
+'If I run, they win'
+@@Sb3f7341
+'Sorry, but that\'s the market. Rent is going up from 12 to 15 thousand a week. If not, you\'ll have to move out.'
+@@Sf1fe2af
+'We\'ll pay (rent 15k)'
+@@Sd8e31d9
+'We\'ll move (rent 9k)'
+@@S8949727
+'Ada will have to change schools. She didn\'t come out of her room all evening.'
+@@S41aa37d
+'The doctor says my knee needs surgery. The waiting list at the state hospital is four months. I don\'t want to be a burden, dear...'
+@@S70fa9f0
+'Have it done straight away at a private hospital'
+@@S8ec3e99
+'Let\'s wait our turn, Mum'
+@@S11cf2aa
+'Your Honour, your verdicts are being talked about a lot. People want to get to know you. A short interview?'
+@@S503aa67
+'Let\'s talk'
+@@Sfc92e1f
+'The interview was widely read. The next day, a phone call from the Council: “Judges don\'t give statements to the press.”'
+@@See6d45a
+'Judges speak through their verdicts'
+@@Scbdef82
+'Everyone in class has a tablet except me. And the homework\'s always on the tablet...'
+@@S1e5ca00
+'Let\'s get one'
+@@Sc0d9cc5
+'Let\'s share the computer for now'
+@@S0eb2ab0
+'Today is the due date for your credit card. Late interest will be charged on any unpaid amount.'
+@@S5af1476
+'Pay it in full'
+@@Sba86311
+'Pay the minimum'
+@@S19ca59a
+'The interest keeps piling up...'
+@@S55c15e5
+'My boy\'s got a traffic case at your courthouse. If you just took a look, what would it cost you?'
+@@Se7335f6
+'No, Uncle Rıfat'
+@@S3206652
+'The relatives are saying you “think you\'re somebody now”.'
+@@Sf2214db
+'I\'ll take a look'
+@@Sce414ee
+`Your debt has reached ${TL(g.borc)}, Your Honour. We\'re in no hurry... For now.`
+@@S5b74940
+'Pay it all'
+@@S9148fa1
+'Necmi pockets the money without counting it. “A pleasure doing business with you.”'
+@@S3ed112c
+'Pay part of it (10k)'
+@@S6a64d0f
+'Next week'
+@@Sa473762
+'“Next week,” says Necmi. He smiles. You don\'t like his smile.'
+@@S48d849b
+'You looked lovely leaving the Lale. I have the photo. For now, only I have it.'
+@@S9cefb84
+'Who are you?'
+@@S32b678b
+'No reply. Two minutes later the message was deleted.'
+@@S3846993
+'Block the number'
+@@S5dfc660
+'You blocked it. The next morning a smiley face came from another number.'
+@@Se86adda
+'At school today I said “my {ebv}\'s a judge” and nobody believed me. Do judges punish bad people?'
+@@S7a0a4a4
+'Not bad people: bad behaviour'
+@@Sf87b9d5
+'Sometimes good people too'
+@@Sca09cfb
+'Bankrupt'
+@@Sa6d5b08
+'The money ran out'
+@@S82420f1
+'Your salary doesn\'t cover the interest. When the bailiffs came to the door, Ada was at school, thankfully. The Council decided that a judge drowning in debt was open to pressure and moved you to a passive post. Nobody asks you for anything any more. That\'s a kind of silence too.'
+@@S714ce7b
+'Empty House'
+@@S15ba83f
+'The family fell apart'
+@@S4798af9
+'One evening you came home and the lights were off. On the table, Ada\'s drawing that said “US” and a note from Deniz: “You chose the cases.” The files are still on your desk. You pour your own tea now.'
+@@S11cd5f5
+'Exile'
+@@Sbe8e176
+'You fell out with the state'
+@@Saab9e2e
+'The decree came out at midnight. You were posted to a district twelve hundred kilometres away that you can barely find on a map. Nobody asked “why”. Everybody knew.'
+@@Sdf6f5b9
+'Lynched'
+@@Sbdc9f64
+'The public has written you off'
+@@S0b087b8
+'Your name is on every screen, each time with a different lie. They burned your photo outside the courthouse. The Council suspended you, saying “public trust has been shaken”.'
+@@S5715421
+'The Golden Robe'
+@@S83df522
+'You got rich'
+@@Sb7ebdb4
+'Ada is studying abroad, and a holiday home has been bought. Nobody asks where the money came from. Yet. Some nights, when the phone rings, your heart stops; every ring could be an inspector.'
+@@Sff48aaa
+'A Creature of the System'
+@@S76ef61e
+'You were promoted'
+@@Sfe8d3fe
+'Your promotion was published in the Official Gazette. You\'re at the high court now. Your phone never stops ringing; and you\'ve become very good at saying “Understood.”'
+@@Sd8a5ed1
+'A Judge of Justice'
+@@Se2fa2be
+'Your conscience is clear'
+@@S2ba16b8
+'Years from now, while you\'re teaching at a law school, a student will ask: “Did you ever regret it?” You\'ll smile. You paid the price, but you slept soundly every night.'
+@@Se07b308
+'The Price'
+@@S29972ae
+'You did the right thing, and it was heavy'
+@@Sdde939e
+'You gave the verdicts you believed were right. But every right thing came with a bill; your family paid some of them, your career others. You stayed standing, that\'s all. Maybe justice is just this exhausting.'
+@@S1ac5460
+'The People\'s Judge'
+@@S6ba6ed5
+'You\'re the public\'s favourite'
+@@Sa74a060
+'People stop you in the street to shake your hand. The Council doesn\'t like you. You\'re both a hero and a target; the next file will decide which.'
+@@S3334b41
+'Shadows'
+@@Sd73bc05
+'Your conscience is heavy'
+@@S2d7068e
+'Your career goes on, but you can\'t sleep at night. The faces you convicted come to you in dreams; the ones you set free smile at you in the street. The scales were in your hands. Now you know which way you tipped them.'
+@@Sff39c8d
+'Handcuffs'
+@@Sbd7891d
+'A dawn raid'
+@@S543ba76
+'At six there was a knock at the door. The sentence you\'d read in files for years was written for you this time: “A search was conducted at the suspect\'s residence.” Ada watched from the stairs in her pyjamas. The cameras were outside the door. You\'ll never wear your robe again.'
+@@Sf1fa2b2
+'Without the Robe'
+@@Sb2cd86f
+'You confessed'
+@@Sea9d58e
+'You told the inspector everything: the envelopes, the names, the dates. You were struck off; your trial continues. But because of your statement three files were reopened. On visiting day, from the other side of the glass, Deniz said: “At least there are no more lies.”'
+@@S5e8b3de
+'An Ordinary Judge'
+@@S9ec5d7b
+'Neither hero nor villain'
+@@Sbacb2bb
+'Some of your verdicts were right, some wrong. Some nights you slept soundly, some nights you stared at the ceiling. Maybe justice, at its best, was just this human.'

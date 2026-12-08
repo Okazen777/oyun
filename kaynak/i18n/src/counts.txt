@@ -1,0 +1,54 @@
+@@S930a0d1
+`${t.agm > 1 ? t.agm + ' kez ' : ''}ağırlaştırılmış müebbet`
+@@S0f1c679
+`${t.mu > 1 ? t.mu + ' kez ' : ''}müebbet`
+@@S61bb794
+`${y ? y.toLocaleString('tr-TR') + ' yıl' : ''}${y && m ? ' ' : ''}${m ? m + ' ay' : ''}`
+@@S209af9c
+' yıl'
+@@S67f46b5
+'ağırlaştırılmış müebbet'
+@@Se06ecc8
+'müebbet'
+@@S6933ad1
+`${o.y ? o.y + ' yıl' : ''}${o.y && o.m ? ' ' : ''}${o.m ? o.m + ' ay' : ''}`
+@@S5a59b12
+'Delil güçlü'
+@@Sf28a239
+`İstinaf kararı kısmen bozdu (${out.bad}/${out.all} suç): `
+@@S2c0ebeb
+'İstinaf kararı bozdu: '
+@@S6758889
+`<div class="cn-l">${ct.law}${(ct.n || 1) > 1 ? ` · ${ct.n} ayrı suç, her biri için ayrı ceza` : ''}</div>`
+@@Sd7de9ae
+` · ${ct.n} ayrı suç, her biri için ayrı ceza`
+@@Sba55d4c
+`<button class="btn ghost dly">${ICON.hour} Ara karar: Duruşmayı ertele<small>${c.celse2.why}</small></button>`
+@@Sc81b122
+`.cb[data-b="${bi}"] .cb-t b`
+@@S4234a9f
+`${ci + 1}- ${ct.t.toLocaleLowerCase('tr')} suçundan ${isConv(o) ? `${n > 1 ? n + ' KEZ ' : ''}${optSent(o).toLocaleUpperCase('tr')} ${o.agm || o.mu ? 'HAPİS CEZASI' : 'HAPİS CEZASI'} İLE CEZALANDIRILMASINA` : o.id === 'ber' || !isConv(o) ? (o.dtext || 'BERAATİNE') : ''}`
+@@Sefac605
+`${n > 1 ? n + ' KEZ ' : ''}${optSent(o).toLocaleUpperCase('tr')} ${o.agm || o.mu ? 'HAPİS CEZASI' : 'HAPİS CEZASI'} İLE CEZALANDIRILMASINA`
+@@Saf345af
+'HAPİS CEZASI'
+@@Safffa6d
+'BERAATİNE'
+@@S63ccba6
+`Sanık ${CH[b.key].name}'in; ${parts.join('; ')}.${isConv({ y: t.y, m: t.m, agm: t.agm, mu: t.mu }) ? ` Toplam: ${sentStr(t, true)}.` : ''}`
+@@S11c16db
+'.cn-o button'
+@@S599e6a2
+`.cn-o button[data-b="${bi}"][data-c="${b.dataset.c}"]`
+@@S337b23f
+`<div class="rv" role="dialog" aria-label="Karar okunuyor"><div class="rv-k">Karar okunuyor</div><div class="rv-l"></div><div class="tapc">Devam etmek için dokun</div></div>`
+@@Sba4f288
+'Sanık '
+@@Fe42fd1a
+ data-b=
+@@Fb62993b
+ data-c=
+@@Fbac86f8
+Her suç ayrı yargılanır, cezalar toplanır. Bir suçta yanlış hüküm, kararın o kısmını bozdurur.
+@@F3c05927
+btn ghost dly

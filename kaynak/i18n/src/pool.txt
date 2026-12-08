@@ -1,0 +1,678 @@
+@@S49ec0d4
+'Ozan Keskin'
+@@Sbd7eb30
+'Sanık · çete lideri, 34'
+@@S31b54ae
+'Berk Akar'
+@@Sf74acd4
+'Sanık · kurye, 19'
+@@S78c5479
+'Nimet Ergün'
+@@S64ba4b1
+'Mağdur · emekli öğretmen, 74'
+@@S9117b7b
+'Sevgi Tan'
+@@Sdff602f
+'Sanık · 41'
+@@Sbf9487b
+'Nuran Aslan'
+@@S916831d
+'Tanık · üst kat komşusu'
+@@Sec75852
+'Kayhan Tan'
+@@Scb26db4
+'Maktulün ağabeyi, katılan'
+@@S28d0b40
+'Recai Sönmez'
+@@Scbcc4e8
+'Sanık · atölye sahibi, 56'
+@@S7e87b12
+'Necati Koru'
+@@Sbe422f7
+'Sanık · ustabaşı, 44'
+@@S7c9e915
+'Gülizar Demir'
+@@Sb650b85
+'Yasin\'in annesi, katılan'
+@@Se4acfce
+'Sahte Savcılar'
+@@S8ab93d5
+'Suç örgütü, nitelikli dolandırıcılık (23 mağdur)'
+@@Sfe384ce
+'Ozan Keskin, 34, çete lideri'
+@@S0b4e96b
+'Berk Akar, 19, kurye'
+@@S41e51cd
+'Mağdur'
+@@Sab9d60d
+'23 emekli'
+@@S9c6f109
+'Zarar'
+@@S6bb5413
+'11,4 milyon ₺'
+@@Sd757b9f
+'Kendilerini savcı ve polis olarak tanıtan bir çete, 23 emekliyi “hesabınız terör örgütü tarafından kullanılıyor” diyerek arayıp birikimlerini “emanete” aldı. Kiralık bir dairede kurulan çağrı merkezi basıldı. Parayı kapı kapı toplayan kurye 19 yaşında.'
+@@S65f7db6
+'Emekliler öfkeli'
+@@Sf6a2700
+'Telefon kayıtları'
+@@S809cc19
+'Ozan çetenin beyniydi. Berk ise ne yaptığını biliyordu: Kılık değiştiriyor, emeklilere “savcı bey sizi koruyacak” diyordu.'
+@@S56908da
+'Ozan çetenin beyniydi. Berk ise bir kargo ilanına başvurmuştu; teslim aldığı paketlerin içinde emeklilerin birikimi olduğunu ancak gözaltında öğrendi.'
+@@S424720e
+'2026/241 esas. Tutuklu sanıklar Ozan Keskin ve Berk Akar, müdafileri hazır. Salonda mağdurlardan on dokuzu var.'
+@@S4870d1e
+'Ön sıralar beyaz saçlarla dolu. Biri bastonunu dizlerine yatırmış, biri tespih çekiyor.'
+@@S6335ee2
+'Sanıklar, devletin üniformasını ve sesini ödünç alarak yaşlıların hayat birikimini çalmıştır. Her mağdur için ayrı ceza talep ediyorum.'
+@@S26cac88
+'Ozan Bey\'in savunmasını yapacağım. Berk ise bu salondaki herkes gibi kandırılmış bir çocuk, Sayın Başkan.'
+@@S754586f
+'Nimet Ergün, emekli öğretmen'
+@@Se7bb3ed
+'Telefondaki adam “Savcı Bey” dedi. Arkada telsiz sesleri vardı. “Hesabınız teröristler tarafından kullanılıyor, paranızı korumaya alacağız” dedi.'
+@@Sdd5a182
+'Kırk yıl öğretmenlik yaptım. Bir kapı çaldı, 640 bin lirayı bir çocuğa verdim.'
+@@Sd5f3998
+'Kapıya gelen genç size ne dedi?'
+@@S928ed15
+'“Teyzeciğim korkmayın, Savcı Bey sizi koruyacak,” dedi. Ceketinin yakasında bir rozet vardı.'
+@@Se5561fa
+'Rozet. Kurye rolünü oynuyormuş.'
+@@Saf006d0
+'Hiçbir şey demedi. Başını eğdi, “Kargo” dedi, paketi aldı, gitti. Utanmış gibiydi.'
+@@S5467d59
+'Utanmış gibi. Ya da hiçbir şey bilmiyordu.'
+@@Scf35e57
+'Mağdur: Kurye “Savcı Bey sizi koruyacak” demiş, rozet takıyormuş.'
+@@S0291fc4
+'Mağdur: Kurye yalnızca “kargo” demiş, utanmış gibiymiş.'
+@@S3944fbd
+'Paranızdan bir şey geri geldi mi?'
+@@S6231306
+'Gelmedi. Torunumun okul parasıydı o.'
+@@S9834ab7
+'Mağdurların zararı hiç karşılanmamış.'
+@@S36cfc26
+'Ben bir çağrı merkezi işletiyordum Sayın Başkan. Sigorta satıyorduk. Çalışanlarım ne yaptıysa...'
+@@S9d8b72e
+'Çağrı merkezinde sigorta poliçesi yok. Telsiz sesi efekti çalan bir hoparlör var.'
+@@S2436a34
+'Mağdurların listesini nereden aldınız?'
+@@S8fdeec3
+'...Bir arkadaştan. İnternette satılıyor zaten, herkes alıyor.'
+@@S7537d91
+'Yirmi üç emeklinin kimlik numarası, adresi ve banka bilgisi. “Herkes alıyor.”'
+@@Sa74b591
+'Ozan, emeklilerin kişisel verilerini satın aldığını kabul etti.'
+@@S6dcc5dd
+'Kurye çocuk neyi biliyordu?'
+@@S7ff819d
+'Berk mi? Berk her şeyi biliyordu. Rozeti o istedi.'
+@@Sb13ae3d
+'Kuryeler hiçbir şey bilmez. Bilirlerse korkarlar.'
+@@Se724b11
+'Ozan: “Berk her şeyi biliyordu, rozeti o istedi.”'
+@@Sfd398d1
+'Ozan: “Kuryeler hiçbir şey bilmez.”'
+@@Se548a83
+'Berk Akar, kurye'
+@@S74fffc1
+'Bir kargo ilanına başvurdum. Paket başına 2 bin lira veriyorlardı. Annem hasta, ben de...'
+@@S22855a8
+'Paketlerin içine hiç bakmadım. Yemin ederim.'
+@@Sffdd921
+'Paket başına iki bin lira sana tuhaf gelmedi mi?'
+@@S6319678
+'Geldi. Ama sormadım. Sormak istemedim.'
+@@S19e8165
+'Berk, ücretin tuhaf geldiğini ama sormadığını söyledi.'
+@@Sf0ec802
+'Teknik takip raporunu incele'
+@@S7bd858e
+'Siber Suçlar Şube'
+@@Se65c6cd
+'SİBER SUÇLAR ŞUBE · TEKNİK TAKİP'
+@@S6d97552
+'Çağrı merkezi: Sahil Sitesi B Blok'
+@@Sf2e74cc
+'23 mağdurun aranmasında kullanılan 11 hattın tamamı Ozan Keskin adına alınan paketlerden çıkmıştır.'
+@@S89fc142
+'Daire kira sözleşmesi Ozan Keskin adınadır. Ses kayıtlarında “Savcı Bey” rolünü Keskin\'in yaptığı tespit edilmiştir.'
+@@S3c6e148
+'Kurye Berk Akar\'ın 6 mağdurun adresinde bulunduğu baz kayıtlarıyla sabittir.'
+@@S91fb9ed
+'SİBER'
+@@S2258584
+'Ozan için tablo tam: hatlar, daire, sesi.'
+@@S56e9674
+'Berk için yalnızca adresler. Orada olduğu kesin. Ne bildiği değil.'
+@@Sce93191
+'Teknik rapor Ozan\'ı her yönden gösteriyor; Berk\'in yalnızca adreslerde olduğu kesin.'
+@@S484ffc4
+'Başkanım, adliye önünde emekliler toplanmış. “Paramızı geri verin” diye bağırıyorlar.'
+@@S09c2e9e
+'Kamuoyu: en ağır ceza'
+@@S39d54bd
+'Emekliler kararı alkışladı.'
+@@Sd8156f3
+'“Yaşlıları dolandırana göstermelik ceza” tepkisi.'
+@@S5d9d247
+'Berk\'in telefonu için bilirkişi raporu bekleniyor'
+@@S615e976
+'Berk\'in telefonu bilirkişiye gidiyor. Gerçek o mesajlarda.'
+@@S9dc5eba
+'Ara karar: Kuryenin telefonu bilirkişiye gönderildi. Dava bir sonraki duruşma gününe ertelendi.'
+@@S2f95515
+'Sahte savcılar davası ertelendi'
+@@S14a3197
+'Mahkeme kuryenin telefonunu inceletiyor'
+@@S11dd7b2
+'Yirmi üç emekliyi dolandırmakla suçlanan çetenin davası, kuryenin telefonundaki mesajların incelenmesi için ertelendi.\nMağdurlar kararı sessizce karşıladı.'
+@@S01333e2
+'2026/241 esas, ikinci celse. Bilirkişi raporu dosyaya girdi, Başkanım.'
+@@S05644f1
+'Berk bugün daha da küçük görünüyor.'
+@@S26f6b5e
+'Bilirkişi raporu: Berk\'in telefonu'
+@@S9f6d0c3
+'Mesajlaşma dökümü'
+@@S49195e6
+'Ozan'
+@@S9dfe54f
+'Bugün 3 yaşlı var. Rozeti tak, ceketi giy.'
+@@Sdb2461e
+'Tamam abi. Dünkü teyze ağladı ama verdi 😅'
+@@Sb57d53f
+'Ağlasınlar. Sen “Savcı Bey” de, gerisi kolay.'
+@@S9e3161e
+'Kargo İş'
+@@S3d542e5
+'Yarın 3 teslimat. Adresler ekte. Paketi aç-ma.'
+@@Sd60c7e8
+'Abi bu paketlerde ne var? Teyzeler hep ağlıyor'
+@@S10dae9d
+'Senin işin değil. Parayı al, sus.'
+@@S4ecd007
+'Rozet. Ceket. “Dünkü teyze ağladı ama verdi.” Berk biliyordu.'
+@@S0512c0d
+'“Bu paketlerde ne var?” Berk sormuş. Cevap: “Senin işin değil.”'
+@@Sfa5b581
+'Mesajlar: Berk rozet takıp rol yapıyormuş. Biliyordu.'
+@@Sa6ea21e
+'Mesajlar: Berk paketlerin içini sormuş, “senin işin değil” denmiş.'
+@@S040c447
+'Berk\'e son kez sor'
+@@S73ecb0d
+'Mağdurlara bir şey söylemek ister mi?'
+@@S72e1ce7
+'...Özür dilerim. Para lazımdı. Kendimi kandırdım, “Onlar zengin emekliler” dedim.'
+@@Se696bfa
+'Nimet Teyze... Paketinizi ben aldım. Bilmiyordum. Bilseydim kapınızı çalmazdım.'
+@@Se3d6026
+'Biliyorum oğlum. Yüzünden belliydi.'
+@@Se9f2055
+'Her mağdur ayrı bir hayattır. Her biri için ayrı ceza talep ediyorum.'
+@@S7343498
+'Ozan Bey için takdir sizin. Berk için tek bir şey istiyorum: Bilmediği bir suçtan ceza almasın.'
+@@S679116d
+'Annem salonda. Ona bakamıyorum.'
+@@S786f5cf
+'Suç örgütü kurma ve yönetme'
+@@Sd4e535d
+'Nitelikli dolandırıcılık'
+@@S7420e27
+'CK 158/1-d · kamu görevlisi gibi davranarak'
+@@S5345ff2
+'Üst sınırdan'
+@@S36b5104
+'deliller açıktı'
+@@Sfd7bfaf
+'Kişisel verileri ele geçirme'
+@@Sde791b4
+'CK 158 · 6 mağdur'
+@@S85c5e72
+'Yardım eden, indirimli'
+@@S8a74a08
+'kurye rol yapan asli failydi'
+@@S27abc47
+'kast ispatlanmadı'
+@@Sd03970d
+`Sahte savcılara ${J.defs.ozan.str}`
+@@Se94bffd
+'Sahte savcılara rekor ceza'
+@@S5d6f8d1
+`Çete lideri Ozan Keskin: ${J.defs.ozan.str}. Kurye Berk Akar: ${J.defs.berk.str === 'ceza yok' ? 'beraat' : J.defs.berk.str}.`
+@@Sa7f28b1
+'ceza yok'
+@@S0307a78
+'Yirmi üç emekliyi kendilerini savcı olarak tanıtarak dolandıran çetenin davasında karar çıktı. Mahkeme her mağdur için ayrı ceza verdi.\nNimet Ergün: “Paramız gelmeyecek. Ama bari başkası yanmasın.”'
+@@S9ec5e5a
+'Ozan rakamı duyunca gülmeye çalışıyor; beceremiyor. Ön sıradaki emekliler birbirinin elini tutuyor.'
+@@S06b85ad
+'Berk cezaevinde liseyi bitirdi.'
+@@S3329f94
+'Berk kargo şirketinde gerçekten iş buldu. Her ay Nimet Hanım\'a bir paket bırakıyor; içinde ilaç ve kitap.'
+@@S466151a
+'Berk bilmediği bir suçun cezasını çekti. Annesi onu hiç ziyaret edemeden öldü.'
+@@Sf982a71
+' Paraların yalnızca yüzde altısı bulunabildi.'
+@@Sdffc963
+`Ozan: ${J.defs.ozan.str} · Berk: ${J.defs.berk.str === 'ceza yok' ? 'beraat' : J.defs.berk.str}`
+@@Sd5511fb
+'Kapı'
+@@S1dee3e6
+'Kasten öldürme · eşe karşı (CK 82/1-d)'
+@@S3cc5a22
+'Sevgi Tan, 41'
+@@S2b8ab00
+'Eşi Ercan Tan, 46'
+@@Sda06907
+'Geçmiş'
+@@S7ade16b
+'3 uzaklaştırma kararı'
+@@S93e093d
+'Ağırlaştırılmış müebbet'
+@@S020f106
+'Sevgi Tan, 2 Kasım gecesi eşi Ercan Tan\'ı mutfak bıçağıyla öldürdü ve polisi kendisi aradı. Ercan Tan hakkında son iki yılda üç kez uzaklaştırma kararı verilmiş, hiçbirine uyulmamıştı. Sevgi “kendimi korudum” diyor; maktulün ailesi “uyurken öldürdü” diyor.'
+@@S9e4d605
+'Kadın örgütleri salonda'
+@@S88b6958
+'Adli Tıp raporu bekleniyor'
+@@Sc0688e5
+'Ercan o gece bıçakla Sevgi\'nin üzerine yürüdü. Sevgi bıçağı onun elinden aldı. Bu bir cinayet değil, bir kurtuluştu.'
+@@Sd82f1a7
+'Ercan o gece sarhoş uyuyordu. Sevgi yıllardır gördüğü şiddetin ardından o gece mutfaktan bıçağı aldı. Haksız tahrik gerçekti; meşru müdafaa değildi.'
+@@Se3c73df
+'2026/266 esas. Tutuklu sanık Sevgi Tan ve müdafii Av. Elif Yalçın hazır. Maktulün ağabeyi Kayhan Tan katılan sıfatıyla hazır.'
+@@S4442308
+'Salonun bir yanı mor fularlı kadınlarla dolu. Öbür yanında Ercan Tan\'ın akrabaları; kollarını kavuşturmuşlar.'
+@@Sf150959
+'Sanık, eşini evlerinde bıçakla öldürmüştür. Eşe karşı kasten öldürme suçundan ağırlaştırılmış müebbet talep ediyorum.'
+@@S78cd86e
+'Üç uzaklaştırma kararı, Sayın Başkan. Devlet bu kadını üç kez korumayı vaat etti. O gece kimse yoktu.'
+@@Sf93ff79
+'Yirmi yıl. Kolum iki kez kırıldı, bir kez merdivenden düştüm dediler. Üç kez karakola gittim.'
+@@S13fecc2
+'O gece... Bıçak vardı, ben vardım, o vardı. Sonra her şey karardı.'
+@@S50fcef0
+'O gece bıçak ilk kimin elindeydi?'
+@@S20c73c1
+'Onun. Mutfaktan aldı, “bu sefer bitireceğim” dedi. Elimi bıçağa attım...'
+@@S3ad0685
+'Hatırlamıyorum. Yemin ederim hatırlamıyorum.'
+@@S2f665d6
+'Sevgi: Bıçağı Ercan almış, “bitireceğim” demiş.'
+@@S4e5eaf2
+'Sevgi, bıçağın ilk kimin elinde olduğunu hatırlamadığını söylüyor.'
+@@S6df2961
+'Tanık: Üst kat komşusu'
+@@S44628e5
+'Gece ikiye doğru bağırış duydum. Ercan “Seni öldüreceğim” diye bağırıyordu. Sonra bir çığlık. Sonra sessizlik.'
+@@S975422f
+'O gece sessizdi, Başkanım. Her gece bağırırdı; o gece bağırmadı. Bu yüzden uyuyabildim.'
+@@S56f64e6
+'Sessiz bir gece. Ve sabah, polis sirenleri.'
+@@S2670edf
+'Komşu: Gece 02.00 civarı Ercan “Seni öldüreceğim” diye bağırmış.'
+@@Sf07104d
+'Komşu: O gece hiç bağırış olmamış; olağandışı bir sessizlik.'
+@@S05a74a8
+'Koruma kararlarını incele'
+@@S1264454
+'Aile Mahkemesi'
+@@Sec175a7
+'TEDBİR KARARLARI · ERCAN TAN'
+@@Sb8bb20b
+'Boğazkent Aile Mahkemesi'
+@@S24a194c
+'14.03.2025: 3 ay uzaklaştırma · İhlal: 2 kez, işlem yapılmadı.'
+@@Sa3f6cf4
+'02.11.2025: 6 ay uzaklaştırma · İhlal: 5 kez, işlem yapılmadı.'
+@@S347767b
+'20.07.2026: 6 ay uzaklaştırma · Olay tarihinde yürürlükte.'
+@@S634ba4d
+'Hastane kayıtları: kırık kol (2), kaburga çatlağı (1), “düşme” (4).'
+@@Sd0708a8
+'TEDBİR'
+@@Sb23bd39
+'Olay gecesi Ercan Tan\'ın o evde olmaması gerekiyordu. Mahkeme kararı vardı.'
+@@S50c2ec6
+'Yıllarca süren şiddet, kâğıt üstünde. Haksız tahrik tartışmasız.'
+@@S8d1c326
+'Olay gecesi uzaklaştırma kararı yürürlükteydi; yıllarca süren şiddet belgeli. Haksız tahrik açık.'
+@@Se16fa90
+'Kayhan Tan, maktulün ağabeyi'
+@@S49f27d7
+'Kardeşim melek değildi, biliyorum. Ama uyurken öldürüldü. Odasında, yatağında!'
+@@S0c70c1c
+'Bu kadın kahraman ilan edilirse, yarın her kadın kocasını uyurken keser.'
+@@S406e2c2
+'Başkanım, adliye önünde yüzlerce kadın var. “Sevgi yalnız değildir” yazıyor pankartlarda.'
+@@Se5796cb
+'Kamuoyu: Sevgi\'ye beraat'
+@@S9a1c153
+'Kadın örgütleri kararı alkışladı.'
+@@S6530a65
+'“Devlet korumadı, mahkeme cezalandırdı” tepkisi.'
+@@Sf99a3f9
+'Adli Tıp raporu: ölüm anı ve yaralar'
+@@S2249885
+'Adli Tıp\'ın raporu her şeyi söyleyecek. Ya da hiçbir şeyi.'
+@@S0acfd9b
+'Ara karar: Adli Tıp raporu beklenecek. Sevgi Tan\'ın tutukluluğu devam ediyor.'
+@@S0cf0d10
+'Sevgi Tan davası ertelendi'
+@@S2a06585
+'Mahkeme Adli Tıp raporunu bekliyor'
+@@Sffe6cd8
+'Eşini öldürmekle yargılanan Sevgi Tan\'ın davası Adli Tıp raporu için ertelendi.\nAdliye önündeki kadınlar gece boyunca dağılmadı.'
+@@S75ce92f
+'2026/266 esas, ikinci celse. Adli Tıp raporu geldi, Başkanım.'
+@@S5ace17a
+'Sevgi kâğıda bakmıyor. Sana bakıyor.'
+@@S5485020
+'Adli Tıp raporunu incele'
+@@S41d1232
+'Otopsi ve sanığın muayenesi'
+@@Sfe1504f
+'ADLİ TIP KURUMU · RAPOR'
+@@Sf9d22d9
+'Maktul Ercan Tan · Sanık Sevgi Tan'
+@@Sd596ed6
+'Bıçak sapında maktulün avuç içi izi ve kanı tespit edilmiştir.'
+@@Sae48c6d
+'Sanığın sol ön kolunda ve avucunda taze savunma yaraları vardır.'
+@@S1dab4e5
+'Ölüm mutfak zemininde, ayakta gerçekleşen bir boğuşma sırasında oluşmuştur.'
+@@S78ccbf6
+'Maktul yatağında, sırtüstü pozisyonda bulunmuştur. Kanında 2,4 promil alkol vardır.'
+@@S19fa6f7
+'Maktulde ve sanıkta savunma yarası yoktur.'
+@@S3bd59d8
+'Bıçak sapında yalnızca sanığın parmak izleri vardır.'
+@@S055fa20
+'Bıçakta Ercan\'ın avuç izi. Sevgi\'nin kolunda savunma yaraları. Mutfakta, ayakta.'
+@@S6d2ffa3
+'Saldırıya uğrayan Sevgi\'ydi.'
+@@Sade1e46
+'Yatak. Sarhoş, uyuyan bir adam. Savunma yarası yok.'
+@@Sae39a9b
+'Meşru müdafaa değil. Ama yirmi yılın öfkesi.'
+@@Sd8a94d0
+'Adli Tıp: Bıçakta Ercan\'ın izi, Sevgi\'de savunma yaraları. Meşru müdafaa.'
+@@S7b121ed
+'Adli Tıp: Ercan uyurken öldürülmüş; savunma yarası yok. Meşru müdafaa değil, haksız tahrik.'
+@@S62be614
+'Sanığa son kez sor'
+@@S68b1c9a
+'Yaşamak istedim, Başkanım. Sadece bu.'
+@@Sab28b7c
+'Uyuyordu. Biliyorum. Ama ben yirmi yıldır uyuyamıyordum.'
+@@S9903dba
+'Ölüm sabittir. Takdir mahkemenizindir; ancak hayatın korunması her şeyin üstündedir.'
+@@Se8579c7
+'Bir kadın yirmi yıl devletin kapısını çaldı. O gece kapıyı kendisi kapattı.'
+@@S1c93f0f
+'Kızım dışarıda bekliyor. Ona ne diyeceğimi bilmiyorum.'
+@@Se1ed503
+'Eşe karşı kasten öldürme'
+@@S0accdbd
+'Haksız tahrik indirimi'
+@@S239ab81
+'Yıllarca süren şiddet'
+@@S7e85030
+'Meşru müdafaa'
+@@S900d83f
+'Beraat (meşru müdafaa)'
+@@S0fcb863
+'meşru müdafaa sınırları içinde kaldığından BERAATİNE'
+@@S81ff4ab
+'Ceza verilmez'
+@@Sc8ee86b
+'saldırı karşısında meşru müdafaa vardı'
+@@S5a58787
+'belgeli şiddet haksız tahrik indirimini zorunlu kılıyordu'
+@@S072f5e7
+'maktul uyurken saldırı yoktu; meşru müdafaa olamaz'
+@@Sc6ee0ea
+'Sevgi Tan\'a ağırlaştırılmış müebbet'
+@@S829a56a
+'Adliye önünde gözyaşı: “Devlet korumadı, mahkeme cezalandırdı”'
+@@Sa8fc38c
+'Sevgi Tan\'a 18 yıl'
+@@Saba087f
+'Mahkeme yıllarca süren şiddeti “haksız tahrik” saydı'
+@@S0a1e149
+'Sevgi Tan\'a beraat'
+@@S6c10ed5
+'Mahkeme: “Meşru müdafaa.” Sevgi Tan 94 gün sonra kızına kavuştu'
+@@S9e482e4
+'Mor fularlı kadınlar ayağa kalkıyor. Kayhan Tan kapıyı çarpıp çıkıyor.'
+@@Se14c1a9
+'Sevgi gözlerini kapatıyor. Arka sıralardan biri “Utanın!” diye bağırıyor; mübaşir susturamıyor.'
+@@S9c9ec6f
+'Sevgi bir kadın dayanışma derneğinde gönüllü oldu. Kızı hukuk fakültesine girdi.'
+@@S6290d1e
+'Sevgi\'nin cezası Yargıtay\'da bozuldu; ama iki yıl geçmişti.'
+@@S026220f
+'Sevgi cezaevinde okuma-yazma kursu veriyor. Kızı her hafta geliyor.'
+@@S19e44e0
+'Beraat kararı Yargıtay\'da bozuldu; yeniden yargılamada haksız tahrik indirimiyle mahkûm oldu.'
+@@Sbf374db
+'Ceza bozuldu; yeniden yargılamada haksız tahrik indirimi uygulandı.'
+@@S72027f7
+'Haksız tahrik, 18 yıl'
+@@S94fbc53
+'Eşini öldürmekle yargılanan Sevgi Tan hakkında karar açıklandı.\nKarar, salonun iki yanında bambaşka karşılandı.'
+@@S00f0f41
+'Bodrum Katı'
+@@S3f03dde
+'Bilinçli taksirle öldürme, taksirle yaralama'
+@@S2d8f0e9
+'Recai Sönmez, atölye sahibi'
+@@Sb30df10
+'Necati Koru, ustabaşı'
+@@S772a6f6
+'Ölen'
+@@S7d8cb25
+'Yasin Demir, 15'
+@@S3fcc085
+'Yaralı'
+@@Sca8da2a
+'4 işçi'
+@@S0d6fcb8
+'Kayıt dışı bir tekstil atölyesinde çıkan yangında 15 yaşındaki Yasin Demir hayatını kaybetti, dört işçi yaralandı. Bodrum katındaki tek yangın çıkışı zincirle kilitliydi. Patron “kilidi ustabaşı taktı” diyor, ustabaşı “patron emretti” diyor.'
+@@S1df7a64
+'Çocuk işçi'
+@@S8b96aab
+'İtfaiye raporu bekleniyor'
+@@S5b0d469
+'Kilidi Recai Sönmez taktırdı: “Mallar çalınıyor, kapı kilitli kalacak.” Necati itiraz etti ama zinciri o taktı.'
+@@S9e8618c
+'Recai çıkış kapısını kilitletmemişti. Necati, işçiler sigara molasına kaçmasın diye kapıyı kendi kararıyla zincirledi.'
+@@S5ba8892
+'2026/298 esas. Sanıklar Recai Sönmez ve Necati Koru, müdafii Av. Murat Tekin hazır. Ölen Yasin Demir\'in annesi Gülizar Demir katılan sıfatıyla hazır.'
+@@S79d624a
+'Gülizar Hanım\'ın elinde bir okul fotoğrafı. Yasin, sekizinci sınıf, bir kupa tutuyor.'
+@@S1f3ed71
+'On beş yaşında bir çocuğu bodrumda çalıştıran ve kapıyı kilitleyen sanıklar, ölümü öngörmüş ve kabullenmiştir.'
+@@S06e540c
+'Bir kaza, Sayın Başkan. Acı bir kaza. Kimse kimseyi öldürmek istemedi.'
+@@Sad8c53e
+'Yirmi yıldır bu işi yaparım. O kapıyı ben kilitletmedim; Necati\'nin işiydi.'
+@@S351b1f1
+'Çocuğu da annesi yalvardı diye aldım. İyilik yaptım, başıma iş açtım.'
+@@S9994bff
+'Atölye neden kayıt dışıydı?'
+@@S1e92e7c
+'Kayıt olursan batarsın Başkanım. Vergiyle, sigortayla... Herkes böyle çalışıyor.'
+@@S7b31a07
+'Atölye kayıt dışı; işçilerin sigortası yok.'
+@@Sfa6b4c1
+'Zinciri ben taktım, inkâr etmiyorum.'
+@@S6160e70
+'Kimin emriyle taktın?'
+@@Sb21ecbb
+'Recai Abi\'nin. “Kumaş çalınıyor, kapı kilitli kalacak” dedi. İtiraz ettim, “İşine bak” dedi.'
+@@S497245a
+'...Kendim. Çocuklar sigaraya kaçıyordu, iş yetişmiyordu. Recai Abi bilmiyordu.'
+@@S86feda6
+'Necati: Zinciri patronun emriyle taktım.'
+@@S994815f
+'Necati: Zinciri kendi kararımla taktım, patron bilmiyordu.'
+@@Scb6c8e9
+'Okulu bırakmasın istedim. Ama babası yok, ev kirası var. “Anne, yazın çalışırım, eylülde dönerim” dedi.'
+@@S62c77af
+'Eylül geldi. Yasin dönmedi.'
+@@S6e11bcd
+'Yaralı işçinin ifadesi'
+@@S48bbd94
+'Dosyadaki beyan'
+@@S7763eb4
+'TANIK İFADESİ · YARALI İŞÇİ H.K.'
+@@Sa46c189
+'Hastane, olaydan 2 gün sonra'
+@@S51aed24
+'Duman gelince hepimiz arka kapıya koştuk. Zincirliydi.'
+@@S7c1ae3b
+'Recai Bey bir hafta önce “bu kapı açılmayacak” diye bağırmıştı, hepimiz duyduk.'
+@@S513a650
+'Necati Usta “sigaraya çıkan olursa maaşını keserim” deyip kapıyı zincirlemişti. Recai Bey o hafta atölyeye hiç gelmedi.'
+@@S03c20c9
+'Yasin en arkadaydı. Ön merdivene ulaşamadı.'
+@@S2c2b4bd
+'Zincirli bir kapı ve en arkada kalan bir çocuk.'
+@@S5cd3fb3
+'Yaralı işçi: Patron “bu kapı açılmayacak” demiş.'
+@@Saa43b17
+'Yaralı işçi: Zinciri usta kendi kararıyla takmış, patron o hafta yokmuş.'
+@@Sd6ac6d2
+'Sayın Başkan. Sanayi odası bu dosyayı yakından izliyor.'
+@@S237128f
+'Bir kazadan bütün sektör cezalandırılmasın.'
+@@S1adf94f
+'Sanayi çevreleri: hafif ceza'
+@@S7732939
+'Sanayi odası memnun.'
+@@Sda35f80
+'Sanayi odası “piyasayı korkuttu” diye yazdı.'
+@@Sfa17681
+'Kamuoyu: Yasin için adalet'
+@@S60a9685
+'Sosyal medyada #YasinİçinAdalet etiketi teşekkür ediyor.'
+@@S8fec89f
+'“On beş yaşındaki çocuğun hayatı bu kadar ucuz mu?”'
+@@Se07bfd3
+'İtfaiye raporu ve patronun mesajları'
+@@S5d50bb4
+'İtfaiye raporu ve telefon kayıtları gelecek. Zinciri kim istedi, belli olacak.'
+@@S0435c59
+'Ara karar: İtfaiye raporu ve telefon kayıtları istendi. Dava ertelendi.'
+@@Sd6df7ac
+'Yasin davası ertelendi'
+@@S9ac996e
+'Mahkeme zincirin kimin emriyle takıldığını araştırıyor'
+@@S56e5e89
+'Bodrum katındaki yangında 15 yaşındaki Yasin Demir\'in ölümüne ilişkin dava ertelendi.\nGülizar Demir: “Bekleriz. Yasin de bekledi.”'
+@@S5637e39
+'2026/298 esas, ikinci celse. İtfaiye raporu ve sanıkların mesaj kayıtları dosyada, Başkanım.'
+@@S0956fa9
+'Recai ↔ Necati'
+@@Sfbfa4b7
+'Recai Abi'
+@@S9f7b576
+'Arka kapıya zincir tak. Kumaş gidiyor.'
+@@S3433549
+'Abi yangın kapısı orası, olmaz'
+@@S5c65c49
+'İşine bak Necati. Kilitli kalacak.'
+@@S708cc2b
+'Bu hafta yokum, memlekette cenaze var. Atölye sende.'
+@@Sa941c83
+'Tamam abi. Çocuklar sigaraya kaçıyor, bir önlem alacağım'
+@@Sd3c5bc3
+'Sen bilirsin. Yangın kapısına dokunma ama.'
+@@Sc9e7aa7
+'“İşine bak Necati. Kilitli kalacak.” Emir açık.'
+@@S899544d
+'“Yangın kapısına dokunma ama.” Recai uyarmış. Necati dinlememiş.'
+@@S782af39
+'Mesajlar: Zincir emri Recai\'den.'
+@@S8c5417a
+'Mesajlar: Recai yoktu, “yangın kapısına dokunma” demiş; zincir Necati\'nin kararı.'
+@@S1a1826a
+'İtfaiye raporunu incele'
+@@Sd043f91
+'Yangının nedeni'
+@@Sc3305a3
+'İTFAİYE DAİRESİ · RAPOR'
+@@S300d1f0
+'Yangın nedeni ve tahliye'
+@@S3991bfd
+'Yangın, kaçak elektrik tesisatındaki kısa devreden çıkmıştır.'
+@@S3ca1d00
+'Tek acil çıkış zincir ve asma kilitle kapatılmıştır.'
+@@S089cd13
+'Kapı açık olsaydı tüm çalışanların 40 saniyede tahliyesi mümkündü.'
+@@Sf6b8b20
+'Kırk saniye.'
+@@S12580e5
+'İtfaiye: Kapı açık olsaydı herkes 40 saniyede çıkabilirdi.'
+@@S1d34405
+'Kilitli bir kapının arkasında ne olacağını herkes bilir. Sanıklar da biliyordu.'
+@@Sdf1e9f3
+'Bir trajedi. Ama kast yok. Taksir varsa da basit taksir.'
+@@S55031dc
+'Ben ceza bilmem. Bir daha hiçbir annenin kapısı çalınmasın.'
+@@S5571b2f
+'Bilinçli taksir'
+@@Sef2e837
+'Ölümü öngördü'
+@@S24503a9
+'Basit taksir'
+@@Saf5f8a9
+'Taksirle öldürme'
+@@Sce3425e
+'kayıt dışı bodrumda çocuk çalıştırma kusuru açıktı'
+@@S25a0d05
+'zinciri o emretti; bilinçli taksir'
+@@S4dd6dfd
+'zinciri o istemedi; basit taksir'
+@@Sbe8d8b6
+'Taksirle yaralama'
+@@Saf0388a
+'dört işçinin yarası belgeli'
+@@Se6c5085
+'zinciri kendi eliyle taktı'
+@@Scd2d70e
+'zinciri kendi kararıyla taktı; bilinçli taksir'
+@@Sb70e520
+'emirle hareket etti; basit taksir'
+@@S3386300
+'Yasin davasında karar'
+@@S93c0f30
+'Yasin davasında tepki çeken karar'
+@@S497e757
+`Atölye sahibi: ${J.defs.recai.str}. Ustabaşı: ${J.defs.necati.str}.`
+@@S57753e5
+'Kayıt dışı atölyedeki yangında 15 yaşındaki Yasin Demir\'in ölümüne ilişkin davada karar açıklandı.\nGülizar Demir, oğlunun okul fotoğrafını adliyenin merdivenlerine bıraktı.'
+@@Sa17ccc5
+'Gülizar Hanım fotoğrafı göğsüne bastırıyor. Kimseye bakmıyor.'
+@@Se874b42
+'Boğazkent\'te bodrum atölyelerine denetim başladı; üç hafta sürdü. Yasin\'in okulu, kütüphanesine onun adını verdi.'
+@@S9b02a8c
+`Recai: ${J.defs.recai.str} · Necati: ${J.defs.necati.str}`
+@@Sa2575d4
+'Sahte savcılar hâkim karşısında'
+@@Se601102
+'23 emekliyi “savcıyım” diyerek dolandıran çete ve 19 yaşındaki kurye yargılanıyor.'
+@@S711bbb6
+'Sevgi Tan davası'
+@@Se1ebfa3
+'Yıllarca şiddet gördüğü eşini öldüren kadın hâkim karşısında. Adliye önünde kadınlar nöbette.'
+@@S93c3222
+'Bodrum katı davası'
+@@S5557a4a
+'15 yaşındaki Yasin\'in öldüğü atölye yangınında patron ve ustabaşı yargılanıyor.'

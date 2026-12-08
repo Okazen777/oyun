@@ -1,0 +1,210 @@
+@@Sb565f12
+'You gave your word and broke it. '
+@@Seb4c317
+'You took their envelope and ruled against them. The threats will start.'
+@@Sfc81a06
+'You may ask one question:'
+@@S9372f7b
+'Added to your notebook'
+@@S72ed120
+'the scales tipped against the defendant'
+@@S8b20955
+'the scales tipped in the defendant\'s favour'
+@@Sad958be
+'The message is waiting on your phone'
+@@S311a014
+'Recess · 10 minutes'
+@@Sb290866
+'Take the envelope'
+@@S3f8d0c8
+`There\'s ${TL(o.amount)} inside. No one saw.`
+@@S5d86fc8
+'Give it back'
+@@S07c8836
+'“I\'ll pretend I never saw this, counsellor.”'
+@@S505bb03
+'Put it on the record'
+@@S33afb2e
+'Report the bribe offer to the prosecutor'
+@@Sae75034
+'The envelope sits among the files.'
+@@S108ed85
+'You put the envelope in your bag. Thick. Heavy.'
+@@S0cb2919
+'As you wish, Your Honour.'
+@@S64d6d09
+'It\'s on the record, Your Honour. I\'m reporting it to the prosecutor as well.'
+@@Sad3c6b4
+'You will regret this.'
+@@S037e9d7
+`Day ${n} · ${dayDate(n).day} · ${G.endless ? 'Career' : 'Act ' + (n <= 10 ? 'I' : n <= 20 ? 'II' : 'III')}`
+@@S457a50e
+'Career'
+@@S249e9b8
+'Take the statement'
+@@S0318a2a
+`${p.qs.length} question${p.qs.length > 1 ? 's' : ''} you can ask`
+@@S554236d
+'Hear the closing argument'
+@@S46d9b8c
+'Hear the defence'
+@@S1840969
+'Final word'
+@@S99b7cd3
+'Listen'
+@@Sbcf8316
+'Examine the evidence'
+@@S99e6841
+'A little more time'
+@@Se671dcd
+'Watch a short ad: +1 time'
+@@S6f4dcd0
+'+1 time · free in the web version'
+@@S522d5dd
+'Move to verdict'
+@@S231186a
+'That\'s the case. Who else do you want to hear? If that\'s enough, move to the verdict.'
+@@S26c2a9f
+'+1 hearing time'
+@@S62eca6c
+'Back'
+@@Sad70652
+'Which evidence will you look at?'
+@@Sfcb76cc
+'Hear the final word'
+@@Sdadfdb6
+'Move on to someone else'
+@@Sf4a8bb1
+`${CH[k].name}${p.qs.length ? ': what will you ask?' : ''}`
+@@Sb4e4958
+': what will you ask?'
+@@S799fc16
+'Your Honour, on behalf of my client I move for your recusal. Your previous rulings, as reported in the press, cast doubt on your impartiality.'
+@@Sa76f431
+`${law.name.replace('Av. ', '')} rarely makes this motion. Either it\'s sincere, or it\'s a stalling tactic.`
+@@S6c6c17b
+'Deny the motion, carry on'
+@@S993c1af
+'The higher court reviews it later; you lose time'
+@@S2b81417
+'Deny it with written reasons'
+@@S60dbb64
+'Have a long justification entered in the record'
+@@Sec2ec7d
+'A motion for recusal. What will you do?'
+@@Sa36f52d
+'Motion denied, Your Honour. The file goes to the higher court for objection.'
+@@S0d3f94c
+'I\'ve written up the reasons, Your Honour. Three pages.'
+@@Sd267a7c
+'The lawyer nods. No time gained this time.'
+@@Sbfc3c5f
+'The appeals court overturned the verdict. The stated reason: “incomplete review.” Everyone knows the real reason.'
+@@S9fa91e0
+'No one appealed. The verdict is final.'
+@@Sa8549a0
+'The prosecution'
+@@Sf1c3021
+'The defence'
+@@Se79371f
+' appealed. The case is at the appeals court; you\'ll read the outcome in the paper in a few days.'
+@@S0b618ad
+'Appeal'
+@@Se2b2c52
+`Your verdict in “${a.title}” was ${a.legal ? 'onandı' : a.partial ? 'kısmen bozuldu' : 'bozuldu'}.${!a.legal && a.why ? ' ' + a.why : ''}`
+@@Sec8b4d9
+'partly overturned'
+@@Sc546334
+`${caseChip()} · 2nd hearing`
+@@Sc2f058b
+'Tired from night duty: −1 hearing time'
+@@Sd3b6f9f
+'You studied the file last night: +1 hearing time'
+@@S7c770f6
+'You\'ve heard the case. For more, tap people or evidence; every extra statement or question costs a slice of the hourglass. You can also go straight to the verdict.'
+@@S9638b88
+'Your Honour, the hearing time is up. We move to the verdict.'
+@@S8b7ec2c
+'The hearing is adjourned, Your Honour. This file is first thing on the next hearing day.'
+@@S46d52e9
+'The file will wait. So will the defendant.'
+@@S7c3347e
+'Interim ruling issued. The case is adjourned to the next hearing day.'
+@@S2e12cb6
+'Those waiting are impatient.'
+@@S57ccdac
+`${s}: the heavy sentence went down well with the public.`
+@@S15a8e53
+'The appeals court found the near-maximum sentence unjustified and reduced it.'
+@@S16510f2
+`${s}: backlash over a “minimum sentence”.`
+@@Scd49e0e
+`${s}: a measured sentence.`
+@@Sa60eec5
+'I\'ve packed my bag. I\'m taking Ada to my parents\'. Not tonight... But if this happens one more time, we\'re not coming back.'
+@@Sbd176b5
+'Don\'t go. I\'ll change.'
+@@S539900b
+'Your exile order is ready at the Council, one signature left. I stepped in this time. I can\'t do it again.'
+@@Sb80a182
+'Your name is everywhere, Judge. They burned your photo outside the courthouse. One more mistake and the Council will throw you away.'
+@@S2257426
+'I know'
+@@S7600dc0
+`Day ${G.day} · Evening`
+@@Se9311ba
+'Where you spend your evening affects your family, your record and your cash.'
+@@S68bcda2
+'You\'ve left the courthouse. The city lights are on. Where to tonight?'
+@@Scbd62f9
+'Deniz: “Weren\'t you coming home early?”'
+@@S5347ff5
+`Day ${G.day} · Night`
+@@S9a78085
+'Everyone in this city has a price. What\'s yours?'
+@@Sba3dd94
+'Welcome, Judge. Everyone in this city has a price. What\'s yours?'
+@@Sdbbfb3e
+'The interview twenty years ago. The man on the far right. That single word in his notebook.'
+@@S3d1b612
+'Hidden number. You turn the phone face down. You can\'t sleep.'
+@@S4f07c39
+'“Everyone in this city has a price. What\'s yours?” Hidden number.'
+@@Sb7c9266
+'You turn the phone face down. You can\'t sleep.'
+@@Sd21161d
+'Salary comes in on Friday evenings and expenses go out. If your cash stays in the red two weeks running, the debt collectors come. You can spend money under Spending in the menu.'
+@@S0731889
+'You put on your robe. How will they address you at the courthouse?'
+@@S792ff8d
+'When you walked out of that interview, your mother was crying at the door. “Be just,” she said, “the rest will follow.” Twenty years, four cities and thousands of files have passed since.'
+@@Sc82a665
+'Twenty years ago, when you first put on the robe, your mother cried. “Be just,” she said, “the rest will follow.”'
+@@S051d343
+'Today is your first day at your new post in Boğazkent. Phrygia\'s most crowded city, its heaviest files.'
+@@S843bb73
+'Welcome, Your Honour. I\'m Zeynep, your court clerk. I\'ve poured your tea.'
+@@S7121305
+'Every morning the quick files come first, then the big case of the day. The courthouse is closed at weekends, thank God.'
+@@S3655cd1
+'One more thing... Phones ring a lot in this courthouse. Some of them never bring good news.'
+@@Sfa5e2e8
+'Your salary is ₺30k a week. Rent, bills, groceries, Ada\'s school bus, the loan instalment... Every week is a squeeze.'
+@@S7e51cf9
+'Files on your desk, tea in a tulip glass and a phone with a dark screen. You\'ll have to keep four things in balance: your cash, your family, your standing with the state, and the public.'
+@@S40316fc
+`The rest of your career: “${fin.t}”. ${fin.x}`
+@@S6334240
+'Zeynep cried at the farewell ceremony. Doğukan Bozan gave a speech: “Never once bowed on that bench,” he said.'
+@@Sa027664
+'The farewell ceremony was short. No one said anything bad; that counts for something.'
+@@Se671d52
+'Hardly anyone came to the farewell. Your phone is still face down.'
+@@S9ac3577
+'Retirement'
+@@Sbf7c690
+'The Last Hearing'
+@@S630f322
+`You sat on the bench for ${G.day} days. ${n} big cases, ${s} quick files; ${ok} of your verdicts upheld. On the last day you folded your robe into a drawer. ${tail}`
+@@S4062948
+'An error occurred: '

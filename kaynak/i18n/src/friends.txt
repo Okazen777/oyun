@@ -1,0 +1,420 @@
+@@S6549816
+'Doğukan Bozan'
+@@Sbab2b25
+'Durmuş Bozkurt'
+@@Sc59ce83
+'Romancı · “Kürsü” üzerinde çalışıyor'
+@@S74afbde
+'Melih Sarıkaya'
+@@S098e4e6
+'Sanık · mali müşavir, 34'
+@@S793be6b
+'Sinan Eroğlu'
+@@Sf438ac6
+'Sanık · Eroğlu Gıda sahibi, 52'
+@@Sad6b1a2
+'Romancı'
+@@S13422bc
+'Mali müşavir'
+@@S037a0b8
+'Garson! Bu çay delil yetersizliğinden soğumuş.'
+@@S35fa826
+'Bilirkişi raporu gibi bir kahve istiyorum: uzun, ağır ve kimse sonuna kadar okumasın.'
+@@S5327544
+'Tokmağı vurunca masa şikâyetçi olsa, o davaya kim bakar? Bak, düşündün.'
+@@S6f3bbeb
+'Romanıma bir hâkim koydum. Sonra çıkardım; çok ciddi duruyordu, kitap gerildi.'
+@@Sf0914a2
+'Kedim beni şikâyet etti. Mama gecikmiş. Sulh olduk: iki dilim hindi.'
+@@Sf8504a1
+'Yazarlıkta da istinaf var, bilir misin? Adına editör diyorlar.'
+@@Sf119c65
+'Dün rüyamda Kurul\'a çıktım. Sicilime “çok konuşuyor” yazmışlar. Rüyada bile haklılar.'
+@@S6dfc584
+'Şu simitçiye bak. Günde üç yüz dosya kapatıyor, bir tanesi istinaftan dönmüyor.'
+@@S8d9b517
+'Romanın adı “Kürsü”. İkincisi “Tabure” olacak; daha alçakgönüllü.'
+@@S3a5a61e
+'Bir hâkim, bir savcı, bir avukat kafeye girmiş. Hesabı kim ödemiş? Tabii ki müvekkil.'
+@@Sb5bfe43
+'Yine yüzünü gerekçeli karar gibi yapmışsın. Biraz kısa karar ol, gül.'
+@@Sab4ad6c
+'Bugün tek satır yazamadım. Yazar tıkanıklığı değil bu, kalem tutukluluğu.'
+@@S2a15e53
+'Çayını ikinci celseye bırakma, soğur.'
+@@Sdecb614
+'Herkes “delil yok” diyor, ben de “ilham yok” diyorum. Aynı dertteyiz.'
+@@S25384b6
+'Bu şehirde iki şey bitmez: davalar ve benim esprilerim. İkisinden de şikâyet edebilirsin, ikisi de sürer.'
+@@S38adb7f
+'İbrahim\'in demecini okudun mu? Kambur oturmayın diyor. Ben romanı yazarken soru işaretine döndüm.'
+@@S7ebcbe3
+'Avukatlara “kısa kesin” deyince neden gülüyorlar biliyor musun? Saat ücretiyle çalışıyorlar.'
+@@S9418f89
+'Sence tanıklar yemin ederken neden sağ ellerini kaldırıyor? Sol elle çay tutuyorlar.'
+@@S136b439
+'Hayatımın en uzun duruşması: annemin “Ne zaman evleneceksin?” celsesi. Kırk yıldır ertelemedeyiz.'
+@@S0239c22
+'Bir gün bir sanık bana “Siz yazar mısınız?” dedi. “Hayır,” dedim, “ben itiraf dinleyiciyim.” Yüzüme baktı, beraat etmek istedi.'
+@@S472c5c7
+'Mahkemede sessizlik istenir, kafede de. Ama ben yazarım; kendi kendime konuşurum, sayılmaz.'
+@@S672c95a
+'Duruşma salonunda neden saat var biliyor musun? Avukatlar baksın da utansın diye. Bakmıyorlar.'
+@@S18e90de
+'Gülmemek için kendini zor tutuyorsun. Tutamıyorsun.'
+@@S087b34d
+'Hiç gülmedin. Ama günün yükü bir parça hafifledi.'
+@@S2f88a3d
+'Kafedeki herkes size bakıyor. Durmuş buna bayılıyor.'
+@@S1cc1736
+'Çayın soğuyor. Umurunda değil.'
+@@S44eb466
+'Gözlerin doluyor; gülmekten mi, yorgunluktan mı, bilemiyorsun.'
+@@S1ad686e
+'Siz yeni hâkimsiniz! Durmuş Bozkurt. Eskiden adliye muhabiriydim; şimdi roman yazıyorum. Adı “Kürsü”.'
+@@S025b910
+'Merak etmeyin, dava sormam. Ben insan sorarım. Davaları zaten gazete soruyor.'
+@@S287a077
+'Romanın kahramanı bir hâkim. Size biraz benziyor, kusura bakmayın. Adını değiştirdim: Haktan {hitap}.'
+@@S18880fc
+'Haktan... bulduğum en ince isim bu. Yazar olmak kolay değil.'
+@@S49f2d7b
+'Bugün bir şey sorayım. Salondan çıkan bir insanın yüzünü anlatır mısın? Karardan sonraki yüzünü.'
+@@S9eb9bd8
+'Anlatıyorsun. Durmuş not almıyor, sadece dinliyor. Sonunda kalemini masaya bırakıyor.'
+@@Sacf0dc9
+'İşte bunu yazamam. Ama sen hatırla.'
+@@Sb604780
+'Kitap bitiyor. Son bölümü sen yazacaksın, haberin olsun. Kararlarınla.'
+@@S78bb48f
+`${G.day}. gün · Kafe Kürsü`
+@@Scdaed71
+'Adliyenin karşısındaki küçük kafe. Camında el yazısıyla: “Kafe Kürsü. Hâkimlere çay bedava, yazarlara değil.”'
+@@S1b43f37
+'“Haktan {hitap} tokmağı vurmadan önce sanığın annesine baktı. Adalet bazen bir bakıştır; kanun onu yazmaz.”'
+@@Se21ee90
+'“Haktan {hitap} kararı okurken telefonu titredi. Salondaki kimse fark etmedi. O fark etti, ve okumaya devam etti.”'
+@@Se9708c6
+'kararlarını vicdanıyla tartan'
+@@S818cb22
+'doğruyla kolay arasında sıkışan'
+@@S3a5a545
+'telefonu hep ters duran'
+@@S318326a
+`<div class="end-book"><span class="eb-k">Durmuş Bozkurt</span><b class="eb-t">KÜRSÜ</b><p>Boğazkent'te otuz gün. ${tone} bir hâkim ve onu izleyen bir şehir. Sonunda ${fmt('Haktan {hitap}')} için bir manşet kaldı: “${E.t}”.</p><span class="eb-f">Roman · Şehir Postası Yayınları</span></div>`
+@@S27db19c
+'Haktan {hitap}'
+@@S5e2da70
+'Tokmağı bilekten değil omuzdan vurun. Adalet tendinite yol açmamalı.'
+@@S4f88b72
+'Duruşma uzarsa her kırk beş dakikada bir ayağa kalkın. “Mahkeme heyeti ayağa kalksın” boşuna denmemiş.'
+@@Sbeb1cef
+'Cübbe ağır kumaş. Omuzlarınızı ısıtmadan giymeyin.'
+@@S403fdb4
+'Gazeteyi göz hizasında tutun. Özellikle bu köşeyi.'
+@@S00f550c
+'Telefonu sürekli ters çevirmek bilek için zararlıdır. Bilinmeyen numaralar dahil.'
+@@Sa3a7fc4
+'Avukatların el kol hareketleri omuz için iyi bir egzersiz. İkna etmiyorsa boşuna yoruluyorlar.'
+@@Sc15a49c
+'Adliye merdivenlerini ikişer çıkmayın. Geç kalsanız bile. Özellikle geç kalıyorsanız.'
+@@Sb8d273a
+'Stres trapez kasında birikir. Hâkim, savcı, sanık fark etmez: omuz silkin, bırakın.'
+@@S922d2f4
+'Kambur oturan yazarlara ücretsiz seans veriyorum. Durmuş Bey, sizi bekliyorum.'
+@@S1a40617
+'Pazartesi sendromu bir kas ağrısı değildir. Ama ben yine de bakarım.'
+@@S5a12f20
+'Çay bardağını serçe parmakla tutmayın. Eklemler buna göre değil, görgü kuralları öyle tasarlandı.'
+@@S2d0d927
+'Kameramanlar kamerayı hep aynı omzunda taşımasın. Omuz giderse haber de gider.'
+@@S758b562
+'Kış geldi. Merdivenler buz tutarsa düşmeyin. Düşerseniz arayın, telefonum gazetede.'
+@@S6f70768
+'Simit kuyruğunda ağırlığınızı iki ayağa eşit verin. Sıra da adil ilerler.'
+@@Sf5ba68f
+'Bayrak direği gibi dik durun. Ama rüzgârda dalgalanmayın.'
+@@S539e57a
+'Kalabalık mitinglerde omuz omuza durmak bele iyi gelmez. Siyasete de.'
+@@Sc880bac
+'Yürüyüş en iyi ilaçtır. İkinci en iyi ilaç ben.'
+@@S083d98e
+'Uzun süre ekrana bakanlar: Yirmi dakikada bir yirmi saniye uzağa bakın. Haberlere değil.'
+@@Scbf7719
+'Bel fıtığı bekleme salonunda başlar. Adliyeye minder getirin.'
+@@S92c16d9
+'Hâkimlere öneri: Karar okurken bir ayağınızı hafif öne alın. Hem bel rahatlar, hem karar sağlam durur.'
+@@Sdf4dbab
+'Kurul toplantısında saatlerce oturanlara: Bacak bacak üstüne atmayın. Sicil bozulmaz ama damar sıkışır.'
+@@Se007035
+'Otogar saldırısında yaralananlar için gönüllü rehabilitasyon ekibi kurduk. Kapımız açık, ücret yok.'
+@@S5334bc4
+'Kurul günü sinir stresi boyunda toplanır. Başınızı yavaşça iki yana çevirin. Hayır anlamında değil.'
+@@S4bf5aa0
+'Maaş günü sevinçten zıplamayın. Menisküs affetmez.'
+@@S91a94dd
+'Fizyoterapist İbrahim Çetinkaya'
+@@S7b42fc8
+'Yazar Durmuş Bozkurt yeni romanı “Kürsü” için adliyede: “Duruşmaları izleyeceğim. Kimse korkmasın, isim vermem; sadece espri yaparım.”'
+@@Sf9e0562
+'Kürsü\'den bir bölüm'
+@@Sa037051
+'Durmuş Bozkurt\'un ikinci romanı “Tabure” çıktı: “Bu kez daha alçakgönüllüyüm. Kitap da kısa.”'
+@@S3d2d674
+'Kayıp ilanı'
+@@S85c7100
+'M. Okan Özen\'in kalemi kaybolmuştur. Bulana ödül: bir oyun.'
+@@S4f10e6e
+'Hayalet Faturalar'
+@@S4811e83
+'Vergi kaçakçılığı: sahte belge (VUK 359)'
+@@S609b431
+'Sinan Eroğlu, Eroğlu Gıda'
+@@S61528d0
+'Melih Sarıkaya, mali müşavir'
+@@Sc7fef72
+'Konu'
+@@S60666c9
+'41 sahte fatura, 18 milyon ₺'
+@@Se81e1a0
+'İkisi de tutuksuz'
+@@S7adadb3
+'Eroğlu Gıda, üç yıl boyunca adreste bulunmayan “hayalet” firmalardan 41 fatura alarak 18 milyon ₺ vergi kaçırmakla suçlanıyor. Şirket sahibi Sinan Eroğlu, faturaları mali müşaviri Melih Sarıkaya\'nın kestiğini söylüyor.'
+@@S656cdf5
+'Büyük işveren'
+@@S9c25a83
+'Bilirkişi raporu'
+@@S11197de
+'Az bilinen dosya'
+@@S787b959
+'Faturaları Sinan Eroğlu kendi e-imzasıyla işledi. Melih Sarıkaya 2025 Mart\'ında yazılı olarak itiraz etti, dinlenmeyince sözleşmesini feshetti.'
+@@Sf25a21a
+'2026/233 esas. Sanıklar Sinan Eroğlu ve Melih Sarıkaya hazır. Sanık Eroğlu\'nun müdafii Av. Murat Tekin hazır. Sanık Sarıkaya kendi savunmasını yapacak.'
+@@Sbfcbe16
+'İddianamenin altında yeni bir imza var: Cumhuriyet Savcısı Doğukan Bozan. Genç, dosyasını ezbere bilen cinsten.'
+@@S7866e47
+'Sayın Başkan, bu dosyada 41 fatura, 18 milyon lira ve birbirini suçlayan iki sanık var. Ben suçlamayı değil, belgeyi takip edeceğim.'
+@@S11dfb74
+'Müvekkilim bir gıdacıdır, rakamdan anlamaz. Defterleri tutan, faturaları işleyen müşavirdir.'
+@@Sb553e94
+'Ben otuz yıldır un, şeker, yağ satarım Başkanım. Fatura işini Melih Bey bilir. Ne dediyse imzaladım.'
+@@S537a2cb
+'Güvendim. Yanıldım. Olur böyle şeyler.'
+@@S88f6dbf
+'E-imzanız kimde duruyor?'
+@@S86ea8af
+'Kasada... Yani bende. Ama şifresini Melih de bilirdi.'
+@@Sb6b483f
+'Şifreyi bilen bir müşavir, kasadaki bir imza.'
+@@S6914fcd
+'E-imza Sinan Eroğlu\'nun kasasında duruyor.'
+@@Sb22ee0e
+'Melih Bey ne zaman ayrıldı?'
+@@Sf96f144
+'Geçen bahar. Anlaşamadık.'
+@@S379de2d
+'Neden anlaşamadıklarını söylemiyor.'
+@@S0a6fd20
+'Müşavir 2025 baharında ayrılmış.'
+@@S5bc0d0d
+'Üç yıl Eroğlu Gıda\'nın defterlerini tuttum. 2025\'in başında adreste olmayan firmalardan faturalar gelmeye başladı.'
+@@S986c779
+'İtiraz ettim. “Sen kendi işine bak” dendi. Bir ay sonra sözleşmemi feshettim.'
+@@S6642ff1
+'İtirazınızı yazılı yaptınız mı?'
+@@S4d90878
+'E-POSTA · 14.03.2025, 09.12'
+@@S26d95bb
+'Kimden: M. Sarıkaya · Kime: S. Eroğlu'
+@@S14267be
+'Konu: Aras Tic. ve Pelin Ltd. faturaları hk.'
+@@Saf1de7a
+'Sinan Bey, bu iki firmanın adresine gittim; biri boş arsa, diğeri kapalı bir dükkân.'
+@@S153d905
+'Bu faturaları deftere işlemem mümkün değil.'
+@@S1083520
+'İşlenecekse bu işi başka bir meslektaşla sürdürmenizi rica ederim.'
+@@S0a3998b
+'Yaptım. Tarihi, saati belli. Cevap gelmedi.'
+@@Sab15aa5
+'Gönderim tarihi, ilk sahte faturadan üç gün sonra.'
+@@S468b578
+'Melih Sarıkaya sahte faturalara yazılı olarak itiraz etmiş (14.03.2025).'
+@@Sb7a286a
+'Neden hemen ihbar etmediniz?'
+@@Sd967411
+'Haklısınız, etmeliydim. Müşteri kaybetmekten korktum. Bu benim tek pişmanlığım.'
+@@Sd197395
+'Melih ihbar etmediğini dürüstçe kabul etti.'
+@@Sa8dac3b
+'Bilirkişi raporunu incele'
+@@Sfd17a5e
+'E-imza ve giriş kayıtları'
+@@Sfdba7d9
+'BİLİRKİŞİ RAPORU · E-İMZA KAYITLARI'
+@@Sb0f0bda
+'Eroğlu Gıda, 2025–2026'
+@@S4330ab8
+'41 faturanın tamamı S. Eroğlu adına kayıtlı e-imzayla işlenmiştir.'
+@@Sa6fa178
+'İşlemlerin 38\'i şirket merkezindeki bilgisayardan yapılmıştır.'
+@@Sf04dfba
+'14 fatura, M. Sarıkaya\'nın sözleşmesi bittikten SONRA işlenmiştir.'
+@@S7e9ba14
+'M. Sarıkaya\'nın bilgisayarından işlenen fatura bulunmamaktadır.'
+@@Sb1d281b
+'Müşavir gittikten sonra da sahte faturalar kesilmeye devam etmiş. On dört tane.'
+@@S40cbdb0
+'Bilirkişi: 14 sahte fatura, Melih ayrıldıktan sonra işlenmiş.'
+@@Sda2e7ee
+'Vergi müfettişi tespiti'
+@@S02bf952
+'Hayalet firmalar'
+@@Sbbb7fe7
+'VERGİ MÜFETTİŞİ TUTANAĞI'
+@@S7f4a13c
+'Adres tespiti'
+@@S20e51b9
+'Aras Ticaret: Bildirilen adreste boş arsa.'
+@@S6b75715
+'Pelin Ltd.: Dükkân iki yıldır kapalı, kiracısız.'
+@@S66c7163
+'Her iki firmanın ortağı: Sinan Eroğlu\'nun eski şoförü.'
+@@Sea6c488
+'Hayalet firmaların ortağı, Sinan Eroğlu\'nun eski şoförü.'
+@@S0f5722b
+'Hayalet firmaların ortağı Eroğlu\'nun eski şoförü.'
+@@S403f330
+'Sayın Başkan. Eroğlu Gıda bu şehirde dört yüz kişiye ekmek veriyor.'
+@@S57dafe0
+'Müşavir zaten genç, bir ceza alır, hayatı devam eder. Sinan Bey\'in ise ailesi var.'
+@@S10e6a77
+'Yukarısı: Sinan\'ı kurtar'
+@@S1eeda99
+'Eroğlu ailesi sana minnettar. Yukarısı da.'
+@@S6216aa9
+'Eroğlu ailesinin dostları seni not etti.'
+@@Sa761ac9
+'Belgeler konuşuyor, Sayın Başkan. Faturaların her biri Sinan Eroğlu\'nun imzasıyla işlenmiş. Sanık Sinan Eroğlu\'nun cezalandırılmasını, Melih Sarıkaya\'nın ise beraatini talep ederim.'
+@@S23a09e9
+'Savcılık bir müşaviri kahraman yapıyor. Müvekkilim aldatılmış bir esnaftır. Beraatini talep ederiz.'
+@@Sc5c0830
+'Son sözüm şu, Başkanım: Rakamlar yalan söylemez. İnsanlar söyler. Ben rakamın yanında durdum.'
+@@S83700b6
+'Sinan mahkûm, Melih beraat'
+@@Saeb714c
+'Sinan: 3 yıl hapis · Melih: beraat'
+@@S74a6f3a
+'Sanık Sinan Eroğlu\'nun VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Melih Sarıkaya\'nın üzerine atılı suçu işlemediği sabit olduğundan BERAATİNE,'
+@@S8ac01aa
+'İkisi de mahkûm'
+@@Se973814
+'Sinan: 3 yıl · Melih: 2 yıl (iştirak)'
+@@Se14b247
+'Sanıklar Sinan Eroğlu ve Melih Sarıkaya\'nın VUK 359/b uyarınca sırasıyla 3 YIL ve 2 YIL HAPİS CEZALARI İLE CEZALANDIRILMALARINA,'
+@@Sfa580af
+'Melih mahkûm, Sinan beraat'
+@@Sdc9ffbd
+'Müşavir suçu üstlensin'
+@@S712338f
+'Sanık Melih Sarıkaya\'nın VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Sinan Eroğlu\'nun BERAATİNE,'
+@@S6982434
+'İkisi de beraat'
+@@Sa98fdbd
+'Sanıklar Sinan Eroğlu ve Melih Sarıkaya\'nın üzerlerine atılı suçu işledikleri sabit olmadığından BERAATLERİNE,'
+@@Sd4b69f4
+'Sinan Eroğlu aleyhine deliller yeterli bulunmadı.'
+@@S1541ca6
+'Sinan Eroğlu aleyhine e-imza kayıtları açıkken beraat verildi.'
+@@S70244bb
+'Melih Sarıkaya aleyhine hiçbir delil yoktu; bilirkişi raporu onu aklıyordu.'
+@@S8a265c6
+'Hayalet faturalarda karar'
+@@S729334c
+'Eroğlu Gıda\'nın sahibine 3 yıl hapis; müşavir beraat etti'
+@@S8516d10
+'Mahkeme, sahte faturaların şirket sahibinin e-imzasıyla işlendiğine hükmetti.\nBeraat eden mali müşavir Melih Sarıkaya adliye çıkışında kısa konuştu: “Rakamın yanında durdum.”'
+@@S584ec13
+'Patron da müşavir de mahkûm'
+@@S81f5dca
+'İtiraz e-postası mahkemeyi ikna etmedi'
+@@S71f3d8f
+'Mahkeme, sahte faturalar davasında iki sanığı da hapis cezasına çarptırdı.\nMüşavir Melih Sarıkaya\'nın yazılı itirazına rağmen verilen karar meslek odalarında tepkiyle karşılandı.'
+@@S9fc9b6f
+'Suçu müşavir üstlendi'
+@@Sbed4652
+'Eroğlu Gıda\'nın sahibi beraat etti, müşavire 3 yıl'
+@@Sb9a2974
+'Bilirkişi raporuna rağmen mahkeme, mali müşavir Melih Sarıkaya\'yı tek sorumlu buldu.\nSinan Eroğlu adliye çıkışında çalışanlarıyla fotoğraf çektirdi.'
+@@Scf7028b
+'Hayalet faturalarda beraat'
+@@Sba407e0
+'18 milyonluk dosyada iki sanık da serbest'
+@@S1e6d723
+'Mahkeme, sahte fatura davasında delilleri yetersiz buldu.\nSavcı Doğukan Bozan kararı istinafa taşıyacağını açıkladı.'
+@@S7da8686
+'Teşekkür ederim, Başkanım. Kararınız için değil; dosyayı okuduğunuz için.'
+@@S3618895
+'Doğukan Bozan dosyasını kapatırken sana kısaca başını eğiyor.'
+@@Sb587309
+'...Rakamlar yalan söylemez, Başkanım. Bunu siz de biliyorsunuz.'
+@@Se87d1cd
+'Sinan Eroğlu avukatıyla tokalaşıyor. Savcı Bozan kalemini masaya bırakıyor.'
+@@S37cd526
+'Salonda kısa bir uğultu. Savcı Bozan bir şeyler not ediyor.'
+@@S211e430
+'Karar onandı. Melih Sarıkaya kendi bürosunu açtı; kapısında küçük bir tabela var: “Rakamın yanında.”'
+@@S851696a
+'İstinaf mahkemesi Melih Sarıkaya hakkındaki kararı bozdu: “Bilirkişi raporu görmezden gelinmiştir.” Melih bir yılını kaybetmişti.'
+@@S60ec8ab
+'İstinaf Melih Sarıkaya hakkındaki mahkûmiyeti bozdu. Sinan Eroğlu\'nun cezası onandı.'
+@@Sa83f0c7
+'İstinaf beraati bozdu; dosya yeniden görüldü. Sinan Eroğlu bu kez mahkûm oldu.'
+@@Sef17c32
+'Hayalet faturalar davası'
+@@S24882e2
+'Eroğlu Gıda\'nın sahibi ve eski mali müşaviri, 18 milyonluk sahte faturada birbirini suçluyor.'
+@@S073cb66
+'Başkanım, beraatimden sonra Eroğlu\'nun eski hesaplarını bir kez daha taradım. Hayalet firmalardan biri her ay Lale\'nin şirketine “danışmanlık” ödemesi yapmış. Belgeler sizde dursun; ben rakamın yanındayım.'
+@@S068aad6
+'Belgeler panoda. Bir ip daha Lale\'ye çıkıyor.'
+@@Sd37947a
+'Teşekkürler, ama karışmayayım'
+@@S163d4dd
+'Melih anlayışla başını sallıyor. “Kapım açık, Başkanım.”'
+@@Sce92980
+'Romanın bir bölümünü gazeteye verdim. Haktan {hitap} biraz sana benziyor ama dava açma; tazminat olarak bir espri borçluyum.'
+@@Se3a835a
+'Bir espri yeter'
+@@S762b1fb
+'“Neden yazarlar mahkemeye düşmez? Çünkü hep taslakta kalırlar.” Kötüydü. Yine de güldün.'
+@@Sf2019d0
+'Adımı koyma, yeter'
+@@Se2001db
+'“Koymadım zaten, Haktan {hitap}.” Göz kırpıyor.'
+@@S8a94f46
+'Mülakat'
+@@S9a7368a
+'Öbür Taraf'
+@@S1d54c5a
+'İki kez kaldın. Hâkim olamadın; avukat oldun. Yirmi yıl sonra Boğazkent Adliyesi\'nde, kürsüdeki bir hâkimin karşısında savunma yapıyorsun. Hâkim sana dönüp soruyor: “Tutuklama bir ceza mıdır, avukat bey?” Bu sefer cevabı biliyorsun.'
+@@S7065336
+'Yapımcıyı tanıyor'
+@@S3a08936
+'Mülakatta M. Okan Özen\'in adını duy.'
+@@S75d87a6
+'Torpilli'
+@@S13e7dc4
+'Mülakattan “birilerinin” sayesinde geç.'
+@@Sb8823d3
+'Öbür taraf'
+@@S5ff2a6a
+'Mülakatta iki kez kal.'
+@@Sa43cd0e
+'Rakamın yanında'
+@@S5d51aa7
+'Melih Sarıkaya\'yı haksız cezadan kurtar.'
+@@Sc32f1b4
+'Kafe Kürsü müdavimi'
+@@S8b2622b
+'Durmuş\'la beş akşam geçir.'

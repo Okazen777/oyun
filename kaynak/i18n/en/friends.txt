@@ -1,0 +1,412 @@
+@@Sc59ce83
+'Novelist · working on “The Bench”'
+@@S098e4e6
+'Defendant · accountant, 34'
+@@Sf438ac6
+'Defendant · owner of Eroğlu Foods, 52'
+@@Sad6b1a2
+'Novelist'
+@@S13422bc
+'Accountant'
+@@S037a0b8
+'Waiter! This tea has gone cold for lack of evidence.'
+@@S35fa826
+'I\'d like a coffee like an expert report: long, heavy, and nobody reads to the end.'
+@@S5327544
+'If the desk filed a complaint every time you banged the gavel, who\'d hear that case? See, now you\'re thinking about it.'
+@@S6f3bbeb
+'I put a judge in my novel. Then I took him out; he was too serious, the whole book tensed up.'
+@@Sf0914a2
+'My cat filed a complaint against me. Dinner was late. We settled out of court: two slices of turkey.'
+@@Sf8504a1
+'Writing has an appeals court too, you know. They call it an editor.'
+@@Sf119c65
+'Last night I dreamt I went before the Council. My record said “talks too much”. Even in dreams they\'re right.'
+@@S6dfc584
+'Look at that bagel seller. Closes three hundred files a day, and not one comes back from appeal.'
+@@S8d9b517
+'The novel\'s called “The Bench”. The next one will be “The Stool”; more modest.'
+@@S3a5a61e
+'A judge, a prosecutor and a lawyer walk into a café. Who pays the bill? The client, of course.'
+@@Sb5bfe43
+'You\'ve got your “reasoned judgment” face on again. Be a short ruling for once. Smile.'
+@@Sab4ad6c
+'Couldn\'t write a single line today. It\'s not writer\'s block, it\'s pen detention.'
+@@S2a15e53
+'Don\'t leave your tea for the second session, it\'ll go cold.'
+@@Sdecb614
+'Everyone says “no evidence”; I say “no inspiration”. Same trouble.'
+@@S25384b6
+'Two things never end in this city: court cases and my jokes. You can complain about both; both will carry on.'
+@@S38adb7f
+'Did you read İbrahim\'s quote? “Don\'t slouch,” he says. Writing this novel has turned me into a question mark.'
+@@S7ebcbe3
+'Know why lawyers laugh when you tell them to “keep it short”? They bill by the hour.'
+@@S9418f89
+'Why do you think witnesses raise their right hand to swear? Their left one\'s holding the tea.'
+@@S136b439
+'The longest hearing of my life: my mother\'s “When are you getting married?” session. Adjourned for forty years.'
+@@S0239c22
+'A defendant once asked me, “Are you a writer?” “No,” I said, “I take confessions.” He looked at me and asked to be acquitted.'
+@@S472c5c7
+'Silence is required in court, and in cafés. But I\'m a writer; talking to myself doesn\'t count.'
+@@S672c95a
+'Know why there\'s a clock in the courtroom? So lawyers look at it and feel ashamed. They don\'t look.'
+@@S18e90de
+'You\'re trying hard not to laugh. You fail.'
+@@S087b34d
+'You didn\'t laugh once. But the day felt a little lighter.'
+@@S2f88a3d
+'Everyone in the café is looking at you. Durmuş loves it.'
+@@S1cc1736
+'Your tea is going cold. You don\'t care.'
+@@S44eb466
+'Your eyes are watering; from laughing or from tiredness, you can\'t tell.'
+@@S1ad686e
+'You\'re the new judge! Durmuş Bozkurt. I used to be a court reporter; now I write novels. This one\'s called “The Bench”.'
+@@S025b910
+'Don\'t worry, I won\'t ask about cases. I ask about people. The papers ask about the cases.'
+@@S287a077
+'The novel\'s hero is a judge. Who looks a bit like you, I\'m afraid. I changed the name: Judge Haktan.'
+@@S18880fc
+'Haktan... the subtlest name I could come up with. Being a writer isn\'t easy.'
+@@S49f2d7b
+'Let me ask you something today. Can you describe the face of someone walking out of the courtroom? Their face after the verdict.'
+@@S9eb9bd8
+'You describe it. Durmuş doesn\'t take notes, he just listens. At the end he puts his pen down on the table.'
+@@Sacf0dc9
+'That, I can\'t write. But you remember it.'
+@@Sb604780
+'The book\'s nearly done. You\'ll be writing the last chapter, just so you know. With your verdicts.'
+@@S78bb48f
+`Day ${G.day} · Café Bench`
+@@Scdaed71
+'The little café opposite the courthouse. Handwritten on the window: “Café Bench. Free tea for judges, not for writers.”'
+@@S1b43f37
+'“Before bringing down the gavel, Judge Haktan looked at the defendant\'s mother. Sometimes justice is a glance; the law doesn\'t write it down.”'
+@@Se21ee90
+'“As Judge Haktan read the verdict, the phone buzzed. No one in the courtroom noticed. The judge noticed, and kept reading.”'
+@@Se9708c6
+'who weighs every verdict on conscience'
+@@S818cb22
+'caught between the right and the easy'
+@@S3a5a545
+'whose phone always lies face down'
+@@S318326a
+`<div class="end-book"><span class="eb-k">Durmuş Bozkurt</span><b class="eb-t">THE BENCH</b><p>Thirty days in Boğazkent. A judge ${tone}, and a city watching. In the end, one headline was left for ${fmt('Judge Haktan')}: “${E.t}”.</p><span class="eb-f">A novel · City Post Books</span></div>`
+@@S27db19c
+'Judge Haktan'
+@@S5e2da70
+'Swing the gavel from the shoulder, not the wrist. Justice shouldn\'t cause tendinitis.'
+@@S4f88b72
+'If a hearing runs long, stand up every forty-five minutes. “All rise” isn\'t said for nothing.'
+@@Sbeb1cef
+'A robe is heavy fabric. Don\'t put it on without warming up your shoulders.'
+@@S403fdb4
+'Hold the newspaper at eye level. Especially this column.'
+@@S00f550c
+'Constantly turning your phone face down is bad for the wrist. Unknown numbers included.'
+@@Sa3a7fc4
+'Lawyers\' gesturing is good exercise for the shoulders. If it doesn\'t persuade, they\'re wearing themselves out for nothing.'
+@@Sc15a49c
+'Don\'t take the courthouse steps two at a time. Even if you\'re late. Especially if you\'re late.'
+@@Sb8d273a
+'Stress builds up in the trapezius. Judge, prosecutor or defendant, it makes no difference: shrug it off.'
+@@S922d2f4
+'I offer free sessions to writers who slouch. Mr Durmuş, I\'m waiting for you.'
+@@S1a40617
+'Monday syndrome is not a muscle ache. But I\'ll take a look anyway.'
+@@S5a12f20
+'Don\'t hold your tea glass with your little finger. The joints weren\'t designed for it; etiquette was.'
+@@S2d0d927
+'Camera operators shouldn\'t always carry the camera on the same shoulder. Lose the shoulder, lose the story.'
+@@S758b562
+'Winter\'s here. Don\'t slip if the steps ice over. If you do, call me; my number\'s in the paper.'
+@@S6f70768
+'In the bagel queue, spread your weight evenly on both feet. The queue will move more fairly too.'
+@@Sf5ba68f
+'Stand straight as a flagpole. But don\'t flap in the wind.'
+@@S539e57a
+'Standing shoulder to shoulder at crowded rallies is bad for your back. And for politics.'
+@@Sc880bac
+'Walking is the best medicine. The second best is me.'
+@@S083d98e
+'For those who stare at screens all day: every twenty minutes, look into the distance for twenty seconds. Not at the news.'
+@@Scbf7719
+'Herniated discs start in the waiting room. Bring a cushion to court.'
+@@S92c16d9
+'A tip for judges: when reading a verdict, put one foot slightly forward. Your back relaxes and the verdict stands firm.'
+@@Sdf4dbab
+'To those sitting for hours in Council meetings: don\'t cross your legs. Your record won\'t suffer, but your veins will.'
+@@Se007035
+'We\'ve set up a volunteer rehabilitation team for those injured in the bus station attack. Our door is open, free of charge.'
+@@S5334bc4
+'On Council day, nervous tension collects in the neck. Slowly turn your head from side to side. Not to mean “no”.'
+@@S4bf5aa0
+'Don\'t jump for joy on payday. Your meniscus won\'t forgive you.'
+@@S91a94dd
+'Physiotherapist İbrahim Çetinkaya'
+@@S7b42fc8
+'Writer Durmuş Bozkurt is at the courthouse for his new novel “The Bench”: “I\'ll be watching hearings. Nobody panic, I won\'t name names; I\'ll only make jokes.”'
+@@Sf9e0562
+'An excerpt from The Bench'
+@@Sa037051
+'Durmuş Bozkurt\'s second novel “The Stool” is out: “This time I\'m more modest. The book\'s shorter too.”'
+@@S3d2d674
+'Lost'
+@@S85c7100
+'M. Okan Özen has lost his pen. Reward for the finder: one game.'
+@@S4f10e6e
+'Ghost Invoices'
+@@S4811e83
+'Tax evasion: false documents (Tax Procedure Act 359)'
+@@S609b431
+'Sinan Eroğlu, Eroğlu Foods'
+@@S61528d0
+'Melih Sarıkaya, accountant'
+@@Sc7fef72
+'Subject'
+@@S60666c9
+'41 false invoices, ₺18 million'
+@@Se81e1a0
+'Both on bail'
+@@S7adadb3
+'Eroğlu Foods is accused of evading ₺18 million in tax over three years by taking 41 invoices from “ghost” firms that don\'t exist at their addresses. Owner Sinan Eroğlu says the invoices were issued by his accountant, Melih Sarıkaya.'
+@@S656cdf5
+'Big employer'
+@@S9c25a83
+'Expert report'
+@@S11197de
+'A little-known file'
+@@S787b959
+'Sinan Eroğlu processed the invoices with his own e-signature. Melih Sarıkaya objected in writing in March 2025 and, when ignored, terminated his contract.'
+@@Sf25a21a
+'Case no. 2026/233. Defendants Sinan Eroğlu and Melih Sarıkaya are present. Counsel for Eroğlu, Murat Tekin, is present. Sarıkaya will conduct his own defence.'
+@@Sbfcbe16
+'There\'s a new signature at the bottom of the indictment: Public Prosecutor Doğukan Bozan. Young, the kind who knows his file by heart.'
+@@S7866e47
+'Your Honour, this file has 41 invoices, 18 million lira and two defendants blaming each other. I won\'t follow the accusations; I\'ll follow the documents.'
+@@S11dfb74
+'My client is a grocer; he doesn\'t understand numbers. The one who kept the books and processed the invoices was the accountant.'
+@@Sb553e94
+'I\'ve sold flour, sugar and oil for thirty years, Your Honour. Mr Melih knew about invoices. I signed whatever he told me to.'
+@@S537a2cb
+'I trusted him. I was wrong. These things happen.'
+@@S88f6dbf
+'Who keeps your e-signature?'
+@@S86ea8af
+'In the safe... I mean, I do. But Melih knew the password too.'
+@@Sb6b483f
+'An accountant who knew the password, a signature in the safe.'
+@@S6914fcd
+'The e-signature is kept in Sinan Eroğlu\'s safe.'
+@@Sb22ee0e
+'When did Mr Melih leave?'
+@@Sf96f144
+'Last spring. We didn\'t see eye to eye.'
+@@S379de2d
+'He doesn\'t say why they didn\'t see eye to eye.'
+@@S0a6fd20
+'The accountant left in spring 2025.'
+@@S5bc0d0d
+'I kept Eroğlu Foods\' books for three years. At the start of 2025, invoices started arriving from firms that weren\'t at their addresses.'
+@@S986c779
+'I objected. I was told “mind your own business”. A month later I terminated my contract.'
+@@S6642ff1
+'Did you put your objection in writing?'
+@@S4d90878
+'EMAIL · 14.03.2025, 09.12'
+@@S26d95bb
+'From: M. Sarıkaya · To: S. Eroğlu'
+@@S14267be
+'Re: invoices from Aras Trading and Pelin Ltd.'
+@@Saf1de7a
+'Mr Sinan, I went to the addresses of these two firms; one is an empty lot, the other a closed shop.'
+@@S153d905
+'I cannot enter these invoices in the books.'
+@@S1083520
+'If they are to be entered, I ask that you continue with another colleague.'
+@@S0a3998b
+'I did. The date and time are on record. No reply came.'
+@@Sab15aa5
+'Sent three days after the first false invoice.'
+@@S468b578
+'Melih Sarıkaya objected to the false invoices in writing (14.03.2025).'
+@@Sb7a286a
+'Why didn\'t you report it straight away?'
+@@Sd967411
+'You\'re right, I should have. I was afraid of losing clients. That\'s my only regret.'
+@@Sd197395
+'Melih honestly admitted he didn\'t report it.'
+@@Sa8dac3b
+'Examine the expert report'
+@@Sfd17a5e
+'E-signature and login records'
+@@Sfdba7d9
+'EXPERT REPORT · E-SIGNATURE RECORDS'
+@@Sb0f0bda
+'Eroğlu Foods, 2025–2026'
+@@S4330ab8
+'All 41 invoices were processed with the e-signature registered to S. Eroğlu.'
+@@Sa6fa178
+'38 of the transactions were made from the computer at company headquarters.'
+@@Sf04dfba
+'14 invoices were processed AFTER M. Sarıkaya\'s contract ended.'
+@@S7e9ba14
+'No invoice was processed from M. Sarıkaya\'s computer.'
+@@Sb1d281b
+'The false invoices kept coming after the accountant left. Fourteen of them.'
+@@S40cbdb0
+'Expert: 14 false invoices were processed after Melih left.'
+@@Sda2e7ee
+'Tax inspector\'s findings'
+@@S02bf952
+'Ghost firms'
+@@Sbbb7fe7
+'TAX INSPECTOR\'S REPORT'
+@@S7f4a13c
+'Address check'
+@@S20e51b9
+'Aras Trading: an empty lot at the registered address.'
+@@S6b75715
+'Pelin Ltd.: the shop has been closed and untenanted for two years.'
+@@S66c7163
+'Partner in both firms: Sinan Eroğlu\'s former driver.'
+@@Sea6c488
+'The partner in the ghost firms is Sinan Eroğlu\'s former driver.'
+@@S0f5722b
+'Ghost firms\' partner: Eroğlu\'s former driver.'
+@@S403f330
+'Your Honour. Eroğlu Foods puts bread on the table for four hundred people in this city.'
+@@S57dafe0
+'The accountant\'s young anyway; he\'ll get a sentence and life goes on. Mr Sinan has a family.'
+@@S10e6a77
+'Upstairs: save Sinan'
+@@S1eeda99
+'The Eroğlu family is grateful to you. So is upstairs.'
+@@S6216aa9
+'The Eroğlu family\'s friends have taken note of you.'
+@@Sa761ac9
+'The documents speak, Your Honour. Every invoice was processed with Sinan Eroğlu\'s signature. I ask that defendant Sinan Eroğlu be punished and that Melih Sarıkaya be acquitted.'
+@@S23a09e9
+'The prosecution is turning an accountant into a hero. My client is a deceived shopkeeper. We ask for his acquittal.'
+@@Sc5c0830
+'My last word, Your Honour: numbers don\'t lie. People do. I stood with the numbers.'
+@@S83700b6
+'Sinan convicted, Melih acquitted'
+@@Saeb714c
+'Sinan: 3 years in prison · Melih: acquitted'
+@@S74a6f3a
+'That defendant Sinan Eroğlu be SENTENCED TO 3 YEARS IN PRISON under Tax Procedure Act 359/b, and that defendant Melih Sarıkaya be ACQUITTED, it being established that he did not commit the offence charged,'
+@@S8ac01aa
+'Both convicted'
+@@Se973814
+'Sinan: 3 years · Melih: 2 years (complicity)'
+@@Se14b247
+'That defendants Sinan Eroğlu and Melih Sarıkaya be SENTENCED TO 3 YEARS and 2 YEARS IN PRISON respectively under Tax Procedure Act 359/b,'
+@@Sfa580af
+'Melih convicted, Sinan acquitted'
+@@Sdc9ffbd
+'Let the accountant take the blame'
+@@S712338f
+'That defendant Melih Sarıkaya be SENTENCED TO 3 YEARS IN PRISON under Tax Procedure Act 359/b, and that defendant Sinan Eroğlu be ACQUITTED,'
+@@S6982434
+'Both acquitted'
+@@Sa98fdbd
+'That defendants Sinan Eroğlu and Melih Sarıkaya be ACQUITTED, it not being established that they committed the offence charged,'
+@@Sd4b69f4
+'The evidence against Sinan Eroğlu was found insufficient.'
+@@S1541ca6
+'Sinan Eroğlu was acquitted despite clear e-signature records against him.'
+@@S70244bb
+'There was no evidence against Melih Sarıkaya; the expert report cleared him.'
+@@S8a265c6
+'Verdict in the ghost invoices case'
+@@S729334c
+'3 years for the owner of Eroğlu Foods; accountant acquitted'
+@@S8516d10
+'The court ruled that the false invoices were processed with the company owner\'s e-signature.\nAcquitted accountant Melih Sarıkaya spoke briefly outside the courthouse: “I stood with the numbers.”'
+@@S584ec13
+'Boss and accountant both convicted'
+@@S81f5dca
+'The objection email failed to convince the court'
+@@S71f3d8f
+'The court sentenced both defendants to prison in the false invoices case.\nThe verdict, handed down despite accountant Melih Sarıkaya\'s written objection, drew a backlash from professional bodies.'
+@@S9fc9b6f
+'The accountant took the blame'
+@@Sbed4652
+'Eroğlu Foods owner acquitted, 3 years for the accountant'
+@@Sb9a2974
+'Despite the expert report, the court found accountant Melih Sarıkaya solely responsible.\nSinan Eroğlu posed for photos with his staff outside the courthouse.'
+@@Scf7028b
+'Acquittal in the ghost invoices case'
+@@Sba407e0
+'Both defendants walk free in the 18-million file'
+@@S1e6d723
+'The court found the evidence insufficient in the false invoices case.\nProsecutor Doğukan Bozan announced he will appeal.'
+@@S7da8686
+'Thank you, Your Honour. Not for the verdict; for reading the file.'
+@@S3618895
+'As he closes his file, Doğukan Bozan gives you a brief nod.'
+@@Sb587309
+'...Numbers don\'t lie, Your Honour. You know that too.'
+@@Se87d1cd
+'Sinan Eroğlu shakes his lawyer\'s hand. Prosecutor Bozan puts his pen down on the table.'
+@@S37cd526
+'A brief murmur in the courtroom. Prosecutor Bozan makes a note.'
+@@S211e430
+'The verdict was upheld. Melih Sarıkaya opened his own office; there\'s a little sign on the door: “With the numbers.”'
+@@S851696a
+'The appeals court overturned the verdict on Melih Sarıkaya: “The expert report was ignored.” Melih had lost a year.'
+@@S60ec8ab
+'The appeals court overturned Melih Sarıkaya\'s conviction. Sinan Eroğlu\'s sentence was upheld.'
+@@Sa83f0c7
+'The appeals court overturned the acquittal; the case was retried. This time Sinan Eroğlu was convicted.'
+@@Sef17c32
+'The ghost invoices case'
+@@S24882e2
+'The owner of Eroğlu Foods and his former accountant blame each other over ₺18 million in false invoices.'
+@@S073cb66
+'Your Honour, after my acquittal I went through Eroğlu\'s old accounts once more. One of the ghost firms paid a monthly “consultancy” fee to the Lale\'s company. Keep the documents; I stand with the numbers.'
+@@S068aad6
+'The documents are on the board. Another thread leads to the Lale.'
+@@Sd37947a
+'Thanks, but I\'ll stay out of it'
+@@S163d4dd
+'Melih nods understandingly. “My door is open, Your Honour.”'
+@@Sce92980
+'I gave the paper an excerpt from the novel. Judge Haktan looks a bit like you, but don\'t sue; I owe you a joke in damages.'
+@@Se3a835a
+'A joke will do'
+@@S762b1fb
+'“Why do writers never end up in court? Because they never get past the draft.” Terrible. You laughed anyway.'
+@@Sf2019d0
+'Just leave my name out'
+@@Se2001db
+'“I already did, Judge Haktan.” He winks.'
+@@S8a94f46
+'The Interview'
+@@S9a7368a
+'The Other Side'
+@@S1d54c5a
+'You failed twice. You never became a judge; you became a lawyer. Twenty years later, at Boğazkent Courthouse, you\'re making a defence before a judge on the bench. The judge turns and asks: “Is detention a punishment, counsel?” This time you know the answer.'
+@@S7065336
+'Knows the maker'
+@@S3a08936
+'Hear M. Okan Özen\'s name at the interview.'
+@@S75d87a6
+'Well connected'
+@@S13e7dc4
+'Pass the interview thanks to “someone”.'
+@@Sb8823d3
+'The other side'
+@@S5ff2a6a
+'Fail the interview twice.'
+@@Sa43cd0e
+'With the numbers'
+@@S5d51aa7
+'Save Melih Sarıkaya from an unjust sentence.'
+@@Sc32f1b4
+'Café Bench regular'
+@@S8b2622b
+'Spend five evenings with Durmuş.'

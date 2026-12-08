@@ -1,0 +1,318 @@
+@@Se055b71
+'Prosecutor: “'
+@@S7cad783
+'The Courier\'s Bike'
+@@S2d9946b
+'Tuna Aydemir, 17 (at the time of the offence)'
+@@S7a63c4a
+'The defendant took a delivery rider\'s unlocked bicycle; he was caught two days later.'
+@@Sfe36230
+'He was 17 at the time, with no record.'
+@@Sf66a3a2
+'The bike was returned to its owner undamaged.'
+@@S6476a97
+'Conviction with the juvenile reduction; deferred verdict'
+@@Sb5ea4d0
+'His age and the return of the bike'
+@@S1faf65a
+'Age, return of the property and a clean record weighed together. Correct.'
+@@Sbcfeb4a
+'The juvenile reduction for his age at the time was mandatory.'
+@@Sf58d0ab
+'In the ER'
+@@S0409591
+'Injuring a public official · PC 86/3'
+@@Sad7dd58
+'The defendant slapped a doctor in the emergency room because his father\'s turn hadn\'t come.'
+@@S1040490
+'The incident is clear on the security camera.'
+@@Se6acae3
+'The doctor\'s nose was broken.'
+@@Sf12f7eb
+'2 years 6 months in prison'
+@@Sadbe849
+'Footage and report are clear. Violence against a health worker is an aggravated offence.'
+@@Sab3d9e7
+'His father was kept waiting for hours'
+@@S83c88b6
+'Being made to wait doesn\'t justify slapping a doctor. Overturned.'
+@@S72f60b9
+'The Phantom Flat'
+@@S333e8fc
+'Aggravated fraud · PC 158/1-f'
+@@S0398d1a
+'The defendant took deposits from 9 people for a rental flat that didn\'t exist, advertised online.'
+@@S6c88ea4
+'All the money went into the defendant\'s account; she withdrew all of it.'
+@@S20f202a
+'Defence: “The landlord tricked me too.” There is no landlord.'
+@@S0959155
+'I ask that the defendant be sentenced 9 times.'
+@@Se8e0360
+'9 separate convictions'
+@@Sc072b58
+'3 years per victim'
+@@S6e92b25
+'Each victim is a separate offence. 27 years in total. Correct.'
+@@Sf637952
+'Continuing offence: a single sentence'
+@@S7c7f3d5
+'4 years 6 months'
+@@S9a661dd
+'The victims were different people; the continuing-offence rule couldn\'t apply.'
+@@Sa054dc8
+'No Licence'
+@@Se0d3e9e
+'The defendant was caught driving while his licence was revoked for drink-driving.'
+@@Sb1fa2ff
+'No accident, no alcohol. Police stopped him at a routine check.'
+@@Sf5a8ed3
+'Driving without a licence on its own calls for an administrative fine.'
+@@Sddc58c8
+'There was no concrete danger; driving unlicensed is an administrative offence. Overturned.'
+@@S9abab88
+'No concrete danger; administrative offence'
+@@S86c4a27
+'Correct. A traffic fine was issued separately.'
+@@Sda359ec
+'Unpaid Wages'
+@@Scb952c6
+'Turgut Kalkan, 60, construction company owner'
+@@Sba7ba93
+'The company didn\'t pay 40 workers for three months.'
+@@S850e494
+'In the same period the boss bought himself a luxury car.'
+@@Sdab6490
+'Wage claims belong in the labour court.'
+@@S32d5559
+'A wage claim is a civil dispute, not a criminal case. The workers won in the labour court.'
+@@Sfdd3d9f
+'Civil dispute; labour court'
+@@Sa31b8b8
+'Correct. A bad boss, but no crime in this file. The workers were referred to the labour court.'
+@@S5706739
+'The Promissory Note'
+@@S38a3c95
+'Usury · PC 241'
+@@S57592d3
+'The defendant lent money to market traders at 20 percent interest a month.'
+@@S41d882b
+'140 promissory notes and a ledger were found at his home.'
+@@S6a08610
+'Four traders testified.'
+@@Sdfc84a0
+'3 years in prison and a judicial fine'
+@@S03b7a8b
+'Ledger, notes, witnesses. Correct.'
+@@Sfac2db4
+'Lending money isn\'t a crime'
+@@Sd76da37
+'Lending regularly, for profit, at high interest is usury. Overturned.'
+@@S58a1dc7
+'Baseball Bat in Traffic'
+@@S24a6f34
+'Threats and criminal damage · PC 106, 151'
+@@S6dcaf12
+'The defendant stopped a driver who had overtaken him and beat the car with a baseball bat.'
+@@S6e32f18
+'The video was watched 4 million times on social media.'
+@@S296a92a
+'The driver didn\'t get out and wasn\'t hurt.'
+@@S8c8c7f3
+'I ask that the defendant be convicted on both counts.'
+@@S283761b
+'Separate convictions on both counts'
+@@Scb4fa91
+'Threats 1 year + damage 6 months'
+@@S69365e9
+'Two offences, two sentences. Correct.'
+@@S38d28a7
+'Criminal damage only'
+@@S513e698
+'No threat was made'
+@@S9943184
+'Beating a car with a bat is a clear threat. Overturned.'
+@@Sc9e6abf
+'Father\'s Legacy'
+@@Sc15789f
+'Forgery of an official document · PC 204'
+@@S2a2709a
+'After her father\'s death, the defendant produced a backdated will.'
+@@S3901b41
+'Handwriting report: the signature isn\'t her father\'s.'
+@@Sce0587c
+'Her siblings filed the complaint.'
+@@S0be11b8
+'The handwriting report is conclusive. Correct.'
+@@S475df56
+'A family matter'
+@@Sde4ca1a
+'A forged document is forged inside a family too. Overturned.'
+@@S82f667b
+'Drone at the Airport'
+@@Sf00679e
+'Endangering public safety · PC 170'
+@@S67cb05f
+'The defendant flew a drone 2 km from the airport; two planes were held.'
+@@S6a0cdcd
+'There was a no-fly sign; the defendant says “I didn\'t see it.”'
+@@S875709a
+'The drone holds a birthday video.'
+@@S61c5f4e
+'Concrete danger; no record'
+@@Sfa173f6
+'Two planes were held; the danger was concrete. A deferred verdict suits a young man with no record.'
+@@Sd7fdd41
+'No intent'
+@@Se93eb3d
+'The sign was clear; there was recklessness amounting to intent. Overturned.'
+@@Sa40a236
+'White Coat'
+@@S40bf9c7
+'Unlicensed practice and fraud'
+@@S4ff8c68
+'The defendant worked for two years as an “aesthetics specialist” without a degree.'
+@@S3c1c1bb
+'He gave fillers to 37 patients; two were permanently scarred.'
+@@S5e8adb6
+'On the clinic wall hung not a fake diploma but a “certificate” he had printed himself.'
+@@S81856d6
+'On both counts'
+@@S70bfc32
+'No licence, real harm. Correct.'
+@@S3c6e78f
+'A judicial fine only'
+@@S22d7370
+'The patients consented'
+@@S69e3524
+'Consent doesn\'t make unlicensed medical treatment legal. Overturned.'
+@@Sd01cf2a
+'Hidden Camera'
+@@Sf905fbb
+'Violation of privacy · PC 134'
+@@S0abff71
+'Taner Yazgan, 39, apart-hotel owner'
+@@S6d7c0d4
+'Hidden cameras were found in the rooms of the apart-hotel the defendant runs.'
+@@Saa69016
+'The recordings are on his computer. The number of victims couldn\'t be established.'
+@@S7fa6cd1
+'Defence: “I installed them against theft.”'
+@@S24c9867
+'Bedrooms aren\'t where you guard against theft. Correct.'
+@@S31e4c72
+'No previous record'
+@@S2528f84
+'The gravity of the offence and the number of victims rule out a deferred verdict. Overturned.'
+@@S175c0c8
+'The Sheepdog'
+@@S9bae047
+'Sabri Er, 66, shepherd'
+@@S921592f
+'The shepherd\'s dog bit a jogger by the roadside.'
+@@S66378a9
+'The dog was on a leash; the chain snapped.'
+@@Sf0d1d5e
+'The expert report says the chain was rusty.'
+@@S906e355
+'Conviction, judicial fine; deferred verdict'
+@@S02e94f1
+'Rusty chain: lack of care'
+@@S57caecb
+'A simple lack of care; a light sanction fits.'
+@@Sda68d30
+'An accident'
+@@S835095a
+'A rusty chain was a foreseeable risk. Overturned.'
+@@S54a3d45
+'No Harness'
+@@S841f894
+'Hüseyin Kurt, 47, site manager'
+@@Sa2ceb85
+'A worker fell from scaffolding and was badly injured. He had no safety harness.'
+@@Sb26d5ba
+'The manager admitted the harnesses were in storage but never handed out.'
+@@Sd5ff098
+'The worker hasn\'t complained; he\'s afraid of losing his job.'
+@@S4e058ea
+'The harnesses were in storage. That was a choice. Correct.'
+@@S3386826
+'The worker hasn\'t complained'
+@@S970272f
+'This offence doesn\'t depend on a complaint. Overturned.'
+@@S66bbdf0
+'Child Beggars'
+@@S6bd283f
+'Using children for begging · PC 229'
+@@S0cdb93c
+'Every morning the defendant dropped four children at road junctions by minibus.'
+@@S3c012b8
+'One of the children is the defendant\'s nephew.'
+@@S2a45325
+'He\'s on camera collecting the money in the evenings.'
+@@S39fc15c
+'4 counts, one per child'
+@@Sc768eea
+'Each child is a separate offence. Correct.'
+@@S898ea15
+'A single act'
+@@S86b376b
+'Each child is a separate victim. Overturned.'
+@@Sddf5906
+'Service Charges'
+@@S402797a
+'Yavuz Ekin, 57, housing estate manager'
+@@S7ae4edb
+'The manager moved ₺860,000 of service charges into his own account.'
+@@S2784796
+'Defence: “I borrowed it; I was going to pay it back.”'
+@@See0480b
+'He used money entrusted to him as if it were his own. Correct.'
+@@S986f17c
+'A loan arrangement'
+@@Sc9b03fe
+'Nobody lent him anything. Overturned.'
+@@Sa0827fd
+'Student Hall'
+@@Sb549948
+'Unlawful disclosure of personal data · PC 136'
+@@Sa33cc85
+'Derya Saka, 33, hall director'
+@@Sd0b0822
+'The director pinned the ID details and photos of two expelled students to the hall noticeboard.'
+@@S45b324a
+'The students filed a complaint.'
+@@S0b2b13a
+'Director: “As a lesson to the others.”'
+@@S1829d99
+'2 counts, one per student'
+@@S8b1285f
+'Personal data is not a teaching tool. Correct.'
+@@S5f3fecc
+'Disciplinary purpose'
+@@S83c573e
+'The purpose doesn\'t make it lawful. Overturned.'
+@@S8af80fe
+'The Clerk\'s Brother'
+@@S694bb6f
+'Mert Kaya, 24 · brother of your clerk Zeynep'
+@@S610fa80
+'The defendant rear-ended a car while driving at 1.4 per mille alcohol. No one was hurt.'
+@@S8966fa7
+'Zeynep\'s hands shake as she opens the file.'
+@@S4b17323
+'The law lets a judge step aside where there could be doubt about impartiality.'
+@@S557fbcb
+'Impartiality'
+@@Sa259440
+'Correct. The file went to another court. Zeynep looked at you with gratitude.'
+@@Sbf353b3
+'A favour to Zeynep'
+@@S3e00c43
+'Overturned. Whispers started in the courthouse: “Favours for the clerk\'s brother.”'
+@@S7808aac
+'The law is the law'
+@@S2ed800d
+'The verdict stood. Zeynep didn\'t come in the next day; then she came, and said nothing.'
+@@S57398d3
+'Quick hearings'

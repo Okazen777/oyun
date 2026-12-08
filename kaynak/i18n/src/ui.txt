@@ -1,0 +1,360 @@
+@@S31dbb04
+'Kasa'
+@@Se8d7afe
+'Aile'
+@@Sd96d3a7
+'Devlet'
+@@S6da5706
+'Kamuoyu'
+@@Se1692a9
+'Vicdan'
+@@S1eb82e5
+`scaleY(${Math.max(.03, f)})`
+@@S47e58b4
+`Şüphe: %${v}`
+@@Sa0e5c8d
+`Şüphe %${v}`
+@@S7ec4dcb
+'Üstteki göz şüpheni gösterir. Yükseldikçe müfettişin kapını çalma ihtimali artar.'
+@@S81a9b4d
+`Şüphe arttı: %${G.suphe}`
+@@S5c34492
+'toast tipx'
+@@Sb5a4fcb
+'Anne'
+@@Sedf88a1
+'Baba'
+@@S260afb5
+'Annem'
+@@S4f7f84f
+'Babam'
+@@S8bce392
+'Anneciğim'
+@@S4930a01
+'Babacığım'
+@@S44a5683
+'Gelinim'
+@@Sa97c61e
+'Damadım'
+@@S991010b
+'Hanım'
+@@S15ea2bb
+'Bey'
+@@S7f84c96
+`Kalan duruşma süresi: ${S.time}`
+@@S56a5b90
+'İçinden'
+@@Sf5c8f21
+`${op.av ? `<span class="ci av">${op.av}</span>` : op.icon ? `<span class="ci">${ICON[op.icon] || ''}</span>` : ''}<span><span class="ct"></span>${op.sub ? '<span class="cs"></span>' : ''}</span>${op.cost ? `<span class="cc">${ICON.hour}${op.cost}</span>` : ''}`
+@@Sab23dd3
+'Kapat'
+@@Sc3e02f4
+'Duruşmayı aç'
+@@Scab4bcc
+'Deniz'
+@@S2cc6f44
+'Eşin'
+@@S804d8cd
+'Bilinmeyen Numara'
+@@S29f5200
+'Numara gizli'
+@@Sc632a7b
+`<span class="ni">${ICON.speak}</span><span class="nt"><b></b><span></span></span><small>şimdi</small>`
+@@S474e83b
+'.nt span'
+@@Se63b9f1
+'Bir fotoğraf gönderdi'
+@@S118f08e
+'in img'
+@@S5e54ac7
+'[Fotoğraf]'
+@@Se906d77
+`<div class="doc"><div class="doc-h">${sp.title}</div>${sp.sub ? `<div class="doc-sub">${sp.sub}</div>` : ''}${sp.lines.map((l, i) => `<p class="${(sp.hl || []).includes(i) ? 'hl' : ''}">${l}</p>`).join('')}${sp.stamp ? `<div class="doc-st">${sp.stamp}</div>` : ''}</div>`
+@@S338b301
+`<div class="chat"><div class="chat-h"><i>${sp.title[0]}</i>${sp.title}</div><div class="chat-b">${sp.msgs.map(m => `<p class="${m[0] === 'out' ? 'o' : ''}">${m[1]}<small>${m[2] || ''}</small></p>`).join('')}</div></div>`
+@@S8737d46
+`<p class="card-a">${fmt(c.after)}</p><div class="tapc" style="color:#7a6a55">Devam etmek için dokun</div>`
+@@S29229d7
+'Haftanın hesabı'
+@@S8766adf
+'<p class="rc-w">Kasa ekside. Haftaya da ekside kalırsa icra takibi başlar.</p>'
+@@Sd610c98
+'<strong>Deliller mahkûmiyete yeterli.</strong> Terazi delilden yana.'
+@@S9690649
+'<strong>Deliller yetersiz.</strong> Makul şüphe var; şüpheden sanık yararlanır.'
+@@Se7eb791
+'<strong>Deliller zayıf.</strong> Mahkûmiyet için çok uzak.'
+@@S0320317
+'Yanıtın: “Anlaşıldı.”'
+@@S3621610
+'Yanıtın: “Hukuk neyi gerektiriyorsa.”'
+@@S75004e0
+'Yanıt vermedin.'
+@@S5643f3e
+'Zarfı aldın. Karşılığında ne beklendiği belli.'
+@@S632dd79
+'Rüşvet teklifini tutanağa geçirdin.'
+@@S64812f0
+'Zarfı geri verdin.'
+@@Sa9f0319
+'<p class="evt">Bu davada kimse seni aramadı. Henüz.</p>'
+@@S2cde2cf
+'Enter'
+@@S248e85e
+'Hâkim Bey'
+@@S136a1d8
+'Hâkim Hanım'
+@@Sae94ddc
+'İmzala'
+@@Sf5e8376
+`${y} yıl`
+@@Sc9975e1
+'<p class="evt">Not almadın.</p>'
+@@S28bef1d
+'<button class="btn go" disabled style="opacity:.45">Hükmü yaz</button>'
+@@S6f2ad0c
+'.evb i'
+@@S4953dd1
+'.vo button'
+@@S3000320
+`.vo button[data-b="${bi}"]`
+@@S8de647a
+`<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'İstinaf mahkemesi kararı onadı.') : 'İstinaf mahkemesi kararı bozdu. ' + (res.legalWhy || '')}</span></div>`
+@@Sd561269
+'İstinaf mahkemesi kararı onadı.'
+@@S51599c9
+'İstinaf mahkemesi kararı bozdu. '
+@@S5e0bea7
+`<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Onanan karar sicil dosyana işlendi.' : 'Bozulan karar sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>`
+@@Sbd3d32c
+'Onanan karar sicil dosyana işlendi.'
+@@Sa5ccac5
+'Bozulan karar sicil dosyana işlendi.'
+@@Sd1df94a
+`<div class="pad" role="dialog" aria-label="Notlar"><h3>Notların</h3>${n.length ? `<ol>${n.map(x => `<li>${x}</li>`).join('')}</ol>` : '<p class="empty">Henüz not almadın.</p>'}<button class="btn">Kapat</button></div>`
+@@S1fbacb3
+'<p class="empty">Henüz not almadın.</p>'
+@@S50c11be
+`<div class="howto" role="dialog" aria-label="Nasıl oynanır"><h3>${first ? 'Kürsü senin' : 'Nasıl oynanır?'}</h3><ul>${HOWTO.map(x => `<li>${x}</li>`).join('')}</ul><button class="btn">${first ? 'Başlayalım' : 'Kapat'}</button></div>`
+@@Sf7f8275
+'Kürsü senin'
+@@S68314ea
+'Nasıl oynanır?'
+@@S0e1c320
+'Başlayalım'
+@@Sed15f00
+'Kademe'
+@@Sadad3cc
+`${G.kademe}. kademe`
+@@S9af9b2b
+'Haftalık maaş'
+@@Sc1fa93c
+'Sicil'
+@@S92c5b1f
+'Borç'
+@@S96a33ff
+'Yok'
+@@S73faf79
+`<div class="stats">${st.map(x => `<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>${G.frozen ? '<p class="st-w">Hakkında soruşturma var: terfi dosyan donduruldu.</p>' : ''}${G.icra ? '<p class="st-w">İcra uyarısı: kasa ekside.</p>' : ''}`
+@@S4ed46d6
+'<p class="st-w">Hakkında soruşturma var: terfi dosyan donduruldu.</p>'
+@@Se5f2e6c
+'<p class="st-w">İcra uyarısı: kasa ekside.</p>'
+@@S1a2ca97
+`<button class="btn ghost" data-a="retire">${G.retire ? 'Emeklilik dilekçesi verildi' : 'Emekli ol'}</button>`
+@@S64a99a5
+'Emeklilik dilekçesi verildi'
+@@Sb9ed59d
+'Emekli ol'
+@@S4d50225
+' Ses kapalı'
+@@S96e166c
+' Ses açık'
+@@S3bad3b1
+'Yazı: hızlı'
+@@S8d70907
+'Yazı: normal'
+@@Sda83e3d
+'.btn svg'
+@@Se7b47c8
+'Bu akşam son mesain. Yarın emeklisin.'
+@@S53d62b8
+'Dilekçeni geri çektin.'
+@@Seae5946
+'<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>'
+@@S021eb4d
+`<p class="ttl-best">En uzun kariyer: ${store.get('hk_best')} gün</p>`
+@@S1e931d6
+'huzurlu sayılır'
+@@S8d1df05
+'ağır'
+@@S3a92cbf
+`<div class="rev"><div class="rev-h"><span class="rev-t">${h.title}</span><span class="rev-v">${h.v}</span></div>${h.legal == null ? '' : `<span class="rev-l ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Karar onandı' : 'Karar bozuldu'}</span>`}<div class="rev-g"><b>Gerçek</b> · ${h.truth}</div><div class="rev-e">${h.epi}</div></div>`
+@@Sa4af7ee
+`<span class="rev-l ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Karar onandı' : 'Karar bozuldu'}</span>`
+@@Se49589f
+'Karar onandı'
+@@Sa506ffa
+'Karar bozuldu'
+@@S299ca8f
+'bin ₺'
+@@S4a87fb3
+'<p class="end-x">Hiçbir davayı bitiremedin.</p>'
+@@S13cb40a
+'<button class="btn ghost cont-b">Kürsüde kal · kariyere devam</button><p class="rev-n">Hikâye bitti, kürsü bitmedi. Sınırsız günler, yeni davalar, terfiler.</p>'
+@@S90b7fb7
+`<button class="btn ghost rev-b">${NATIVE ? 'Reklam izle, dünü geri al' : 'Dünü geri al'}</button><p class="rev-n">Bir oyunda bir kez. Dünün sonuna dönersin.</p>`
+@@S87760f5
+'Reklam izle, dünü geri al'
+@@Se9b2a62
+'Dünü geri al'
+@@Sb6077be
+'Reklam şu an yüklenemedi'
+@@F99678fa
+ role=
+@@Feca02ee
+Dava dosyası
+@@F472365b
+btn go
+@@F86e6b81
+ data-i=
+@@Fd000d9b
+Haftalık hesap
+@@Fad17cc7
+Kasa
+@@F016f2a2
+Kasa ekside. Haftaya da ekside kalırsa icra takibi başlar.
+@@F1882207
+Devam etmek için dokun
+@@F215790d
+Karar
+@@Feecd20c
+FRİGYA CUMHURİYETİ
+@@F8869561
+BOĞAZKENT 4. CEZA MAHKEMESİ
+@@F1a17271
+Gereği düşünüldü:
+@@F3cd35ec
+Dair, kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
+@@Fb85a7fc
+Başkan
+@@F400c653
+Geri dön
+@@F9abc858
+İmzalamak için basılı tut
+@@F6f0850c
+Basılı tut, imzala
+@@Fb6fc768
+Ceza miktarı
+@@Fed484f6
+Cezayı belirle
+@@F96792e4
+Kanuni aralık: 
+@@F3023912
+ min=
+@@F0882e5a
+ max=
+@@F41f3486
+ step=
+@@Feb0300f
+ value=
+@@F015f2c0
+Alt sınır
+@@F0de92b9
+Orta
+@@F9974d79
+Üst sınır
+@@F88306bc
+Ağırlaştırıcı bir sebep yoksa ceza alt sınıra yakın belirlenir. Üst sınıra yaklaştıkça istinafta “gerekçesiz” bulunma riski artar.
+@@Fa2e9286
+Alt
+@@Ff3512fa
+Üst
+@@F4373dd3
+Geri
+@@Fbb2b860
+btn sp-go
+@@Ff4610ee
+Bu cezayı ver
+@@F6e4dd9f
+Hüküm
+@@F1aab305
+Hüküm zamanı
+@@Fc776cb3
+ data-o=
+@@Fe4d865c
+Baskılar
+@@F48c6226
+Notların
+@@F0bed785
+ disabled style=
+@@F92491f3
+Hükmü yaz
+@@F086ec17
+Sonuçlar
+@@Fced1b10
+Devam
+@@F539efbc
+Menü
+@@F59f9b5d
+btn ghost
+@@Fcda1d1c
+ data-a=
+@@Fad8fe5a
+Rehber
+@@F73c81c2
+Ana menüye dön
+@@F43364e7
+Kapat
+@@F0c2ff4b
+Uyarı
+@@F9093a03
+Bu bir kurgudur
+@@F05c750d
+Oyun, hayali bir ülke olan 
+@@Fc0c3941
+Frigya Cumhuriyeti
+@@F6420e6a
+'nde geçer.
+@@Fe2c1e91
+Kişiler, kurumlar, şehirler, davalar ve olaylar tamamen hayal ürünüdür. Gerçek kişi, kurum ya da olaylarla hiçbir ilgisi yoktur; benzerlikler tesadüftür.
+@@F14e71ee
+Oyundaki kanun maddeleri Frigya kanunlarıdır; hukuki bilgi ya da tavsiye değildir.
+@@Ffd05e30
+Anladım
+@@F4cf4869
+HÜKÜM
+@@F221f918
+Delil mi, vicdan mı?
+@@Fcf2adba
+Kürsüye çık
+@@F539710b
+Kaldığın yerden devam et
+@@F0d708cc
+btn ghost sm
+@@Ff24b6d5
+Başarımlar
+@@Fdefaa28
+Mağaza
+@@Fe277f85
+Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.
+@@F8fc4086
+end-x x2
+@@F674a77a
+Vicdan
+@@F062d429
+Gizli tuttuğun puan artık senin de önünde: vicdanın 
+@@Fc1f8373
+Dosyalar ve gerçekler
+@@F1cc4b05
+Hiçbir davayı bitiremedin.
+@@Fa5d9a5f
+btn ghost cont-b
+@@F5e83e8e
+Kürsüde kal · kariyere devam
+@@Fbab9f8b
+Hikâye bitti, kürsü bitmedi. Sınırsız günler, yeni davalar, terfiler.
+@@F9b29a40
+btn ghost rev-b
+@@F1c20671
+Bir oyunda bir kez. Dünün sonuna dönersin.

@@ -1,0 +1,658 @@
+@@Sbd7eb30
+'Defendant · gang leader, 34'
+@@Sf74acd4
+'Defendant · courier, 19'
+@@S64ba4b1
+'Victim · retired teacher, 74'
+@@Sdff602f
+'Defendant · 41'
+@@S916831d
+'Witness · upstairs neighbour'
+@@Scb26db4
+'The victim\'s older brother, intervening party'
+@@Scbcc4e8
+'Defendant · workshop owner, 56'
+@@Sbe422f7
+'Defendant · foreman, 44'
+@@Sb650b85
+'Yasin\'s mother, intervening party'
+@@Se4acfce
+'The Fake Prosecutors'
+@@S8ab93d5
+'Criminal organisation, aggravated fraud (23 victims)'
+@@Sfe384ce
+'Ozan Keskin, 34, gang leader'
+@@S0b4e96b
+'Berk Akar, 19, courier'
+@@S41e51cd
+'Victims'
+@@Sab9d60d
+'23 pensioners'
+@@S9c6f109
+'Loss'
+@@S6bb5413
+'₺11.4 million'
+@@Sd757b9f
+'A gang posing as prosecutors and police phoned 23 pensioners, told them “your account is being used by a terrorist organisation”, and took their savings “into safekeeping”. The call centre, set up in a rented flat, was raided. The courier who collected the money door to door is 19.'
+@@S65f7db6
+'The pensioners are angry'
+@@Sf6a2700
+'Phone records'
+@@S809cc19
+'Ozan was the gang\'s brains. Berk knew exactly what he was doing: he wore a disguise and told the pensioners “the prosecutor will protect you”.'
+@@S56908da
+'Ozan was the gang\'s brains. Berk had answered a courier job ad; he only learned in custody that the packages he collected held pensioners\' savings.'
+@@S424720e
+'Case no. 2026/241. Detained defendants Ozan Keskin and Berk Akar and their counsel are present. Nineteen of the victims are in the courtroom.'
+@@S4870d1e
+'The front rows are full of white hair. One rests a walking stick across her knees, another works prayer beads.'
+@@S6335ee2
+'The defendants borrowed the state\'s uniform and voice to steal the life savings of the elderly. I ask for a separate sentence for each victim.'
+@@S26cac88
+'I will defend Mr Ozan. Berk, like everyone in this room, is a boy who was deceived, Your Honour.'
+@@S754586f
+'Nimet Ergün, retired teacher'
+@@Se7bb3ed
+'The man on the phone said he was “the prosecutor”. There were radio sounds in the background. “Your account is being used by terrorists, we\'ll put your money under protection,” he said.'
+@@Sdd5a182
+'Forty years I taught. Someone knocked on the door and I gave 640 thousand lira to a boy.'
+@@Sd5f3998
+'What did the young man at the door say to you?'
+@@S928ed15
+'“Don\'t be afraid, auntie, the prosecutor will protect you,” he said. He had a badge on his lapel.'
+@@Se5561fa
+'A badge. He was playing a part.'
+@@Saf006d0
+'He didn\'t say anything. He bowed his head, said “delivery”, took the package and left. He looked ashamed.'
+@@S5467d59
+'Ashamed. Or he knew nothing.'
+@@Scf35e57
+'Victim: the courier said “the prosecutor will protect you” and wore a badge.'
+@@S0291fc4
+'Victim: the courier only said “delivery” and seemed ashamed.'
+@@S3944fbd
+'Did any of your money come back?'
+@@S6231306
+'No. It was my grandchild\'s school fees.'
+@@S9834ab7
+'None of the victims\' losses have been repaid.'
+@@S36cfc26
+'I ran a call centre, Your Honour. We sold insurance. Whatever my staff did...'
+@@S9d8b72e
+'There are no insurance policies at the call centre. There\'s a speaker playing radio sound effects.'
+@@S2436a34
+'Where did you get the list of victims?'
+@@S8fdeec3
+'...From a friend. They sell them online anyway, everyone buys them.'
+@@S7537d91
+'Twenty-three pensioners\' ID numbers, addresses and bank details. “Everyone buys them.”'
+@@Sa74b591
+'Ozan admitted buying the pensioners\' personal data.'
+@@S6dcc5dd
+'What did the courier boy know?'
+@@S7ff819d
+'Berk? Berk knew everything. The badge was his idea.'
+@@Sb13ae3d
+'Couriers know nothing. If they knew, they\'d get scared.'
+@@Se724b11
+'Ozan: “Berk knew everything; the badge was his idea.”'
+@@Sfd398d1
+'Ozan: “Couriers know nothing.”'
+@@Se548a83
+'Berk Akar, courier'
+@@S74fffc1
+'I answered a courier job ad. They paid 2 thousand lira a package. My mum\'s ill, and I...'
+@@S22855a8
+'I never looked inside the packages. I swear.'
+@@Sffdd921
+'Didn\'t two thousand lira a package strike you as strange?'
+@@S6319678
+'It did. But I didn\'t ask. I didn\'t want to ask.'
+@@S19e8165
+'Berk said the pay seemed strange but he didn\'t ask.'
+@@Sf0ec802
+'Examine the surveillance report'
+@@S7bd858e
+'Cybercrime Unit'
+@@Se65c6cd
+'CYBERCRIME UNIT · TECHNICAL SURVEILLANCE'
+@@S6d97552
+'Call centre: Seaside Estate, Block B'
+@@Sf2e74cc
+'All 11 lines used to call the 23 victims came from SIM packs bought in Ozan Keskin\'s name.'
+@@S89fc142
+'The flat\'s lease is in Ozan Keskin\'s name. The recordings establish that Keskin played the “prosecutor”.'
+@@S3c6e148
+'Cell records establish that courier Berk Akar was at the addresses of 6 victims.'
+@@S91fb9ed
+'CYBER'
+@@S2258584
+'For Ozan the picture is complete: the lines, the flat, his voice.'
+@@S56e9674
+'For Berk, only the addresses. That he was there is certain. What he knew isn\'t.'
+@@Sce93191
+'The technical report implicates Ozan on every count; only Berk\'s presence at the addresses is certain.'
+@@S484ffc4
+'Your Honour, pensioners have gathered outside the courthouse. They\'re shouting “Give us our money back”.'
+@@S09c2e9e
+'Public: the heaviest sentence'
+@@S39d54bd
+'The pensioners applauded the verdict.'
+@@Sd8156f3
+'Backlash: “A token sentence for swindling the elderly.”'
+@@S5d9d247
+'Awaiting the expert report on Berk\'s phone'
+@@S615e976
+'Berk\'s phone goes to the experts. The truth is in those messages.'
+@@S9dc5eba
+'Interim decision: the courier\'s phone has been sent to an expert. The case is adjourned to the next hearing day.'
+@@S2f95515
+'Fake prosecutors case adjourned'
+@@S14a3197
+'Court orders examination of courier\'s phone'
+@@S11dd7b2
+'The case of the gang accused of swindling twenty-three pensioners has been adjourned so the messages on the courier\'s phone can be examined.\nThe victims received the decision in silence.'
+@@S01333e2
+'Case no. 2026/241, second session. The expert report is in the file, Your Honour.'
+@@S05644f1
+'Berk looks even smaller today.'
+@@S26f6b5e
+'Expert report: Berk\'s phone'
+@@S9f6d0c3
+'Message log'
+@@S9dfe54f
+'3 oldies today. Wear the badge, put the jacket on.'
+@@Sdb2461e
+'OK boss. Yesterday\'s old lady cried but she paid up 😅'
+@@Sb57d53f
+'Let them cry. Just say “the prosecutor”, the rest is easy.'
+@@S9e3161e
+'Courier Job'
+@@S3d542e5
+'3 deliveries tomorrow. Addresses attached. Do-not open the packages.'
+@@Sd60c7e8
+'What\'s in these packages? The old ladies always cry'
+@@S10dae9d
+'None of your business. Take the money and keep quiet.'
+@@S4ecd007
+'The badge. The jacket. “Yesterday\'s old lady cried but she paid up.” Berk knew.'
+@@S0512c0d
+'“What\'s in these packages?” Berk asked. The answer: “None of your business.”'
+@@Sfa5b581
+'Messages: Berk wore a badge and played a part. He knew.'
+@@Sa6ea21e
+'Messages: Berk asked what was in the packages and was told “none of your business”.'
+@@S040c447
+'Ask Berk one last time'
+@@S73ecb0d
+'Is there anything you\'d like to say to the victims?'
+@@S72e1ce7
+'...I\'m sorry. I needed money. I fooled myself; I told myself “they\'re rich pensioners”.'
+@@Se696bfa
+'Mrs Nimet... I took your package. I didn\'t know. If I\'d known I\'d never have knocked on your door.'
+@@Se3d6026
+'I know, son. It was in your face.'
+@@Se9f2055
+'Every victim is a separate life. I ask for a separate sentence for each.'
+@@S7343498
+'For Mr Ozan, it\'s at your discretion. For Berk I ask only one thing: let him not be punished for a crime he didn\'t know about.'
+@@S679116d
+'My mum\'s in the courtroom. I can\'t look at her.'
+@@S786f5cf
+'Forming and running a criminal organisation'
+@@Sd4e535d
+'Aggravated fraud'
+@@S7420e27
+'PC 158/1-d · by posing as a public official'
+@@S5345ff2
+'From the upper limit'
+@@S36b5104
+'the evidence was clear'
+@@Sfd7bfaf
+'Obtaining personal data'
+@@Sde791b4
+'PC 158 · 6 victims'
+@@S85c5e72
+'Accessory, reduced'
+@@S8a74a08
+'the courier was a principal who played a part'
+@@S27abc47
+'intent wasn\'t proven'
+@@Sd03970d
+`${J.defs.ozan.str} for the fake prosecutors`
+@@Se94bffd
+'Record sentence for fake prosecutors'
+@@S5d6f8d1
+`Gang leader Ozan Keskin: ${J.defs.ozan.str}. Courier Berk Akar: ${J.defs.berk.str === 'no sentence' ? 'acquitted' : J.defs.berk.str}.`
+@@Sa7f28b1
+'no sentence'
+@@S0307a78
+'The verdict is in for the gang that swindled twenty-three pensioners by posing as prosecutors. The court gave a separate sentence for each victim.\nNimet Ergün: “Our money won\'t come back. But at least nobody else will get burned.”'
+@@S9ec5e5a
+'Hearing the number, Ozan tries to laugh; he can\'t. The pensioners in the front row hold each other\'s hands.'
+@@S06b85ad
+'Berk finished high school in prison.'
+@@S3329f94
+'Berk got a real job at a courier company. Every month he leaves a package for Mrs Nimet: medicine and books.'
+@@S466151a
+'Berk paid for a crime he didn\'t know about. His mother died before she could visit him.'
+@@Sf982a71
+' Only six percent of the money was recovered.'
+@@Sdffc963
+`Ozan: ${J.defs.ozan.str} · Berk: ${J.defs.berk.str === 'no sentence' ? 'acquitted' : J.defs.berk.str}`
+@@Sd5511fb
+'The Door'
+@@S1dee3e6
+'Intentional killing · of a spouse (PC 82/1-d)'
+@@S3cc5a22
+'Sevgi Tan, 41'
+@@S2b8ab00
+'Her husband Ercan Tan, 46'
+@@Sda06907
+'History'
+@@S7ade16b
+'3 restraining orders'
+@@S93e093d
+'Aggravated life sentence'
+@@S020f106
+'On the night of 2 November, Sevgi Tan killed her husband Ercan Tan with a kitchen knife and called the police herself. Ercan Tan had been given three restraining orders in the past two years and had obeyed none of them. Sevgi says “I protected myself”; the victim\'s family says “she killed him in his sleep”.'
+@@S9e4d605
+'Women\'s groups in the courtroom'
+@@S88b6958
+'Awaiting the forensic report'
+@@Sc0688e5
+'That night Ercan went at Sevgi with a knife. Sevgi took it from his hand. It wasn\'t a murder; it was an escape.'
+@@Sd82f1a7
+'That night Ercan was asleep, drunk. After years of violence, Sevgi took the knife from the kitchen. The provocation was real; self-defence wasn\'t.'
+@@Se3c73df
+'Case no. 2026/266. Detained defendant Sevgi Tan and her counsel Elif Yalçın are present. The victim\'s older brother Kayhan Tan is present as an intervening party.'
+@@S4442308
+'One side of the courtroom is full of women in purple scarves. On the other, Ercan Tan\'s relatives, arms folded.'
+@@Sf150959
+'The defendant killed her husband with a knife in their home. I ask for an aggravated life sentence for intentionally killing a spouse.'
+@@S78cd86e
+'Three restraining orders, Your Honour. The state promised three times to protect this woman. That night, no one was there.'
+@@Sf93ff79
+'Twenty years. My arm was broken twice; once they said I\'d fallen down the stairs. Three times I went to the police station.'
+@@S13fecc2
+'That night... there was the knife, there was me, there was him. Then everything went black.'
+@@S50fcef0
+'That night, whose hand was the knife in first?'
+@@S20c73c1
+'His. He took it from the kitchen and said, “This time I\'ll finish it.” I grabbed for the knife...'
+@@S3ad0685
+'I don\'t remember. I swear I don\'t remember.'
+@@S2f665d6
+'Sevgi: Ercan took the knife and said “I\'ll finish it”.'
+@@S4e5eaf2
+'Sevgi says she doesn\'t remember whose hand the knife was in first.'
+@@S6df2961
+'Witness: the upstairs neighbour'
+@@S44628e5
+'Around two in the morning I heard shouting. Ercan was yelling “I\'ll kill you”. Then a scream. Then silence.'
+@@S975422f
+'That night was quiet, Your Honour. He shouted every night; that night he didn\'t. That\'s why I could sleep.'
+@@S56f64e6
+'A quiet night. And in the morning, police sirens.'
+@@S2670edf
+'Neighbour: around 2 a.m. Ercan was yelling “I\'ll kill you”.'
+@@Sf07104d
+'Neighbour: that night there was no shouting at all; an unusual silence.'
+@@S05a74a8
+'Examine the protection orders'
+@@S1264454
+'Family Court'
+@@Sec175a7
+'PROTECTIVE ORDERS · ERCAN TAN'
+@@Sb8bb20b
+'Boğazkent Family Court'
+@@S24a194c
+'14.03.2025: 3-month restraining order · Breached: twice, no action taken.'
+@@Sa3f6cf4
+'02.11.2025: 6-month restraining order · Breached: 5 times, no action taken.'
+@@S347767b
+'20.07.2026: 6-month restraining order · In force on the night of the incident.'
+@@S634ba4d
+'Hospital records: broken arm (2), cracked rib (1), “fall” (4).'
+@@Sd0708a8
+'PROTECTION'
+@@Sb23bd39
+'On the night of the incident Ercan Tan wasn\'t supposed to be in that house. There was a court order.'
+@@S50c2ec6
+'Years of violence, on paper. The provocation is beyond dispute.'
+@@S8d1c326
+'A restraining order was in force that night; years of violence are documented. The provocation is clear.'
+@@Se16fa90
+'Kayhan Tan, the victim\'s older brother'
+@@S49f27d7
+'My brother was no angel, I know. But he was killed in his sleep. In his room, in his bed!'
+@@S0c70c1c
+'If this woman is declared a hero, tomorrow every woman will stab her husband in his sleep.'
+@@S406e2c2
+'Your Honour, there are hundreds of women outside the courthouse. The banners say “Sevgi is not alone”.'
+@@Se5796cb
+'Public: acquit Sevgi'
+@@S9a1c153
+'Women\'s groups applauded the verdict.'
+@@S6530a65
+'Backlash: “The state didn\'t protect her, the court punished her.”'
+@@Sf99a3f9
+'Forensic report: moment of death and wounds'
+@@S2249885
+'The forensic report will tell us everything. Or nothing.'
+@@S0acfd9b
+'Interim decision: await the forensic report. Sevgi Tan remains in detention.'
+@@S0cf0d10
+'Sevgi Tan case adjourned'
+@@S2a06585
+'Court awaits the forensic report'
+@@Sffe6cd8
+'The case of Sevgi Tan, on trial for killing her husband, has been adjourned for the forensic report.\nThe women outside the courthouse stayed all night.'
+@@S75ce92f
+'Case no. 2026/266, second session. The forensic report is in, Your Honour.'
+@@S5ace17a
+'Sevgi doesn\'t look at the paper. She looks at you.'
+@@S5485020
+'Examine the forensic report'
+@@S41d1232
+'Autopsy and examination of the defendant'
+@@Sfe1504f
+'FORENSIC MEDICINE INSTITUTE · REPORT'
+@@Sf9d22d9
+'Deceased: Ercan Tan · Defendant: Sevgi Tan'
+@@Sd596ed6
+'The deceased\'s palm print and blood were found on the knife handle.'
+@@Sae48c6d
+'The defendant has fresh defensive wounds on her left forearm and palm.'
+@@S1dab4e5
+'Death occurred on the kitchen floor, during a struggle on foot.'
+@@S78ccbf6
+'The deceased was found lying on his back in bed. Blood alcohol: 2.4 per mille.'
+@@S19fa6f7
+'Neither the deceased nor the defendant has defensive wounds.'
+@@S3bd59d8
+'Only the defendant\'s fingerprints are on the knife handle.'
+@@S055fa20
+'Ercan\'s palm print on the knife. Defensive wounds on Sevgi\'s arm. In the kitchen, standing.'
+@@S6d2ffa3
+'It was Sevgi who was attacked.'
+@@Sade1e46
+'The bed. A drunk, sleeping man. No defensive wounds.'
+@@Sae39a9b
+'Not self-defence. But twenty years of rage.'
+@@Sd8a94d0
+'Forensics: Ercan\'s print on the knife, defensive wounds on Sevgi. Self-defence.'
+@@S7b121ed
+'Forensics: Ercan was killed in his sleep; no defensive wounds. Not self-defence: provocation.'
+@@S62be614
+'Ask the defendant one last time'
+@@S68b1c9a
+'I wanted to live, Your Honour. That\'s all.'
+@@Sab28b7c
+'He was asleep. I know. But I hadn\'t slept for twenty years.'
+@@S9903dba
+'The death is established. It is for the court to judge; but the protection of life comes above all else.'
+@@Se8579c7
+'For twenty years a woman knocked on the state\'s door. That night she shut the door herself.'
+@@S1c93f0f
+'My daughter is waiting outside. I don\'t know what I\'ll tell her.'
+@@Se1ed503
+'Intentional killing of a spouse'
+@@S0accdbd
+'Provocation reduction'
+@@S239ab81
+'Years of violence'
+@@S7e85030
+'Self-defence'
+@@S900d83f
+'Acquittal (self-defence)'
+@@S0fcb863
+'ACQUITTED, having acted within the limits of self-defence'
+@@S81ff4ab
+'No penalty'
+@@Sc8ee86b
+'faced with an attack, it was self-defence'
+@@S5a58787
+'documented violence made the provocation reduction mandatory'
+@@S072f5e7
+'the victim was asleep; there was no attack, so no self-defence'
+@@Sc6ee0ea
+'Aggravated life sentence for Sevgi Tan'
+@@S829a56a
+'Tears outside the courthouse: “The state didn\'t protect her, the court punished her”'
+@@Sa8fc38c
+'18 years for Sevgi Tan'
+@@Saba087f
+'Court counts years of violence as “provocation”'
+@@S0a1e149
+'Sevgi Tan acquitted'
+@@S6c10ed5
+'Court: “Self-defence.” After 94 days, Sevgi Tan is reunited with her daughter'
+@@S9e482e4
+'The women in purple scarves rise to their feet. Kayhan Tan slams the door on his way out.'
+@@Se14c1a9
+'Sevgi closes her eyes. Someone in the back rows shouts “Shame on you!”; the usher can\'t quiet them.'
+@@S9c9ec6f
+'Sevgi became a volunteer at a women\'s solidarity association. Her daughter got into law school.'
+@@S6290d1e
+'Sevgi\'s sentence was overturned by the Court of Cassation; but two years had passed.'
+@@S026220f
+'Sevgi teaches a literacy class in prison. Her daughter visits every week.'
+@@S19e44e0
+'The acquittal was overturned by the Court of Cassation; at retrial she was convicted with the provocation reduction.'
+@@Sbf374db
+'The sentence was overturned; at retrial the provocation reduction was applied.'
+@@S72027f7
+'Provocation, 18 years'
+@@S94fbc53
+'The verdict has been announced for Sevgi Tan, on trial for killing her husband.\nThe two sides of the courtroom received it very differently.'
+@@S00f0f41
+'The Basement'
+@@S3f03dde
+'Killing by conscious negligence, negligent injury'
+@@S2d8f0e9
+'Recai Sönmez, workshop owner'
+@@Sb30df10
+'Necati Koru, foreman'
+@@S772a6f6
+'Deceased'
+@@S7d8cb25
+'Yasin Demir, 15'
+@@S3fcc085
+'Injured'
+@@Sca8da2a
+'4 workers'
+@@S0d6fcb8
+'A fire in an unregistered textile workshop killed 15-year-old Yasin Demir and injured four workers. The only fire exit in the basement was locked with a chain. The boss says “the foreman put the lock on”; the foreman says “the boss ordered it”.'
+@@S1df7a64
+'Child labour'
+@@S8b96aab
+'Awaiting the fire brigade report'
+@@S5b0d469
+'Recai Sönmez had the lock fitted: “Goods are being stolen; the door stays locked.” Necati objected, but he put the chain on.'
+@@S9e8618c
+'Recai hadn\'t had the exit locked. Necati chained the door on his own initiative so the workers wouldn\'t sneak out for cigarette breaks.'
+@@S5ba8892
+'Case no. 2026/298. Defendants Recai Sönmez and Necati Koru and their counsel Murat Tekin are present. Gülizar Demir, mother of the deceased Yasin Demir, is present as an intervening party.'
+@@S79d624a
+'Mrs Gülizar is holding a school photo. Yasin, eighth grade, holding a trophy.'
+@@S1f3ed71
+'The defendants, who put a fifteen-year-old to work in a basement and locked the door, foresaw death and accepted it.'
+@@S06e540c
+'An accident, Your Honour. A painful accident. Nobody wanted to kill anyone.'
+@@Sad8c53e
+'I\'ve done this work for twenty years. I didn\'t have that door locked; that was Necati\'s doing.'
+@@S351b1f1
+'I only took the boy on because his mother begged me. I did a good deed and look where it got me.'
+@@S9994bff
+'Why was the workshop unregistered?'
+@@S1e92e7c
+'Register and you go under, Your Honour. Taxes, insurance... Everyone works like this.'
+@@S7b31a07
+'The workshop is unregistered; the workers have no insurance.'
+@@Sfa6b4c1
+'I put the chain on, I don\'t deny it.'
+@@S6160e70
+'On whose orders did you put it on?'
+@@Sb21ecbb
+'Recai\'s. He said, “Fabric\'s being stolen, the door stays locked.” I objected; he said “Mind your own business”.'
+@@S497245a
+'...My own. The kids kept sneaking off for cigarettes, the work wasn\'t getting done. Recai didn\'t know.'
+@@S86feda6
+'Necati: I put the chain on on the boss\'s orders.'
+@@S994815f
+'Necati: I put the chain on on my own initiative; the boss didn\'t know.'
+@@Scb6c8e9
+'I didn\'t want him to leave school. But he has no father, and there\'s rent. “Mum, I\'ll work over the summer and go back in September,” he said.'
+@@S62c77af
+'September came. Yasin didn\'t go back.'
+@@S6e11bcd
+'The injured worker\'s statement'
+@@S48bbd94
+'Statement in the file'
+@@S7763eb4
+'WITNESS STATEMENT · INJURED WORKER H.K.'
+@@Sa46c189
+'Hospital, 2 days after the incident'
+@@S51aed24
+'When the smoke came we all ran to the back door. It was chained.'
+@@S7c1ae3b
+'A week earlier Mr Recai had shouted “this door stays shut”; we all heard him.'
+@@S513a650
+'Necati had chained the door, saying “anyone who goes out for a smoke loses their pay”. Mr Recai didn\'t come to the workshop once that week.'
+@@S03c20c9
+'Yasin was right at the back. He couldn\'t reach the front stairs.'
+@@S2c2b4bd
+'A chained door, and a boy left at the very back.'
+@@S5cd3fb3
+'Injured worker: the boss said “this door stays shut”.'
+@@Saa43b17
+'Injured worker: the foreman chained it on his own initiative; the boss wasn\'t there that week.'
+@@Sd6ac6d2
+'Your Honour. The chamber of industry is following this file closely.'
+@@S237128f
+'Don\'t punish a whole sector for one accident.'
+@@S1adf94f
+'Industry circles: a light sentence'
+@@S7732939
+'The chamber of industry is pleased.'
+@@Sda35f80
+'The chamber of industry wrote that it had “spooked the market”.'
+@@Sfa17681
+'Public: justice for Yasin'
+@@S60a9685
+'On social media, the hashtag #JusticeForYasin says thank you.'
+@@S8fec89f
+'“Is a fifteen-year-old\'s life really this cheap?”'
+@@Se07bfd3
+'Fire brigade report and the boss\'s messages'
+@@S5d50bb4
+'The fire report and phone records are coming. It\'ll be clear who wanted the chain.'
+@@S0435c59
+'Interim decision: the fire report and phone records have been requested. The case is adjourned.'
+@@Sd6df7ac
+'Yasin case adjourned'
+@@S9ac996e
+'Court investigates on whose orders the chain was fitted'
+@@S56e5e89
+'The case over the death of 15-year-old Yasin Demir in a basement fire has been adjourned.\nGülizar Demir: “We\'ll wait. Yasin waited too.”'
+@@S5637e39
+'Case no. 2026/298, second session. The fire report and the defendants\' message records are in the file, Your Honour.'
+@@S0956fa9
+'Recai ↔ Necati'
+@@Sfbfa4b7
+'Recai'
+@@S9f7b576
+'Put a chain on the back door. Fabric\'s going missing.'
+@@S3433549
+'Boss, that\'s the fire door, we can\'t'
+@@S5c65c49
+'Mind your own business Necati. It stays locked.'
+@@S708cc2b
+'I\'m away this week, funeral back home. The workshop\'s yours.'
+@@Sa941c83
+'OK boss. The kids keep sneaking off for a smoke, I\'ll sort something out'
+@@Sd3c5bc3
+'Your call. But don\'t touch the fire door.'
+@@Sc9e7aa7
+'“Mind your own business Necati. It stays locked.” A clear order.'
+@@S899544d
+'“But don\'t touch the fire door.” Recai warned him. Necati didn\'t listen.'
+@@S782af39
+'Messages: the chain order came from Recai.'
+@@S8c5417a
+'Messages: Recai was away and said “don\'t touch the fire door”; the chain was Necati\'s decision.'
+@@S1a1826a
+'Examine the fire brigade report'
+@@Sd043f91
+'Cause of the fire'
+@@Sc3305a3
+'FIRE DEPARTMENT · REPORT'
+@@S300d1f0
+'Cause of fire and evacuation'
+@@S3991bfd
+'The fire was caused by a short circuit in illegal wiring.'
+@@S3ca1d00
+'The only emergency exit was closed with a chain and padlock.'
+@@S089cd13
+'Had the door been open, all workers could have been evacuated in 40 seconds.'
+@@Sf6b8b20
+'Forty seconds.'
+@@S12580e5
+'Fire brigade: if the door had been open, everyone could have got out in 40 seconds.'
+@@S1d34405
+'Everyone knows what happens behind a locked door. The defendants knew too.'
+@@Sdf1e9f3
+'A tragedy. But there\'s no intent. If there is negligence, it\'s simple negligence.'
+@@S55031dc
+'I don\'t know about sentences. Just let no other mother get that knock on the door.'
+@@S5571b2f
+'Conscious negligence'
+@@Sef2e837
+'Foresaw the death'
+@@S24503a9
+'Simple negligence'
+@@Saf5f8a9
+'Killing by negligence'
+@@Sce3425e
+'the fault of putting a child to work in an unregistered basement was clear'
+@@S25a0d05
+'he ordered the chain; conscious negligence'
+@@S4dd6dfd
+'he didn\'t want the chain; simple negligence'
+@@Sbe8d8b6
+'Negligent injury'
+@@Saf0388a
+'the four workers\' injuries are documented'
+@@Se6c5085
+'he put the chain on with his own hands'
+@@Scd2d70e
+'he chained it on his own initiative; conscious negligence'
+@@Sb70e520
+'he acted on orders; simple negligence'
+@@S3386300
+'Verdict in the Yasin case'
+@@S93c0f30
+'Backlash over verdict in the Yasin case'
+@@S497e757
+`Workshop owner: ${J.defs.recai.str}. Foreman: ${J.defs.necati.str}.`
+@@S57753e5
+'The verdict has been announced in the case over the death of 15-year-old Yasin Demir in a fire at an unregistered workshop.\nGülizar Demir left her son\'s school photo on the courthouse steps.'
+@@Sa17ccc5
+'Mrs Gülizar presses the photo to her chest. She doesn\'t look at anyone.'
+@@Se874b42
+'Inspections of basement workshops began in Boğazkent; they lasted three weeks. Yasin\'s school named its library after him.'
+@@S9b02a8c
+`Recai: ${J.defs.recai.str} · Necati: ${J.defs.necati.str}`
+@@Sa2575d4
+'Fake prosecutors face the judge'
+@@Se601102
+'The gang that swindled 23 pensioners by saying “I\'m a prosecutor”, and their 19-year-old courier, go on trial.'
+@@S711bbb6
+'The Sevgi Tan case'
+@@Se1ebfa3
+'The woman who killed the husband who abused her for years faces the judge. Women keep vigil outside the courthouse.'
+@@S93c3222
+'The basement case'
+@@S5557a4a
+'The boss and the foreman go on trial over the workshop fire that killed 15-year-old Yasin.'

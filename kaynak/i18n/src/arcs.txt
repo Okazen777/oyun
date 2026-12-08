@@ -1,0 +1,174 @@
+@@Sc5c79c2
+'Bugün bir teklif aldım. Karahan Yapı\'nın kurumsal iletişim bölümü. Maaşı haftalık 8 bin. Kira, okul... Rahatlarız. Ne dersin?'
+@@Sb26075f
+'Kabul et, rahatlarız'
+@@Sb1f193f
+'Deniz pazartesi başlıyor. Karahan adı bir yerde aklına takılıyor ama sesini çıkarmıyorsun.'
+@@S91d7280
+'Karahan olmaz, bekleyelim'
+@@S896f4db
+'Deniz bir şey demiyor. Sadece teklif mektubunu katlayıp çekmeceye koyuyor.'
+@@S179f414
+'Yarın çıkıyor, haberin olsun: “Köprü davasının hâkiminin eşi Karahan Yapı\'da çalışıyor.” Yazmamak elimde değil; başka gazete yazacaktı.'
+@@S6b9b25b
+'Deniz istifa etsin'
+@@Sb2c3607
+'Deniz o akşam istifa mektubunu yazdı. Sana tek kelime etmedi.'
+@@S77301f4
+'Açıklama yapmayacağım'
+@@S7e48312
+'Ertesi sabah manşet senin. Kurul\'dan bir “bilgi notu” istendi.'
+@@S30af321
+'Bir iyilik. Ilgaz dosyası size gelecek, biliyorum. Duruşma tarihini ve iddianamenin ilk sayfasını önceden görsem... Kamuoyu hazırlıklı olur.'
+@@Sb2c5614
+'Gönder'
+@@Sfd355b3
+'Cem\'in haberi ertesi gün herkesten önce çıktı. Kâtip Zeynep sana uzun uzun baktı.'
+@@S2a5f7d1
+'Hayır, Cem'
+@@S7b7dc49
+'“Anladım,” yazdı Cem. Bir dakika sonra: “Saygı duyuyorum.”'
+@@S109acc3
+'Ada bugün okulda ağlamış. Sınıfında bir çocuğun ağabeyi otogardaymış. Yarın okula göndermek istemiyorum.'
+@@S22d59f1
+'Yarın onu ben bırakırım'
+@@Sf002cd8
+'Sabah Ada elini hiç bırakmadı. Okul kapısında “Sen kötüleri yakalarsın, değil mi?” dedi.'
+@@S1d051dd
+'Evde kalsın bir gün'
+@@Sda033f9
+'Okulda biri dedi ki sen teröristleri bırakıyormuşsun. Doğru mu? Ben ona vurdum. Öğretmen seni çağırıyor.'
+@@S0de92d2
+'Okulda biri dedi ki sen herkesi hapse atıyormuşsun. Arkadaşının babasını da. Doğru mu?'
+@@Sbdf2dec
+'Okula git, öğretmenle konuş'
+@@Sae4106a
+'Öğretmen anlayışlıydı. Çıkışta Ada sana “Bazen doğru olan zor oluyor, değil mi?” dedi.'
+@@Se2adb40
+'Akşam Ada\'yla uzun uzun konuş'
+@@S54b7a6e
+'Ada uyumadan önce sordu: “Sen hiç yanlış karar verdin mi?” Uzun süre cevap veremedin.'
+@@S68be588
+'Kulağına: Ilgaz kararından sonra Başkent\'e, Yüksek Mahkeme\'ye tetkik hâkimi olarak çekilebilirsin. Tek şart, kararın “doğru” olması. Gerisini ben hallederim.'
+@@S3038934
+'Düşüneceğim'
+@@S3e12834
+'“Düşün,” dedi Selçuk. “Ama çok düşünme.”'
+@@S4a45e1d
+'Karar dosyaya göre olur'
+@@S003e1b7
+'Selçuk güldü. “Hep böyleydin zaten.” Telefonu kapattı. Sesi artık gülmüyordu.'
+@@S6479eff
+'Dosyayı okudunuz, değil mi Sayın Başkan? Biz de sizin dosyanızı okuduk. Ada\'nın okulu ne güzel bir okul.'
+@@S81842f1
+'Ailemi karıştırma'
+@@Sc0fafec
+'Bizim Çocuk'
+@@Sffe96e9
+'Taksirle öldürme ve olay yerini terk · CK 85'
+@@Sf3d8a07
+'Onur Karahan, 26 · Cevdet Karahan\'ın yeğeni'
+@@S5e7ec3c
+'Sanığın aracı gece 03.00\'te bir kuryeye çarptı; kurye öldü. Sanık durmadan kaçtı.'
+@@S8fd9918
+'Araç ertesi gün bir oto yıkamacıda bulundu. Kamera, plaka ve boya izi eşleşiyor.'
+@@Se9dc97e
+'Dosyanın kapağında el yazısıyla tek kelime: “Beraat.”'
+@@S010d6ce
+'Talimat böyle'
+@@S0f76fc8
+'İstinaf bozdu ama dosya çoktan “kayboldu.” Kasana 40 bin girdi. Kuryenin annesi adliye merdivenlerinde bekliyordu.'
+@@S6c6a7c8
+'Delil açık'
+@@Se34f4b4
+'Karar yerinde. Necmi\'nin telefonu o akşam üç kez çaldı. Açmadın.'
+@@Sb41b7c1
+'Gece Haberi'
+@@Sd135488
+'Tutuklama talebi · terör örgütü propagandası'
+@@S3a548db
+`${(G && G.flags.belgelerV === 'mahk') ? 'Sena Ateş, 33, muhabir' : 'Cem Arslan, 38, Şehir Postası muhabiri'}`
+@@Sf93bcdc
+'Sena Ateş, 33, muhabir'
+@@Se6a63c9
+'Gazeteci, Lale\'nin defterine dair bir haber hazırlarken gözaltına alındı.'
+@@Sccc506c
+'Dosyada “propaganda” olarak gösterilen tek şey, otogar saldırısını eleştiren bir köşe yazısı.'
+@@S0db7701
+'Necmi\'nin mesajı sabah geldi: “Tutuklanacak. Yoksa defter senin adınla yayımlanır.”'
+@@Sc0e3e51
+'Savcı: “Kaçma şüphesi vardır. Tutuklanmasını talep ederim.”'
+@@Sff6c04d
+'Gazeteci cezaevine gönderildi. Haber hiç çıkmadı. Kasana 60 bin girdi.'
+@@S0c04024
+'Delil yok'
+@@S384496b
+'Gazeteci serbest. Necmi\'den tek kelime: “Peki.”'
+@@Sc01797d
+'İşaretli dosya'
+@@Sd94adf1
+'Bugün ikinci dosya bizim çocuk. Beraat.'
+@@S011cbdf
+'Gece haberi'
+@@S1f55a4a
+'Bugün bir gazeteci gelecek. Tutuklanacak.'
+@@S248d954
+'Defter'
+@@Sdfedcda
+'Lale\'ye operasyon: Defter ele geçirildi'
+@@S39117ac
+'Necmi Turan\'ın kasasından çıkan defterde hâkim, savcı ve emniyet müdürlerinin isimleri var.'
+@@S693a223
+'Operasyonu, Kurul\'un da bilgisi dışında, Başkent\'ten gelen bir savcı yönetti.\nDefterde 4. Ceza Mahkemesi\'nin başkanına ait olduğu belirtilen ödemeler de yer alıyor.'
+@@S0da3fa6
+`Defterde adınız var, Sayın Başkan. ${good ? 'Ama bazı talimatları uygulamadığınız da defterde yazıyor; Necmi öfkeyle not düşmüş.' : 'Talimatların hepsini uygulamışsınız. Necmi titiz bir adammış.'} Şimdi bir seçim yapacaksınız.`
+@@Sd5cb908
+'Ama bazı talimatları uygulamadığınız da defterde yazıyor; Necmi öfkeyle not düşmüş.'
+@@S23409be
+'Talimatların hepsini uygulamışsınız. Necmi titiz bir adammış.'
+@@Sd4112fa
+'İtirafçı ol, her şeyi anlat'
+@@S7205fe6
+'Bu gece ülkeden çık'
+@@S2ca509c
+'Sus, suçu üstlen'
+@@Seb671c3
+'Başkanım, sustunuz, biliyorum. Ama elimde hâlâ Bulut\'un kaydı var. Kardeşim için değil artık; sizin için. Birlikte savcılığa gidelim mi?'
+@@S82d9431
+'Defterin bir kopyası bende. Tek başıma yayımlarsam beni ezerler. Bir hâkim yanımda olursa ezemezler. Son kez soruyorum.'
+@@S39eb796
+'Uyuyamıyorsun. Ben de uyuyamıyorum. Ne biliyorsan anlat artık. Ne olursa olsun, yanındayım.'
+@@Sd4f00a4
+'Savcılığa gidelim'
+@@S817d6ab
+'Hayır. Bitti.'
+@@S677bb09
+'Çark çözülüyor'
+@@S9f5359f
+'Bir hâkimin ifadesiyle Lale\'ye operasyon'
+@@S0e4c251
+'Haftalardır sessiz kalan bir hâkimin savcılığa giderek ifade verdiği öğrenildi. Lale\'nin alt katı mühürlendi.\nİddianamenin günler içinde hazırlanması bekleniyor.'
+@@Saca2991
+'Ertesi sabah savcılığın kapısındasın. Elin titremiyor. Buna şaşırıyorsun.'
+@@Sb53d859
+'Kırık Dişli'
+@@Scaafd3c
+'İtirafçı oldun'
+@@S94409da
+'Dört gün boyunca anlattın: talimatları, zarfları, kapandığını sandığın dosyaları. Çark\'ın yarısı senin ifadenle çöktü. Sen de çöktün: ihraç, yargılama, ve her duruşmada salonda oturan bir kurye annesi.'
+@@S1b45913
+'İtirafçı oldun; dinlemediğin talimatlar seni kurtardı'
+@@S5d7f0b3
+'Defterdeki öfkeli notlar senin lehine işledi: Çark\'ın her emrini yerine getirmemiştin. İfaden Çark\'ı çökertti; cezan ertelendi. Cübbeni geri vermedin. Ama Ada\'ya bir gün her şeyi anlatabileceksin.'
+@@S64b1894
+'Kaçak'
+@@S66a1897
+'Gece yarısı uçağı'
+@@Sabc98de
+'Pasaportunu, biraz nakit ve Ada\'nın bir çizimini aldın. Deniz gelmedi. Şimdi adını bilmediğin bir şehirde, adını değiştirmiş biri olarak yaşıyorsun. Bazen Boğazkent haberlerini açıyorsun. Çark yeni bir hâkim bulmuş.'
+@@S8455e23
+'Sadık Dişli'
+@@S489e7b8
+'Suçu üstlendin'
+@@S568fe62
+'Kimsenin adını vermedin. On iki yıl aldın. Cezaevinin kapısında bir avukat seni bekliyordu; Murat Tekin. “Ailenizle ilgileniyoruz,” dedi. Bu cümlenin neden bu kadar korkutucu geldiğini hâlâ düşünüyorsun.'

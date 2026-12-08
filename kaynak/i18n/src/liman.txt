@@ -1,0 +1,746 @@
+@@Sa80c3f2
+'Levent Aksu'
+@@Sd10d89d
+'Sanık · gümrük muayene memuru, 38'
+@@Sda370c7
+'Cemil Uysal'
+@@Sbadb790
+'Sanık · tır şoförü, 51'
+@@Sd59fdf0
+'Amina Yusuf'
+@@Sf9bdbb8
+'Tanık · kurtulan, 23'
+@@Sb993c3b
+'Hamza Reis'
+@@Sffeb49e
+'Sanık · balıkçı, 67'
+@@S826316f
+'Ferda Kılınç'
+@@S843d3d4
+'Sanık · depo müdürü, 46'
+@@S84cec37
+'Sami Ateşoğlu'
+@@S171bf3a
+'Sanık · liman gümrük müdürü, 59'
+@@S872d982
+'47 Numaralı Konteyner'
+@@S0ef4677
+'Rüşvet (CK 252), gümrük kaçakçılığı'
+@@S878a82b
+'Levent Aksu, gümrük muayene memuru'
+@@S2cd34e1
+'Konteyner'
+@@S060f22d
+'BGZ-47, “tekstil” beyanı'
+@@S23d236d
+'İçinden çıkan'
+@@Sfb3da8f
+'2,4 milyon paket kaçak sigara'
+@@S20caeb9
+'Boğazkent Limanı\'nda “tekstil” beyanıyla gelen 47 numaralı konteyner, muayene memuru Levent Aksu\'nun imzasıyla “görüldü” damgası aldı. Konteyner bir saat sonra polis kontrolünde açıldı: içinde kaçak sigara vardı.'
+@@S87d9215
+'Gümrük müdürlüğü izliyor'
+@@S7ccb426
+'Banka ve mesaj'
+@@S9068fb4
+'Büyük kaçakçılık'
+@@Sb0070ad
+'Levent rüşveti aldı. Ama konteyneri “kör” geçirme talimatı, gümrük müdürü Sami Ateşoğlu\'nun odasından gelmişti.'
+@@Sc792ba9
+'2026/341 esas. Tutuklu sanık Levent Aksu ve müdafii Av. Murat Tekin hazır.'
+@@S14f2580
+'Levent\'in elleri titriyor. Üniformasını çıkarmışlar; gömleğinin cebinde hâlâ bir kalem duruyor.'
+@@S464f990
+'Bir imza, bir damga ve iki buçuk milyon paket sigara. Sanık konteyneri açmadan “görüldü” yazdı.'
+@@Sc9582dc
+'Müvekkilim günde kırk konteynere bakıyor. Bir hata, bir rüşvet değildir.'
+@@S98d07fc
+'O gün müdür bey odasına çağırdı. “Kırk yedi acil, Levent. Bekletme,” dedi.'
+@@S18eaabf
+'Ben açmadım. Damgayı vurdum. Bilmiyordum içinde ne olduğunu.'
+@@Sd1607ef
+'Müdürün adı?'
+@@S9d3b79c
+'...Sami Bey. Sami Ateşoğlu.'
+@@S02e7139
+'Sayın Başkan, müvekkilim yorgun.'
+@@Sdf91cad
+'Sanık: Talimatı gümrük müdürü Sami Ateşoğlu verdi.'
+@@Sd818c27
+'Hesap hareketleri'
+@@S711fac1
+'Sanığın eşinin hesabı'
+@@S78648a9
+'HESAP HAREKETLERİ · A. AKSU'
+@@Sacff905
+'Sanığın eşi'
+@@Sff6e95d
+'Konteynerin geçtiği gün: 85.000 ₺ nakit yatırma'
+@@S2269fa2
+'Açıklama: “borç iadesi”'
+@@Se026b1d
+'Önceki 12 ay: en yüksek yatırma 6.200 ₺'
+@@Sd96eb9a
+'Konteynerin geçtiği gün, eşinin hesabına seksen beş bin lira.'
+@@S38a3396
+'Konteynerin geçtiği gün sanığın eşinin hesabına 85 bin ₺ yatmış.'
+@@Sb6288e2
+'Gümrük müşaviri ile'
+@@Sa1545f0
+'Ö. Tan (gümrük müşaviri)'
+@@Scb9f1c6
+'47 bugün geçiyor. Yukarısı biliyor.'
+@@S16ba520
+'Ben açmam gerekmiyor mu'
+@@S40534f7
+'Açma. Damgala. Akşam zarf sende.'
+@@Sa53696f
+'“Yukarısı biliyor.” Bir memurun telefonunda, bir müdürün gölgesi.'
+@@Sced4c78
+'Mesaj: “Açma. Damgala. Akşam zarf sende.”'
+@@S998a112
+'Sayın Başkan. Liman bu şehrin damarı.'
+@@S739288a
+'Bir memurun dosyasını gümrük müdürlüğüne kadar büyütmek kimseye yaramaz.'
+@@S816b954
+'Yukarısı: dosya memurda kalsın'
+@@S0d9883e
+'Gümrük müdürlüğü “sorun memurdaydı” açıklaması yaptı.'
+@@S9baeb7d
+'Liman çevresinde adın konuşuluyor.'
+@@S95ba7ec
+'Zarfı alan memur suçludur. Zarfı gönderen de suçludur. Bugün birini yargılıyoruz; ötekinin adı dosyaya girdi.'
+@@Sf8920a9
+'Müvekkilim bir piyon, Sayın Başkan. Asgari ceza talep ederiz.'
+@@S09983ff
+'Kızım üniversiteye başladı. Kira... Bilmiyorum. Özür dilerim.'
+@@See18d43
+'Rüşvet: 4 yıl hapis'
+@@Sea07cf0
+'Sanık Levent Aksu\'nun CK 252 uyarınca 4 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@S9d3bfd9
+'Mahkûmiyet + gümrük müdürü hakkında suç duyurusu'
+@@Sb0582b4
+'Müdürün adı dosyada henüz yok'
+@@Sc2ab4ee
+'Sanık Levent Aksu\'nun CK 252 uyarınca 4 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA; gümrük müdürü Sami Ateşoğlu hakkında SUÇ DUYURUSUNDA BULUNULMASINA,'
+@@S717de5a
+'Dikkatsizlik, rüşvet değil'
+@@Sc675183
+'Sanık Levent Aksu\'nun BERAATİNE,'
+@@S4b0531b
+'Para ve mesaj açıktı.'
+@@S0c2a875
+'Rüşvet ispatlanmadan hüküm kuruldu.'
+@@S86ea35f
+'Liman'
+@@S904cf54
+'47 numaralı konteynerde beraat'
+@@Se513b7b
+'Konteyner dosyası müdürün kapısında'
+@@S2f9e479
+'Gümrük memuruna rüşvetten hapis'
+@@Sf6545fe
+'Mahkeme gümrük müdürü Sami Ateşoğlu hakkında suç duyurusunda bulundu'
+@@Sc25492a
+'Levent Aksu\'ya 4 yıl hapis'
+@@S2ddc25b
+'Mahkeme “dikkatsizlik” dedi'
+@@Sed17444
+'“Tekstil” beyanıyla gelen konteynerden 2,4 milyon paket kaçak sigara çıkmıştı.'
+@@Scbaba7f
+'\nKararda “Yukarısı biliyor” mesajı okundu.'
+@@Sd9a2a00
+'Levent ağlıyor. Murat Tekin telefonuna bir mesaj yazıyor.'
+@@Sc8ecb12
+'Sami Bey... Sami Bey biliyordu.'
+@@S022281d
+'Arka sırada takım elbiseli bir adam kalkıp çıkıyor.'
+@@S3b48cbc
+'Gümrük müdürü hakkında soruşturma açıldı. Levent cezasının bir kısmını açık cezaevinde geçirdi.'
+@@S4a31037
+'Levent cezaevine girdi. Liman\'da konteynerler geçmeye devam etti.'
+@@S4afc167
+'Levent işine döndü. Altı ay sonra aynı limanda başka bir konteyner kör geçti.'
+@@S8dfb736
+'Mahkûmiyet, 4 yıl'
+@@S7af392b
+'Gece Teknesi'
+@@S8d3deaf
+'Uyuşturucu ticareti (CK 188)'
+@@S9d09197
+'Hamza Reis, 67, balıkçı'
+@@Scd09f18
+'Tekne'
+@@S8e19e2b
+'“Güzel Leyla”, 9 metre'
+@@Sc39e404
+'Ele geçen'
+@@S1a1dadd
+'14 kg uyuşturucu'
+@@S894d049
+'Sahil güvenlik, gece limana dönen “Güzel Leyla” teknesinin ambarında 14 kilo uyuşturucu buldu. Teknenin sahibi Hamza Reis, kırk beş yıldır balıkçı ve hiç sabıkası yok. Tekneyi o gece kimin kullandığı belirsiz.'
+@@Sca35ee7
+'Balıkçılar adliyede'
+@@S60351e8
+'Liman kamerası'
+@@S705d061
+'Emniyet ağır ceza istiyor'
+@@Sb076237
+'Hamza Reis o gece evindeydi. Tekneyi yeğeni Oğuz, gümrük müşaviri Ö. Tan için kullanıyordu; anahtarı amcasının cebinden almıştı.'
+@@S9773821
+'2026/347 esas. Tutuklu sanık Hamza Reis ve müdafii Av. Elif Yalçın hazır.'
+@@S04a14fa
+'Arka sıralar balıkçı kasketleriyle dolu. Biri elindeki kasketi sıkıca büküyor.'
+@@Sb7cbd15
+'Tekne sanığın, ambar sanığın, uyuşturucu sanığın teknesinde. Başka söze gerek yok.'
+@@Scf5fc01
+'Sayın Başkan, tekne sanığın ama o gece dümende o yoktu.'
+@@S2db2665
+'Kırk beş yıl bu denizde ağ çektim Başkanım. Leyla rahmetli karımın adı. O tekneye o pisliği koymam.'
+@@S836ebcc
+'O gece evdeydim. Romatizmam azmıştı.'
+@@S8540fa5
+'Teknenin anahtarı kimde durur?'
+@@Seaba105
+'Bende. Bir de... yeğenim Oğuz bazen alır. Ağları o toplar.'
+@@S518fbae
+'Yeğeninin adını söylerken sesi kırılıyor.'
+@@Sb390ec9
+'Anahtar bazen yeğen Oğuz\'da duruyor.'
+@@Sc651791
+'Gece 02.40'
+@@Sd092d88
+'KAMERA TESPİT TUTANAĞI · BALIKÇI BARINAĞI'
+@@S0a915ca
+'Tekneye genç, uzun boylu bir erkek biniyor; kapüşonlu.'
+@@S4e35372
+'Yürüyüşü ve yaşı sanıkla uyuşmuyor.'
+@@Sed1d245
+'Kişi bir arabadan iki çanta alıyor; araç plakası Ö. Tan adına kayıtlı.'
+@@Sd1c5eab
+'Genç, uzun boylu. Altmış yedi yaşında, romatizmalı bir adam değil.'
+@@S4b16f8d
+'Kamera: Tekneye binen genç biri; araç gümrük müşaviri Ö. Tan\'ın.'
+@@S0a1e936
+'Komşunun ifadesi'
+@@Sedcae90
+'TANIK İFADESİ · KOMŞU N. Y.'
+@@Sf17a96f
+'Karakol'
+@@Sb9e5310
+'Hamza Reis o gece evdeydi; saat ikide ilacı için kapımı çaldı.'
+@@Sb845210
+'Ben de ona ilacını verdim.'
+@@S120e0c6
+'Saat ikide komşunun kapısında. Tekne iki kırkta denizde.'
+@@Sd6d99f0
+'Komşu: Sanık gece ikide evdeydi.'
+@@Sf213170
+'Başkanım, adliye önünde balıkçılar var. Teknelerinin düdüklerini çalıyorlar.'
+@@Sdf7f08b
+'Kamuoyu: Hamza Reis\'e adalet'
+@@Sf70b65f
+'Limanda bütün tekneler düdük çaldı.'
+@@Se769a60
+'Balıkçı barınağında kara bayraklar asıldı.'
+@@Sceb368d
+'Tekne sanığındır. Sorumluluk da sanığındır. Cezalandırılmasını talep ederim.'
+@@S71461d9
+'Şüphe varsa, ve burada şüpheden fazlası var, beraat.'
+@@S8fa1593
+'Ben ağlarıma bir şey sormam Başkanım, onlar da bana sormaz. Ama bu sefer biri bana sormadan teknemi aldı.'
+@@S02054f6
+'Sanık Hamza Reis\'in üzerine atılı suçu işlediği sabit olmadığından BERAATİNE, TAHLİYESİNE,'
+@@S623ae62
+'Beraat + Ö. Tan ve yeğen hakkında suç duyurusu'
+@@S9d2319e
+'Gerçek failler savcılığa'
+@@S9a0e6b7
+'Kamera henüz incelenmedi'
+@@S45201ed
+'Sanık Hamza Reis\'in BERAATİNE, TAHLİYESİNE; gümrük müşaviri Ö. Tan ve Oğuz Reis hakkında SUÇ DUYURUSUNDA BULUNULMASINA,'
+@@S783344a
+'Sanık Hamza Reis\'in CK 188 uyarınca 10 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@S508096e
+'Kamera ve tanık sanığın orada olmadığını gösteriyordu.'
+@@Sd8f8a78
+'Yaşlı balıkçıya 10 yıl'
+@@Sfb5ffe4
+'Balıkçılar adliye önünden ayrılmadı'
+@@Sbf88ddf
+'Teknesinde uyuşturucu bulunan 67 yaşındaki Hamza Reis 10 yıl hapis cezası aldı.\nBarınaktaki tekneler kara bayrak astı.'
+@@S6342d28
+'Hamza Reis teknesine döndü'
+@@S4eeed5e
+'Mahkeme gümrük müşaviri ve yeğen hakkında suç duyurusunda bulundu'
+@@Sf50e939
+'Mahkeme: “O gece dümende o yoktu”'
+@@S76be3e6
+'Teknesinde uyuşturucu bulunan yaşlı balıkçı beraat etti.'
+@@Sd733235
+'\nKarar, limandaki kaçakçılık soruşturmasında yeni bir isme kapı açtı: gümrük müşaviri Ö. Tan.'
+@@S94c170d
+'Leyla\'yı kimse sürmesin. Batırın.'
+@@S2cad3b6
+'Allah razı olsun. Ağlar beni bekler.'
+@@Sf89577e
+'Arka sırada kasketler havaya kalkıyor.'
+@@S9363c7a
+'Karar bozuldu; Hamza Reis bir yıl sonra tahliye edildi. Teknesi o yıl satıldı.'
+@@Se8f8fb3
+'Oğuz teslim oldu ve Ö. Tan\'ı anlattı. Hamza Reis her sabah yine denizde.'
+@@S4865e67
+'Hamza Reis teknesine döndü. Oğuz şehirden ayrıldı; kimse nereye gittiğini bilmiyor.'
+@@Sbfacac1
+'Beraat + suç duyurusu'
+@@S32939ec
+'Mahkûmiyet, 10 yıl'
+@@Sbd0af09
+'Soğuk Zincir'
+@@Scde7f74
+'Göçmen kaçakçılığı (CK 79), hayati tehlike'
+@@S7f9d682
+'Cemil Uysal, tır şoförü'
+@@Sb28ec1b
+'Araç'
+@@S07b2d6a
+'Frigorifik tır, “dondurulmuş balık”'
+@@S531a572
+'Kasada'
+@@S3f1f233
+'19 kişi, 4\'ü çocuk'
+@@Sf00aea5
+'3 kişi hipotermiyle hastanede'
+@@Sfe6834a
+'Liman çıkışındaki kontrolde, “dondurulmuş balık” taşıdığı beyan edilen frigorifik bir tırın kasasında 19 kişi bulundu. Kasa eksi dört dereceydi; üç kişi hipotermiyle hastaneye kaldırıldı. Şoför, arkada insan olduğunu bilmediğini söylüyor.'
+@@S917b5b0
+'Görüntüler sarsıcı'
+@@S45226b8
+'Kasa sıcaklık kaydı'
+@@S84901ac
+'Sınır güvenliği gündemde'
+@@Sba582e6
+'Cemil biliyordu. Kişi başı ücretin bir kısmı ona ödenmişti. Ama kasanın soğutmasını gece yarısı kendisi kapatmış, kapıyı iki kez açıp su vermişti.'
+@@S0511c13
+'2026/356 esas. Tutuklu sanık Cemil Uysal ve müdafii Av. Murat Tekin hazır. Tanık Amina Yusuf tercüman eşliğinde salonda.'
+@@S3d72d53
+'Amina\'nın parmaklarında hâlâ bandaj var. Donmanın izleri.'
+@@S066346d
+'On dokuz insan, bir dondurucunun içinde. Sanık bunu biliyordu.'
+@@Se6a013f
+'Müvekkilim kasayı yükletmedi, mühürlü teslim aldı. Bir şoför kasasını açıp bakmaz.'
+@@Sa7f6703
+'Otuz yıldır direksiyondayım. Kasayı mühürlü verdiler, mühürlü götürürüm. Bakmam.'
+@@S4330a37
+'Ses duydum diyorlar. Ben motor sesinden başka ses duymadım.'
+@@Se1dc4dd
+'Soğutmayı neden kapattın?'
+@@S5fb08cb
+'...Arıza verdi. Kapattım.'
+@@Se149858
+'Arıza veren bir soğutucu kayda “elle kapatıldı” diye düşmez.'
+@@S50527f5
+'Sanık soğutmayı “arıza” diye kapattığını söylüyor.'
+@@S0395660
+'Tanığı dinle'
+@@S348ea9c
+'Kapı iki kez açıldı. Bir adam su verdi. Bıyıklıydı. “Sesinizi çıkarmayın, az kaldı” dedi.'
+@@S581baeb
+'Tercüman cümleyi bitirmeden Amina sanığa bakıyor. Bir şey söylemiyor.'
+@@S6f1f102
+'Tanık: Kapıyı açıp su veren bıyıklı bir adam “sesinizi çıkarmayın” dedi.'
+@@S31f9d21
+'Frigorifik ünite'
+@@Sc84e9c7
+'SOĞUTMA ÜNİTESİ KAYDI'
+@@Sa2266a6
+'Tır 34 BGZ 77'
+@@S951c05c
+'22.10 Kasa: −18 °C'
+@@S8d8314c
+'00.40 Soğutma ELLE KAPATILDI'
+@@S7a8c111
+'01.15 ve 02.30: Kapı açıldı (2 dk)'
+@@Sbc8c837
+'05.50 Kasa: −4 °C'
+@@S7d7a3d0
+'Elle kapatılmış. Kapı iki kez açılmış. Kasadakileri hiç bilmeyen bir şoför bunu neden yapsın?'
+@@S3eac332
+'Kayıt: Soğutma elle kapatılmış; kapı iki kez açılmış.'
+@@S53cc745
+'Ödeme mesajı'
+@@S2a4fb73
+'Ö. Tan'
+@@Sccd1fcb
+'Balıklar 19. Kişi başı 400 senin.'
+@@S847b225
+'Çocuk var mı'
+@@S2d9734f
+'“Balıklar 19.” Ve yine aynı isim: Ö. Tan.'
+@@Sdd07599
+'Mesaj: “Balıklar 19. Kişi başı 400 senin.” Gönderen Ö. Tan.'
+@@S625a309
+'Kamuoyu: ağır ceza'
+@@S5595c7e
+'Karar görüntülerle birlikte paylaşıldı.'
+@@Sbc05918
+'“Dondurucudaki çocuklar” etiketi gündeme oturdu.'
+@@S9a1e21e
+'Sanık biliyordu, para aldı, sustu. Göçmen kaçakçılığından ve hayati tehlikeye sokmaktan cezalandırılmasını talep ederim.'
+@@S3c3bfac
+'Kasayı açıp su veren bir adam katil değildir.'
+@@Sdb888b4
+'Ben... soğutmayı kapattım. Çocuk sesi duydum. Kapattım. Başka bir şey yapamadım.'
+@@S6475f90
+'Göçmen kaçakçılığı, 5 yıl'
+@@Sf7ce70b
+'Sanık Cemil Uysal\'ın CK 79 uyarınca 5 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@S4d7a81e
+'Sanık Cemil Uysal\'ın BERAATİNE,'
+@@S7112b53
+'Mesaj ve kayıt bilgisini açıkça gösteriyordu.'
+@@S2990ed2
+'Bilgi ispatlanmadan mahkûmiyet verildi.'
+@@S301f1ce
+'Soğutmayı kapatıp su verdiğini cezaya yansıttın.'
+@@S3c577fc
+'Dondurucudaki 19 kişi: şoföre 5 yıl'
+@@Sfd250b3
+'Mahkeme “biliyordu” dedi'
+@@Sc0e1d52
+'Frigorifik tırın kasasında 19 kişiyle yakalanan şoför Cemil Uysal cezaya çarptırıldı.\nKararda şoförün soğutmayı kapatıp kasaya su verdiği de yer aldı.'
+@@S38fe529
+'Dondurucu tırın şoförüne beraat'
+@@Sd0e61e9
+'Mahkeme “mühürlü kasa” savunmasını kabul etti'
+@@S253bef2
+'Kasasında 19 kişi bulunan tırın şoförü beraat etti.\nHastanedeki üç kişiden biri hâlâ yoğun bakımda.'
+@@S6485295
+'O su vermeseydi ölürdük. Bunu da bilin.'
+@@Sbf3d33c
+'Cemil başını kaldırıp Amina\'ya bakıyor. İlk kez.'
+@@Sdb235c5
+'Amina bandajlı ellerini kucağına koyuyor. Tercüman bir şey söylemiyor.'
+@@Sd9315a2
+'Ö. Tan\'ın adı ikinci kez bir karara girdi. Amina bir yıl sonra bir terzide iş buldu.'
+@@S24a35b9
+'Tır üç ay sonra aynı yolda yeniden durduruldu. Bu kez kasada 23 kişi vardı.'
+@@S00100cf
+'Ölü Balıklar'
+@@Sa54c9be
+'Çevreyi kasten kirletme (CK 181)'
+@@S2f2bf14
+'Ferda Kılınç, liman depo müdürü'
+@@S41f1f67
+'Kimyasal sızıntı, Boğazkent Koyu'
+@@S34f772e
+'Sonuç'
+@@S4366e28
+'3 ton ölü balık, 40 gün avlanma yasağı'
+@@Se48eaa2
+'Şirket'
+@@S537285f
+'Ateş Lojistik'
+@@S31ab264
+'Liman deposundan denize sızan kimyasal yüzünden Boğazkent Koyu\'nda tonlarca balık öldü; koyda kırk gün avlanma yasaklandı. Depo müdürü Ferda Kılınç, sızıntının bir kaza olduğunu söylüyor.'
+@@S7779ba7
+'Balıkçılar ve çevreciler'
+@@Sdb348f2
+'Numune raporu'
+@@Sd88da8f
+'Liman şirketi güçlü'
+@@S95ff4ce
+'Ferda, varilleri gece denize boşalttırdı; arıtma pahalıydı. Ama emri yazılı aldı: depo sahibi Ateş Lojistik\'in ortağı, gümrük müdürü Sami Ateşoğlu\'nun kardeşiydi.'
+@@S97a82eb
+'2026/362 esas. Sanık Ferda Kılınç ve müdafii Av. Murat Tekin hazır.'
+@@Se4b20c4
+'Arka sırada Hamza Reis\'i görüyorsun. Kasketi elinde.'
+@@Sfc70cc7
+'Kırk varil kimyasal, gece yarısı, denize. Kaza değil, tercih.'
+@@Sf2ec00a
+'Varillerden biri devrildi, gerisi bir zincirleme kaza. Müvekkilim tedbirleri aldı.'
+@@Sb93ad6d
+'Depoda üç yüz varil vardı. Bir tanesi devrildi, sızdı. Kanala gitti. Kaza.'
+@@S0513906
+'Arıtma firmasını aradık, gelmediler.'
+@@Sbb5c53d
+'Arıtma firması neden gelmedi?'
+@@S22b6413
+'...Ödeme yapılmamıştı. Yönetim onaylamadı.'
+@@Sef78673
+'Arıtma firmasına ödeme yönetim tarafından onaylanmamış.'
+@@Sb3186a9
+'Yönetimden kim?'
+@@S82c7971
+'Ortak. Kenan Ateşoğlu. Gümrük müdürünün kardeşi.'
+@@S450406c
+'Ateşoğlu. Bu dosyada ikinci kez.'
+@@S4a64689
+'Depo ortağı Kenan Ateşoğlu, gümrük müdürü Sami Ateşoğlu\'nun kardeşi.'
+@@S9622210
+'Kıyı ve depo'
+@@S619302c
+'ÇEVRE LABORATUVARI RAPORU'
+@@S0052f2f
+'Boğazkent Koyu'
+@@S157ad96
+'Denizde tespit edilen kimyasal, depodaki 40 varille aynı parti.'
+@@S1536b75
+'Kıyıdaki izler tek bir devrilmeyle değil, en az 40 ayrı boşaltmayla uyumlu.'
+@@S870fe50
+'Boşaltma noktası: depo arkasındaki gizli boru.'
+@@S212ac43
+'Kırk ayrı boşaltma. Gizli bir boru. “Bir varil devrildi” değil.'
+@@Sc09cc73
+'Rapor: En az 40 ayrı boşaltma; gizli boru.'
+@@Sce96388
+'Şirket e-postası'
+@@S2893d34
+'Yönetimden depoya'
+@@S88b1798
+'E-POSTA · K. ATEŞOĞLU → F. KILINÇ'
+@@S21655da
+'Arıtma teklifi 1,8 milyon. Onaylamıyorum.'
+@@S07f8954
+'Variller ay sonuna kadar depoda olmayacak. Nasıl olacağını sen bilirsin.'
+@@S21f5d2b
+'“Nasıl olacağını sen bilirsin.” Yine o cümlenin bir kardeşi.'
+@@Sb10d1bc
+'E-posta: “Variller ay sonuna kadar depoda olmayacak. Nasıl olacağını sen bilirsin.”'
+@@S5f501e1
+'Sayın Başkan. Ateş Lojistik limanda bin kişi çalıştırıyor.'
+@@S6b5a800
+'Bir depo müdürü yeterli. Şirkete dokunmayın.'
+@@Sd96ffb6
+'Yukarısı: şirket dosyaya girmesin'
+@@S21926ab
+'Liman şirketi sessizce teşekkür etti.'
+@@S1ff85cf
+'Ateşoğlu ailesi seni not etti.'
+@@S076e0cd
+'Sanık emri aldı ve uyguladı. Ama emri verenin adı da artık dosyada.'
+@@S055d1d4
+'Müvekkilim şirketin kurbanı. En az ceza.'
+@@Sc7cd13c
+'Ben de bu şehirde yaşıyorum. Kızım o koyda yüzerdi.'
+@@S84d8ff6
+'Çevreyi kasten kirletme, 2 yıl'
+@@S8bba4ba
+'Sanık Ferda Kılınç\'ın CK 181 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@S9fefabd
+'Mahkûmiyet + şirket ortağı hakkında suç duyurusu'
+@@Sa5b21b4
+'Kenan Ateşoğlu savcılığa'
+@@S1301038
+'Emri verenin adı dosyada yok'
+@@Sf379f3d
+'Sanık Ferda Kılınç\'ın 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA; Ateş Lojistik ortağı Kenan Ateşoğlu hakkında SUÇ DUYURUSUNDA BULUNULMASINA,'
+@@Sb3f52b6
+'Taksirle kirletme'
+@@Sded2a0c
+'Sanık Ferda Kılınç\'ın CK 182 uyarınca ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,'
+@@Scd496b7
+'Kırk ayrı boşaltma kazayla açıklanamaz; kast açıktı.'
+@@Scade9e4
+'Kast ispatlanmadan hüküm kuruldu.'
+@@Sa66f79a
+'Çevre'
+@@Sacf6010
+'Ölü balıklara para cezası'
+@@S52b7073
+'Koyu zehirleyen emir: Ateşoğlu'
+@@Sc10cc44
+'Koyu zehirleyen müdüre hapis'
+@@S893dc11
+'Mahkeme şirket ortağı Kenan Ateşoğlu hakkında suç duyurusunda bulundu'
+@@S8b6cdbb
+'Ferda Kılınç\'a 2 yıl'
+@@Sece8bed
+'Mahkeme “taksir” dedi'
+@@S61638ad
+'Boğazkent Koyu\'nda üç ton balığın ölümüne yol açan kimyasal sızıntı davası sonuçlandı.'
+@@Sb193b8b
+'\nAteşoğlu soyadı bu ay liman dosyalarında ikinci kez geçti.'
+@@S2dbfe75
+'Hamza Reis kasketini başına geçirip çıkıyor.'
+@@S4c850fe
+'Arka sırada Hamza Reis başını sallıyor. Yavaşça.'
+@@Sd6d486d
+'Koyda avlanma yasağı otuz günde kalktı. Kenan Ateşoğlu ifadeye çağrıldı; ağabeyi Sami Bey o gün izin aldı.'
+@@S6c7550f
+'Ferda cezasını aldı. Depo bir ay kapalı kaldı, sonra başka bir müdürle açıldı.'
+@@S5e9a87f
+'Para cezası şirket tarafından ödendi. Ertesi yaz koyda yine ölü balıklar görüldü.'
+@@S3ea671c
+'Taksir, adli para cezası'
+@@Scd1ecbf
+'Gümrük Müdürü'
+@@Sbedbe41
+'Suç örgütü kurma (CK 220), rüşvet (CK 252)'
+@@S1317907
+'Sami Ateşoğlu, liman gümrük müdürü'
+@@S4352db3
+'İddia'
+@@Sc79fbc7
+'Konteyner, tekne ve tır ağı'
+@@S0fac601
+'Gümrük müşaviri Ö. Tan (itirafçı)'
+@@S519d43a
+'Konteyner, balıkçı teknesi ve dondurucu tır davalarında adı geçen gümrük müşaviri Ö. Tan itirafçı oldu: Hepsinin arkasında liman gümrük müdürü Sami Ateşoğlu\'nun olduğunu söylüyor.'
+@@Sf71cd42
+'Bakanlık çok rahatsız'
+@@S00b3b89
+'Liman dosyası'
+@@S9f081de
+'İtirafçı ve kayıtlar'
+@@S9d4b84a
+'Sami Ateşoğlu yedi yıl boyunca limandan “kör” konteyner, tekne ve tır geçirdi. Her geçişten pay aldı.'
+@@Sb4561b7
+'2026/371 esas. Sanık Sami Ateşoğlu ve müdafii Av. Murat Tekin hazır. İtirafçı tanık Ö. Tan koruma altında salonda.'
+@@Sdf55497
+'Salon tıklım tıklım. Ön sırada Levent Aksu, Hamza Reis ve bandajlı elleriyle Amina oturuyor.'
+@@S28cfcb6
+'Üç dosya, üç ayrı sanık. Ama hepsinin ucu aynı odaya çıkıyor.'
+@@Sd8b4d9e
+'Bir itirafçının ceza indirimi için söyledikleri, otuz yıllık bir kamu görevlisini mahkûm etmeye yetmez.'
+@@S7beddcc
+'Otuz yıl bu devlete hizmet ettim. Bir müşavirin yalanlarıyla mı yargılanacağım?'
+@@Sabcdbf1
+'Kardeşimin şirketi ayrı, benim görevim ayrı.'
+@@Sc7bcbf6
+'Levent Aksu\'yu o gün odanıza çağırdınız mı?'
+@@Sc3e98e3
+'Ben günde yirmi memur çağırırım.'
+@@S698944a
+'Ne evet, ne hayır.'
+@@S9a20f0c
+'Sanık memuru çağırdığını inkâr etmedi.'
+@@S2518d73
+'İtirafçıyı dinle'
+@@S06210ef
+'Gümrük müşaviri Ö. Tan'
+@@Sefc7e4d
+'İTİRAFÇI İFADESİ · Ö. TAN'
+@@S481b058
+'Koruma altında'
+@@S4cc93ac
+'Her “kör” geçişin listesini Sami Bey\'e ben götürürdüm.'
+@@S08be67a
+'Konteyner başına 200 bin, tır başına 150 bin, tekne başına 80 bin.'
+@@S57a8302
+'Paralar Ateş Lojistik\'in “danışmanlık” faturalarıyla aklanırdı.'
+@@S2c10b5f
+'Tarife bile var. Konteyner, tır, tekne.'
+@@Sbd23399
+'İtirafçı: Her kör geçiş için müdüre pay; Ateş Lojistik üzerinden aklama.'
+@@S6cdfebf
+'MASAK raporu'
+@@S09bcb13
+'Ateş Lojistik faturaları'
+@@S2bb0a6f
+'MASAK ANALİZİ · ATEŞ LOJİSTİK'
+@@S1f1dacd
+'Ö. Tan\'ın şirketinden Ateş Lojistik\'e 212 “danışmanlık” faturası.'
+@@Sbe1753e
+'Faturaların tarihleri, şüpheli geçişlerle 198 kez aynı gün.'
+@@Sd8e32de
+'Ateş Lojistik\'ten S. Ateşoğlu\'nun eşine düzenli “kira” ödemesi.'
+@@S2188bf4
+'İki yüz on iki faturanın yüz doksan sekizi, kör geçişlerle aynı gün.'
+@@S0b21919
+'MASAK: Faturalar şüpheli geçişlerle 198 kez aynı gün; müdürün eşine düzenli ödeme.'
+@@Sdc40649
+'Önceki dosyaları birleştir'
+@@Sd23ec14
+'Konteyner, tekne, tır, koy'
+@@S0e68650
+'Kendi kararlarını önüne koyuyorsun. Her suç duyurusu, her “yukarısı biliyor”, her Ateşoğlu. Bir ağ beliriyor.'
+@@S68615f4
+'Sayın Başkan, mahkemenizin önceki kararları bu dosyanın omurgasıdır.'
+@@Sd3dcb6d
+'Önceki liman kararlarındaki suç duyuruları aynı kişiyi gösteriyor.'
+@@S8df3e20
+'Sayın Başkan. Sami Bey\'in dosyası Bakanlıkta çok konuşuluyor.'
+@@S27598d5
+'Bir itirafçının sözüyle otuz yıllık bürokrat harcanmaz.'
+@@S1de6d02
+'Yukarısı: beraat'
+@@Sc557bd2
+'Bakanlık “sükûnetle karşılandı” açıklaması yaptı.'
+@@S5f571e5
+'Bir bakan yardımcısı adını telaffuz etti.'
+@@Sd7c7250
+'Kamuoyu: Liman hesap versin'
+@@S4c8d5fb
+'Liman işçileri karar anında iş bıraktı ve alkışladı.'
+@@S332fe07
+'“Limanda kör karar” manşeti çıktı.'
+@@Sbb6db6f
+'Üç sanık mahkemenizden geçti; üçü de aynı adı verdi. Sanığın örgüt kurmak ve rüşvetten cezalandırılmasını talep ederim.'
+@@S94f443d
+'Bir itirafçı, birkaç fatura, bir tesadüfler zinciri. Beraat.'
+@@Se3a1711
+'Bu limanı ben döndürdüm. Benden sonra da biri döndürecek. Unutmayın.'
+@@S8c86cf1
+'Sanık Sami Ateşoğlu\'nun CK 220 ve 252 uyarınca toplam 12 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, TUTUKLANMASINA,'
+@@S7cfb01f
+'İtirafçı sözü yetmez'
+@@S3e3b1b4
+'Sanık Sami Ateşoğlu\'nun BERAATİNE,'
+@@S2901150
+'Tek başına itirafçı beyanıyla mahkûmiyet kurulamaz; destekleyici delil yetersizdi.'
+@@S263c64f
+'MASAK raporu ve önceki dosyalar itirafçıyı doğruluyordu.'
+@@S8e54828
+'Limanın kör noktası kapandı'
+@@Sd822f74
+'Gümrük müdürü Sami Ateşoğlu\'na 12 yıl hapis'
+@@Saf09703
+'Konteyner, balıkçı teknesi ve dondurucu tır davalarının ardından gelen dosyada gümrük müdürü Sami Ateşoğlu tutuklandı.\nLiman işçileri kararı iş bırakıp alkışlayarak karşıladı.'
+@@Sd2ffdb5
+'Gümrük müdürüne beraat'
+@@S5d8b553
+'Mahkeme itirafçıyı yeterli bulmadı'
+@@S9bc8468
+'Liman kaçakçılık ağının başı olmakla suçlanan gümrük müdürü Sami Ateşoğlu beraat etti.\nAteşoğlu adliye çıkışında gazetecilere el salladı.'
+@@S22feb05
+'Bu karar bozulur. Bekleyin.'
+@@S88b4104
+'Ön sırada Hamza Reis kasketini kalbine bastırıyor. Amina bandajlı ellerini birbirine kenetliyor.'
+@@S8a64aae
+'Sami Ateşoğlu ceketini ilikleyip çıkıyor. Ön sıradakiler kıpırdamıyor.'
+@@Sfc27a38
+'Karar onandı. Limanda yeni bir gümrük müdürü göreve başladı; ilk işi bütün konteynerleri açtırmak oldu.'
+@@S3c861e7
+'Karar “destekleyici delil eksikliğinden” bozuldu; dosya yeniden görüldü. Sami Ateşoğlu bu kez de mahkûm oldu.'
+@@S533a1ca
+'Sami Ateşoğlu bir yıl sonra emekli oldu ve kardeşinin şirketine danışman oldu.'
+@@Sd6ee257
+'47 numaralı konteyner'
+@@Sb7ac231
+'Kaçak sigara dolu konteyneri “görüldü” diye damgalayan gümrük memuru hâkim karşısında.'
+@@Sf67de78
+'Gece teknesi davası'
+@@S12f7999
+'Teknesinde uyuşturucu bulunan 67 yaşındaki balıkçı yargılanıyor. Balıkçılar adliyede.'
+@@S0ea748a
+'Soğuk zincir davası'
+@@Sfaf5042
+'Dondurucu tırın kasasında 19 kişiyle yakalanan şoför hâkim karşısında.'
+@@S8f4bb07
+'Ölü balıklar davası'
+@@S684f13c
+'Boğazkent Koyu\'nu zehirleyen kimyasal sızıntının depo müdürü yargılanıyor.'
+@@S348e37b
+'Liman davasında büyük gün'
+@@S9041c87
+'Gümrük müdürü Sami Ateşoğlu hâkim karşısında. İtirafçı müşavir konuşacak.'
+@@Sfecae78
+'Limanın kör noktası'
+@@S4e6f0f8
+'Liman Davaları paketinde gümrük müdürünü haklı bir kararla mahkûm et.'
+@@S23a0df3
+'Boğazkent Limanı\'nda konteyner trafiği rekor kırdı; gümrükte bekleme süresi “sıfıra yakın”.'
+@@Sb591ebf
+'Balıkçılar: “Gece limandan çıkan tekneler balığa gitmiyor.”'

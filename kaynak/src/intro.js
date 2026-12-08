@@ -7,9 +7,23 @@ function splashEmblem() {
   <path class="f" d="M26 84H58Q56 97 42 97Q28 97 26 84ZM102 84H134Q132 97 118 97Q104 97 102 84Z"/><circle class="f" cx="80" cy="31" r="4.5"/>
   <polygon class="f" points="${star8(80, 80, 6, 3)}" style="opacity:0"/></svg>`;
 }
+/* ---------- dil: TR ana sürüm, EN alt klasörde ---------- */
+const LANG = document.documentElement.lang === 'en' ? 'en' : 'tr';
+function langURL(l) { return l === LANG ? null : (LANG === 'tr' ? 'en/index.html' : '../index.html'); }
+function setLang(l) { store.set('hk_lang', l); const u = langURL(l); if (u) location.href = u + location.search; }
+function langBoot() {
+  if (AUTO) return false;
+  let want = store.get('hk_lang');
+  if (!want) { want = /^tr/i.test(navigator.language || 'tr') ? 'tr' : 'en'; store.set('hk_lang', want); }
+  if (want !== LANG && langURL(want)) { location.replace(langURL(want) + location.search); return true; }
+  return false;
+}
+const langSwitch = () => `<div class="lang-sw" role="group" aria-label="Dil / Language"><button data-l="tr" class="${LANG === 'tr' ? 'on' : ''}">TR</button><button data-l="en" class="${LANG === 'en' ? 'on' : ''}">EN</button></div>`;
+function bindLang(d) { d.querySelectorAll('.lang-sw [data-l]').forEach(b => b.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); setLang(b.dataset.l); })); }
+
 async function splash() {
   if (AUTO) return;
-  const d = overlay(`<div class="spl" role="dialog" aria-label="Hüküm"><div class="spl-glow"></div>${splashEmblem()}<h1 class="spl-logo" data-t="HÜKÜM">${[...'HÜKÜM'].map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</h1><p class="spl-sub">BİR HÂKİMİN OTUZ GÜNÜ</p><div class="spl-bar"><i></i></div><p class="spl-tap">Başlamak için dokun</p><p class="spl-ver">Kurgudur · Sürüm 3</p></div>`, 'ov-spl');
+  const d = overlay(`<div class="spl" role="dialog" aria-label="Hüküm"><div class="spl-glow"></div>${splashEmblem()}<h1 class="spl-logo" data-t="HÜKÜM">${[...'HÜKÜM'].map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</h1><p class="spl-sub">BİR HÂKİMİN OTUZ GÜNÜ</p><div class="spl-bar"><i></i></div><p class="spl-tap">Başlamak için dokun</p><p class="spl-ver">Kurgudur · Sürüm 3</p>${langSwitch()}</div>`, 'ov-spl'); bindLang(d);
   const t0 = performance.now();
   try { await Promise.race([document.fonts.ready, sleep(2600)]); } catch (e) {}
   await sleep(Math.max(0, 2700 - (performance.now() - t0)));

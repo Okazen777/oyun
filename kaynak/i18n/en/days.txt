@@ -1,0 +1,364 @@
+@@S9d8e7be
+'Your Honour, a quick file is ready. Let\'s finish that first.'
+@@S82e0c80
+'Good morning, Your Honour. A short file before the big case.'
+@@S16d4923
+'Your tea is on the desk. Shall we start with the quick file?'
+@@S7506768
+`<div class="wk"><div class="wk-n">Day ${G.day} · ${dt.day}</div><div class="wk-d">${dt.s} · week ${dt.week}</div><div class="wk-t">${c.title}</div><div class="wk-c">${c.crime}</div><div class="wk-l">${n ? `<span>${ICON.doc}${n} seri dosya</span>` : ''}${G.pending ? `<span>${ICON.hour}Ertelenen dava: 2. celse</span>` : ''}<span>${ICON.gavel}Case of the day</span>${G.day % 2 === 0 ? `<span>${ICON.coin}Maaş günü</span>` : ''}</div><div class="wk-r"></div></div>`
+@@S11764b1
+`<span>${ICON.doc}${n} quick file${n > 1 ? 's' : ''}</span>`
+@@S26625d8
+`<span>${ICON.hour}Adjourned case: 2nd hearing</span>`
+@@S83b5296
+`<span>${ICON.coin}Payday</span>`
+@@S530f526
+'Yesterday\'s verdict'
+@@S27ad421
+'upheld'
+@@Se22081b
+`SCHEDULE · ${dayDate(CASES.indexOf(x) + 1).day}: ${TEASER[x.id].head}`
+@@Sceb25f9
+'From our court reporter: all files on the schedule are done.'
+@@S795490f
+`<div class="gd"><div class="gd-ph">${portrait(CH[gd.who].p, { expr: CH[gd.who].expr, still: 1, sil: CH[gd.who].sil })}</div><div><b class="tk">On the agenda · City Hall investigation</b><h4></h4><p></p></div></div>`
+@@S8212374
+`<div class="today"><b class="tk">Today at the courthouse</b><h4></h4><p></p>${nextC ? `<div class="nx">Sırada · ${dayDate(CASES.indexOf(nextC) + 1).day}: ${TEASER[nextC.id].head}</div>` : '<div class="nx">Takvimdeki son büyük dosya.</div>'}</div>`
+@@S1aa2272
+`<div class="nx">Next · ${dayDate(CASES.indexOf(nextC) + 1).day}: ${TEASER[nextC.id].head}</div>`
+@@Sf15976b
+'<div class="nx">The last big file on the schedule.</div>'
+@@Sf588ee4
+`<div class="rib"><b>Day ${G.day}</b><span>Today: ${seriToday().length ? seriToday().length + ' seri dosya · ' : ''}${G.pending ? 'ertelenen dava · ' : ''}${c.title}</span></div>`
+@@S3ec8d0f
+' quick files · '
+@@S3035b14
+'adjourned case · '
+@@S71855eb
+'Agenda'
+@@S81a2e4b
+`${ICON.moon}Night duty`
+@@S54669da
+`Quick file ${i + 1}/${n}`
+@@Sdb88d4c
+` · Case no. ${f.no}`
+@@S5b7d53f
+'<button class="sr-later">Put off till tomorrow</button>'
+@@Sdf4af23
+'The appeals court upheld the verdict within a week. Those above are pleased.'
+@@Sd3ba5ef
+' Your conscience less so.'
+@@S6804352
+'The appeals court overturned it: “incomplete review.” No one wrote down the real reason. But you did the right thing.'
+@@S3d53988
+'No one appealed; the verdict is final. Was it right? You may never find out.'
+@@S7ec7dda
+'No appeal'
+@@Seebfa6e
+'Under appeal review'
+@@S34ecb9e
+'FINAL'
+@@S6eb0c98
+'Head home'
+@@S3b56114
+'Next file'
+@@S7727898
+'Go to the courtroom'
+@@S878a5e1
+`Your Honour, we have ${files.length} short files today. You read them and write the ruling; anything we don\'t get to can wait until tomorrow.`
+@@S562522c
+`Your Honour, there are ${files.length} files today. A busy day.`
+@@S86f6ae0
+'File put off until tomorrow'
+@@S7c98baa
+`<div class="cl-wk">Week ${dt.week}</div>`
+@@S2120f45
+'<span class="cl-b no">Removed from case</span>'
+@@Sadba111
+'<span class="cl-b">Final</span>'
+@@S2aef5e5
+'<span class="cl-b">On appeal</span>'
+@@S7ffc237
+`<span class="cl-b">${c.id.startsWith('ilgaz') ? 'Sürüyor' : 'Çekildin'}</span>`
+@@S31a5724
+'Ongoing'
+@@Sfc8e460
+'Recused'
+@@Sa72da04
+'Upheld'
+@@S17daaa6
+'Overturned'
+@@S036ad97
+'<span class="cl-b now">Today</span>'
+@@S0b279ae
+`<div class="cl-t">${c.title}</div><div class="cl-v">${seri.length ? 'Kısa dosyalar görüldü' : 'Kısa dosyalar'}</div>`
+@@Sc7fa8a4
+'Short files heard'
+@@Sd1d361f
+'Short files'
+@@Sded7435
+`<div class="cl-t">${c.title}</div><div class="cl-v">The file went to another bench. You\'re out.</div>`
+@@Se73814d
+`<div class="cl-t">${i <= G.caseIdx + 2 ? tz.head : 'Dosya henüz gelmedi'}</div><div class="cl-v">${c.crime}</div>`
+@@S2bf2b38
+'File not in yet'
+@@S32b3ba5
+`<div class="cl-s">${seri.map(ok => `<i class="${ok ? 'ok' : 'no'}"></i>`).join('')}<span>quick</span></div>`
+@@S9137808
+`<div class="cl-pay">${ICON.coin}Payday</div>`
+@@S210c8db
+`<div class="cal" role="dialog" aria-label="Hearing schedule"><h3>Hearing schedule</h3><div class="cl-sum"><span><b>${okN}</b>upheld</span><span><b>${badN}</b>overturned</span><span><b>${G.seri.ok}/${G.seri.ok + G.seri.bad}</b>quick files</span><span><b>★ ${G.sicil}</b>record</span></div><div class="cl-list">${rows}</div><button class="btn">Close</button></div>`
+@@S8522271
+'It was past one when you got home. Ada had long been asleep.'
+@@Sfafb9f2
+'You turn the key quietly. The living room light is on; Deniz has fallen asleep on the sofa.'
+@@Sda9dff1
+'The house is dark. On the kitchen table, a plate of food under cling film is waiting for you.'
+@@S5f7c38c
+'Know the Lale? The club on the seafront. Downstairs the roulette wheel spins all night. The police know and leave it alone. Find out why they leave it alone.'
+@@S3cbf1dc
+'The Lale belongs to Necmi Turan. On paper he runs a nightclub. His safe is as thick as a bank\'s.'
+@@Se937b7b
+'Look at Karahan Construction\'s tenders. Every one is a thousand lira under the next-best bid. A thousand! Either they\'re psychics or someone opens the envelopes.'
+@@S9ff06a1
+'Know who tipped Necmi off before the Lale raid? The inspector who led the raid is called Tarık Bulut. Ring any bells?'
+@@Sae2017b
+'Want to know something? The Erbils, the Sezers, the Karahans... All their money spins at the same table. That table is a roulette table.'
+@@Sd78bda5
+'Go home'
+@@Saaeab85
+'Get there before Ada falls asleep · Family +3'
+@@S0be6073
+'Work late'
+@@S7fd5d8b
+'Study files · Record +1, +1 time tomorrow · Family −5'
+@@S5c608b8
+'Night duty'
+@@Sbfdd8c9
+`+${TL(4)} · An arrest file at night · Tired tomorrow`
+@@Sacf4429
+'Dinner at Selçuk\'s'
+@@S2106776
+'Big names from the Council · State +6 · Family −4'
+@@Sdd8e40c
+'Tavern with Cem the reporter'
+@@Sea02c1b
+'Inside information · Public +4 · State −4'
+@@S3172b1f
+'Café Kürsü'
+@@Se31ed7f
+'Durmuş\'s jokes at the wrong moment · Clear your head'
+@@Sfde235e
+'Downstairs at the Lale'
+@@S1c95c60
+'Illegal casino · The Wheel spins'
+@@S60960a6
+'Where are you? Ada waited for you.'
+@@S9e28e78
+'Dinner\'s cold. Late again?'
+@@Sed6b36d
+'Ada asked “where\'s {ebv}?” What do I tell her?'
+@@Sf50c4a7
+'You stayed late too, Your Honour? I\'m preparing tomorrow\'s files. The tea\'s fresh.'
+@@S302b0bb
+'You read files until midnight. Tomorrow you\'re one step ahead in the courtroom.'
+@@Sece19db
+'Record +1 · +1 hearing time tomorrow'
+@@S9434119
+'The courthouse is another place at night. Your footsteps echo down the corridor. The phone rings: the prosecutor\'s office, an arrest request.'
+@@S444f2b3
+'Come on in! At the table: Hamdi Bey from the Council, two deputy undersecretaries from the Ministry. You just smile; leave the rest to me.'
+@@Se1cafe3
+'Dinner went on and on. Nobody talked about cases; everybody was talking about cases.'
+@@S74ea94c
+'Selçuk\'s phone buzzed on the table again. A number not in his contacts. This time he put it in his pocket.'
+@@Sb15e1a4
+'As dessert arrived, Selçuk\'s phone buzzed on the table. A number not in his contacts. He flipped it face down, fast.'
+@@S63a75c5
+'Selçuk didn\'t look at his phone once all evening. “Phones at the dinner table are rude,” he said.'
+@@S568ca7d
+'Someone at the table mentioned Inspector Bulut, someone else Murat Tekin. Selçuk changed the subject at once.'
+@@S7f8a9de
+'Judges don\'t talk to the press, I know. I talk, you listen.'
+@@S1492f5f
+'The rakı is gone; the questions remain.'
+@@S2039140
+'The back door of the Lale. A bouncer looks you over, then steps aside. The stairs lead down, away from the noise.'
+@@S7e49f20
+'Judge! What an honour to see you here. Don\'t worry, nobody here knows anybody.'
+@@Se65d131
+'The first chips are on us. Good luck.'
+@@Seca6100
+'The stairs lead down again. Necmi raises his glass from across the room.'
+@@S0f3e1a2
+'Green baize, smoke, the click of chips. There are no clocks down here.'
+@@S87df221
+'Red'
+@@Se1da891
+'Black'
+@@S741d00b
+'Odd'
+@@S760c622
+'Even'
+@@S79f8c56
+'1st dozen'
+@@Sb585958
+'2nd dozen'
+@@Sfce3f3f
+'3rd dozen'
+@@S1f151fe
+'The ball is spinning...'
+@@S13fa1bc
+`${n} ${n === 0 ? 'yeşil' : RED.has(n) ? 'kırmızı' : 'siyah'}! ${lbl[1]} wins: +${TL(pay - bet)}`
+@@S29e159b
+'green'
+@@Sb9b2cdb
+'red'
+@@S2ede1b1
+`${n} ${n === 0 ? 'yeşil' : RED.has(n) ? 'kırmızı' : 'siyah'}. The house wins: −${TL(bet)}`
+@@S9877105
+'<button class="bet deal" data-x="deal">Deal</button>'
+@@Se6d5d31
+'<button class="bet" data-x="hit">Hit</button><button class="bet" data-x="stand">Stand</button>'
+@@Sf3f6ec5
+`${pv}: Bust. −${TL(bj.bet)}`
+@@Sc1248e2
+`Twenty-one! +${TL(delta - bj.bet)}`
+@@S12e5228
+`Dealer busts (${dv}). +${TL(bj.bet)}`
+@@S1fbf31a
+`${pv} – ${dv}. You win: +${TL(bj.bet)}`
+@@S5ad76d6
+`${pv} – ${dv}. Push, chip returned.`
+@@S2fd7830
+`${pv} – ${dv}. The house wins: −${TL(bj.bet)}`
+@@S5404132
+'Hit or stand.'
+@@Sd8c52cf
+'Necmi leans in: “I\'ve opened a tab for you. No rush.”'
+@@Sb13a2eb
+`Necmi smiles: “Your tab is at ${TL(G.borc)} now, Judge.”`
+@@S4443661
+`Your debt is down to ${TL(G.borc)}.`
+@@S4485553
+'Your debt is cleared. Necmi applauds.'
+@@S1807cc3
+`Climbing the stairs, your pocket is ${TL(net)} heavier. Your heart is still racing.`
+@@Sf13dd96
+`Climbing the stairs, you\'re down ${TL(-net)}. “Next time,” says a voice inside. You don\'t recognise that voice.`
+@@S01e5448
+'Climbing the stairs, you neither won nor lost. Only a few hours.'
+@@S1a0b2fc
+`Your debt to the Wheel: ${TL(G.borc)}. Ten percent interest every week.`
+@@S00ef91a
+'As you leave by the back door, a flash goes off on the far pavement. When you turn, no one is there.'
+@@Sb08fa06
+`Salary · Grade ${G.kademe}`
+@@Sea1429a
+'Deniz\'s salary'
+@@S973105c
+'Rent'
+@@Sbbbe06e
+'Bills'
+@@S1bad771
+'Groceries'
+@@Sc45237f
+'School bus'
+@@S38bf327
+'Loan instalment'
+@@S20cc5d5
+'Debt to the Wheel'
+@@See156db
+`Week ${dayDate(G.day).week} · salary paid`
+@@S821e8a9
+`Watch a short ad: +${TL(10)} bonus`
+@@S302713b
+'Optional'
+@@S18ee2a6
+'Free in the web version'
+@@Scaada5c
+'Skip'
+@@Sb457dd9
+'A notice in the courthouse canteen: “Watch a short promo film for your weekend bonus.”'
+@@S0c0037d
+'Council: your backlog went on your record (−3)'
+@@Sdfaf2fb
+'The promotion list is out. Your name isn\'t on it. Your file is frozen while the investigation continues.'
+@@S765d4cb
+`The promotion list is out. Your name isn\'t on it. Your record: ★ ${G.sicil}. No reason given; none was needed.`
+@@S2671845
+`The promotion list is out. Your name isn\'t on it. The Council finds your record insufficient: ★ ${G.sicil} / ${need}.`
+@@S5be84a9
+`The decree is out: you\'ve been promoted to grade ${G.kademe}. Your new salary is ${TL(G.maas)} a week.${din ? ' Selçuk\'un yemeklerinde adın birkaç kez anılmış.' : ''}`
+@@S09ec282
+' Your name came up a few times at Selçuk\'s dinners.'
+@@Sfd6adb4
+'Tell Deniz'
+@@S0e5a5fc
+'Put the phone down'
+@@Sf9a2eb4
+'Us again. This time we have bank records and photographs. The papers will have it tomorrow morning.'
+@@S9a98f29
+'An investigation into you has been authorised. You will have to explain the cash movements in your accounts and certain night visits. The papers will have it tomorrow morning.'
+@@Scc2d6e4
+`Hire a lawyer (−${TL(40)})`
+@@Sf1c3b6d
+'Deny it again'
+@@S21595b6
+'Deny everything'
+@@Se0b0031
+'Confess'
+@@Sc89de46
+'Your spending is drawing attention'
+@@S66a4459
+`You\'re in the red: ${TL(G.m.para)}. If you\'re still in the red next week, your salary will be garnished and the Council will hear of it.`
+@@Sa0f939e
+'I\'ll find a way'
+@@Sc199128
+'Borrow from Necmi (+₺20k)'
+@@F101c78b
+Newspaper
+@@F63123bf
+City Post
+@@Ffaa2cd4
+In brief
+@@F9a6d269
+BREAKING
+@@Faaa3e1d
+Put off till tomorrow
+@@F4a449aa
+Casino
+@@Fc4cd0ff
+THE WHEEL
+@@F51a6ee8
+Lale · downstairs
+@@F09c21fe
+Debt
+@@Fc3f00cb
+Roulette
+@@F5926123
+Twenty-One
+@@F45916ac
+Chip
+@@F092d9c6
+₺k
+@@Fa3ee885
+Pick a game, place your chip.
+@@F3e72a25
+Ask for credit
+@@Fae1fd30
++₺20k · from Necmi
+@@F374e7ec
+Pay off the debt
+@@Fa3b1bc5
+Leave
+@@F7b0abb8
+Deal
+@@F3efb589
+Hit
+@@F9a4cf97
+Stand
+@@S85ff320
+`<span class="cl-b ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Upheld' : 'Overturned'}</span>`
+@@S188c37c
+`<div class="cl-r ${st}"><div class="cl-d"><b>${dt.d.getDate()}</b><span>${dt.day.slice(0, 3)}</span></div><div class="cl-n"></div><div class="cl-c">${badge}${body}${dots}${isPay(day) ? `<div class="cl-pay">${ICON.coin}Payday</div>` : ''}</div></div>`

@@ -1,0 +1,62 @@
+@@Sa0f5d58
+'Case packs'
+@@S026799a
+'Harbour Cases'
+@@S42f90ee
+'5 big cases, one smuggling ring: containers waved through blind, a fishing boat, a refrigerated truck and the man who runs the port. Starts in a new game.'
+@@S290e725
+'Election in Boğazkent'
+@@S1115d95
+'Election week: ballot boxes, ballot papers, one candidate and your bench.'
+@@Sad594d2
+'New city: Kumsal'
+@@Sd747609
+'Another 30 days in another city, with another syndicate.'
+@@S85ca789
+'Bench theme'
+@@S0c29bac
+'Brass'
+@@S73b0bc9
+'Default theme'
+@@S871e955
+'Silver'
+@@S8a0cdac
+'A cool, calm bench'
+@@S895b297
+'Emerald'
+@@S15504b6
+'Old library green'
+@@S4fcdbdc
+'Burgundy'
+@@S3a23c2c
+'Velvet curtains, heavy verdicts'
+@@Sbd04c35
+'Court seal'
+@@S57c4ce7
+'Red seal'
+@@S33a6360
+'Default'
+@@Sb2b3a83
+'Gold seal'
+@@S43ff6a0
+'Your verdicts in gold leaf'
+@@S78237e5
+'Navy seal'
+@@Saf2829d
+'Ink blue'
+@@S024f8e4
+'Purchases open in the Android app'
+@@Sca7aced
+'<span class="mg-soon">Coming soon</span>'
+@@S90c1437
+'<span class="mg-on">In use</span>'
+@@S2a0e23b
+`<button class="mg-b buy" data-buy="${it.id}">${NATIVE ? 'Buy' : 'On Android'}</button>`
+@@Sb670424
+'Buy'
+@@S407c06e
+`<div class="mag" role="dialog" aria-label="Shop"><h3>Shop</h3><p class="mg-n">The whole game is free. Everything here is optional: new case packs and looks.</p><div class="mg-l">${render()}</div><button class="btn">Close</button></div>`
+@@Se599ca0
+'Purchased: '
+@@S854bdf3
+' · starts in a new game'

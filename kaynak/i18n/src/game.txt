@@ -1,0 +1,212 @@
+@@Sb565f12
+'Söz verdin ama tutmadın. '
+@@Seb4c317
+'Zarfı alıp aleyhlerine karar verdin. Tehditler başlayacak.'
+@@Sfc81a06
+'Tek bir soru sorabilirsin:'
+@@S9372f7b
+'Not defterine eklendi'
+@@S72ed120
+'terazi sanık aleyhine oynadı'
+@@S8b20955
+'terazi sanık lehine oynadı'
+@@Sad958be
+'Mesaj telefonda bekliyor'
+@@S311a014
+'Ara verildi · 10 dakika'
+@@Sb290866
+'Zarfı al'
+@@S3f8d0c8
+`İçinde ${TL(o.amount)} var. Kimse görmedi.`
+@@S5d86fc8
+'Geri ver'
+@@S07c8836
+'“Bunu görmemiş sayıyorum, Avukat Bey.”'
+@@S505bb03
+'Tutanağa geçir'
+@@S33afb2e
+'Rüşvet teklifini savcılığa bildir'
+@@Sae75034
+'Zarf, dosyaların arasında duruyor.'
+@@S108ed85
+'Zarfı çantana koyuyorsun. Kalın. Ağır.'
+@@S0cb2919
+'Nasıl isterseniz, Sayın Başkan.'
+@@S64d6d09
+'Tutanağa geçirdim, Başkanım. Savcılığa da bildiriyorum.'
+@@Sad3c6b4
+'Bunu yaptığınıza pişman olacaksınız.'
+@@S037e9d7
+`${n}. gün · ${dayDate(n).day} · ${G.endless ? 'Kariyer' : (n <= 10 ? 'I' : n <= 20 ? 'II' : 'III') + '. perde'}`
+@@S457a50e
+'Kariyer'
+@@S20415a2
+'. perde'
+@@S249e9b8
+'İfadesini al'
+@@S0318a2a
+`${p.qs.length} soru sorabilirsin`
+@@S554236d
+'Mütalaayı dinle'
+@@S46d9b8c
+'Savunmayı dinle'
+@@S1840969
+'Son sözü'
+@@S99b7cd3
+'Dinle'
+@@Sbcf8316
+'Delilleri incele'
+@@S99e6841
+'Biraz daha zaman'
+@@Se671dcd
+'Kısa bir reklam izle: +1 süre'
+@@S6f4dcd0
+'+1 süre · web sürümünde ücretsiz'
+@@S522d5dd
+'Hükme geç'
+@@S231186a
+'Olay bu. Kimi daha dinlemek istersin? Yeterliyse hükme geç.'
+@@S26c2a9f
+'+1 duruşma süresi'
+@@S62eca6c
+'Geri'
+@@Sad70652
+'Hangi delile bakacaksın?'
+@@Sfcb76cc
+'Son sözünü dinle'
+@@Sdadfdb6
+'Başkasına geç'
+@@Sf4a8bb1
+`${CH[k].name}${p.qs.length ? ': ne soracaksın?' : ''}`
+@@Sb4e4958
+': ne soracaksın?'
+@@S799fc16
+'Sayın Başkan, müvekkilim adına hâkimin reddini talep ediyorum. Basına yansıyan önceki kararlarınız tarafsızlığınızı şüpheli kılıyor.'
+@@Sa76f431
+`${law.name.replace('Av. ', '')} bu talebi sık yapmaz. Ya gerçekten inanıyor ya da zaman kazanmaya çalışıyor.`
+@@S6c6c17b
+'Talebi reddet, devam et'
+@@S993c1af
+'Üst mahkeme sonra inceler; zaman kaybedersin'
+@@S2b81417
+'Gerekçeli olarak reddet'
+@@S60dbb64
+'Tutanağa uzun bir gerekçe yazdır'
+@@Sec2ec7d
+'Hâkimin reddi talebi. Ne yapacaksın?'
+@@Sa36f52d
+'Talep reddedildi, Başkanım. Dosya itiraz için üst mahkemeye gidecek.'
+@@S0d3f94c
+'Gerekçeyi yazdım Başkanım. Üç sayfa oldu.'
+@@Sd267a7c
+'Avukat başını sallıyor. Bu sefer zaman kazanamadı.'
+@@Sbfc3c5f
+'İstinaf kararı bozdu. Gerekçe: “eksik inceleme.” Asıl gerekçeyi herkes biliyor.'
+@@S9fa91e0
+'Taraflar itiraz etmedi. Karar kesinleşti.'
+@@Sa8549a0
+'Savcılık'
+@@Sf1c3021
+'Savunma'
+@@Se79371f
+' itiraz etti. Dosya istinafta; sonucu birkaç gün içinde gazetede okuyacaksın.'
+@@S0b618ad
+'İstinaf'
+@@Se2b2c52
+`“${a.title}” davasında verdiğin karar ${a.legal ? 'onandı' : a.partial ? 'kısmen bozuldu' : 'bozuldu'}.${!a.legal && a.why ? ' ' + a.why : ''}`
+@@Sec8b4d9
+'kısmen bozuldu'
+@@Sc546334
+`${caseChip()} · 2. celse`
+@@Sc2f058b
+'Gece nöbetinden yorgunsun: −1 duruşma süresi'
+@@Sd3b6f9f
+'Dün gece dosyayı çalıştın: +1 duruşma süresi'
+@@S7c770f6
+'Olayı dinledin. Daha fazlası için kişilere ya da delillere dokun; her ek ifade ve soru kum saatinden bir dilim yer. İstersen hemen hükme geçebilirsin.'
+@@S9638b88
+'Başkanım, duruşma süresi doldu. Hükme geçiyoruz.'
+@@S8b7ec2c
+'Duruşma ertelendi, Başkanım. Bir sonraki duruşma günü ilk iş bu dosya.'
+@@S46d52e9
+'Dosya bekleyecek. Sanık da.'
+@@S7c3347e
+'Ara karar verildi. Dava bir sonraki duruşma gününe ertelendi.'
+@@S2e12cb6
+'Bekleyenler sabırsız.'
+@@S57ccdac
+`${s}: ağır ceza kamuoyunda karşılık buldu.`
+@@S15a8e53
+'İstinaf, üst sınıra yakın cezayı gerekçesiz bularak indirdi.'
+@@S16510f2
+`${s}: “Alt sınırdan ceza” tepkisi.`
+@@Scd49e0e
+`${s}: ölçülü bir ceza.`
+@@Sa60eec5
+'Valizimi hazırladım. Ada\'yı alıp annemlere gidiyorum. Bu gece değil... Ama bir kez daha böyle olursa, dönmeyeceğiz.'
+@@Sbd176b5
+'Gitme. Değişeceğim.'
+@@S539900b
+'Kurul\'da sürgün kararnamen hazır, bir imza kaldı. Bu sefer araya girdim. Bir dahakine giremem.'
+@@Sb80a182
+'Adın her yerde, Başkan. Adliye önünde fotoğrafını yaktılar. Bir hata daha ve Kurul seni harcar.'
+@@S2257426
+'Biliyorum'
+@@S7600dc0
+`${G.day}. gün · Akşam`
+@@Se9311ba
+'Akşam nereye gittiğin; aileni, sicilini ve kasanı etkiler.'
+@@S68bcda2
+'Adliyeden çıktın. Şehrin ışıkları yanıyor. Bu akşam nereye?'
+@@Scbd62f9
+'Deniz: “Hani erken gelecektin?”'
+@@S5347ff5
+`${G.day}. gün · Gece`
+@@S9a78085
+'Bu şehirde herkesin bir fiyatı var. Sizinki ne?'
+@@Sba3dd94
+'Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?'
+@@Sdbbfb3e
+'Yirmi yıl önceki mülakat. En sağdaki adam. Defterindeki o tek kelime.'
+@@S3d1b612
+'Numara gizli. Telefonu ters çeviriyorsun. Uyuyamıyorsun.'
+@@S4f07c39
+'“Bu şehirde herkesin bir fiyatı var. Sizinki ne?” Numara gizli.'
+@@Sb7c9266
+'Telefonu ters çeviriyorsun. Uyuyamıyorsun.'
+@@Sd21161d
+'Cuma akşamları maaş yatar, giderler düşer. Kasa iki hafta üst üste ekside kalırsa icra gelir. Paranı menüdeki Harcamalar\'da kullanabilirsin.'
+@@S0731889
+'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?'
+@@S792ff8d
+'O mülakattan çıktığında annen kapıda ağlıyordu. “Adaletli ol,” demişti, “gerisi gelir.” Aradan yirmi yıl, dört şehir ve binlerce dosya geçti.'
+@@Sc82a665
+'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'
+@@S051d343
+'Bugün Boğazkent\'teki yeni görev yerinde ilk günün. Frigya\'nın en kalabalık şehri, en ağır dosyaları.'
+@@S843bb73
+'Hoş geldiniz Başkanım. Ben zabıt kâtibiniz Zeynep. Çayınızı koydum.'
+@@S7121305
+'Her sabah önce seri dosyalar gelir, sonra günün büyük davası. Hafta sonları adliye kapalı, Allah\'tan.'
+@@S3655cd1
+'Bir şey daha... Bu adliyede telefonlar çok çalar. Bazıları hiç iyi haber getirmez.'
+@@Sfa5e2e8
+'Maaşın haftalık 30 bin ₺. Kira, faturalar, mutfak, Ada\'nın servisi, kredi taksiti... Her hafta ucu ucuna.'
+@@S7e51cf9
+'Masanda dosyalar, ince belli bir bardakta çay ve ekranı kararmış bir telefon. Dört şeyi dengede tutman gerekecek: kasanı, aileni, devletle aranı ve kamuoyunu.'
+@@S40316fc
+`Kariyerinin geri kalanı: “${fin.t}”. ${fin.x}`
+@@S6334240
+'Veda töreninde Zeynep ağladı. Doğukan Bozan bir konuşma yaptı; “Kürsüye hiç eğilmeden oturdu,” dedi.'
+@@Sa027664
+'Veda töreni kısa sürdü. Kimse kötü bir şey söylemedi; bu da bir şeydir.'
+@@Se671d52
+'Veda törenine pek kimse gelmedi. Telefonun hâlâ ters duruyor.'
+@@S9ac3577
+'Emeklilik'
+@@Sbf7c690
+'Son Celse'
+@@S630f322
+`${G.day} gün kürsüde kaldın. ${n} büyük dava, ${s} seri dosya; ${ok} kararın onandı. Son gün cübbeni katlayıp çekmeceye koydun. ${tail}`
+@@S4062948
+'Bir hata oluştu: '

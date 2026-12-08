@@ -1,0 +1,26 @@
+@@S1eff464
+`<polygon points="${top}" fill="#5a3824"/><polygon points="${front}" fill="url(#cTab)"/><path d="M${L ? 0 : 400} 406L${L ? 122 : 278} 400" stroke="#8a5a36" stroke-width="1.2" opacity=".7"/><rect x="${L ? 18 : 318}" y="384" width="30" height="13" fill="#efe6d1" transform="rotate(${L ? -4 : 5} ${L ? 33 : 333} 390)"/><rect x="${L ? 56 : 300}" y="386" width="24" height="11" fill="#e2d6bc" transform="rotate(${L ? 7 : -6} ${L ? 68 : 312} 391)"/><rect x="${L ? 44 : 316}" y="416" width="40" height="11" rx="1.5" fill="url(#cBrass)"/><text x="${L ? 64 : 336}" y="424.2" text-anchor="middle" font-size="6" font-weight="700" fill="#3a2810" font-family="InterH,sans-serif">${L ? 'DEFENCE' : 'VICTIM'}</text>`
+@@Sa10c5f5
+'DEFENCE'
+@@S5323131
+'Selçuk\'s mansion'
+@@S5c5d3ca
+'Cem · tavern'
+@@S3ee3a36
+'Courthouse · late shift, night duty'
+@@Sff09dc3
+'Lale · downstairs'
+@@Scc91de8
+'Home'
+@@Fd642cb5
+Courtroom, view from the bench
+@@F153ed81
+COURTROOM 4
+@@F2dd4e49
+PHRYGIA PENAL
+@@F2def47a
+US
+@@F7a47863
+Judge's bench
+@@Fd8d634f
+Boğazkent, night

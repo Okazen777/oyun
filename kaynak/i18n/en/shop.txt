@@ -1,0 +1,82 @@
+@@S80f442d
+'Detective\'s report: Every night the roulette wheel spins under the Lale. The police know and leave it alone.'
+@@S8ba6667
+'Detective\'s report: The Lale belongs to Necmi Turan. His lawyer is Murat Tekin; the two lunch at the same restaurant every week.'
+@@S0500218
+'Detective\'s report: Necmi is tipped off before every Lale raid. The raid reports always carry the same signature: Inspector T. Bulut.'
+@@S0ee17d5
+'Detective\'s report: Karahan Construction always bids exactly one thousand lira under the next-best offer. Someone opens the envelopes early.'
+@@S8511c49
+'Detective\'s report: A city tender clerk emailed the rival bids to Karahan. I have the records.'
+@@S077446c
+'Detective\'s report: Every month Lale Entertainment pays a “consulting fee” into the account of Bulut\'s wife.'
+@@S3ab8f19
+'Detective\'s report: The Erbil, Sezer and Karahan companies put money into the Lale and book it as “losses”. The roulette wheel is a laundromat.'
+@@S6185916
+'Detective\'s report: The unknown number is a prepaid line. I found the shop where it was bought.'
+@@Sdc9ee09
+'Private detective'
+@@Scbec8ae
+'Finds a new thread on the Wheel; pinned to your board'
+@@Sab53d2e
+'Pin it to the board'
+@@S3782510
+'Anonymous tip'
+@@Se9e8810
+'Watch a short ad; a new thread goes on your board'
+@@S56e832a
+'Inside the envelope, an unsigned note: '
+@@S7268344
+'A gift for Deniz'
+@@S81fabf5
+'Family +4'
+@@Sb7264ea
+'Deniz opened the gift and laughed. A laugh you hadn\'t seen in a long time.'
+@@S407d09f
+'Weekend getaway'
+@@S33ccc72
+'Family +8 · tiredness goes away'
+@@S4cbdc2a
+'Two days without phones or files. Ada saw the sea in winter for the first time.'
+@@S4d6e38b
+'Ada\'s private school'
+@@S8c2c7a8
+'Family +10 · once'
+@@S3d0c7a9
+'On her first day at the new school Ada drew a picture: three people, a pair of scales, a huge sun.'
+@@S073e45e
+'Press adviser'
+@@Sa0ca958
+'Public +8 · suspicion rises a little'
+@@S6bec295
+'The adviser placed two columns: “Boğazkent\'s judge with a conscience.”'
+@@Sf7729c9
+'A friend on the Council'
+@@Sc426b7a
+'State +8 · suspicion +15'
+@@S0b6190a
+'A phone call, a lunch, an envelope. Your name went on the “reliable” list.'
+@@S98ccb70
+'House deposit'
+@@S60fb2ae
+'No more rent (mortgage +6/week) · Family +12'
+@@Sf2d196b
+'A house on a judge\'s salary? Suspicion rose'
+@@S2e711ca
+'You handed Ada the key. She opened the door. “Is this ours now?”'
+@@Sfc7f242
+'Bought'
+@@S9664319
+'Bought this week'
+@@S859083b
+'Nothing left to find'
+@@S9509301
+'Not enough cash'
+@@S4998657
+`<div class="shop" role="dialog" aria-label="Spending"><h3>Spending <small>Cash: ${TL(G.m.para)}</small></h3><div class="sh-l">${SHOP.map(it => { const why = shopAvail(it); return `<button class="sh-i" data-id="${it.id}" ${why ? 'disabled' : ''}><i>${ICON[it.icon]}</i><span><b>${it.t}</b><small>${why || it.s}</small></span><em>${it.ad ? (NATIVE ? 'Ad' : 'Free') : TL(it.p)}</em></button>`; }).join('')}</div><button class="btn x">Close</button></div>`
+@@S1d1ca8e
+`<button class="sh-i" data-id="${it.id}" ${why ? 'disabled' : ''}><i>${ICON[it.icon]}</i><span><b>${it.t}</b><small>${why || it.s}</small></span><em>${it.ad ? (NATIVE ? 'Ad' : 'Free') : TL(it.p)}</em></button>`
+@@Se4dbff5
+'Ad'
+@@S51b9349
+'Free'

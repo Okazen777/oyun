@@ -1,0 +1,1314 @@
+@@S2dc5914
+'Tarkan Yel'
+@@S7eb86a8
+'Sanık · kurye, 23'
+@@S774aee2
+'Cevriye Aktaş'
+@@Sdd1a03f
+'Mağdur · emekli terzi, 71'
+@@Se32b2ce
+'Dr. Sena Korkmaz'
+@@S6da7f1c
+'Sanık · asistan hekim, 29'
+@@Sc9370c1
+'İlker Demirel'
+@@S2d4a1b6
+'Katılan · ölen hastanın oğlu'
+@@Seba18e6
+'Uğur Tanrıverdi'
+@@S41e004f
+'Sanık · şantiye sorumlusu, 35'
+@@Sbd8929c
+'Perihan Sezgin'
+@@S3c01be2
+'Mağdur · emekli öğretmen, 82'
+@@Sc299dea
+'Başak Er'
+@@S4ef9c16
+'Sanık · sosyal medya fenomeni, 27'
+@@Se735c90
+'Nihat Kara'
+@@S9ac127c
+'Sanık · kulüp başkanı, 58'
+@@Sf9c7a13
+'Ezgi Demir'
+@@Se1b48dd
+'Katılan · hakem, 24'
+@@S4f7bf28
+'Annemin Sesi'
+@@Se4c768e
+'Nitelikli dolandırıcılık (CK 158/1-f)'
+@@S7552888
+'Tarkan Yel, 23, kurye'
+@@Sb213fab
+'Cevriye Aktaş, 71'
+@@Sda924b9
+'340 bin ₺, nakit'
+@@Sf348a96
+'Yöntem'
+@@S1e28ab4
+'Yapay zekâ ile taklit edilen ses'
+@@S87cbe0a
+'Cevriye Aktaş\'ı “oğlunun sesiyle” arayan biri, kaza yaptığını ve acil para gerektiğini söyledi. Kapıya gelen genç bir kurye 340 bin ₺\'yi teslim aldı. O kurye, sanık Tarkan Yel. Ses yapay zekâyla üretilmişti; arayanlar hâlâ bulunamadı.'
+@@S3813869
+'Yaşlılar hedefte'
+@@S8de4b58
+'Mesaj kayıtları'
+@@S0147980
+'Para bulunamadı'
+@@S9b87426
+'Tarkan, ne taşıdığını biliyordu. İlk teslimattan sonra mesajla “bu dolandırıcılık abi” yazmış, “sorma, payını al” cevabını almış ve devam etmişti.'
+@@S544d1ae
+'2026/287 esas. Tutuklu sanık Tarkan Yel ve müdafii Av. Elif Yalçın hazır. Mağdur Cevriye Aktaş salonda.'
+@@Sa135d6e
+'Cevriye Hanım çantasını kucağında iki eliyle tutuyor. Bir daha kimseye vermeyecekmiş gibi.'
+@@Sa0871b9
+'Sanık, yurt dışından yönetilen bir şebekenin sahadaki eli. Sesi makine taklit etti, parayı sanık aldı.'
+@@S50e9a47
+'Müvekkilim bir kargo işi sandı. Telefonu tutan, sesi taklit eden o değil.'
+@@S8b88c5d
+'İnternette ilan vardı Başkanım: “Belge teslimi, günlük 15 bin.” Adres verdiler, paketi aldım, bıraktım.'
+@@Scd5c11c
+'Paketin içinde para olduğunu bilmiyordum.'
+@@S3e787dd
+'Kaç teslimat yaptın?'
+@@Se12180e
+'...Yedi. Belki sekiz.'
+@@S00ae811
+'Yedi yaşlı kapısı. Yedi “belge”.'
+@@S7ac7e68
+'Sanık en az yedi teslimat yapmış.'
+@@Sfe2c057
+'Teslim aldığın kişilerin yaşı?'
+@@S90e9545
+'Hepsi... yaşlıydı. Hepsi ağlıyordu.'
+@@S6749415
+'Teslimat yapılanların hepsi yaşlı ve ağlıyormuş.'
+@@S1b1b415
+'Oğlumun sesiydi Başkanım. “Anne” deyişi bile. Ağlıyordu. Kaza yapmış, birini yaralamış...'
+@@Sde30fa3
+'Kırk yıl terzilik yaptım. Her kuruşu dikiş makinesinin başında kazandım. Kapıya bu çocuk geldi. Çok kibar bir çocuktu.'
+@@S7d54628
+'Mağdur sesi oğlunun sesi sanmış; para kırk yıllık birikimi.'
+@@S95137df
+'Telefon incelemesi'
+@@Sea804b7
+'Sanığın mesajları'
+@@S1b66946
+'İşveren (kayıtsız numara)'
+@@S25cc414
+'Adres: Gül Sk. 14. Teyzeye “oğlunun arkadaşıyım” de.'
+@@S28c88d9
+'abi bu dolandırıcılık değil mi'
+@@S10bc649
+'Sorma. Payını al. Soru sorarsan iş biter.'
+@@Scad226e
+'“Abi bu dolandırıcılık değil mi.” İlk teslimattan önce yazmış.'
+@@S83f2803
+'Sayın Başkan, müvekkilim korkmuştu...'
+@@S737d1b7
+'Mesajlar: Sanık işin dolandırıcılık olduğunu ilk teslimattan önce sormuş ve devam etmiş.'
+@@Saf3abf1
+'Bilirkişi: ses analizi'
+@@S76422d7
+'Arama kaydı'
+@@S842456b
+'BİLİRKİŞİ RAPORU · SES ANALİZİ'
+@@Sf77d996
+'Arama kaydı, 21.10.2026'
+@@Sdd673a5
+'Sesin %97 olasılıkla yapay zekâ ile üretildiği değerlendirilmiştir.'
+@@S60510ea
+'Arama yurt dışı kaynaklı bir internet hattından yapılmıştır.'
+@@Sa1f29bd
+'Sanığın sesi ile kayıttaki ses arasında benzerlik yoktur.'
+@@S89c6a0f
+'Sesi Tarkan üretmemiş. Ama parayı o almış.'
+@@S3053758
+'Ses yapay; sanık arayan kişi değil.'
+@@S1c5bba3
+'Ödeme kayıtları'
+@@S4dc7f0a
+'Sanığın hesabı'
+@@Sc4216e9
+'HESAP HAREKETLERİ · T. YEL'
+@@S1ff64a2
+'Ekim 2026'
+@@S0adf7b2
+'8 ayrı kripto para yatırımı: toplam 118.000 ₺'
+@@S48f63b6
+'Her teslimatın ertesi günü'
+@@S1730569
+'Önceki altı ay toplam hesap hareketi: 9.400 ₺'
+@@S9ec792f
+'Her teslimattan sonra cebine para girmiş. Kargoculuğun bu kadar kazandırdığı görülmemiş.'
+@@S42483c0
+'Her teslimatın ertesi günü sanığa ödeme girmiş.'
+@@S2e3861c
+'Kamuoyu: yaşlılar için örnek ceza'
+@@S51100ea
+'Emekli dernekleri kararı paylaştı: “Kapıyı açmadan önce arayın.”'
+@@S0bf6c45
+'“Dolandırıcıya kolaylık” yorumları yağdı.'
+@@Sde05e52
+'Sanık sormuş, cevabı almış ve devam etmiş. Bu, bilerek işlenmiş bir dolandırıcılıktır.'
+@@S44c40ab
+'Müvekkilim bir piyon. Asıl suçlular yurt dışında gülüyor. En azından yardım etmekten hüküm kurulsun.'
+@@S353d885
+'Cevriye Teyze... Özür dilerim. Gerçekten.'
+@@S6954fd1
+'Mahkûmiyet: dolandırıcılığa iştirak'
+@@Sd22418a
+'Sanık Tarkan Yel\'in CK 158/1-f uyarınca 4 YIL 2 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@S3d3754c
+'Mahkûmiyet: yardım eden'
+@@S3d15a7b
+'2 yıl 1 ay hapis'
+@@S2565b7e
+'Sanık Tarkan Yel\'in CK 158/1-f ve 39 uyarınca yardım eden sıfatıyla 2 YIL 1 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@S0b098ee
+'Sanık Tarkan Yel\'in üzerine atılı suçu işlediği sabit olmadığından BERAATİNE,'
+@@Sfdda49e
+'Mesajlar kastı açıkça gösteriyordu.'
+@@Sebb6ca0
+'Kast ispatlanmadan tam ceza verildi.'
+@@S650e0e7
+'Yardım için bile delil yetersizdi.'
+@@S147cd0c
+'Ses dolandırıcılığında beraat'
+@@S9e2c7f4
+'Kurye “bilmiyordum” dedi, mahkeme ikna oldu'
+@@Sce60566
+'Yapay zekâyla taklit edilen sesle 71 yaşındaki bir kadından 340 bin ₺ alan şebekenin kuryesi beraat etti.\nEmekli dernekleri karara tepki gösterdi.'
+@@Sc658b6a
+'Sahte sesin kuryesine hapis'
+@@S9858869
+'4 yıl 2 ay: “Sordu, öğrendi, devam etti”'
+@@S590b389
+'2 yıl 1 ay: Mahkeme “yardım eden” dedi'
+@@S93b0433
+'Yaşlıları çocuklarının taklit edilmiş sesiyle arayan şebekenin kuryesi Tarkan Yel cezaya çarptırıldı.\nMahkeme, sanığın ilk teslimattan önce “bu dolandırıcılık değil mi” diye sorduğu mesajı kararda öne çıkardı.'
+@@S2569a49
+'Cevriye Hanım çantasına sarılıyor. Tarkan kimseye bakmadan çıkıyor.'
+@@S61c584b
+'Paramı istemiyorum artık. Bir daha kimsenin annesinin kapısını çalmasın, yeter.'
+@@Sb8ab061
+'Tarkan başını öne eğiyor.'
+@@Sf41251c
+'Tarkan bir yıl sonra başka bir şehirde, aynı işten yeniden yakalandı.'
+@@S27cca52
+'Para hiç bulunamadı. Cevriye Hanım\'ın komşuları onun için bir dikiş makinesi aldı.'
+@@S8873c39
+'Yardım eden, 2 yıl 1 ay'
+@@S745d0a6
+'36 Saat'
+@@S648fca0
+'Dr. Sena Korkmaz, 29'
+@@S5581866
+'Hüsnü Demirel, 67'
+@@Sbc30dc2
+'Yer'
+@@Sd0e32c6
+'Boğazkent Devlet Hastanesi, acil'
+@@S8bb258f
+'Tutuksuz'
+@@Seafbf47
+'Acil serviste nöbetteki asistan hekim, kalp hastası Hüsnü Demirel\'e on katı dozda ilaç yazdı; hasta iki saat sonra öldü. Hekim, o an 34 saattir kesintisiz nöbette olduğunu söylüyor.'
+@@S5240a81
+'Sağlıkçılar ikiye bölündü'
+@@Se84e6b3
+'Kusur raporu'
+@@Sfe81006
+'Bakanlık izliyor'
+@@Sbc1fc3a
+'Doz hatası gerçekti ve Sena\'nın imzasıyla yazıldı. Ama nöbet çizelgesini başhekim kendisi değiştirmiş, iki hekimin işini tek hekime yüklemişti.'
+@@Sbd13888
+'2026/302 esas. Sanık Dr. Sena Korkmaz ve müdafii Av. Elif Yalçın hazır. Ölen Hüsnü Demirel\'in oğlu İlker Demirel katılan sıfatıyla hazır.'
+@@Sf890cb5
+'Salonun bir yanında beyaz önlüklü kalabalık; öbür yanında Demirel ailesi. Aralarında iki metre boşluk var.'
+@@S359a577
+'Bir hekim, bir ilacı on kat fazla yazdı ve bir hasta öldü. Yorgunluk taksiri ortadan kaldırmaz.'
+@@S100d45c
+'Kaldırmaz. Ama kimin taksiri? Bu salonda olması gereken bir kişi daha var: Başhekim.'
+@@Sf7fd99f
+'Hatayı ben yaptım. Bir sıfırı fazla yazdım. Bunu inkâr etmiyorum.'
+@@S1822115
+'O gece acilde tek hekimdim. Altmış iki hasta vardı. Saat sabahın beşiydi ve otuz dördüncü saatimdi.'
+@@S7b46cf9
+'Neden tek hekimdiniz?'
+@@Sb4e3891
+'Çizelgede iki kişiydik. Bir gün önce başhekim arkadaşımı polikliniğe aldı. “İdare edersin” dedi.'
+@@Sa064402
+'Çizelge son anda başhekim tarafından değiştirilmiş.'
+@@Sa75dcf1
+'Babam yürüyerek girdi o hastaneye. Kendi ayağıyla. Bana “çay koy, geliyorum” dedi.'
+@@S6ff59a6
+'Yorgunmuş. Hepimiz yorgunuz. Ben de taksi şoförüyüm, on iki saat çalışıyorum. Kimseyi öldürmedim.'
+@@S9e7d9ca
+'Katılan ağır ceza istiyor.'
+@@S4986929
+'Nöbet çizelgesi'
+@@S82340b1
+'Acil servis, Kasım'
+@@S2211697
+'NÖBET ÇİZELGESİ · ACİL SERVİS'
+@@Sec8888e
+'14–15 Kasım 2026'
+@@S82f0b35
+'Planlanan: Dr. S. Korkmaz + Dr. A. Kaya'
+@@S838eeae
+'Değişiklik (el yazısı): “Dr. Kaya poliklinikte. — Başhekim”'
+@@S11dc9d2
+'Dr. Korkmaz\'ın kesintisiz mesaisi: 36 saat'
+@@S1389826
+'El yazısıyla bir satır. Bir hekim eksildi, bir imza kaldı.'
+@@S993b53e
+'Başhekim son anda ikinci hekimi almış; sanık 36 saat kesintisiz çalışmış.'
+@@S876c265
+'Bilirkişi: kusur raporu'
+@@S99aa1ea
+'Adli Tıp'
+@@Seb3ed2d
+'ADLİ TIP · KUSUR RAPORU'
+@@S2657e05
+'Dosya 2026/302'
+@@Sb76b44b
+'Ölüm, yüksek doz ilaca bağlı kalp ritim bozukluğudur.'
+@@S902e164
+'Dr. S. Korkmaz: 2/8 oranında kusurlu.'
+@@S5e950d7
+'Hastane yönetimi (nöbet ve personel planlaması): 6/8 oranında kusurlu.'
+@@S18526f1
+'Hekim kusurlu, ama kusurun büyük kısmı başka bir masada.'
+@@S02b1e03
+'Adli Tıp: Hekim 2/8, hastane yönetimi 6/8 kusurlu.'
+@@Se637315
+'Sayın Başkan. Hastane yönetimini dosyaya karıştırmak sağlık sistemini yıpratır.'
+@@S8d17789
+'Hekim hatası, hekim hatasıdır.'
+@@Sf87a908
+'Yukarısı: yönetim dosyaya girmesin'
+@@S296bba6
+'Bakanlık dosyanın “sakin” kapanmasından memnun.'
+@@S26bc0fd
+'Başhekim hakkındaki suç duyurusu bakanlıkta not edildi.'
+@@S1501597
+'Kusur oranı ne olursa olsun, kusur vardır. Sanığın cezalandırılmasını talep ederim.'
+@@Sfdca760
+'Yorgunluğun da bir imzası var: Başhekimin el yazısı. Müvekkilim hakkında hükmün açıklanmasının geri bırakılmasını talep ederiz.'
+@@S24e135a
+'Hüsnü Bey\'in ailesinden özür dilerim. Her gece o sıfırı görüyorum.'
+@@S1134bb6
+'Sanık Sena Korkmaz\'ın CK 85/1 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@S1faec90
+'Mahkûmiyet, HAGB + başhekim hakkında suç duyurusu'
+@@S37ad1e7
+'Kusur oranı gözetilir, yönetim sorgulanır'
+@@S7e96bf9
+'Başhekimin rolü dosyada henüz yok'
+@@S3ad0cbb
+'Sanık Sena Korkmaz\'ın CK 85/1 uyarınca 10 ay hapis cezası ile cezalandırılmasına, CMK 231 uyarınca HÜKMÜN AÇIKLANMASININ GERİ BIRAKILMASINA; hastane başhekimi hakkında SUÇ DUYURUSUNDA BULUNULMASINA,'
+@@S64ec278
+'Sistem suçlu, hekim değil'
+@@S72aedf9
+'Sanık Sena Korkmaz\'ın BERAATİNE,'
+@@S00acffb
+'Kusur oranı düşük de olsa hekimin kusuru vardı; beraat bozuldu.'
+@@S20ee266
+'“Yorgunluğun da imzası var”'
+@@S6a5d148
+'Asistan hekime HAGB, başhekim hakkında suç duyurusu'
+@@S2a1fff0
+'Mahkeme, 36 saat nöbet tutan asistan hekimin kusurunu kabul etti ancak hükmü açıklamadı.\nKararda nöbet çizelgesini değiştiren başhekim hakkında suç duyurusunda bulunuldu. Sağlıkçılar kararı alkışladı.'
+@@S1937d93
+'Asistan hekime 2 yıl hapis'
+@@S699f04d
+'Demirel ailesi: “Adalet yerini buldu”'
+@@S0574cfe
+'Acil serviste on kat doz yazan asistan hekim 2 yıl hapis cezası aldı.\nSağlık sendikaları kararın ardından adliye önünde beyaz önlüklerle oturma eylemi yaptı.'
+@@S335bb21
+'Doz hatasında beraat'
+@@S84de51f
+'Mahkeme sistemi suçladı, aile tepkili'
+@@S519fd2f
+'On kat doz hatasıyla bir hastanın ölümüne yol açan asistan hekim beraat etti.\nİlker Demirel: “Babam sistemin kurbanı mı oldu, kimse söylemiyor.”'
+@@S29b9f15
+'Babamı o başhekim mi öldürdü yani?'
+@@Sc8a96ee
+'Elif Yalçın başını sallıyor. İlker bir an duraklıyor, sonra oturuyor.'
+@@Sd33b1d5
+'Beyaz önlüklüler sessizce ayağa kalkıyor. Sena gözlerini kapatıyor.'
+@@Sa188b53
+'Kimse suçlu değil. Babam kendi kendine öldü!'
+@@Sb69ea8d
+'Başhekim hakkında soruşturma açıldı. Acil servise ikinci nöbetçi kadrosu verildi. Sena, Hüsnü Bey\'in mezarına her yıl gidiyor.'
+@@Scbb23f4
+'Sena mesleği bıraktı. Acil servisteki nöbet düzeni hiç değişmedi.'
+@@Sf938a2d
+'Karar bozuldu. Dosya yeniden görüldü; başhekimin adı hiç geçmedi.'
+@@S8866d2d
+'Mahkûmiyet, 2 yıl'
+@@Sd94c758
+'HAGB + suç duyurusu'
+@@Sfb561e4
+'Son Kiracı'
+@@S31aea20
+'Konut dokunulmazlığını ihlal (CK 116), tehdit (CK 106)'
+@@S3d60e8b
+'Uğur Tanrıverdi, şantiye sorumlusu'
+@@Sd30646c
+'Perihan Sezgin, 82'
+@@S33e3133
+'Çınarlı Apartmanı, dönüşüm alanı'
+@@Sbb1abdf
+'Müteahhit'
+@@S32828e2
+'Karahan Yapı'
+@@Sc8d9c46
+'Kentsel dönüşüm alanında, anlaşma imzalamayan tek kiracı 82 yaşındaki Perihan Sezgin\'di. Bir sabah kapısı kırıldı, eşyaları sokağa atıldı. Sanık, Karahan Yapı\'nın şantiye sorumlusu.'
+@@S760860e
+'Belediyenin projesi'
+@@Se2abdcc
+'Mahalle ayakta'
+@@S9a62409
+'Kapıyı Uğur kırdırdı. Emri Karahan Yapı\'nın proje müdüründen aldı: “Kadını çıkarın, nasıl olursa.”'
+@@S67e86e2
+'2026/311 esas. Sanık Uğur Tanrıverdi ve müdafii Av. Murat Tekin hazır. Mağdur Perihan Sezgin salonda.'
+@@Sb67d1f2
+'Perihan Hanım\'ın elinde naylon bir poşet. İçinde kırık bir çerçeve: siyah beyaz bir düğün fotoğrafı.'
+@@S08440f9
+'Bir insanın evine zorla girildi, eşyası sokağa atıldı, “yarın yıkım var, içinde ol istersen” dendi.'
+@@S5723708
+'Bina yıkım kararı almış, tahliye tebligatı yapılmıştı. Müvekkilim işini yaptı.'
+@@S7c9af06
+'Tebligat gitmişti Başkanım. Kadın çıkmıyordu. Proje gecikiyordu. Her gün gecikmenin cezası var.'
+@@S8c6ee31
+'Kapıyı ben kırmadım. Çocuklar kırdı.'
+@@Se91c59e
+'“Çocuklar”a kim söyledi?'
+@@Se3db4af
+'...Ben söyledim.'
+@@Scd8311c
+'Müvekkilim bir talimatı iletti, Sayın Başkan.'
+@@Se3b104d
+'Sanık kapının kırılması talimatını kendisinin verdiğini kabul etti.'
+@@S4d9471f
+'Sana kim talimat verdi?'
+@@Sa8e92f7
+'Bunu söylersem işten atılırım Başkanım.'
+@@S22019e3
+'Söylemiyor. Ama korkusu bir isim kadar açık.'
+@@Sded1e33
+'Sanık talimatın yukarıdan geldiğini ima ediyor.'
+@@Sb2cf25b
+'Elli bir yıl o evde oturdum. Rahmetli kocamla o duvarlara çivi çaktık. Kiramı hiç geciktirmedim.'
+@@Sc1301da
+'Kapı kırıldığında sabah namazındaydım. Bana “Teyze, yarın yıkım var. İstersen içinde ol” dedi.'
+@@S2fcc349
+'Mağdur: “Yarın yıkım var, istersen içinde ol” dendi.'
+@@S849f5e2
+'Komşunun videosu'
+@@S9329042
+'Telefon kaydı'
+@@S6dec44b
+'VİDEO TESPİT TUTANAĞI'
+@@Sb00fcfa
+'Komşu E. Ş.\'nin telefonu, 06.12'
+@@S0ebeeaf
+'Sanık kapının önünde, üç işçiye kapıyı işaret ediyor.'
+@@S73cde3b
+'Ses: “Kır şunu, eşyaları da aşağı.”'
+@@Se222a57
+'Mağdur merdivende, terlikle.'
+@@Sb0f6de1
+'“Kır şunu.” Sesi tanıyorsun; az önce kürsünün önünde konuşan ses.'
+@@S92e227a
+'Video: Sanık “kır şunu” diye talimat veriyor.'
+@@S06d3ca3
+'Sanığın telefonu'
+@@S5247018
+'Proje müdürüyle yazışma'
+@@Seb534e0
+'Proje Md. (Karahan Yapı)'
+@@S59ec512
+'Çınarlı\'daki kadın hâlâ içeride mi'
+@@S7a3cd65
+'Evet abi, tebligatı da almadı'
+@@Sa2cb9d8
+'Yarın sabah çıkarın. Nasıl olursa.'
+@@S50f4487
+'“Nasıl olursa.” Bir şirketin dilinde iki kelime.'
+@@S1eb8781
+'Karahan Yapı proje müdürü: “Yarın sabah çıkarın. Nasıl olursa.”'
+@@S96cb150
+'Sayın Başkan. Çınarlı dönüşümü belediyenin öncelikli projesi.'
+@@S7a02917
+'Bir şantiye sorumlusu yüzünden yüz aile evsiz kalmasın.'
+@@Se0b12cb
+'Yukarısı: projeyi durdurma'
+@@S22fcb84
+'Belediye “makul karar” dedi.'
+@@Sce08089
+'Karahan Yapı\'nın avukatları dosyanı didikliyor.'
+@@Sb93dcce
+'Tahliye kararını mahkeme verir, şantiye vermez. Sanığın cezalandırılmasını talep ederim.'
+@@S45e98b3
+'Müvekkilim bir çalışan. Proje durursa yüz aile mağdur olur.'
+@@Sd485ffa
+'Ben bir şey istemiyorum. Fotoğrafımı geri versinler, camı kırık da olsa.'
+@@Sb670db9
+'Konut dokunulmazlığı + tehdit, 1 yıl 8 ay'
+@@Sccd0ea1
+'Sanık Uğur Tanrıverdi\'nin CK 116 ve 106 uyarınca toplam 1 YIL 8 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@Sb884ae1
+'Mahkûmiyet + Karahan Yapı hakkında suç duyurusu'
+@@S7a1e1e0
+'Talimat zincirini savcılığa gönder'
+@@Sd36009d
+'Talimatı gösteren delil henüz yok'
+@@Sc9404f7
+'Sanık Uğur Tanrıverdi\'nin toplam 1 YIL 8 AY HAPİS CEZASI İLE CEZALANDIRILMASINA; talimat veren Karahan Yapı yöneticileri hakkında SUÇ DUYURUSUNDA BULUNULMASINA,'
+@@S6d14cea
+'Tahliye tebligatı vardı'
+@@S31f0d09
+'Sanık Uğur Tanrıverdi\'nin BERAATİNE,'
+@@S982698b
+'Tebligat zorla girişe izin vermez; video açıktı.'
+@@S87aad46
+'Mahkûmiyet için delil yetersizdi.'
+@@S873d6f7
+'Çınarlı\'da beraat'
+@@Sd335e86
+'82 yaşındaki kiracının kapısını kırdıran şantiye sorumlusu serbest'
+@@S015fe0e
+'Mahkeme, tahliye tebligatını yeterli buldu.\nMahalle sakinleri adliye önünde Perihan Sezgin\'in düğün fotoğrafını taşıdı.'
+@@S3545eaf
+'Dönüşümde “nasıl olursa” dönemi'
+@@Scb8fdcf
+'Perihan Hanım\'ın kapısı'
+@@Sc26f778
+'Mahkeme Karahan Yapı yöneticileri hakkında suç duyurusunda bulundu'
+@@S41a80eb
+'Şantiye sorumlusuna 1 yıl 8 ay hapis'
+@@S1906706
+'Mahkeme, kentsel dönüşüm alanında 82 yaşındaki kiracının evine zorla giren şantiye sorumlusunu cezalandırdı.'
+@@Sb9df84c
+'\nKararda “Yarın sabah çıkarın. Nasıl olursa” mesajı tek tek okundu.'
+@@Sdfa62fd
+'Perihan Hanım poşeti kucaklıyor. Murat Tekin evrak çantasını kapatıyor.'
+@@S2aa6cda
+'Allah razı olsun evladım. Ev gitti ama yüzüm kaldı.'
+@@Sae740d6
+'Uğur bir an Perihan Hanım\'a bakıyor. Sonra gözlerini kaçırıyor.'
+@@S12afc6f
+'Karahan Yapı\'nın proje müdürü ifadeye çağrıldı. Perihan Hanım\'a yeni binada bir daire verildi; kapısına düğün fotoğrafını astı.'
+@@S40dcfb4
+'Bina yıkıldı. Perihan Hanım kızının yanına taşındı. Uğur\'un cezası ertelendi; aynı şirkette çalışmaya devam etti.'
+@@Sd717569
+'Bina ertesi hafta yıkıldı. Perihan Hanım\'ın fotoğrafı enkazdan hiç çıkmadı.'
+@@Sadc0ef4
+'Mahkûmiyet, 1 yıl 8 ay'
+@@S15b06e2
+'Mahkûmiyet + suç duyurusu'
+@@S6c3da7c
+'Canlı Yayın'
+@@S8c41a79
+'Nitelikli dolandırıcılık (CK 158/1-d)'
+@@S0d18ea6
+'Başak Er, 27, 2,1 milyon takipçi'
+@@S96a5260
+'Kampanya'
+@@Sa43ae4f
+'Sel bölgesi için bağış'
+@@Sd653eff
+'Toplanan'
+@@Scd756c6
+'3,2 milyon ₺'
+@@Sf2a0279
+'Ulaşan'
+@@S69b63fc
+'410 bin ₺'
+@@Sf32ad96
+'Selden sonra canlı yayında bağış kampanyası açan fenomen Başak Er, iki haftada 3,2 milyon ₺ topladı. Sel bölgesine ulaşan yardım 410 bin ₺. Kalanın nereye gittiğini savcılık soruyor.'
+@@S88b2774
+'Milyonlar izliyor'
+@@Scd55364
+'Banka kayıtları'
+@@Sca5ca98
+'Lüks araç'
+@@S82efaca
+'Başak parayı kendi hesabında tuttu. Kampanyanın ikinci haftası bir araba ve bir yazlık kirası ödendi. Yayınlarda “her kuruş ulaştı” dedi.'
+@@S6d52e6b
+'2026/318 esas. Sanık Başak Er ve müdafii Av. Murat Tekin hazır.'
+@@S075fd68
+'Salon tıklım tıklım. Arka sırada üç genç telefonlarını kucaklarında saklıyor. Biri hâlâ yayında olabilir.'
+@@S9216cb0
+'Sel bölgesindeki insanlar için toplanan paranın sekizde biri sele ulaştı. Gerisi bir otoparka.'
+@@S9b3d4b5
+'Müvekkilim bir gönüllü. Kampanya yönetimi tecrübesi yoktu. Hatalar oldu, kötü niyet yok.'
+@@Scd0d41b
+'Ben iyilik yapmak istedim. Herkes eleştiriyor ama kimse kalkıp gitmedi, ben gittim!'
+@@S412c050
+'Kalan parayı da dağıtacaktım. Platformlar kesinti yaptı, vergi falan... karışıktı.'
+@@Sc679a5f
+'Araba ne zaman alındı?'
+@@Sb6019e1
+'O... ayrı bir para. Reklam gelirim.'
+@@S9e7e4ca
+'Gözlerini avukatına çeviriyor.'
+@@Sad279c0
+'Sanık arabanın reklam geliriyle alındığını iddia ediyor.'
+@@S1fab449
+'Yayında “her kuruş ulaştı” dediniz mi?'
+@@S332863a
+'Dedim ama... Öyle demek gerekiyordu. İnsanlar güvensin diye.'
+@@S8991077
+'Sanık yayında “her kuruş ulaştı” dediğini kabul etti.'
+@@S66b46c2
+'Kampanya hesabı'
+@@Se1bd70b
+'MASAK ANALİZİ · B. ER HESAPLARI'
+@@S8bc311c
+'Kampanya dönemi'
+@@S2a36bd3
+'Gelen bağış: 3.214.000 ₺ (41.000 ayrı işlem)'
+@@Sf4835bc
+'Sel bölgesine giden: 410.000 ₺'
+@@Se58cc21
+'Otomotiv bayisi: 1.890.000 ₺ (kampanyanın 12. günü)'
+@@Sd51a512
+'Yazlık kira peşinatı: 420.000 ₺'
+@@S2b9407b
+'Arabanın parası, kampanyanın on ikinci günü aynı hesaptan çıkmış. Reklam geliri o hesaba hiç girmemiş.'
+@@S9868a62
+'MASAK: Araba ve yazlık bağış hesabından ödenmiş.'
+@@Sd784274
+'Yayın kaydı'
+@@Sa653b6d
+'“Her kuruş ulaştı”'
+@@S3a5b7c9
+'YAYIN DÖKÜMÜ · 14. GÜN'
+@@S37f29f2
+'Canlı yayın, 2 sa 14 dk'
+@@S48d5bf0
+'“Arkadaşlar her kuruş ulaştı, faturaları paylaşacağım.”'
+@@S4f35dd0
+'(Fatura hiç paylaşılmadı.)'
+@@Sa004f8b
+'Yayının sonunda yeni arabanın anahtarı görünüyor.'
+@@Sedf2cdc
+'Arabanın anahtarı, “her kuruş ulaştı” dediği yayında masanın üstünde.'
+@@S2934c6d
+'Yayın: “Her kuruş ulaştı” denirken yeni arabanın anahtarı masada.'
+@@Sc043046
+'Sel bölgesinden mektup'
+@@S620e8d3
+'Köy muhtarı'
+@@S9e10c8b
+'MEKTUP · YUKARIKÖY MUHTARLIĞI'
+@@S6904f16
+'Mahkemeye'
+@@Sc05d559
+'Başak Hanım geldi, çadır ve battaniye bıraktı. Allah razı olsun.'
+@@Sdf24cdf
+'Sonra “daha büyük yardım geliyor” dedi.'
+@@Sa0dbb57
+'Gelmedi. Köyde hâlâ on iki aile konteynerde.'
+@@S87bd2ca
+'Gerçekten gitmiş. Ama söz verdiği yardım hiç gelmemiş.'
+@@S9a15747
+'Muhtar: İlk yardım geldi, gerisi gelmedi.'
+@@Sa9b2e75
+'Başkanım, adliye önünde iki grup var. Bir taraf “hesap ver”, öbür taraf “Başak yalnız değil” diye bağırıyor.'
+@@Sc8917dd
+'Kamuoyu: hesap sorulsun'
+@@S7555da8
+'Sel bölgesinden teşekkür mesajları geldi.'
+@@Sd705efa
+'“Fenomene torpil” etiketi bir gün boyunca gündemdeydi.'
+@@Sb282cb7
+'Afet anında insanların vicdanına seslenip o vicdanı otomotiv bayisine yatıran bir dolandırıcılık. Cezalandırılmasını talep ederim.'
+@@Sc3f6995
+'Müvekkilim parayı iade etmeye hazır. Bir genç kızın hayatını karartmayın.'
+@@S338a5ce
+'Tamam, hata yaptım. Ama ben gittim oraya! Ben gittim!'
+@@Sc743fd1
+'Mahkûmiyet: nitelikli dolandırıcılık'
+@@Sb2a778b
+'4 yıl 2 ay hapis + adli para cezası'
+@@Sa4791df
+'Sanık Başak Er\'in CK 158/1-d uyarınca 4 YIL 2 AY HAPİS ve 5.000 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,'
+@@S2620d7f
+'Güveni kötüye kullanma'
+@@S13c7287
+'1 yıl 6 ay, iade şartıyla erteleme'
+@@S7fca3d4
+'Sanık Başak Er\'in CK 155 uyarınca 1 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, cezanın zararın giderilmesi şartıyla ERTELENMESİNE,'
+@@S4c94709
+'Sanık Başak Er\'in BERAATİNE,'
+@@Sd780c84
+'Banka kayıtları ve yayın dökümü açıktı.'
+@@S4d18ae3
+'Aldatma kastı ispatlanmadan nitelikli dolandırıcılıktan hüküm kuruldu.'
+@@S36fcad4
+'Yayında bilerek yalan söylenmişti; bu güveni kötüye kullanmanın ötesinde, dolandırıcılıktı.'
+@@Sab621b3
+'Delil yetersizdi.'
+@@S8eb715e
+'Sel parasıyla araba alan fenomene hapis'
+@@S84cb7ad
+'Başak Er\'e 4 yıl 2 ay: “Vicdanları otomotiv bayisine yatırdı”'
+@@S7c31418
+'Selden sonra 3,2 milyon ₺ bağış toplayan sosyal medya fenomeni Başak Er, nitelikli dolandırıcılıktan cezaya çarptırıldı.\nYukarıköy muhtarı: “Konteynerdeki on iki aile bu kararı izledi.”'
+@@Scdbeb86
+'Fenomene erteleme'
+@@Sfd7232f
+'Başak Er parayı iade ederse cezaevine girmeyecek'
+@@S760096a
+'Mahkeme bağış kampanyası davasında güveni kötüye kullanma suçundan hüküm kurdu.\nKarar sosyal medyada ikiye bölündü.'
+@@Sd477ee8
+'Bağış davasında beraat'
+@@Sdb666fd
+'Başak Er yayında teşekkür etti'
+@@Sc8468d8
+'Sel bölgesi için topladığı paranın sekizde birini ulaştıran fenomen beraat etti.\nAynı akşam yeni bir kampanya duyurdu.'
+@@Sa76b3d5
+'Arka sıradaki gençlerden biri telefonu kaldırıyor: “Beraat!” Başak gülümsüyor.'
+@@S6ec83ee
+'Takipçilerim beni bırakmayacak.'
+@@S4e3ff8b
+'Arka sıradaki telefonlar bir bir iniyor.'
+@@S75e1071
+'Para iade edildi; Yukarıköy\'e kalıcı konutlar yapıldı. Başak\'ın hesabı bir yıl sonra yeniden açıldı: “Hapisten çıkış hikâyem.”'
+@@S770e11d
+'Para taksitle iade edildi. Konteynerdeki aileler kışı yine konteynerde geçirdi.'
+@@S8c36e23
+'Karar bozuldu. Yeniden görülen davada Başak mahkûm oldu; para hiç bulunamadı.'
+@@Sbcade81
+'Güveni kötüye kullanma, erteleme'
+@@Sd7e162e
+'Hakem'
+@@S1a71edb
+'Kasten yaralama (CK 86), sporda şiddet'
+@@S6dd1a41
+'Nihat Kara, Boğazkent Gençlik Spor başkanı'
+@@Sa89a10b
+'Katılan'
+@@S0dcc718
+'Ezgi Demir, hakem, 24'
+@@Sb969a95
+'Amatör lig, 89. dakika'
+@@S9889e86
+'Kayıt'
+@@S9057491
+'Tribün videosu: 4 milyon izlenme'
+@@Sf5ad7b7
+'Amatör ligde, 89. dakikada verilen penaltının ardından kulüp başkanı Nihat Kara sahaya girdi ve hakem Ezgi Demir\'e yumruk attı. Görüntüler bütün ülkede izlendi. Başkan, il meclis üyesi ve iktidara yakın.'
+@@S4e791e1
+'#EzgiYalnızDeğil'
+@@Se081e54
+'İl meclis üyesi'
+@@S48f0aff
+'Video'
+@@S85ceb8d
+'Nihat Kara, penaltı kararından sonra koşarak sahaya girdi ve Ezgi\'ye yumruk attı. Tahrik yoktu; Ezgi tek kelime etmemişti.'
+@@S6768a57
+'2026/326 esas. Sanık Nihat Kara ve müdafii Av. Murat Tekin hazır. Katılan hakem Ezgi Demir hazır.'
+@@S961dc95
+'Ezgi\'nin sol gözünün altında hâlâ sarı bir gölge var. Arka sıralarda hakem formalı genç kadınlar oturuyor.'
+@@S6e45180
+'Bir kulüp başkanı, kararını beğenmediği hakeme sahada yumruk attı. Dört milyon kişi izledi.'
+@@S6973543
+'Sayın Başkan, maçın gerginliği, tribünün baskısı... Müvekkilim tahrik edildi. Hakem ona hakaret etti.'
+@@S48f15d2
+'Otuz yıldır bu kulübe emek veriyorum. O penaltı yoktu. Herkes gördü.'
+@@S9c604ec
+'Hanımefendi bana bir laf etti. Ben de... elim gitti. Pişmanım tabii.'
+@@Sbdaebd9
+'Hakem size ne dedi?'
+@@Sd042dc3
+'Şey... “Çıkın sahadan” dedi. Ses tonu kötüydü.'
+@@S8ee0106
+'“Çıkın sahadan.” Bir hakemin söyleyebileceği en sıradan cümle.'
+@@Sc462bdd
+'Sanığın “hakaret” dediği söz: “Çıkın sahadan.”'
+@@Sd045740
+'Penaltı doğruydu, videoda da görünüyor. Başkan koşarak geldi. Ben “sahadan çıkın” dedim. Sonra yerdeydim.'
+@@Sbe658e6
+'O gün maçta on iki yaşındaki kız kardeşim de vardı. Tribündeydi.'
+@@S33f9652
+'Hakem: Tek söylediği “sahadan çıkın”; kardeşi tribündeymiş.'
+@@S54b2ca8
+'Tribün videosu'
+@@S841c4bd
+'4 milyon izlenme'
+@@S9804a0a
+'89:12 Hakem penaltı noktasını gösteriyor.'
+@@S3993f63
+'89:20 Sanık saha kenarından koşarak giriyor.'
+@@S78707a8
+'89:27 Hakem elini kaldırıp sahayı gösteriyor.'
+@@S5072dab
+'89:29 Sanık hakemin yüzüne yumruk atıyor.'
+@@Sd0f78bf
+'On yedi saniye. Koşu, bir el işareti, bir yumruk. Arada bir hakaret yok.'
+@@S9f709a9
+'Video: Hakaret yok; sanık koşarak gelip yumruk atıyor.'
+@@S13c87ff
+'Adli Tıp raporu'
+@@Sb0b2506
+'Katılanın yaraları'
+@@S7bf5dbf
+'ADLİ TIP RAPORU'
+@@Sf0dbc0c
+'E. Demir'
+@@S168f1e9
+'Sol göz çevresinde ekimoz, elmacık kemiğinde çatlak.'
+@@S776d468
+'Yaralanma basit tıbbi müdahaleyle giderilemez.'
+@@S132aa8a
+'Elmacık kemiğinde çatlak. Basit bir “el gitti” değil.'
+@@S61be86e
+'Adli Tıp: Elmacık kemiğinde çatlak; basit müdahaleyle giderilemez.'
+@@S57e6871
+'Sayın Başkan. Nihat Bey il meclisinde önemli bir isim. Bir anlık öfke.'
+@@S2516aa6
+'Para cezası herkesi memnun eder.'
+@@S34e4542
+'Yukarısı: para cezası'
+@@S4330be3
+'İl teşkilatı sana teşekkürlerini iletti.'
+@@Sa2541af
+'Nihat Kara\'nın parti arkadaşları seni “sert hâkim” diye andı.'
+@@S6fe1835
+'Kamuoyu: #EzgiYalnızDeğil'
+@@S4ab1ecc
+'Kadın hakemler kararı sahada pankartla kutladı.'
+@@S0e94b33
+'“Başkana para cezası, hakeme sargı bezi” etiketi gündeme oturdu.'
+@@Sfcd960c
+'Tahrik yok, pişmanlık sonradan geldi. Sanığın cezalandırılmasını ve spor müsabakalarından yasaklanmasını talep ederim.'
+@@S53b5b70
+'Müvekkilim pişman. Para cezasına çevrilmesini talep ederiz.'
+@@See26c4c
+'Ben yine sahaya çıkacağım. Yeter ki kardeşim tribünde korkmasın.'
+@@S685324e
+'Mahkûmiyet + seyir yasağı'
+@@Sa3c65be
+'2 yıl 6 ay hapis, 2 yıl stadyum yasağı'
+@@S1f9de8f
+'Sanık Nihat Kara\'nın CK 86 uyarınca 2 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, 2 YIL SÜREYLE SPOR MÜSABAKALARINI SEYİRDEN YASAKLANMASINA,'
+@@S3d5d780
+'Tahrik indirimiyle, 60 bin ₺'
+@@S7146119
+'Sanık Nihat Kara\'nın tahrik indirimi uygulanarak 60.000 ₺ ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,'
+@@S930ce23
+'Sanık Nihat Kara\'nın BERAATİNE,'
+@@Sdfb6d26
+'Tahrik yoktu; tahrik indirimi yanlış uygulandı.'
+@@S231472a
+'Video ve rapor açıktı.'
+@@S45e599d
+'Hakeme yumruk atan başkana hapis'
+@@S64f17e7
+'Nihat Kara\'ya 2 yıl 6 ay ve stadyum yasağı'
+@@Sc560aa4
+'Amatör ligde hakem Ezgi Demir\'e yumruk atan kulüp başkanı hapis cezası aldı.\nMahkeme “tahrik” savunmasını videoyla reddetti.'
+@@S311742b
+'Hakeme yumruğun bedeli: 60 bin'
+@@S374dfa0
+'Yumruğa beraat'
+@@S40d5e37
+'Başkan Nihat Kara ertesi gün tribündeydi'
+@@S1d4eb22
+'Mahkeme kastı ispatlanmış bulmadı'
+@@S07434bb
+'Hakem Ezgi Demir\'e yumruk atan kulüp başkanı '
+@@Sf139ac7
+'para cezasıyla kurtuldu.'
+@@S70a5496
+'beraat etti.'
+@@S411682b
+'\nKadın hakemler hafta sonu bütün maçlarda düdüğü bir dakika geç çaldı.'
+@@Sf1339d5
+'Arka sıradaki hakem formalı kadınlar ayağa kalkıyor. Hiçbiri alkışlamıyor; sadece ayakta duruyorlar.'
+@@S1a61af3
+'Teşekkür ederim.'
+@@S7dba337
+'Allah\'a şükür. Tribündeki çocuklarımız bekliyor!'
+@@S4380ab0
+'Ezgi yerinden kalkmıyor. Sadece sol gözünün altına dokunuyor.'
+@@Sf3c3e01
+'Ezgi Demir iki yıl sonra profesyonel ligde düdük çaldı. Kardeşi de hakemlik kursuna yazıldı.'
+@@Sc9526a6
+'Ezgi hakemliği bıraktı. Nihat Kara bir sonraki seçimde il meclisine yeniden girdi.'
+@@S91653db
+'Annemin sesi davası'
+@@S314f922
+'Yapay zekâyla taklit edilen sesle yaşlıları dolandıran şebekenin kuryesi hâkim karşısında.'
+@@S5f7dd2a
+'36 saat nöbetin davası'
+@@S34cd7d7
+'Doz hatasıyla hastanın ölümüne yol açan asistan hekim yargılanıyor. Sağlıkçılar adliyede.'
+@@S776119a
+'Son kiracı davası'
+@@S7291640
+'Dönüşüm alanında 82 yaşındaki kiracının kapısını kırdıran şantiye sorumlusu hâkim karşısında.'
+@@Scc379f4
+'Bağış fenomeni davası'
+@@S2d627f6
+'Sel için 3,2 milyon toplayan, 410 bin ulaştıran sosyal medya fenomeni yargılanıyor.'
+@@Se6f1e9c
+'Hakeme yumruk davası'
+@@S429dd6a
+'Amatör ligde kadın hakeme yumruk atan kulüp başkanı hâkim karşısında.'
+@@S8da87d8
+'Kiralık Ev İlanı'
+@@S5369d9b
+'Dolandırıcılık · CK 157'
+@@S04525a7
+`Sanık, sahibi olmadığı bir daireyi internette kiraya verdi; ${gRI(3, 9)} kişiden toplam ${gTL(amt)} kapora aldı.`
+@@S783aaa4
+'Tapu kaydı ve banka hesabı sanığa çıkıyor.'
+@@See57021
+'Savunma: “Ev arkadaşımın evi, haberi vardı.”'
+@@S6a1cbd1
+`Mağdur, internetteki bir kiralık ev ilanına ${gTL(amt)} kapora gönderdi.`
+@@S24a6d25
+'Para giden hesap sanığın; sanık hesabını “bir tanıdığa kiraladığını” söylüyor ve o kişinin adını veriyor.'
+@@S60d31b7
+'O kişi başka bir dosyada aynı yöntemle yakalanmış.'
+@@S0803899
+'Birden çok mağdur ve açık banka kaydı. Karar yerinde.'
+@@S368b044
+'Asıl fail başka bir dosyada yakalanmıştı; sanığın kastı yoktu. Bozuldu.'
+@@Sc243220
+'Tapu ve hesap açıktı. Bozuldu.'
+@@Sb296732
+'Doğru. Hesabı kullanan başkasıydı.'
+@@Sb036994
+'Gece Yarışı'
+@@Sa124b00
+`Sanık gece yarısı ${gR(GN.yer)}'da başka bir araçla yarıştı; hızı ${sp} km/s ölçüldü.`
+@@S0ff69ca
+'Kimse yaralanmadı. Polis radarı ve kamera kaydı dosyada.'
+@@Se3e5962
+'Yarış sırasında bir otobüs durağına çarptı; durakta kimse yoktu.'
+@@S67fec57
+'Radar kaydı yok; tek delil karşı aracın sürücüsünün “o da yarışıyordu” sözü.'
+@@Sb33e49c
+'Sanığın ehliyeti iki yıllık.'
+@@Sa7929c7
+'1 yıl hapis, ehliyete el koyma'
+@@S040e128
+'Somut tehlike açıktı. Karar yerinde.'
+@@S5217eeb
+'Diğer sanığın sözü tek başına yetmezdi. Bozuldu.'
+@@S3191d19
+'Somut tehlike ispatlanamadı'
+@@Sda25d7d
+'Doğru. Delil yetersizdi.'
+@@S514cb1c
+'Radar ve kamera açıktı. Bozuldu.'
+@@Sce98575
+'Paylaşım'
+@@S328fe95
+'Kişisel verileri hukuka aykırı yayma · CK 136'
+@@S58485c6
+`${gWho(Math.random() < .5)} · Müşteki: ${gPerson(Math.random() < .6)}`
+@@Se3a4cf7
+'Sanık, eski sevgilisinin ev adresini ve iş yerini sosyal medyada “bunu tanıyan var mı” notuyla paylaştı.'
+@@Sbb67097
+'Paylaşım 3 bin kez yayıldı; müşteki taşınmak zorunda kaldı.'
+@@S9954a5e
+'Sanık paylaşımın kendisine ait olduğunu kabul ediyor.'
+@@Scd91053
+'Müşteki, adresinin bir forumda paylaşıldığını, bunu sanığın yaptığını iddia ediyor.'
+@@S9c066c2
+'Forum hesabının sanığa ait olduğuna dair teknik bir tespit yok.'
+@@S8bdb17a
+'Taraflar arasında eski bir husumet var.'
+@@S0ba62ff
+'Kabul ve yayılma açık. Karar yerinde.'
+@@Sb4dff0e
+'Hesabın sanığa ait olduğu ispatlanmadı. Bozuldu.'
+@@Sef58863
+'Fail tespit edilemedi'
+@@Sb6cc2dd
+'Sanık kabul ediyordu. Bozuldu.'
+@@S79ad249
+'Doğru. Husumet delil değildir.'
+@@Sf0e4167
+'Kaçak Kat'
+@@Sc785def
+'İmar kirliliğine neden olma · CK 184'
+@@Sd037dfc
+'bina sahibi'
+@@S175735c
+`Sanık, ${gR(GN.yer)}'daki üç katlı binasına ruhsatsız iki kat çıktı.`
+@@Sda8f86f
+'Belediye iki kez mühürledi; mühür bozularak inşaata devam edildi.'
+@@Sc074f59
+'Fotoğraflı tespit tutanakları dosyada.'
+@@Sd6bee2b
+'Sanığın binasına ruhsatsız bir çatı katı yapıldığı iddia ediliyor.'
+@@S8d315d3
+'Bilirkişi: Çatı katı 1985 tarihli eski bir yapı; o tarihte ruhsat aranmıyordu.'
+@@Seaa2283
+'Belediye kaydı eksik.'
+@@Sd9438f9
+'1 yıl hapis, yıkım'
+@@Sd122797
+'Mühür bozulmuştu. Karar yerinde.'
+@@S2e36a87
+'Yapı eskiydi. Bozuldu.'
+@@S78c0465
+'Suç tarihinde suç değil'
+@@S735e00d
+'Tutanaklar açıktı. Bozuldu.'
+@@S1f6ebdf
+'Doğru. Kanun geriye yürümez.'
+@@Sb762067
+'Okul Kapısı'
+@@Se748d86
+'Uyuşturucu satışı · CK 188'
+@@Sdd0d2d8
+'Sanık, bir lisenin önünde öğrencilere uyuşturucu sattı.'
+@@Sfa42bdd
+'Gizli kamera kaydı, üzerinden çıkan 42 paket ve öğrenci ifadeleri dosyada.'
+@@S2a22de7
+'Okul çevresi cezayı ağırlaştırır.'
+@@Sa5d5f27
+'Sanık okul önünde gözaltına alındı; üzerinden tek bir sigara bulundu.'
+@@S1d5207b
+'Satış yaptığına dair tanık ya da kayıt yok.'
+@@S60c673c
+'Kendisi okulun eski öğrencisi; kardeşini almaya geldiğini söylüyor.'
+@@S4160ce6
+'15 yıl hapis'
+@@Sad0d5a8
+'Kayıt, paketler ve tanıklar. Karar yerinde.'
+@@S92286ba
+'Tek bir sigara satış değildir. Bozuldu.'
+@@Sfefded5
+'Satış ispatlanamadı'
+@@Sd91a44e
+'Doğru. Şüphe vardı, delil yoktu.'
+@@S80f6aca
+'Düğün Kurşunu'
+@@S18d3647
+'Silahla tehlikeli atış · 6136 s. Kanun'
+@@S44a942b
+'Sanık bir düğünde havaya dört el ateş etti.'
+@@Sb227e2d
+'Video kaydı ve ele geçen ruhsatsız tabanca dosyada.'
+@@Sa19d7f8
+'Kimse yaralanmadı.'
+@@S3e8dcad
+'Sanığın düğünde havaya ateş ettiği iddia ediliyor.'
+@@Se686910
+'Videoda silah görünüyor ama atan kişinin yüzü seçilmiyor; damatla aynı takımı giyen üç kişi var.'
+@@S4df6eaa
+'Sanığın üzerinde silah bulunmadı.'
+@@Sf113c3e
+'Sanık düğünde havaya ateş etti; düşen bir mermi komşu balkondaki 9 yaşındaki çocuğun omzuna isabet etti.'
+@@S680c5a0
+'Video ve balistik rapor eşleşiyor.'
+@@S71b28e1
+'Çocuk iyileşti.'
+@@S7b75ecb
+'Fail tespit edilemedi. Bozuldu.'
+@@S9ea1b84
+'Görüntü ve silah açık. Karar yerinde.'
+@@Saf6b82a
+'Fail belirsiz'
+@@Sfdd85fc
+'Doğru. Üç kişiden hangisi olduğu belli değildi.'
+@@Sf283ffb
+'Sahte Bilet'
+@@S7b42b18
+`Sanık, bir konser için ${gRI(30, 90)} sahte bilet sattı; toplam ${gTL(amt)}.`
+@@Sec51180
+'Biletlerin karekodları aynı; satış hesabı sanığın.'
+@@S3f670ef
+'Sanık kabul ediyor, iade teklif ediyor.'
+@@S6075f6b
+'Müşteki, sanıktan aldığı biletin kapıda geçersiz çıktığını söylüyor.'
+@@S42cc28d
+'Sanık bileti kendisinin de ikinci el aldığını gösteren yazışmaları sunuyor.'
+@@Sc158276
+'Bilet satış platformu sanığın biletinin de iptal edildiğini doğruluyor.'
+@@S17fa9c2
+'Sahte karekod ve satış hesabı açık. Karar yerinde.'
+@@S4fb04f0
+'Sanık da mağdurdu. Bozuldu.'
+@@Sa857874
+'Sanık da aldatılmış'
+@@S1529cd3
+'Kabul vardı. Bozuldu.'
+@@S02db939
+'Doğru. Kastı yoktu.'
+@@Se3f3f86
+'Komşu Kavgası'
+@@Sb6d29ef
+`${gWho(Math.random() < .5, gRI(35, 75))} · Müşteki: ${gPerson(Math.random() < .5)}`
+@@S9d33a94
+'Apartman toplantısında sanık müştekiye herkesin önünde ağır küfürler etti.'
+@@S88013c1
+'Toplantı tutanağına geçti; beş komşu tanık.'
+@@S36884f7
+'Sebep: Otopark yeri.'
+@@S8918c8b
+'Müşteki, sanığın apartman grubunda kendisine “kafasız” dediğini söylüyor.'
+@@S60ac963
+'Mesaj ekran görüntüsünde tarih ve gönderen kırpılmış.'
+@@S5d60df0
+'Grup yöneticisi böyle bir mesajı görmediğini söylüyor.'
+@@Sdf3f7c9
+'Beş tanık ve tutanak. Karar yerinde.'
+@@S5ce84e3
+'Kırpılmış görüntü delil sayılmaz. Bozuldu.'
+@@Se541788
+'Tanıklar açıktı. Bozuldu.'
+@@S4347de6
+'Doğru.'
+@@Sf317103
+'Kayıp Köpek'
+@@S7fa07ec
+'Sanık, bir parkın önünde bağlı duran cins köpeği alıp internette 40 bin ₺\'ye satışa çıkardı.'
+@@Sa64f212
+'Köpeğin çipi sahibini gösteriyor; satış ilanı sanığın telefonundan.'
+@@S2263163
+'Köpek sahibine teslim edildi.'
+@@S1d44572
+'Müşteki, kayıp köpeğinin sanığın evinde bulunduğunu söylüyor.'
+@@Sc7a6ff5
+'Sanık köpeği sokakta aç bulduğunu, sahibini aramak için ilan astığını söylüyor; ilan fotoğrafları dosyada.'
+@@Sdb24307
+'Köpek bakımlı ve sağlıklı teslim edildi.'
+@@Sd46d689
+'Satış ilanı ve çip kaydı. Karar yerinde.'
+@@Sf5645ef
+'Sanık köpeği korumuş, sahibini aramıştı. Bozuldu.'
+@@S1c73492
+'Hırsızlık kastı yok'
+@@S0579101
+'Satış ilanı açıktı. Bozuldu.'
+@@Sb7fdb3a
+'Doğru. Hatta teşekkür edilmesi gerekirdi.'
+@@S9e95c76
+'İngilizce'
+@@Sc07d56b
+'Sınav Soruları'
+@@S26cf9f8
+'Kamu görevini kötüye kullanma · CK 257'
+@@S0ea7b60
+`${sub} öğretmeni`
+@@S3eedf78
+'Sanığın, okulun ortak sınav sorularını sınavdan önce özel ders verdiği öğrencilere gönderdiği iddia ediliyor.'
+@@S050f745
+'Mesaj kayıtlarında soruların fotoğrafı, sınavdan bir gün önce.'
+@@S4bd46cd
+'Özel ders öğrencilerinin hepsi tam puan almış.'
+@@Sd7d6379
+'Bir veli, öğretmenin soruları sızdırdığını iddia ediyor.'
+@@S0736613
+'Sorular, öğretmenin herkese açık çalışma kâğıdındaki sorulara benziyor.'
+@@Sedab889
+'Mesaj ya da başka bir kayıt yok.'
+@@Sfa87380
+'Tarihli mesaj kayıtları açık. Karar yerinde.'
+@@S756f606
+'Benzer soru, sızıntı değildir. Bozuldu.'
+@@Sc64aa8f
+'Sızıntı ispatlanamadı'
+@@S456c051
+'Kayıtlar açıktı. Bozuldu.'
+@@Sa1ab302
+'Kaldırımda'
+@@Sb7b321e
+'Deniz Aksoy, 19'
+@@S352d4d2
+'Sanık, kiralık elektrikli scooter ile kaldırımda giderken 68 yaşında bir kadına çarptı; kadının bileği kırıldı.'
+@@S09ebfb8
+'Sanık durup ambulans çağırdı, hastaneye kadar yanında kaldı.'
+@@Se427c9f
+'Müşteki şikâyetinden vazgeçmedi ama “iyi bir çocuk” diyor.'
+@@Sdfaf545
+'Pişmanlık ve yardım gözetilir'
+@@S1fcecac
+'Taksir sabit; pişmanlık ve yardım dikkate alındı. Doğru.'
+@@Sf6da1dc
+'Kaldırımda scooter kullanmak açık bir kusurdu.'
+@@S41c4b3b
+'Sahte Tablo'
+@@Sbf72e83
+'Fikret Uslu, 61, galerici'
+@@Sb4ce5b3
+'Sanık, ünlü bir ressama ait olduğunu söylediği bir tabloyu 1,2 milyon ₺\'ye sattı.'
+@@S01894a9
+'Bilirkişi: Tablo 2019 yapımı bir kopya; boya yaşı uyuşmuyor.'
+@@S0900d11
+'Sanık “ben de kandırıldım” diyor ama aynı “kopyacı”dan dört tablo daha almış.'
+@@S8b33946
+'Aynı kaynaktan beş tablo; tesadüf değil. Doğru.'
+@@S2749169
+'O da aldatılmış'
+@@Se0fff79
+'Beşinci tabloda “aldatılmak” savunması kalmaz.'
+@@Se1283a4
+'Salıncak'
+@@Se690474
+'Görevi ihmal · CK 257/2'
+@@Sf33d7d5
+'Seyit Er, belediye park bakım şefi'
+@@Sf801907
+'Kırık bir salıncak zinciri yüzünden 7 yaşında bir çocuk düştü, kolu kırıldı.'
+@@S08a8460
+'Veliler üç ay boyunca belediyeye dört kez yazılı başvuru yapmış.'
+@@Sd0d5a7d
+'Sanık başvuruların hiçbirine işlem yapmamış.'
+@@S1e8e27f
+'6 ay hapis, HAGB'
+@@See48f78
+'Dört başvuru, sıfır işlem. Doğru.'
+@@S10bf60f
+'Ödenek yoktu'
+@@S5aadc14
+'Ödenek yoksa park kapatılırdı; ihmal açık.'
+@@S4b8207e
+'Uzun Yol'
+@@S09491d6
+'Recep Gök, 47, taksici'
+@@S6dc0a81
+'Sanık, havalimanından aldığı turisti 12 km\'lik yol yerine 64 km dolaştırıp 4.800 ₺ aldı.'
+@@S6cd00d5
+'GPS kaydı dosyada.'
+@@Sf297a7d
+'Turist ülkesine döndü; şikâyetini e-postayla yaptı.'
+@@S7815d30
+'1 yıl hapis, adli para'
+@@S166cd55
+'GPS kaydı açık. Doğru.'
+@@S8f443a8
+'Trafik vardı'
+@@S1deaf0f
+'64 kilometre trafikle açıklanmaz.'
+@@S9a833b4
+'Akıllı Saat'
+@@S327f981
+'Resmî sınavda hile · 3713 s. Kanun'
+@@Sc9d2131
+'Barış Önal, 22'
+@@S6924167
+'Sanık, ehliyet sınavında akıllı saatle sorulara bakarken yakalandı.'
+@@S0144ec4
+'Saatte soru fotoğrafları ve bir mesaj grubu var: “Cevaplar 10.15\'te.”'
+@@Se5a86e8
+'Grubun 140 üyesi var.'
+@@S639c598
+'Mahkûmiyet + grup hakkında suç duyurusu'
+@@S8665c07
+'Asıl şebekeye uzanır'
+@@S34cb402
+'Doğru. Bir saat değil, bir şebeke.'
+@@Sae184d2
+'Doğru, ama grup dosyası açılmadı.'
+@@S32dfa44
+'Saat kapalıydı'
+@@S8a2175e
+'Kayıtlar açıktı.'
+@@S4c29b61
+'Maaş Kartı'
+@@S462705c
+'Gönül Taş, 39, bakıcı'
+@@S5c84a4f
+'Sanık, baktığı 88 yaşındaki adamın maaş kartıyla 14 ay boyunca para çekti; toplam 96 bin ₺.'
+@@S3a1e4e5
+'Adamın oğlu yurt dışında; kartın şifresini sanığa kendisi vermiş “ihtiyaçları için”.'
+@@S5182009
+'Çekimlerin yarısı market fişleriyle uyumlu, yarısı değil.'
+@@Sd7d040b
+'Kısmi mahkûmiyet'
+@@Sc4c75b5
+'Fişsiz kısım: 48 bin ₺'
+@@S825a0c2
+'Doğru. İhtiyaç için çekilen kısım suç değil.'
+@@S3a0fe4a
+'Tamamından mahkûmiyet'
+@@Se1ea5c3
+'96 bin ₺'
+@@Sb747dd7
+'Market fişleri olan kısım zaten adamın ihtiyacıydı.'
+@@S985ec08
+'Drone'
+@@S1eaff31
+'Can Ayaz, 31'
+@@S7e94b32
+'Sanık, drone ile komşu sitedeki havuzu ve balkonları kaydetti; görüntüleri bir video sitesine yükledi.'
+@@S0ead365
+'Kayıtlarda yüzler net seçiliyor.'
+@@Sfe6dca6
+'Sanık “manzara çekiyordum” diyor; videonun adı “Komşular yazın”.'
+@@S8f94684
+'Videonun adı savunmayı bitirdi. Doğru.'
+@@S5c6a0f4
+'Manzara çekimi'
+@@S470104b
+'“Komşular yazın” bir manzara değil.'
+@@Sf7ad269
+'Mangal'
+@@Sf1096a7
+'Taksirle yangına neden olma · CK 171'
+@@Sd02cd5b
+'Selim Taşkın, 44'
+@@S55d58c3
+'Sanık, ormanlık alanda yasak olmasına rağmen mangal yaktı; rüzgârla sıçrayan kıvılcım 12 dönüm alanı yaktı.'
+@@S67ced79
+'İtfaiye raporu ve sanığın kendi paylaştığı fotoğraf dosyada.'
+@@S1e747c7
+'Sanık ağaçlandırma için 300 fidan bağışladı.'
+@@S00d4ad0
+'Mahkûmiyet, fidan bağışı gözetilir'
+@@Sc0de82b
+'1 yıl 3 ay, HAGB'
+@@S5fb16bd
+'Taksir açık, pişmanlık gerçek. Doğru.'
+@@S2e6c66e
+'Rüzgâr'
+@@Se5ed368
+'Yasak alanda ateş yakan rüzgârı bahane edemez.'
+@@S82b3a3d
+'Kapıcı'
+@@Sc454e2f
+'Mahmut Yeşil, 52, kapıcı'
+@@S51f14c6
+'Bir dairedeki altınların kaybolduğu iddia ediliyor; şüphe yedek anahtarı olan kapıcıda.'
+@@S8bf8a02
+'Daire sahibinin oğlu iki gün sonra altınları bir kuyumcuya satarken kamerada görülüyor.'
+@@S5389c53
+'Kapıcı otuz yıldır aynı binada.'
+@@S50363f0
+'Fail başka'
+@@Scd73d43
+'Doğru. Kamera kaydı her şeyi söylüyordu.'
+@@S28837bb
+'Yedek anahtar delil değildir; kayıt başka birini gösteriyordu.'
+@@Sb53bb48
+'Muhtarlık Seçimi'
+@@S73e45fe
+'Seçim suçu · 298 s. Kanun'
+@@Se4b6e2a
+'Nail Sönmez, 63, muhtar adayı'
+@@Seae819e
+'Sanığın seçimden bir gün önce mahallede kömür ve erzak dağıttığı iddia ediliyor.'
+@@Se4234b0
+'Dağıtım video kaydında; erzak paketlerinde adayın fotoğrafı var.'
+@@S94886a2
+'Sanık: “Her kış dağıtırım, bu yıl da dağıttım.”'
+@@Sa904f07
+'Paketlerdeki fotoğraf “her kış” savunmasını çürüttü. Doğru.'
+@@S6d61dac
+'Yardımseverlik'
+@@Scf4609b
+'Seçimden bir gün önce, fotoğraflı paket.'
