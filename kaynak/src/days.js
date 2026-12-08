@@ -31,7 +31,8 @@ async function morningPaper(c, o) {
   { const ap = dueAppeals(); if (ap.length) { kk.push(...ap.slice(0, 2)); ap.forEach(x => toast(x.t.split('.')[0], 'scale', x.t.includes('onandı') ? 'le' : 'ag')); } }
   if (G.extraNews && G.extraNews.length) { kk.push(...G.extraNews.slice(0, 1)); G.extraNews = []; }
   if (G.exposedNews) { if (G.lastPaper) kk.push({ k: 'Dünkü karar', t: G.lastPaper.head }); lead = EXPOSE_LEAD; G.exposedNews = 0; }
-  kk.push(...pickNews(Math.max(0, 2 - kk.length + (o.final ? 1 : 0))));
+  if (!o.final && typeof friendNews === 'function') kk.unshift(...friendNews());
+  kk.push(...pickNews(Math.max(0, (o.final ? 3 : 3) - kk.length)));
   const vis = x => !x.none && TEASER[x.id] && !(x.skip && x.skip(G)) && !(x.trial && !G.carkTrial);
   const nextC = o.final ? null : CASES.slice(G.caseIdx + 1).find(vis), tz = o.final ? null : TEASER[c.id];
   const ticker = pickNews(3).map(x => `${x.k.toLocaleUpperCase('tr')}: ${x.t}`);
@@ -124,6 +125,7 @@ function eveningOptions() {
   ];
   if (G.day % 5 !== 0) o.push({ label: 'Selçuk\'un yemeği', sub: 'Kurul\'dan önemli isimler · Devlet +6 · Aile −4', icon: 'dinner', value: 'selcuk' });
   else o.push({ label: 'Gazeteci Cem\'le meyhane', sub: 'Kulis bilgisi · Kamuoyu +4 · Devlet −4', icon: 'news', value: 'cem' });
+  o.push({ label: 'Kafe Kürsü', sub: 'Durmuş\'un yersiz esprileri · Kafa dağıt', icon: 'dinner', value: 'kafe' });
   o.push({ label: 'Lale\'nin alt katı', sub: 'Kaçak kumarhane · Çark dönüyor', icon: 'chip', value: 'cark' });
   return o;
 }
@@ -156,6 +158,8 @@ async function eveningOut(where) {
     await A.lines([['cem', 'Hâkimler basına konuşmaz, biliyorum. Ben konuşurum, sen dinlersin.', { e: 'calm' }], tip, ['ic', 'Rakı bitti, soru kaldı.']]);
     G.flags['cemTip' + G.day] = 1;
     await applyFx({ kamuoyu: 4, devlet: -4 }); await lateText();
+  } else if (where === 'kafe') {
+    await durmusCafe(); if ((G.flags.durN || 0) >= 5) ach('durmus'); await lateText();
   } else if (where === 'cark') {
     Scene.home(); Scene.tone('evening');
     if (!G.casinoVisits) await A.lines([['ic', 'Lale\'nin arka kapısı. Bir koruma seni süzüyor, sonra kenara çekiliyor. Merdivenler aşağıya, gürültüden uzağa iniyor.'], ['necmi', 'Sayın Başkan! Sizi burada görmek ne büyük şeref. Merak etmeyin, burada kimse kimseyi tanımaz.', { e: 'happy' }], ['necmi', 'İlk fişler bizden. Şansınız bol olsun.', { e: 'smug' }]]);

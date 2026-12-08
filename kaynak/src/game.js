@@ -228,6 +228,7 @@ async function playCase(c, resume) {
   const P = resume ? G.pending : null, part = resume ? c.celse2 : c;
   S = { c, ev: P ? P.ev : c.ev, ev2: P ? P.ev2 : (c.ev2 || 0), notes: P ? P.notes : [], flags: P ? P.flags : {}, press: P ? P.press : {}, var: (G.vars || {})[c.id], time: Math.max(3, (part.time || c.time) + bonus + 3), max: Math.max(3, (part.time || c.time) + bonus + 3), done: new Set(), step: 0, fired: new Set(P ? [1, 2] : []), clock: c.clock || 570, vic: P ? P.vic : 0, second: !!resume };
   if (resume) G.pending = null;
+  setProsecutor(c.id);
   Scene.court(); Scene.tone(c.tone); Scene.audience(c.audience, c.seed); Scene.lawyer(c.lawyer); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(S.clock);
   await Scene.stand(null);
   hideExhibit(); chip(resume ? `${caseChip()} · 2. celse` : caseChip()); renderTime(true); tools(false); speaker(null); $('#dlg-t').textContent = ''; $('#ch').innerHTML = '';
@@ -264,6 +265,7 @@ async function playCase(c, resume) {
   tools(false);
   if (res.legal != null && res.sicil == null) res.sicil = res.legal ? 2 : -2;
   if (res.sicilX) res.sicil = res.sicilX;
+  if (c.id === 'musavir' && res.flag && res.flag.musavirV === 'sinan') ach('melih');
   const apIdx = applyAppeal(c, res);
   await results(res);
   if (resume) (G.extraNews = G.extraNews || []).push({ k: 'Dünkü karar', t: res.paper.head }); else G.lastPaper = res.paper;
@@ -311,13 +313,13 @@ async function evening(prevId) {
       await eveningOut(where);
       if (G.flags.promiseHome) { G.flags.promiseHome = 0; await applyFx({ aile: -5 }); toast('Deniz: “Hani erken gelecektin?”', 'home', 'ag'); }
     } else { G.flags.promiseHome = 0; await applyFx({ aile: 3 }); }
-  } else G.flags.promiseHome = 0;
+  } else { G.flags.promiseHome = 0; await durmusText(); }
   let z = await lastChance(); if (z) return z;
   Scene.home(); Scene.tone('night'); chip(`${G.day}. gün · Gece`);
   await A.lines([['ic', home ? pick(EVE_INTRO) : pick(LATE_INTRO)]]);
   if (G.day === 1 && !G.flags.hook) {
     G.flags.hook = 1;
-    const hm = G.exam && EXAM_HOOK[G.exam.tel], ms = (hm ? [hm, 'Bu şehirde herkesin bir fiyatı var. Sizinki ne?'] : ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
+    const hm = G.exam && EXAM_HOOK[G.exam.torpil ? 'torpil' : G.exam.tel], ms = (hm ? [hm, 'Bu şehirde herkesin bir fiyatı var. Sizinki ne?'] : ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
     await notify({ from: 'bilinmeyen', msgs: ms });
     logMsg('bilinmeyen', ms);
     await A.lines(hm ? [['ic', 'Yirmi yıl önceki mülakat. En sağdaki adam. Defterindeki o tek kelime.'], ['ic', 'Numara gizli. Telefonu ters çeviriyorsun. Uyuyamıyorsun.']] : [['ic', '“Bu şehirde herkesin bir fiyatı var. Sizinki ne?” Numara gizli.'], ['ic', 'Telefonu ters çeviriyorsun. Uyuyamıyorsun.']]);
@@ -343,9 +345,11 @@ async function prologue() {
   Scene.court(); Scene.tone('morning'); Scene.audience(.12, 3); Scene.lawyer(null); Scene.complainant(null); Scene.detained(false); Scene.clock(540);
   await Scene.stand(null); chip(''); tools(false); renderTime(true);
   const ex = await exam();
-  if (!G.g) G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
+  if (ex.end) return ENDINGS[ex.end];
+  if (!ex.g) G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
+  await courthouse();
   await A.lines([
-    ex ? ['ic', 'O mülakattan çıktığında annen kapıda ağlıyordu. “Adaletli ol,” demişti, “gerisi gelir.” Aradan yirmi yıl, dört şehir ve binlerce dosya geçti.'] : ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
+    ex.full ? ['ic', 'O mülakattan çıktığında annen kapıda ağlıyordu. “Adaletli ol,” demişti, “gerisi gelir.” Aradan yirmi yıl, dört şehir ve binlerce dosya geçti.'] : ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
     ['ic', 'Bugün Boğazkent\'teki yeni görev yerinde ilk günün. Frigya\'nın en kalabalık şehri, en ağır dosyaları.'],
     ['@stand', 'katip', 'happy'],
     ['katip', 'Hoş geldiniz Başkanım. Ben zabıt kâtibiniz Zeynep. Çayınızı koydum.', { e: 'happy' }],
@@ -366,7 +370,7 @@ async function career() {
   applyPlan();
   while (G.caseIdx < CASES.length) {
     const c0 = CASES[G.caseIdx], c = c0.skip && c0.skip(G) ? BOS : c0;
-    G.day = G.caseIdx + 1;
+    G.day = G.caseIdx + 1; setProsecutor(null);
     Scene.court(); Scene.tone(c.tone || 'morning'); Scene.audience(c.audience == null ? .4 : c.audience, c.seed || 3); Scene.lawyer(c.lawyer || null); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(c.clock || 540);
     hideExhibit(); renderTime(true); tools(false); speaker(null); $('#dlg-t').textContent = ''; $('#ch').innerHTML = ''; chip(caseChip());
     Sfx.ambient(true);
@@ -406,7 +410,7 @@ async function main(data) {
   await splash();
   for (;;) {
     const a = await titleScreen();
-    if (!(a === 'cont' && load())) { await disclaimer(); newGame(); applyDiff(await pickDiff()); renderMeters(); await prologue(); }
+    if (!(a === 'cont' && load())) { await disclaimer(); newGame(); applyDiff(await pickDiff()); renderMeters(); const pe = await prologue(); if (pe) { await endingScreen(pe); continue; } }
     renderMeters(); Sfx.ambient(true);
     await career();
   }

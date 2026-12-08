@@ -79,7 +79,7 @@ const ALLC = {}; CASES.forEach(c => ALLC[c.id] = c);
 const BOS = { id: 'bos', none: 1, title: 'Seri duruşmalar', no: '—', crime: 'Kısa dosyalar', tone: 'morning', audience: .35, seed: 7, clock: 540, def: null };
 ALLC.bos = BOS;
 /* 30 hearing days in three acts; the last six depend on the night at Lale */
-const SPINE = { 3: 'gece', 7: 'ortak', 11: 'kopru', 14: 'belgeler', 16: 'ilgaz1', 17: 'otogar', 19: 'meydan', 23: 'ilgaz2' };
+const SPINE = { 3: 'gece', 4: 'musavir', 7: 'ortak', 11: 'kopru', 14: 'belgeler', 16: 'ilgaz1', 17: 'otogar', 19: 'meydan', 23: 'ilgaz2' };
 const POOLDAYS = [1, 5, 9, 13, 21];
 const ROUTES = {
   trial: { 25: 'bos', 26: 'cark1', 27: 'bos', 28: 'cark2' },

@@ -130,6 +130,7 @@ async function finale() {
     tarik: [['tarik', 'Bilinmeyen numara bendim. Baskını da ben sızdırdım. Şaşırdın mı?', { e: 'stern' }], ['tarik', 'Polis maaşıyla bu şehirde yaşanmıyor, Başkan. Senin maaşınla da yaşanmıyor; biliyorum.']]
   }[G.truth.bil];
   await A.lines(line);
+  if (G.exam && G.exam.word) await A.lines([[who, 'Önce bir şey göstereyim.'], ['ic', 'Masaya eski, kahverengi bir defter bırakıyor. Kenarları yıpranmış.'], [who, 'Hamdi Bey\'in defteri. Yirmi yıl önce mülakatında en sağda oturan adam. Bugün Kurul\'da; yarın daha yukarıda.'], ['ic', `Sayfayı çeviriyor. Adının yanında, solmuş mürekkeple tek kelime: “${G.exam.word}”`], [who, G.exam.torpil ? 'Seni o gün biz geçirdik. Borç faiziyle büyür, Başkan.' : 'Seni o gün seçmedik ama elemedik de. İzledik. Yirmi yıl.']]);
   await A.lines([[who, 'Ilgaz dosyası bitmeyecek, çünkü paranın ucu bu odaya çıkıyor. Bunu sen de gördün.'], [who, 'Teklifim basit: Bizimle çalış. Haftada 150 bin. Kademen, terfin, Ada\'nın okulu... hepsi halledilir.']]);
   const lev = [G.flags.photo && 'fotoğrafların', G.borc > 0 && `${TL(G.borc)} borcun`, (G.flags.bribes || 0) > 0 && 'aldığın zarflar'].filter(Boolean);
   if (lev.length) await A.lines([[who, `Reddedersen ${lev.join(', ')} yarın sabah müfettişin masasında olur. Bunu da bil.`]]);
@@ -141,6 +142,7 @@ async function finale() {
     { label: 'Elini sık', sub: 'Çark\'ın bir dişlisi ol', icon: 'coin', value: 'katil' }
   ], { prompt: 'Teklif masada. Telefon masada. Ne yapacaksın?' });
   if (AUTO && location.hash.includes('trial')) c = 'savci';
+  if (c === 'savci') await A.lines([['ic', 'Sabaha karşı adliye. Nöbetçi savcının odasında ışık yanıyor.'], ['dogukan', 'Başkanım? Bu saatte... Oturun, anlatın.', { e: 'calm' }], ['ic', 'Anlatıyorsun. Panodaki her ip, her zarf, her mesaj. Defterdeki o tek kelime dahil.'], ['dogukan', 'Bu dosyayı ben alırım. Kimseye vermem. Şafakta Lale\'nin kapısındayız.', { e: 'stern' }]]);
   const nm = CH[who].name;
   const papers = {
     savci: { kick: 'Son dakika', head: 'Çark kırıldı', sub: `Lale\'ye şafak operasyonu: ${nm} gözaltında`, body: 'Bir hâkimin savcılığa verdiği ifadeyle başlayan operasyonda kulübün alt katındaki kumarhane mühürlendi.\nErbil, Sezer ve Karahan ailelerine bağlı şirketlere de el konuldu.', photo: who, expr: 'shock' },

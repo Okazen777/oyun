@@ -817,7 +817,7 @@ html.tab-l .seri,html.tab-l .cas,html.tab-l .rv{width:min(100%,520px)}
 .exm{position:absolute;inset:0;display:flex;flex-direction:column;width:100%;max-width:560px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom));transition:opacity 1.2s}
 .exm-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 2px 10px}
 .exm-k{font:600 11px var(--f-ui);letter-spacing:.16em;color:var(--brass)}
-.exm-skip{background:none;border:1px solid rgba(212,174,98,.28);color:var(--mute);border-radius:99px;padding:6px 13px;font:600 12px var(--f-ui);cursor:pointer}
+.ik-skip{background:none;border:1px solid rgba(212,174,98,.28);color:var(--mute);border-radius:99px;padding:6px 13px;font:600 12px var(--f-ui);cursor:pointer}
 .exm-stage{position:relative;flex:0 0 auto;height:min(36vh,290px);min-height:190px;border-radius:14px;overflow:hidden;border:1px solid rgba(212,174,98,.18);background:radial-gradient(60% 70% at 50% 0%,rgba(255,214,140,.2),transparent 70%),repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0 2px,transparent 2px 20%),linear-gradient(180deg,#432a17,#2a190e 72%)}
 .exm-stage::after{content:'';position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(0,0,0,.5));pointer-events:none}
 .exm-em{position:absolute;top:7%;left:50%;width:15%;max-width:64px;transform:translateX(-50%);opacity:.5}
@@ -835,19 +835,19 @@ html.tab-l .seri,html.tab-l .cas,html.tab-l .rv{width:min(100%,520px)}
 .exm-dots i{width:24px;height:4px;border-radius:2px;background:rgba(212,174,98,.16);transition:background .3s}
 .exm-dots i.on{background:var(--brass-hi)}.exm-dots i.done{background:rgba(212,174,98,.55)}
 .exm-card{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:14px 15px 13px;border-radius:14px;border:1px solid rgba(212,174,98,.28);background:linear-gradient(180deg,#1e140c,#130c08);cursor:pointer}
-.exm-who{min-height:15px;font:700 12.5px var(--f-ui);letter-spacing:.05em;color:var(--brass-hi)}
-.exm-who small{margin-left:7px;font-weight:500;letter-spacing:0;color:var(--mute)}
-.exm-q{font:400 17px/1.52 var(--f-body);color:var(--ink)}
-.exm-q.nar{font-style:italic;color:#e6d1a4}
-.exm-ops{display:flex;flex-direction:column;gap:8px;margin-top:auto}
-.exm-o{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:11px 13px;border-radius:12px;border:1px solid rgba(212,174,98,.3);background:rgba(212,174,98,.06);color:var(--ink);font:600 15px/1.35 var(--f-ui);cursor:pointer;opacity:0;transform:translateY(8px);animation:exOp .35s calc(var(--i) * .08s) forwards;transition:background .25s,border-color .25s,opacity .3s}
-.exm-o b{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font:700 12px var(--f-ui);color:#1a120b;background:linear-gradient(#f3dc9c,#c9a45c)}
-.exm-o:active{background:rgba(212,174,98,.16)}
-.exm-o.pick{border-color:var(--brass-hi);background:rgba(212,174,98,.2)}
-.exm-o.off{opacity:.3!important}
+.ik-who{min-height:15px;font:700 12.5px var(--f-ui);letter-spacing:.05em;color:var(--brass-hi)}
+.ik-who small{margin-left:7px;font-weight:500;letter-spacing:0;color:var(--mute)}
+.ik-q{font:400 17px/1.52 var(--f-body);color:var(--ink)}
+.ik-q.nar{font-style:italic;color:#e6d1a4}
+.ik-ops{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.ik-o{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:11px 13px;border-radius:12px;border:1px solid rgba(212,174,98,.3);background:rgba(212,174,98,.06);color:var(--ink);font:600 15px/1.35 var(--f-ui);cursor:pointer;opacity:0;transform:translateY(8px);animation:exOp .35s calc(var(--i) * .08s) forwards;transition:background .25s,border-color .25s,opacity .3s}
+.ik-o b{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font:700 12px var(--f-ui);color:#1a120b;background:linear-gradient(#f3dc9c,#c9a45c)}
+.ik-o:active{background:rgba(212,174,98,.16)}
+.ik-o.pick{border-color:var(--brass-hi);background:rgba(212,174,98,.2)}
+.ik-o.off{opacity:.3!important}
 @keyframes exOp{to{opacity:1;transform:none}}
-.exm-nx{align-self:flex-end;font:600 12.5px var(--f-ui);letter-spacing:.06em;color:var(--brass);animation:splPulse 1.9s ease-in-out infinite}
-.exm-q.res{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:6px 0 4px;font-style:normal}
+.ik-nx{align-self:flex-end;font:600 12.5px var(--f-ui);letter-spacing:.06em;color:var(--brass);animation:splPulse 1.9s ease-in-out infinite}
+.ik-q.res{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:6px 0 4px;font-style:normal}
 .exm-rl{font:700 11px var(--f-ui);letter-spacing:.2em;color:var(--mute)}
 .exm-n{font:700 64px/1 var(--f-disp);color:var(--brass-hi);text-shadow:0 0 24px rgba(212,174,98,.3)}
 .exm-as{font:500 14.5px/1.45 var(--f-ui);color:var(--ink-2)}
@@ -858,6 +858,48 @@ html.tab-l .seri,html.tab-l .cas,html.tab-l .rv{width:min(100%,520px)}
 .ov-exam.fade .exm-stage{filter:brightness(.4) blur(1px);transition:filter 1.4s}
 html.tab-l .exm,html.tab-p .exm{max-width:620px}
 html.tab-l .exm-stage{height:min(40vh,320px)}
+
+.ik-card{cursor:pointer}
+.exm-stamp.no{border-color:#8a8a8a;color:#b9b2a6}
+/* adliye girişi */
+.ov-cth{background:#0b0806;z-index:30!important}
+.cth{position:absolute;inset:0;overflow:hidden}
+.cth-art{position:absolute;inset:0;transform-origin:50% 64%;transition:transform 1.1s cubic-bezier(.6,0,.3,1),opacity .9s .25s}
+.cth-svg{width:100%;height:100%;display:block}
+.ov-cth.in .cth-art{transform:scale(4.2);opacity:0}
+.cth-hall{position:absolute;inset:0;opacity:0;transition:opacity .8s;background:radial-gradient(60% 40% at 50% 38%,rgba(255,220,160,.22),transparent 70%),linear-gradient(180deg,#2a1d14,#140d08 60%,#0b0705);display:flex;flex-direction:column;align-items:center;padding-top:calc(70px + env(safe-area-inset-top))}
+.ov-cth.hall .cth-hall{opacity:1}
+.cth-doors{position:absolute;left:0;right:0;top:18%;height:40%;background:repeating-linear-gradient(90deg,transparent 0 9%,rgba(60,40,25,.9) 9% 15%,transparent 15% 24%);-webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent);opacity:.6}
+.cth-plate{position:relative;margin-top:8vh;display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 22px;border:1px solid rgba(212,174,98,.55);border-radius:6px;background:linear-gradient(#3a2a1a,#22180e);box-shadow:0 8px 24px rgba(0,0,0,.5);transform:translateY(10px);opacity:0;transition:.8s .3s}
+.ov-cth.hall .cth-plate{transform:none;opacity:1}
+.cth-plate b{font:700 15px var(--f-disp);letter-spacing:.14em;color:var(--brass-hi)}
+.cth-plate span{font:600 10px var(--f-ui);letter-spacing:.18em;color:var(--mute);text-transform:uppercase}
+.cth-plate i{font:italic 15px var(--f-body);color:var(--ink)}
+.cth-top{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top)) 14px 8px;background:linear-gradient(180deg,rgba(0,0,0,.45),transparent)}
+.cth-top .exm-k{color:#f3e4c0;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.cth-card{position:absolute;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:9px;padding:14px 15px 13px;border-radius:14px;border:1px solid rgba(212,174,98,.3);background:rgba(20,13,8,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);min-height:132px}
+.cth-card .ik-ops{margin-top:auto;display:flex;flex-direction:column;gap:8px}
+.cth-fl{opacity:0;animation:cthFlash 2.4s infinite}
+@keyframes cthFlash{0%,86%,100%{opacity:0}88%{opacity:1}92%{opacity:0}}
+.cth-walk{animation:cthWalk linear infinite}
+@keyframes cthWalk{from{transform:translateX(-30px)}to{transform:translateX(430px)}}
+.cth-bird{animation:cthBird linear infinite}
+@keyframes cthBird{from{transform:translateX(-40px)}to{transform:translateX(440px)}}
+.cth-cloud{animation:cthCloud 40s linear infinite alternate}.cth-cloud.c2{animation-duration:55s}
+@keyframes cthCloud{from{transform:translateX(-20px)}to{transform:translateX(30px)}}
+.cth-pig{animation:cthPeck 1.6s ease-in-out infinite}
+@keyframes cthPeck{0%,70%,100%{transform:none}80%{transform:translateY(2px)}}
+.end-book{margin:14px 0 6px;padding:14px 16px;border-radius:10px;background:linear-gradient(135deg,#2a1d14,#1a120c);border:1px solid rgba(212,174,98,.35);text-align:center}
+.eb-k{display:block;font:600 11px var(--f-ui);letter-spacing:.18em;color:var(--mute);text-transform:uppercase}
+.eb-t{display:block;margin:2px 0 6px;font:700 26px var(--f-disp);letter-spacing:.2em;color:var(--brass-hi)}
+.end-book p{margin:0 0 6px;font:italic 15px/1.5 var(--f-body);color:var(--ink-2)}
+.eb-f{font:500 11px var(--f-ui);color:var(--mute)}
+.cth-top .ik-skip{background:rgba(0,0,0,.35);color:#f3e4c0;border-color:rgba(243,228,192,.45)}
+.cth-door{position:relative;margin-top:14px;width:min(56vw,230px);height:min(40vh,320px);display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:8px 8px 0;border-radius:6px 6px 0 0;background:linear-gradient(#4a3320,#2a1b10);box-shadow:0 0 0 3px #1a110a,0 20px 40px rgba(0,0,0,.6);opacity:0;transition:opacity .8s .5s}
+.ov-cth.hall .cth-door{opacity:1}
+.cth-door i{position:relative;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#5a3d24,#6b4a2c 50%,#56391f);box-shadow:inset 0 0 0 6px rgba(0,0,0,.18),inset 0 0 0 7px rgba(212,174,98,.18)}
+.cth-door i::after{content:'';position:absolute;top:52%;width:5px;height:22px;border-radius:3px;background:linear-gradient(#f3dc9c,#a7813c)}
+.cth-door i:first-child::after{right:9px}.cth-door i:last-child::after{left:9px}
 </style>
 </head>
 <body>
@@ -1952,7 +1994,7 @@ async function endingScreen(E) {
   store.del(SAVE); tools(false); chip('');
   const vd = G.vicdan >= 75 ? 'rahat' : G.vicdan >= 55 ? 'huzurlu sayılır' : G.vicdan >= 40 ? 'huzursuz' : 'ağır';
   const rev = G.history.map(h => `<div class="rev"><div class="rev-h"><span class="rev-t">${h.title}</span><span class="rev-v">${h.v}</span></div>${h.legal == null ? '' : `<span class="rev-l ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Karar onandı' : 'Karar bozuldu'}</span>`}<div class="rev-g"><b>Gerçek</b> · ${h.truth}</div><div class="rev-e">${h.epi}</div></div>`).join('');
-  const d = overlay(`<div class="end"><svg class="end-art" viewBox="0 0 240 112" aria-hidden="true"><path d="M120 18V100" stroke="#c9a45c" stroke-width="3"/><path d="M92 103H148" stroke="#c9a45c" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="15" r="4.5" fill="#f0d48e"/><g transform="rotate(${clamp((50 - G.vicdan) * .3, -14, 14)} 120 22)"><path d="M40 22H200" stroke="#ecca82" stroke-width="3.4" stroke-linecap="round"/><path d="M40 22L24 62M40 22L56 62M200 22L184 62M200 22L216 62" stroke="#a7813c" stroke-width="1.3"/><path d="M18 62H62Q60 76 40 76Q20 76 18 62ZM178 62H222Q220 76 200 76Q180 76 178 62Z" fill="#c9a45c"/></g></svg><div class="end-k">${E.k}</div><h2 class="end-t">${E.t}</h2><p class="end-x">${fmt(E.x)}</p>${E.x2 ? `<p class="end-x x2">${fmt(E.x2)}</p>` : ''}<div class="end-m">${MKEYS.map(k => `<div><b>${G.m[k]}</b><span>${k === 'para' ? 'bin ₺' : MLABEL[k]}</span></div>`).join('')}<div class="vc"><b>${G.vicdan}</b><span>Vicdan</span></div></div><p class="end-x" style="font-size:15.5px">Gizli tuttuğun puan artık senin de önünde: vicdanın <b>${vd}</b>.</p><h3>Dosyalar ve gerçekler</h3>${rev || '<p class="end-x">Hiçbir davayı bitiremedin.</p>'}<button class="btn">Ana menüye dön</button></div>`, 'ov-end');
+  const d = overlay(`<div class="end"><svg class="end-art" viewBox="0 0 240 112" aria-hidden="true"><path d="M120 18V100" stroke="#c9a45c" stroke-width="3"/><path d="M92 103H148" stroke="#c9a45c" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="15" r="4.5" fill="#f0d48e"/><g transform="rotate(${clamp((50 - G.vicdan) * .3, -14, 14)} 120 22)"><path d="M40 22H200" stroke="#ecca82" stroke-width="3.4" stroke-linecap="round"/><path d="M40 22L24 62M40 22L56 62M200 22L184 62M200 22L216 62" stroke="#a7813c" stroke-width="1.3"/><path d="M18 62H62Q60 76 40 76Q20 76 18 62ZM178 62H222Q220 76 200 76Q180 76 178 62Z" fill="#c9a45c"/></g></svg><div class="end-k">${E.k}</div><h2 class="end-t">${E.t}</h2><p class="end-x">${fmt(E.x)}</p>${E.x2 ? `<p class="end-x x2">${fmt(E.x2)}</p>` : ''}${G.day >= 5 && typeof kursuBack === 'function' ? kursuBack(E) : ''}<div class="end-m">${MKEYS.map(k => `<div><b>${G.m[k]}</b><span>${k === 'para' ? 'bin ₺' : MLABEL[k]}</span></div>`).join('')}<div class="vc"><b>${G.vicdan}</b><span>Vicdan</span></div></div><p class="end-x" style="font-size:15.5px">Gizli tuttuğun puan artık senin de önünde: vicdanın <b>${vd}</b>.</p><h3>Dosyalar ve gerçekler</h3>${rev || '<p class="end-x">Hiçbir davayı bitiremedin.</p>'}<button class="btn">Ana menüye dön</button></div>`, 'ov-end');
   $('#hud').classList.add('off');
   if (AUTO) { window.__done = { ending: E.t, m: G.m, x: { day: G.day, kademe: G.kademe, sicil: G.sicil, suphe: G.suphe, borc: G.borc, casino: G.casinoVisits, seri: G.seri }, v: G.vicdan, hist: G.history.map(h => h.id + ':' + h.v + ':' + h.legal) }; return new Promise(() => {}); }
   await waitClick(d.querySelector('.btn'));
@@ -3888,7 +3930,8 @@ async function morningPaper(c, o) {
   { const ap = dueAppeals(); if (ap.length) { kk.push(...ap.slice(0, 2)); ap.forEach(x => toast(x.t.split('.')[0], 'scale', x.t.includes('onandı') ? 'le' : 'ag')); } }
   if (G.extraNews && G.extraNews.length) { kk.push(...G.extraNews.slice(0, 1)); G.extraNews = []; }
   if (G.exposedNews) { if (G.lastPaper) kk.push({ k: 'Dünkü karar', t: G.lastPaper.head }); lead = EXPOSE_LEAD; G.exposedNews = 0; }
-  kk.push(...pickNews(Math.max(0, 2 - kk.length + (o.final ? 1 : 0))));
+  if (!o.final && typeof friendNews === 'function') kk.unshift(...friendNews());
+  kk.push(...pickNews(Math.max(0, (o.final ? 3 : 3) - kk.length)));
   const vis = x => !x.none && TEASER[x.id] && !(x.skip && x.skip(G)) && !(x.trial && !G.carkTrial);
   const nextC = o.final ? null : CASES.slice(G.caseIdx + 1).find(vis), tz = o.final ? null : TEASER[c.id];
   const ticker = pickNews(3).map(x => `${x.k.toLocaleUpperCase('tr')}: ${x.t}`);
@@ -3981,6 +4024,7 @@ function eveningOptions() {
   ];
   if (G.day % 5 !== 0) o.push({ label: 'Selçuk\'un yemeği', sub: 'Kurul\'dan önemli isimler · Devlet +6 · Aile −4', icon: 'dinner', value: 'selcuk' });
   else o.push({ label: 'Gazeteci Cem\'le meyhane', sub: 'Kulis bilgisi · Kamuoyu +4 · Devlet −4', icon: 'news', value: 'cem' });
+  o.push({ label: 'Kafe Kürsü', sub: 'Durmuş\'un yersiz esprileri · Kafa dağıt', icon: 'dinner', value: 'kafe' });
   o.push({ label: 'Lale\'nin alt katı', sub: 'Kaçak kumarhane · Çark dönüyor', icon: 'chip', value: 'cark' });
   return o;
 }
@@ -4013,6 +4057,8 @@ async function eveningOut(where) {
     await A.lines([['cem', 'Hâkimler basına konuşmaz, biliyorum. Ben konuşurum, sen dinlersin.', { e: 'calm' }], tip, ['ic', 'Rakı bitti, soru kaldı.']]);
     G.flags['cemTip' + G.day] = 1;
     await applyFx({ kamuoyu: 4, devlet: -4 }); await lateText();
+  } else if (where === 'kafe') {
+    await durmusCafe(); if ((G.flags.durN || 0) >= 5) ach('durmus'); await lateText();
   } else if (where === 'cark') {
     Scene.home(); Scene.tone('evening');
     if (!G.casinoVisits) await A.lines([['ic', 'Lale\'nin arka kapısı. Bir koruma seni süzüyor, sonra kenara çekiliyor. Merdivenler aşağıya, gürültüden uzağa iniyor.'], ['necmi', 'Sayın Başkan! Sizi burada görmek ne büyük şeref. Merak etmeyin, burada kimse kimseyi tanımaz.', { e: 'happy' }], ['necmi', 'İlk fişler bizden. Şansınız bol olsun.', { e: 'smug' }]]);
@@ -4334,6 +4380,7 @@ async function finale() {
     tarik: [['tarik', 'Bilinmeyen numara bendim. Baskını da ben sızdırdım. Şaşırdın mı?', { e: 'stern' }], ['tarik', 'Polis maaşıyla bu şehirde yaşanmıyor, Başkan. Senin maaşınla da yaşanmıyor; biliyorum.']]
   }[G.truth.bil];
   await A.lines(line);
+  if (G.exam && G.exam.word) await A.lines([[who, 'Önce bir şey göstereyim.'], ['ic', 'Masaya eski, kahverengi bir defter bırakıyor. Kenarları yıpranmış.'], [who, 'Hamdi Bey\'in defteri. Yirmi yıl önce mülakatında en sağda oturan adam. Bugün Kurul\'da; yarın daha yukarıda.'], ['ic', `Sayfayı çeviriyor. Adının yanında, solmuş mürekkeple tek kelime: “${G.exam.word}”`], [who, G.exam.torpil ? 'Seni o gün biz geçirdik. Borç faiziyle büyür, Başkan.' : 'Seni o gün seçmedik ama elemedik de. İzledik. Yirmi yıl.']]);
   await A.lines([[who, 'Ilgaz dosyası bitmeyecek, çünkü paranın ucu bu odaya çıkıyor. Bunu sen de gördün.'], [who, 'Teklifim basit: Bizimle çalış. Haftada 150 bin. Kademen, terfin, Ada\'nın okulu... hepsi halledilir.']]);
   const lev = [G.flags.photo && 'fotoğrafların', G.borc > 0 && `${TL(G.borc)} borcun`, (G.flags.bribes || 0) > 0 && 'aldığın zarflar'].filter(Boolean);
   if (lev.length) await A.lines([[who, `Reddedersen ${lev.join(', ')} yarın sabah müfettişin masasında olur. Bunu da bil.`]]);
@@ -4345,6 +4392,7 @@ async function finale() {
     { label: 'Elini sık', sub: 'Çark\'ın bir dişlisi ol', icon: 'coin', value: 'katil' }
   ], { prompt: 'Teklif masada. Telefon masada. Ne yapacaksın?' });
   if (AUTO && location.hash.includes('trial')) c = 'savci';
+  if (c === 'savci') await A.lines([['ic', 'Sabaha karşı adliye. Nöbetçi savcının odasında ışık yanıyor.'], ['dogukan', 'Başkanım? Bu saatte... Oturun, anlatın.', { e: 'calm' }], ['ic', 'Anlatıyorsun. Panodaki her ip, her zarf, her mesaj. Defterdeki o tek kelime dahil.'], ['dogukan', 'Bu dosyayı ben alırım. Kimseye vermem. Şafakta Lale\'nin kapısındayız.', { e: 'stern' }]]);
   const nm = CH[who].name;
   const papers = {
     savci: { kick: 'Son dakika', head: 'Çark kırıldı', sub: `Lale\'ye şafak operasyonu: ${nm} gözaltında`, body: 'Bir hâkimin savcılığa verdiği ifadeyle başlayan operasyonda kulübün alt katındaki kumarhane mühürlendi.\nErbil, Sezer ve Karahan ailelerine bağlı şirketlere de el konuldu.', photo: who, expr: 'shock' },
@@ -4549,7 +4597,7 @@ const ALLC = {}; CASES.forEach(c => ALLC[c.id] = c);
 const BOS = { id: 'bos', none: 1, title: 'Seri duruşmalar', no: '—', crime: 'Kısa dosyalar', tone: 'morning', audience: .35, seed: 7, clock: 540, def: null };
 ALLC.bos = BOS;
 /* 30 hearing days in three acts; the last six depend on the night at Lale */
-const SPINE = { 3: 'gece', 7: 'ortak', 11: 'kopru', 14: 'belgeler', 16: 'ilgaz1', 17: 'otogar', 19: 'meydan', 23: 'ilgaz2' };
+const SPINE = { 3: 'gece', 4: 'musavir', 7: 'ortak', 11: 'kopru', 14: 'belgeler', 16: 'ilgaz1', 17: 'otogar', 19: 'meydan', 23: 'ilgaz2' };
 const POOLDAYS = [1, 5, 9, 13, 21];
 const ROUTES = {
   trial: { 25: 'bos', 26: 'cark1', 27: 'bos', 28: 'cark2' },
@@ -4701,6 +4749,199 @@ async function shopView() {
   save();
 }
 
+/* ---------- dostlar: Durmuş, İbrahim, Melih, Doğukan ve küçük bir imza ---------- */
+Object.assign(CH, {
+  dogukan: { name: 'Doğukan Bozan', role: 'Cumhuriyet savcısı', expr: 'calm', p: { skin: SK.light, hair: { s: 'short', c: HC.dark }, beard: 'stubble', jaw: 'square', outfit: { t: 'robe', col: PROS, cord: 1 } } },
+  durmus: { name: 'Durmuş Bozkurt', role: 'Romancı · “Kürsü” üzerinde çalışıyor', expr: 'happy', p: { skin: SK.tan, hair: { s: 'messy', c: HC.salt }, beard: 'full', beardC: '#6e6963', glasses: 'round', age: 1, jaw: 'round', outfit: { t: 'cardigan', c: '#5a4632', s: '#e2d9c8' } } },
+  melih: { name: 'Melih Sarıkaya', role: 'Sanık · mali müşavir, 34', expr: 'calm', p: { skin: SK.light, hair: { s: 'side', c: HC.dark }, beard: 'stubble', glasses: 'rect', jaw: 'oval', outfit: { t: 'suit', c: '#2b3442', tie: '#35577a' } } },
+  sinan: { name: 'Sinan Eroğlu', role: 'Sanık · Eroğlu Gıda sahibi, 52', expr: 'smug', p: { skin: SK.tan, hair: { s: 'slick', c: HC.salt }, beard: 'mustache', beardC: '#5a5550', age: 2, fat: 1, jaw: 'square', outfit: { t: 'suitopen', c: '#3a2a22', s: '#efe6d6' }, extra: ['chain'] } }
+});
+CH.kemal = CH.savci;
+CONTACT.durmus = { name: 'Durmuş Bozkurt', sub: 'Romancı', av: 'D', col: '#5a4632' };
+CONTACT.melih = { name: 'Melih Sarıkaya', sub: 'Mali müşavir', av: 'M', col: '#2b3442' };
+const PROS_BY = { musavir: 'dogukan', vitrin: 'dogukan', mesru: 'dogukan', otogar: 'dogukan', cark1: 'dogukan', cark2: 'dogukan' };
+function setProsecutor(id) { CH.savci = PROS_BY[id] === 'dogukan' ? CH.dogukan : CH.kemal; }
+
+/* ---------- Durmuş: kafede yersiz espriler, oyun boyu bir roman ---------- */
+const DURMUS_JOKES = [
+  'Garson! Bu çay delil yetersizliğinden soğumuş.',
+  'Bilirkişi raporu gibi bir kahve istiyorum: uzun, ağır ve kimse sonuna kadar okumasın.',
+  'Tokmağı vurunca masa şikâyetçi olsa, o davaya kim bakar? Bak, düşündün.',
+  'Romanıma bir hâkim koydum. Sonra çıkardım; çok ciddi duruyordu, kitap gerildi.',
+  'Kedim beni şikâyet etti. Mama gecikmiş. Sulh olduk: iki dilim hindi.',
+  'Yazarlıkta da istinaf var, bilir misin? Adına editör diyorlar.',
+  'Dün rüyamda Kurul\'a çıktım. Sicilime “çok konuşuyor” yazmışlar. Rüyada bile haklılar.',
+  'Şu simitçiye bak. Günde üç yüz dosya kapatıyor, bir tanesi istinaftan dönmüyor.',
+  'Romanın adı “Kürsü”. İkincisi “Tabure” olacak; daha alçakgönüllü.',
+  'Bir hâkim, bir savcı, bir avukat kafeye girmiş. Hesabı kim ödemiş? Tabii ki müvekkil.',
+  'Yine yüzünü gerekçeli karar gibi yapmışsın. Biraz kısa karar ol, gül.',
+  'Bugün tek satır yazamadım. Yazar tıkanıklığı değil bu, kalem tutukluluğu.',
+  'Çayını ikinci celseye bırakma, soğur.',
+  'Herkes “delil yok” diyor, ben de “ilham yok” diyorum. Aynı dertteyiz.',
+  'Bu şehirde iki şey bitmez: davalar ve benim esprilerim. İkisinden de şikâyet edebilirsin, ikisi de sürer.',
+  'İbrahim\'in demecini okudun mu? Kambur oturmayın diyor. Ben romanı yazarken soru işaretine döndüm.',
+  'Avukatlara “kısa kesin” deyince neden gülüyorlar biliyor musun? Saat ücretiyle çalışıyorlar.',
+  'Sence tanıklar yemin ederken neden sağ ellerini kaldırıyor? Sol elle çay tutuyorlar.',
+  'Hayatımın en uzun duruşması: annemin “Ne zaman evleneceksin?” celsesi. Kırk yıldır ertelemedeyiz.',
+  'Bir gün bir sanık bana “Siz yazar mısınız?” dedi. “Hayır,” dedim, “ben itiraf dinleyiciyim.” Yüzüme baktı, beraat etmek istedi.',
+  'Mahkemede sessizlik istenir, kafede de. Ama ben yazarım; kendi kendime konuşurum, sayılmaz.',
+  'Duruşma salonunda neden saat var biliyor musun? Avukatlar baksın da utansın diye. Bakmıyorlar.'
+];
+const DURMUS_REACT = ['Gülmemek için kendini zor tutuyorsun. Tutamıyorsun.', 'Hiç gülmedin. Ama günün yükü bir parça hafifledi.', 'Kafedeki herkes size bakıyor. Durmuş buna bayılıyor.', 'Çayın soğuyor. Umurunda değil.', 'Gözlerin doluyor; gülmekten mi, yorgunluktan mı, bilemiyorsun.'];
+const DURMUS_ARC = {
+  1: [['durmus', 'Siz yeni hâkimsiniz! Durmuş Bozkurt. Eskiden adliye muhabiriydim; şimdi roman yazıyorum. Adı “Kürsü”.', { e: 'happy' }], ['durmus', 'Merak etmeyin, dava sormam. Ben insan sorarım. Davaları zaten gazete soruyor.']],
+  3: [['durmus', 'Romanın kahramanı bir hâkim. Size biraz benziyor, kusura bakmayın. Adını değiştirdim: Haktan {hitap}.', { e: 'smug' }], ['durmus', 'Haktan... bulduğum en ince isim bu. Yazar olmak kolay değil.']],
+  5: [['durmus', 'Bugün bir şey sorayım. Salondan çıkan bir insanın yüzünü anlatır mısın? Karardan sonraki yüzünü.', { e: 'calm' }], ['ic', 'Anlatıyorsun. Durmuş not almıyor, sadece dinliyor. Sonunda kalemini masaya bırakıyor.'], ['durmus', 'İşte bunu yazamam. Ama sen hatırla.']],
+  7: [['durmus', 'Kitap bitiyor. Son bölümü sen yazacaksın, haberin olsun. Kararlarınla.', { e: 'calm' }]]
+};
+async function durmusCafe() {
+  Scene.home(); Scene.tone('evening'); chip(`${G.day}. gün · Kafe Kürsü`);
+  const n = G.flags.durN = (G.flags.durN || 0) + 1;
+  if (n === 1) await A.lines([['ic', 'Adliyenin karşısındaki küçük kafe. Camında el yazısıyla: “Kafe Kürsü. Hâkimlere çay bedava, yazarlara değil.”']]);
+  if (DURMUS_ARC[n]) await A.lines(DURMUS_ARC[n]);
+  const pool = DURMUS_JOKES.filter((j, i) => !(G.flags.durJ || []).includes(i));
+  const i = DURMUS_JOKES.indexOf(pool.length ? pick(pool) : pick(DURMUS_JOKES));
+  (G.flags.durJ = G.flags.durJ || []).push(i);
+  await A.lines([['durmus', DURMUS_JOKES[i], { e: 'happy' }], ['ic', pick(DURMUS_REACT)]]);
+  G.vicdan = clamp(G.vicdan + 2, 0, 100);
+  await applyFx({ aile: -1, kamuoyu: 1 });
+}
+async function durmusText() {
+  if (AUTO || Math.random() > .35) return;
+  const j = pick(DURMUS_JOKES);
+  await notify({ from: 'durmus', msgs: [j] }); logMsg('durmus', [j]);
+}
+function kursuExcerpt() {
+  return G.vicdan >= 55
+    ? '“Haktan {hitap} tokmağı vurmadan önce sanığın annesine baktı. Adalet bazen bir bakıştır; kanun onu yazmaz.”'
+    : '“Haktan {hitap} kararı okurken telefonu titredi. Salondaki kimse fark etmedi. O fark etti, ve okumaya devam etti.”';
+}
+function kursuBack(E) {
+  const tone = G.vicdan >= 70 ? 'kararlarını vicdanıyla tartan' : G.vicdan >= 45 ? 'doğruyla kolay arasında sıkışan' : 'telefonu hep ters duran';
+  return `<div class="end-book"><span class="eb-k">Durmuş Bozkurt</span><b class="eb-t">KÜRSÜ</b><p>Boğazkent'te otuz gün. ${tone} bir hâkim ve onu izleyen bir şehir. Sonunda ${fmt('Haktan {hitap}')} için bir manşet kaldı: “${E.t}”.</p><span class="eb-f">Roman · Şehir Postası Yayınları</span></div>`;
+}
+
+/* ---------- İbrahim Çetinkaya: gazetenin müdavimi fizyoterapist ---------- */
+const IBRAHIM = [
+  'Tokmağı bilekten değil omuzdan vurun. Adalet tendinite yol açmamalı.',
+  'Duruşma uzarsa her kırk beş dakikada bir ayağa kalkın. “Mahkeme heyeti ayağa kalksın” boşuna denmemiş.',
+  'Cübbe ağır kumaş. Omuzlarınızı ısıtmadan giymeyin.',
+  'Gazeteyi göz hizasında tutun. Özellikle bu köşeyi.',
+  'Telefonu sürekli ters çevirmek bilek için zararlıdır. Bilinmeyen numaralar dahil.',
+  'Avukatların el kol hareketleri omuz için iyi bir egzersiz. İkna etmiyorsa boşuna yoruluyorlar.',
+  'Adliye merdivenlerini ikişer çıkmayın. Geç kalsanız bile. Özellikle geç kalıyorsanız.',
+  'Stres trapez kasında birikir. Hâkim, savcı, sanık fark etmez: omuz silkin, bırakın.',
+  'Kambur oturan yazarlara ücretsiz seans veriyorum. Durmuş Bey, sizi bekliyorum.',
+  'Pazartesi sendromu bir kas ağrısı değildir. Ama ben yine de bakarım.',
+  'Çay bardağını serçe parmakla tutmayın. Eklemler buna göre değil, görgü kuralları öyle tasarlandı.',
+  'Kameramanlar kamerayı hep aynı omzunda taşımasın. Omuz giderse haber de gider.',
+  'Kış geldi. Merdivenler buz tutarsa düşmeyin. Düşerseniz arayın, telefonum gazetede.',
+  'Simit kuyruğunda ağırlığınızı iki ayağa eşit verin. Sıra da adil ilerler.',
+  'Bayrak direği gibi dik durun. Ama rüzgârda dalgalanmayın.',
+  'Kalabalık mitinglerde omuz omuza durmak bele iyi gelmez. Siyasete de.',
+  'Yürüyüş en iyi ilaçtır. İkinci en iyi ilaç ben.',
+  'Uzun süre ekrana bakanlar: Yirmi dakikada bir yirmi saniye uzağa bakın. Haberlere değil.',
+  'Bel fıtığı bekleme salonunda başlar. Adliyeye minder getirin.',
+  'Hâkimlere öneri: Karar okurken bir ayağınızı hafif öne alın. Hem bel rahatlar, hem karar sağlam durur.'
+];
+const IBRAHIM_DAY = {
+  10: 'Kurul toplantısında saatlerce oturanlara: Bacak bacak üstüne atmayın. Sicil bozulmaz ama damar sıkışır.',
+  15: 'Otogar saldırısında yaralananlar için gönüllü rehabilitasyon ekibi kurduk. Kapımız açık, ücret yok.',
+  20: 'Kurul günü sinir stresi boyunda toplanır. Başınızı yavaşça iki yana çevirin. Hayır anlamında değil.'
+};
+function ibrahimNews() {
+  if (!G || !G.day) return null;
+  let t = IBRAHIM_DAY[G.day];
+  if (!t && isPay(G.day)) t = 'Maaş günü sevinçten zıplamayın. Menisküs affetmez.';
+  if (!t) { const o = G.ibOrder || (G.ibOrder = shuffle(IBRAHIM.map((x, i) => i))); t = IBRAHIM[o[(G.day - 1) % o.length]]; }
+  return { k: 'Fizyoterapist İbrahim Çetinkaya', t: `“${t}”` };
+}
+function friendNews() {
+  const out = [];
+  const ib = ibrahimNews(); if (ib) out.push(ib);
+  if (G.day === 5) out.push({ k: 'Kültür', t: 'Yazar Durmuş Bozkurt yeni romanı “Kürsü” için adliyede: “Duruşmaları izleyeceğim. Kimse korkmasın, isim vermem; sadece espri yaparım.”' });
+  if (G.day === 18) out.push({ k: 'Kürsü\'den bir bölüm', t: fmt(kursuExcerpt()) });
+  if (G.day === 6) out.push({ k: 'Kayıp ilanı', t: 'M. Okan Özen\'in kalemi kaybolmuştur. Bulana ödül: bir oyun.' });
+  return out;
+}
+
+/* ---------- Melih Sarıkaya: sahte fatura davası ---------- */
+const MUSAVIR = {
+  id: 'musavir', title: 'Hayalet Faturalar', no: '2026/233', crime: 'Vergi kaçakçılığı: sahte belge (VUK 359)',
+  def: 'sinan', defs: ['sinan', 'melih'], lawyer: 'murat', detained: false, audience: .45, tone: 'noon', time: 4, clock: 600, seed: 44,
+  info: [['Sanık 1', 'Sinan Eroğlu, Eroğlu Gıda'], ['Sanık 2', 'Melih Sarıkaya, mali müşavir'], ['Konu', '41 sahte fatura, 18 milyon ₺'], ['Durum', 'İkisi de tutuksuz']],
+  summary: 'Eroğlu Gıda, üç yıl boyunca adreste bulunmayan “hayalet” firmalardan 41 fatura alarak 18 milyon ₺ vergi kaçırmakla suçlanıyor. Şirket sahibi Sinan Eroğlu, faturaları mali müşaviri Melih Sarıkaya\'nın kestiğini söylüyor.',
+  tags: [['devlet', 'Büyük işveren'], ['delil', 'Bilirkişi raporu'], ['kamuoyu', 'Az bilinen dosya']],
+  ev: 45,
+  truth: 'Faturaları Sinan Eroğlu kendi e-imzasıyla işledi. Melih Sarıkaya 2025 Mart\'ında yazılı olarak itiraz etti, dinlenmeyince sözleşmesini feshetti.',
+  intro: [
+    ['katip', '2026/233 esas. Sanıklar Sinan Eroğlu ve Melih Sarıkaya hazır. Sanık Eroğlu\'nun müdafii Av. Murat Tekin hazır. Sanık Sarıkaya kendi savunmasını yapacak.'],
+    ['ic', 'İddianamenin altında yeni bir imza var: Cumhuriyet Savcısı Doğukan Bozan. Genç, dosyasını ezbere bilen cinsten.'],
+    ['savci', 'Sayın Başkan, bu dosyada 41 fatura, 18 milyon lira ve birbirini suçlayan iki sanık var. Ben suçlamayı değil, belgeyi takip edeceğim.'],
+    ['murat', 'Müvekkilim bir gıdacıdır, rakamdan anlamaz. Defterleri tutan, faturaları işleyen müşavirdir.', { e: 'smug' }]
+  ],
+  actions: [
+    { id: 'sinan', icon: 'speak', label: 'Sanığı dinle', sub: 'Sinan Eroğlu', stand: 'sinan',
+      lines: [['sinan', 'Ben otuz yıldır un, şeker, yağ satarım Başkanım. Fatura işini Melih Bey bilir. Ne dediyse imzaladım.', { e: 'smug' }], ['sinan', 'Güvendim. Yanıldım. Olur böyle şeyler.']],
+      qs: [
+        { q: 'E-imzanız kimde duruyor?', lines: [['sinan', 'Kasada... Yani bende. Ama şifresini Melih de bilirdi.', { e: 'scared' }], ['ic', 'Şifreyi bilen bir müşavir, kasadaki bir imza.']], note: 'E-imza Sinan Eroğlu\'nun kasasında duruyor.', ev: 6 },
+        { q: 'Melih Bey ne zaman ayrıldı?', lines: [['sinan', 'Geçen bahar. Anlaşamadık.', { e: 'stern' }], ['ic', 'Neden anlaşamadıklarını söylemiyor.']], note: 'Müşavir 2025 baharında ayrılmış.', ev: 3 }
+      ] },
+    { id: 'melih', icon: 'speak', label: 'Sanığı dinle', sub: 'Melih Sarıkaya', stand: 'melih',
+      lines: [['melih', 'Üç yıl Eroğlu Gıda\'nın defterlerini tuttum. 2025\'in başında adreste olmayan firmalardan faturalar gelmeye başladı.', { e: 'calm' }], ['melih', 'İtiraz ettim. “Sen kendi işine bak” dendi. Bir ay sonra sözleşmemi feshettim.']],
+      qs: [
+        { q: 'İtirazınızı yazılı yaptınız mı?', exhibit: { t: 'doc', title: 'E-POSTA · 14.03.2025, 09.12', sub: 'Kimden: M. Sarıkaya · Kime: S. Eroğlu', lines: ['Konu: Aras Tic. ve Pelin Ltd. faturaları hk.', 'Sinan Bey, bu iki firmanın adresine gittim; biri boş arsa, diğeri kapalı bir dükkân.', 'Bu faturaları deftere işlemem mümkün değil.', 'İşlenecekse bu işi başka bir meslektaşla sürdürmenizi rica ederim.'], hl: [2] },
+          lines: [['melih', 'Yaptım. Tarihi, saati belli. Cevap gelmedi.', { e: 'calm' }], ['ic', 'Gönderim tarihi, ilk sahte faturadan üç gün sonra.']], note: 'Melih Sarıkaya sahte faturalara yazılı olarak itiraz etmiş (14.03.2025).', ev: 6, flag: { melihMail: 1 } },
+        { q: 'Neden hemen ihbar etmediniz?', lines: [['melih', 'Haklısınız, etmeliydim. Müşteri kaybetmekten korktum. Bu benim tek pişmanlığım.', { e: 'sad' }]], note: 'Melih ihbar etmediğini dürüstçe kabul etti.' }
+      ] },
+    { id: 'rapor', icon: 'doc', label: 'Bilirkişi raporunu incele', sub: 'E-imza ve giriş kayıtları', exhibit: { t: 'doc', title: 'BİLİRKİŞİ RAPORU · E-İMZA KAYITLARI', sub: 'Eroğlu Gıda, 2025–2026', lines: ['41 faturanın tamamı S. Eroğlu adına kayıtlı e-imzayla işlenmiştir.', 'İşlemlerin 38\'i şirket merkezindeki bilgisayardan yapılmıştır.', '14 fatura, M. Sarıkaya\'nın sözleşmesi bittikten SONRA işlenmiştir.', 'M. Sarıkaya\'nın bilgisayarından işlenen fatura bulunmamaktadır.'], hl: [2, 3] },
+      lines: [['ic', 'Müşavir gittikten sonra da sahte faturalar kesilmeye devam etmiş. On dört tane.']], note: 'Bilirkişi: 14 sahte fatura, Melih ayrıldıktan sonra işlenmiş.', ev: 20, flag: { melihLog: 1 } },
+    { id: 'firma', icon: 'doc', label: 'Vergi müfettişi tespiti', sub: 'Hayalet firmalar', exhibit: { t: 'doc', title: 'VERGİ MÜFETTİŞİ TUTANAĞI', sub: 'Adres tespiti', lines: ['Aras Ticaret: Bildirilen adreste boş arsa.', 'Pelin Ltd.: Dükkân iki yıldır kapalı, kiracısız.', 'Her iki firmanın ortağı: Sinan Eroğlu\'nun eski şoförü.'], hl: [2] },
+      lines: [['ic', 'Hayalet firmaların ortağı, Sinan Eroğlu\'nun eski şoförü.']], note: 'Hayalet firmaların ortağı Eroğlu\'nun eski şoförü.', ev: 14 }
+  ],
+  events: {
+    2: async A => { const r = await A.phone({ from: 'bilinmeyen', msgs: ['Sayın Başkan. Eroğlu Gıda bu şehirde dört yüz kişiye ekmek veriyor.', 'Müşavir zaten genç, bir ceza alır, hayatı devam eder. Sinan Bey\'in ise ailesi var.'], replies: DEV_REPLIES }); A.press('devlet', { label: 'Yukarısı: Sinan\'ı kurtar', up: 10, down: 10, reply: r, okT: 'Eroğlu ailesi sana minnettar. Yukarısı da.', badT: 'Eroğlu ailesinin dostları seni not etti.' }); }
+  },
+  closing: [
+    ['savci', 'Belgeler konuşuyor, Sayın Başkan. Faturaların her biri Sinan Eroğlu\'nun imzasıyla işlenmiş. Sanık Sinan Eroğlu\'nun cezalandırılmasını, Melih Sarıkaya\'nın ise beraatini talep ederim.'],
+    ['murat', 'Savcılık bir müşaviri kahraman yapıyor. Müvekkilim aldatılmış bir esnaftır. Beraatini talep ederiz.', { e: 'angry' }],
+    ['melih', 'Son sözüm şu, Başkanım: Rakamlar yalan söylemez. İnsanlar söyler. Ben rakamın yanında durdum.', { e: 'calm' }]
+  ],
+  verdicts: () => [
+    { id: 'sinan', label: 'Sinan mahkûm, Melih beraat', sub: 'Sinan: 3 yıl hapis · Melih: beraat', decree: 'Sanık Sinan Eroğlu\'nun VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Melih Sarıkaya\'nın üzerine atılı suçu işlemediği sabit olduğundan BERAATİNE,' },
+    { id: 'ikisi', label: 'İkisi de mahkûm', sub: 'Sinan: 3 yıl · Melih: 2 yıl (iştirak)', decree: 'Sanıklar Sinan Eroğlu ve Melih Sarıkaya\'nın VUK 359/b uyarınca sırasıyla 3 YIL ve 2 YIL HAPİS CEZALARI İLE CEZALANDIRILMALARINA,' },
+    { id: 'melih', label: 'Melih mahkûm, Sinan beraat', sub: 'Müşavir suçu üstlensin', decree: 'Sanık Melih Sarıkaya\'nın VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Sinan Eroğlu\'nun BERAATİNE,' },
+    { id: 'ber', label: 'İkisi de beraat', sub: 'Delil yetersizliği', decree: 'Sanıklar Sinan Eroğlu ve Melih Sarıkaya\'nın üzerlerine atılı suçu işledikleri sabit olmadığından BERAATLERİNE,' }
+  ],
+  resolve(S, v) {
+    const enough = S.ev >= 60, mel = !!(S.flags.melihMail || S.flags.melihLog);
+    const legal = v === 'sinan' ? enough : v === 'ber' ? !enough : false;
+    const why = v === 'sinan' ? 'Sinan Eroğlu aleyhine deliller yeterli bulunmadı.' : v === 'ber' ? 'Sinan Eroğlu aleyhine e-imza kayıtları açıkken beraat verildi.' : 'Melih Sarıkaya aleyhine hiçbir delil yoktu; bilirkişi raporu onu aklıyordu.';
+    const reasons = judge(S, { legal, legalWhy: why, vic: v === 'sinan' ? 12 : v === 'melih' ? -20 : v === 'ikisi' ? -10 : -6, dev: v === 'melih' || v === 'ber', kam: v === 'sinan' });
+    const paper = {
+      sinan: { kick: 'Adliye', head: 'Hayalet faturalarda karar', sub: 'Eroğlu Gıda\'nın sahibine 3 yıl hapis; müşavir beraat etti', body: 'Mahkeme, sahte faturaların şirket sahibinin e-imzasıyla işlendiğine hükmetti.\nBeraat eden mali müşavir Melih Sarıkaya adliye çıkışında kısa konuştu: “Rakamın yanında durdum.”', photo: 'melih' },
+      ikisi: { kick: 'Adliye', head: 'Patron da müşavir de mahkûm', sub: 'İtiraz e-postası mahkemeyi ikna etmedi', body: 'Mahkeme, sahte faturalar davasında iki sanığı da hapis cezasına çarptırdı.\nMüşavir Melih Sarıkaya\'nın yazılı itirazına rağmen verilen karar meslek odalarında tepkiyle karşılandı.', photo: 'melih' },
+      melih: { kick: 'Adliye', head: 'Suçu müşavir üstlendi', sub: 'Eroğlu Gıda\'nın sahibi beraat etti, müşavire 3 yıl', body: 'Bilirkişi raporuna rağmen mahkeme, mali müşavir Melih Sarıkaya\'yı tek sorumlu buldu.\nSinan Eroğlu adliye çıkışında çalışanlarıyla fotoğraf çektirdi.', photo: 'sinan' },
+      ber: { kick: 'Adliye', head: 'Hayalet faturalarda beraat', sub: '18 milyonluk dosyada iki sanık da serbest', body: 'Mahkeme, sahte fatura davasında delilleri yetersiz buldu.\nSavcı Doğukan Bozan kararı istinafa taşıyacağını açıkladı.', photo: 'sinan' }
+    }[v];
+    const react = v === 'sinan' ? [['melih', 'Teşekkür ederim, Başkanım. Kararınız için değil; dosyayı okuduğunuz için.', { e: 'happy' }], ['ic', 'Doğukan Bozan dosyasını kapatırken sana kısaca başını eğiyor.']] : v === 'melih' ? [['melih', '...Rakamlar yalan söylemez, Başkanım. Bunu siz de biliyorsunuz.', { e: 'sad' }], ['ic', 'Sinan Eroğlu avukatıyla tokalaşıyor. Savcı Bozan kalemini masaya bırakıyor.']] : [['ic', 'Salonda kısa bir uğultu. Savcı Bozan bir şeyler not ediyor.']];
+    const epi = v === 'sinan' ? 'Karar onandı. Melih Sarıkaya kendi bürosunu açtı; kapısında küçük bir tabela var: “Rakamın yanında.”' : v === 'melih' ? 'İstinaf mahkemesi Melih Sarıkaya hakkındaki kararı bozdu: “Bilirkişi raporu görmezden gelinmiştir.” Melih bir yılını kaybetmişti.' : v === 'ikisi' ? 'İstinaf Melih Sarıkaya hakkındaki mahkûmiyeti bozdu. Sinan Eroğlu\'nun cezası onandı.' : 'İstinaf beraati bozdu; dosya yeniden görüldü. Sinan Eroğlu bu kez mahkûm oldu.';
+    return { label: { sinan: 'Sinan mahkûm, Melih beraat', ikisi: 'İkisi de mahkûm', melih: 'Melih mahkûm, Sinan beraat', ber: 'İkisi de beraat' }[v], legal, legalWhy: why, reasons, paper, react, epi, flag: { musavirV: v } };
+  }
+};
+CASES.push(MUSAVIR); ALLC.musavir = MUSAVIR;
+Object.assign(TEASER, { musavir: { head: 'Hayalet faturalar davası', sub: 'Eroğlu Gıda\'nın sahibi ve eski mali müşaviri, 18 milyonluk sahte faturada birbirini suçluyor.' } });
+EVENTS.push(
+  { id: 'melih_ihbar', when: g => g.flags.musavirV === 'sinan' && g.caseIdx >= 6 && g.caseIdx <= 13, who: 'melih', text: 'Başkanım, beraatimden sonra Eroğlu\'nun eski hesaplarını bir kez daha taradım. Hayalet firmalardan biri her ay Lale\'nin şirketine “danışmanlık” ödemesi yapmış. Belgeler sizde dursun; ben rakamın yanındayım.',
+    ch: g => [{ l: 'Panoya ekle', fx: { vicdan: 2 }, set: { [(CLUES.find(x => !g.flags[x[0]] && x[0] !== 'hint') || ['melihIp'])[0]]: 1, melihIp: 1 }, after: 'Belgeler panoda. Bir ip daha Lale\'ye çıkıyor.' }, { l: 'Teşekkürler, ama karışmayayım', fx: {}, after: 'Melih anlayışla başını sallıyor. “Kapım açık, Başkanım.”' }] },
+  { id: 'durmus_kitap', when: g => g.day >= 12 && g.day <= 20 && (g.flags.durN || 0) >= 2, who: 'durmus', text: 'Romanın bir bölümünü gazeteye verdim. Haktan {hitap} biraz sana benziyor ama dava açma; tazminat olarak bir espri borçluyum.',
+    ch: [{ l: 'Bir espri yeter', fx: { kamuoyu: 2 }, after: '“Neden yazarlar mahkemeye düşmez? Çünkü hep taslakta kalırlar.” Kötüydü. Yine de güldün.' }, { l: 'Adımı koyma, yeter', fx: {}, after: '“Koymadım zaten, Haktan {hitap}.” Göz kırpıyor.' }] }
+);
+Object.assign(ENDINGS, {
+  avukat: { k: 'Mülakat', t: 'Öbür Taraf', x: 'İki kez kaldın. Hâkim olamadın; avukat oldun. Yirmi yıl sonra Boğazkent Adliyesi\'nde, kürsüdeki bir hâkimin karşısında savunma yapıyorsun. Hâkim sana dönüp soruyor: “Tutuklama bir ceza mıdır, avukat bey?” Bu sefer cevabı biliyorsun.' }
+});
+ACH.push(['okan', 'Yapımcıyı tanıyor', 'Mülakatta M. Okan Özen\'in adını duy.'], ['torpil', 'Torpilli', 'Mülakattan “birilerinin” sayesinde geç.'], ['avukat', 'Öbür taraf', 'Mülakatta iki kez kal.'], ['melih', 'Rakamın yanında', 'Melih Sarıkaya\'yı haksız cezadan kurtar.'], ['durmus', 'Kafe Kürsü müdavimi', 'Durmuş\'la beş akşam geçir.']);
+
 /* ---------- açılış ekranı ve hâkimlik mülakatı ---------- */
 function splashEmblem() {
   return `<svg class="spl-em" viewBox="0 0 160 160" aria-hidden="true"><defs><linearGradient id="splg" gradientUnits="userSpaceOnUse" x1="20" y1="10" x2="140" y2="150"><stop offset="0" stop-color="#f6e3a8"/><stop offset=".5" stop-color="#d4ae62"/><stop offset="1" stop-color="#8f6a2c"/></linearGradient></defs>
@@ -4725,34 +4966,15 @@ async function splash() {
   d.classList.add('out'); await sleep(620); await closeOv(d);
 }
 
-const EXAM = {
-  rifat: { name: 'Rıfat Aksoy', role: 'Panel başkanı', p: { skin: SK.light, hair: { s: 'balding', c: HC.white }, glasses: 'thin', age: 3, jaw: 'square', outfit: { t: 'suit', c: '#2b2a30', tie: '#6b1d24' } } },
-  leman: { name: 'Prof. Leman Eke', role: 'Üye', p: { skin: SK.pale, hair: { s: 'bun', c: HC.salt }, glasses: 'round', age: 2, outfit: { t: 'blazer', c: '#3b2733' } } },
-  ucuncu: { name: 'Üçüncü üye', role: 'Kendini tanıtmadı', p: { skin: SK.light, hair: { s: 'short', c: HC.black }, outfit: { t: 'suit', c: '#151515' } } }
-};
-const EXAM_WORD = { kapat: 'Sert.', dinle: 'Uygun.', ihbar: 'Tehlikeli.' };
-const EXAM_HOOK = {
-  kapat: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta telefonu kapatacağınızı söylemiştiniz. Bakalım bu şehirde de kapatabilecek misiniz?',
-  dinle: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta “dinlerim” demiştiniz. Biz de konuşmayı severiz.',
-  ihbar: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta kimi arayacağınızı söylemiştiniz. Unutmadık. Kurul\'da da dostlarımız var.'
-};
-async function exam() {
-  const SKIP = { skip: 1 };
-  const d = overlay(`<div class="exm" role="dialog" aria-label="Hâkimlik mülakatı"><div class="exm-top"><span class="exm-k">YİRMİ YIL ÖNCE · ADALET AKADEMİSİ</span><button class="exm-skip">Atla ›</button></div>
-    <div class="exm-stage"><div class="exm-em">${sirkiyeEmblem()}</div><div class="exm-p p1"></div><div class="exm-p p2"></div><div class="exm-p p3"></div><div class="exm-table"><span>BAŞKAN</span><span>ÜYE</span><span>ÜYE</span><i class="exm-pen"></i></div></div>
-    <div class="exm-dots">${'<i></i>'.repeat(4)}</div>
-    <div class="exm-card"><div class="exm-who"></div><div class="exm-q"></div><div class="exm-ops"></div></div></div>`, 'ov-exam');
-  $('#hud').classList.add('off');
+
+/* ---------- ortak kart yardımcıları (mülakat ve adliye girişi) ---------- */
+const SKIP = { skip: 1 };
+function introKit(d) {
   const q$ = s => d.querySelector(s);
-  const card = q$('.exm-card'), who = q$('.exm-who'), q = q$('.exm-q'), ops = q$('.exm-ops');
-  const pp = { rifat: q$('.p1'), leman: q$('.p2'), ucuncu: q$('.p3') };
-  const face = (k, expr) => { pp[k].innerHTML = portrait(EXAM[k].p, { expr: expr || 'neutral', sil: k === 'ucuncu' }); };
-  face('rifat', 'calm'); face('leman'); face('ucuncu');
+  const card = q$('.ik-card'), who = q$('.ik-who'), q = q$('.ik-q'), ops = q$('.ik-ops');
   let skipR; const skipP = new Promise(r => { skipR = r; });
-  q$('.exm-skip').addEventListener('click', e => { e.stopPropagation(); Sfx.click(); skipR(SKIP); });
+  const sk = q$('.ik-skip'); if (sk) sk.addEventListener('click', e => { e.stopPropagation(); Sfx.click(); skipR(SKIP); });
   const race = p => Promise.race([p, skipP]).then(v => { if (v === SKIP) throw SKIP; return v; });
-  const focus = k => Object.entries(pp).forEach(([x, n]) => { n.classList.toggle('on', x === k); n.classList.toggle('dim', !!k && x !== k); });
-  const dot = n => $$('.exm-dots i', d).forEach((x, i) => { x.className = i < n - 1 ? 'done' : i === n - 1 ? 'on' : ''; });
   let finish = null, doneAt = 0;
   card.addEventListener('click', () => { if (finish) finish(); });
   const type = text => new Promise(res => {
@@ -4766,85 +4988,236 @@ async function exam() {
     const f = () => { if (finish || performance.now() - doneAt < 160) return; card.removeEventListener('click', f); Sfx.click(); res(); };
     card.addEventListener('click', f);
   });
-  const head = (k, expr, fk) => {
-    if (EXAM[k] && expr) face(k, expr);
-    focus(fk || (EXAM[k] ? k : null));
-    who.innerHTML = EXAM[k] ? `${EXAM[k].name}<small>${EXAM[k].role}</small>` : '';
-    q.classList.toggle('nar', !EXAM[k]); q.classList.remove('res');
-  };
-  async function say(k, text, expr, fk) {
-    head(k, expr, fk); ops.innerHTML = '<span class="exm-nx">Devam ›</span>';
-    await race(type(fmt(text))); await race(tapNext());
+  const setWho = (name, role, nar) => { who.innerHTML = name ? `${name}<small>${role || ''}</small>` : ''; q.classList.toggle('nar', !!nar); q.classList.remove('res'); };
+  async function line(text) { ops.innerHTML = '<span class="ik-nx">Devam ›</span>'; await race(type(fmt(text))); await race(tapNext()); }
+  async function choice(text, opts) {
+    ops.innerHTML = ''; await race(type(fmt(text)));
+    ops.innerHTML = opts.map((o, i) => `<button class="ik-o" style="--i:${i}">${opts.length > 1 ? `<b>${'ABCD'[i]}</b>` : ''}<span>${fmt(o.t)}</span></button>`).join('');
+    const b = await race(waitPick(ops, '.ik-o')), all = $$('.ik-o', ops);
+    all.forEach(x => x.classList.add(x === b ? 'pick' : 'off'));
+    await sleep(opts.length > 1 ? 520 : 200);
+    return opts[all.indexOf(b)];
   }
-  async function ask(k, text, opts, expr) {
-    head(k, expr); ops.innerHTML = '';
-    await race(type(fmt(text)));
-    ops.innerHTML = opts.map((o, i) => `<button class="exm-o" style="--i:${i}"><b>${'ABC'[i]}</b><span>${fmt(o.t)}</span></button>`).join('');
-    const b = await race(waitPick(ops, '.exm-o'));
-    $$('.exm-o', ops).forEach(x => x.classList.add(x === b ? 'pick' : 'off'));
-    await sleep(520);
-    return opts[$$('.exm-o', ops).indexOf(b)];
-  }
-  const R = { p: 0, v: 0, fx: {} };
-  const take = o => { R.p += o.p || 0; R.v += o.v || 0; for (const k of MKEYS) if (o[k]) R.fx[k] = (R.fx[k] || 0) + o[k]; };
-  let tel = null, full = false;
-  try {
-    await say('nar', 'Yirmi yıl önce. Yazılı sınavdan 82 almışsın. Önünde tek bir kapı kaldı: mülakat. Koridordaki saat 10.40\'ı gösteriyor.');
-    const g = await ask('nar', 'Görevli listeden adını okuyup kapıyı aralıyor:', [{ t: '“Aday Hanım, buyurun.”', g: 'k' }, { t: '“Aday Bey, buyurun.”', g: 'e' }]);
-    G.g = g.g;
-    await say('rifat', 'Oturun {hitap}, rahat olun. Dört soru soracağız, sonra gidebilirsiniz. Kimse sizi yemeyecek.', 'calm');
-    await say('nar', 'Masada üç kişi var. Başkan gülümsüyor, ortadaki profesör gözlüğünü düzeltiyor. En sağdaki adam kendini tanıtmıyor. Sadece yazıyor.', null, 'ucuncu');
-    dot(1);
-    let a = await ask('leman', 'İlk soru benden. Sanığın suçlu olduğundan eminsiniz ama elinizde yarım bir delil var, o kadar. Kararınız?', [
-      { t: 'Beraat. Şüpheden sanık yararlanır.', p: 10, v: 2, r: ['leman', 'Doğru. Bunu yirmi yıl sonra da hatırlayın. O gün gelecek.', 'happy'] },
-      { t: 'Mahkûmiyet. Vicdani kanaatim yeter.', p: 2, v: -1, r: ['leman', 'Vicdani kanaat delile dayanır, sezgiye değil. Not ediyorum.', 'stern'] },
-      { t: 'Eksik delili kendim araştırırım, karar sonra.', p: 8, r: ['leman', 'İyi. Mahkeme araştırır. Ama dosya sonsuza kadar bekleyemez, unutmayın.', 'calm'] }
-    ], 'neutral');
-    take(a); await say(...a.r);
-    dot(2);
-    a = await ask('rifat', 'Şimdi benden. Bir akşam telefonunuz çalıyor. Arayan adını vermiyor; “yukarıdan” arıyormuş. Bir dosyanızı soruyor. Ne yaparsınız?', [
-      { t: 'Kapatırım. Dosya hakkında kimseyle konuşmam.', tel: 'kapat', p: 7, kamuoyu: 3, devlet: -3, r: ['rifat', 'Hm. Söylemesi kolay. İnşallah yapması da kolay olur.', 'calm'] },
-      { t: 'Dinlerim. Dinlemek suç değil, karar yine benim.', tel: 'dinle', p: 5, devlet: 4, kamuoyu: -1, r: ['rifat', 'Gerçekçisiniz. Bu meslekte bazen o da bir erdemdir.', 'neutral'] },
-      { t: 'Konuşmayı kaydeder, Kurul\'a bildiririm.', tel: 'ihbar', p: 6, kamuoyu: 2, devlet: -2, v: 1, r: ['rifat', 'Cesur. Belki biraz fazla cesur.', 'stern'] }
-    ], 'neutral');
-    take(a); tel = a.tel; await say(...a.r);
-    await say('nar', 'En sağdaki adam ilk kez başını kaldırıp sana bakıyor. Sonra defterine uzun bir şey yazıyor.', null, 'ucuncu');
-    dot(3);
-    a = await ask('leman', 'Biraz gevşeyelim. Duruşmada sanık ayağa kalkıyor: “Ben o gece Mars\'taydım.” İlk işiniz?', [
-      { t: 'Mars\'a müzekkere yazarım.', p: 3, mars: 1, r: ['rifat', 'Hah! Puan veremem ama yirmi yıldır bu kadar gülmemiştim.', 'happy'] },
-      { t: 'Tanığı var mı, ona bakarım.', p: 7, r: ['leman', 'Usulen kusursuz. Tanık çıkarsa ben de dinlemek isterim.', 'calm'] },
-      { t: 'Adli Tıp\'tan akıl sağlığı raporu isterim.', p: 8, r: ['leman', 'Yerinde. Ceza sorumluluğu her şeyden önce gelir.', 'happy'] }
-    ], 'calm');
-    take(a); if (a.mars) ach('mars'); await say(...a.r);
-    dot(4);
-    a = await ask('rifat', 'Son soru. Neden hâkim olmak istiyorsunuz? Dürüst olun; bugün herkes “adalet” dedi.', [
-      { t: 'Yine de: adalet.', p: 5, kamuoyu: 1, r: ['rifat', 'Herkes öyle diyor. Umarım siz dediğiniz gibisinizdir.', 'neutral'] },
-      { t: 'Düzenli maaş, güvence. Bir de annemin hayali.', p: 6, aile: 3, para: 3, r: ['rifat', 'Bugün duyduğum ilk dürüst cevap. Anneniz gurur duysun.', 'happy'] },
-      { t: 'Bir zamanlar haksızlığa uğradım. Başkasına olmasın.', p: 7, kamuoyu: 2, v: 1, r: ['leman', 'Bunu bugün ilk kez biri gözüme bakarak söyledi.', 'calm'] }
-    ], 'calm');
-    take(a); await say(...a.r);
+  return { q$, card, who, q, ops, race, type, tapNext, setWho, line, choice };
+}
+
+/* ---------- hâkimlik mülakatı ---------- */
+const EXAM = {
+  rifat: { name: 'Rıfat Aksoy', role: 'Panel başkanı', p: { skin: SK.light, hair: { s: 'balding', c: HC.white }, glasses: 'thin', age: 3, jaw: 'square', outfit: { t: 'suit', c: '#2b2a30', tie: '#6b1d24' } } },
+  leman: { name: 'Prof. Leman Eke', role: 'Üye', p: { skin: SK.pale, hair: { s: 'bun', c: HC.salt }, glasses: 'round', age: 2, outfit: { t: 'blazer', c: '#3b2733' } } },
+  ucuncu: { name: 'Üçüncü üye', role: 'Kendini tanıtmadı', p: { skin: SK.light, hair: { s: 'short', c: HC.black }, outfit: { t: 'suit', c: '#151515' } } }
+};
+const EXAM_LAW = [
+  { q: 'Sanığın suçlu olduğundan eminsiniz ama elinizde yarım bir delil var, o kadar. Kararınız?', o: [
+    { t: 'Beraat. Şüpheden sanık yararlanır.', p: 10, r: ['leman', 'Doğru. Bunu yirmi yıl sonra da hatırlayın. O gün gelecek.', 'happy'] },
+    { t: 'Mahkûmiyet. Vicdani kanaatim yeter.', p: 0, r: ['leman', 'Yanlış. Vicdani kanaat delile dayanır, sezgiye değil. Şüphe varsa beraat.', 'stern'] },
+    { t: 'Eksik delili kendim araştırırım, karar sonra.', p: 7, r: ['leman', 'İyi. Mahkeme araştırır. Ama araştırma bitince şüphe kalırsa: beraat.', 'calm'] }] },
+  { q: 'Tutuklama bir ceza mıdır?', o: [
+    { t: 'Hayır, bir tedbirdir. Kaçma ya da delil karartma şüphesi gerekir.', p: 10, r: ['leman', 'Kusursuz. Tutuklama, hükümden önce verilmiş bir ceza gibi kullanılmamalı.', 'happy'] },
+    { t: 'Evet, bir çeşit ön cezadır.', p: 0, r: ['leman', 'Hayır. Tutuklama ceza değil, tedbirdir. Bunu karıştıran hâkim insanları yargılanmadan cezalandırır.', 'stern'] },
+    { t: 'Kamuoyu tepkisi büyükse cezadır.', p: 0, r: ['leman', 'Kamuoyu tepkisi tutuklama sebebi değildir. Hiçbir zaman.', 'stern'] }] },
+  { q: 'Sanık susma hakkını kullandı. Bu, aleyhine delil sayılır mı?', o: [
+    { t: 'Hayır. Susmak bir haktır.', p: 10, r: ['leman', 'Doğru. Hakkını kullanan cezalandırılmaz.', 'happy'] },
+    { t: 'Susan bir şey saklıyordur.', p: 0, r: ['leman', 'Hayır. Sessizlik aleyhe yorumlanamaz. Saklanan bir şey varsa onu delil gösterir, susmak değil.', 'stern'] },
+    { t: 'Sorarım; cevap vermezse not ederim.', p: 5, r: ['leman', 'Not edebilirsiniz ama aleyhine kullanamazsınız. Yarım puan.', 'calm'] }] },
+  { q: 'Önünüze kuzeninizin dosyası geldi. Ne yaparsınız?', o: [
+    { t: 'Davadan çekilirim.', p: 10, r: ['leman', 'Elbette. Tarafsız olmak yetmez, tarafsız görünmek de gerekir.', 'happy'] },
+    { t: 'Tanıdığım için daha adil karar veririm.', p: 0, r: ['leman', 'Hayır. Yakınınızın dosyasına bakamazsınız; çekilmeniz gerekir.', 'stern'] },
+    { t: 'Kimseye söylemem, dosyaya bakarım.', p: 0, sakla: 1, r: ['leman', 'Bu... düpedüz yanlış. Çekilmeniz gerekir.', 'stern'] }] },
+  { q: 'Karakolda avukatsız alınmış bir ikrar var. Sanık duruşmada inkâr ediyor. Bu ikrar tek başına hükme yeter mi?', o: [
+    { t: 'Hayır. Avukatsız alınıp mahkemede doğrulanmayan ikrar hükme esas olamaz.', p: 10, r: ['leman', 'Doğru. Karakolda ne olduğunu mahkeme bilemez; o yüzden bu kural var.', 'happy'] },
+    { t: 'İkrar ikrardır, yeter.', p: 0, r: ['leman', 'Yanlış. Avukatsız alınan ve inkâr edilen ikrar tek başına hükme esas alınamaz.', 'stern'] },
+    { t: 'Sanığı bir daha sıkıştırırım, söyler.', p: 2, r: ['leman', 'Sıkıştırmak hâkimin işi değildir. Sorarsınız, o kadar.', 'stern'] }] }
+];
+const EXAM_FUN = [
+  { who: 'leman', q: 'Biraz gevşeyelim. Duruşmada sanık ayağa kalkıyor: “Ben o gece Mars\'taydım.” İlk işiniz?', o: [
+    { t: 'Mars\'a müzekkere yazarım.', p: 3, laugh: 1, r: ['rifat', 'Hah! Puan veremem ama yirmi yıldır bu kadar gülmemiştim.', 'happy'] },
+    { t: 'Tanığı var mı, ona bakarım.', p: 7, r: ['leman', 'Usulen kusursuz. Tanık çıkarsa ben de dinlemek isterim.', 'calm'] },
+    { t: 'Adli Tıp\'tan akıl sağlığı raporu isterim.', p: 8, r: ['leman', 'Yerinde. Ceza sorumluluğu her şeyden önce gelir.', 'happy'] }] },
+  { who: 'rifat', q: 'Tanık yemin ederken “Valla billa, annemin ekmeği çarpsın” diyor. Ne yaparsınız?', o: [
+    { t: 'Usulüne uygun yemini tekrar ettiririm.', p: 8, r: ['leman', 'Doğru. Yeminin metni bellidir.', 'calm'] },
+    { t: 'Ekmeği tutanağa geçiririm.', p: 3, laugh: 1, r: ['rifat', 'Tutanakta ekmek! Hah! Kâtipler bayılırdı.', 'happy'] },
+    { t: 'Annesini de tanık olarak çağırırım.', p: 2, laugh: 1, r: ['rifat', 'Ekmeği o pişirdiyse haklısınız!', 'happy'] }] },
+  { who: 'rifat', q: 'Duruşmada avukatın telefonu çalıyor. Zil sesi davul zurna, düğün havası. Ne yaparsınız?', o: [
+    { t: 'Gülümser, kapatmasını rica ederim.', p: 8, r: ['leman', 'Sakin ve ölçülü. İyi.', 'calm'] },
+    { t: 'Bir tur halaya kalkarım.', p: 2, laugh: 1, r: ['rifat', 'Mahkeme heyeti halaya durdu! Yirmi yıldır bu kadar gülmemiştim.', 'happy'] },
+    { t: 'Telefona el koyarım.', p: 5, r: ['leman', 'Biraz sert. Ama salonun düzeni sizden sorulur.', 'neutral'] }] }
+];
+const EXAM_PHONE = { who: 'rifat', q: 'Şimdi benden. Bir akşam telefonunuz çalıyor. Arayan adını vermiyor; “yukarıdan” arıyormuş. Bir dosyanızı soruyor. Ne yaparsınız?', o: [
+  { t: 'Kapatırım. Dosya hakkında kimseyle konuşmam.', tel: 'kapat', p: 7, kamuoyu: 3, devlet: -3, r: ['rifat', 'Hm. Söylemesi kolay. İnşallah yapması da kolay olur.', 'calm'] },
+  { t: 'Dinlerim. Dinlemek suç değil, karar yine benim.', tel: 'dinle', p: 5, devlet: 4, kamuoyu: -1, r: ['rifat', 'Gerçekçisiniz. Bu meslekte bazen o da bir erdemdir.', 'neutral'] },
+  { t: 'Konuşmayı kaydeder, Kurul\'a bildiririm.', tel: 'ihbar', p: 6, kamuoyu: 2, devlet: -2, v: 1, r: ['rifat', 'Cesur. Belki biraz fazla cesur.', 'stern'] }] };
+const EXAM_HOOK = {
+  kapat: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta telefonu kapatacağınızı söylemiştiniz. Bakalım bu şehirde de kapatabilecek misiniz?',
+  dinle: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta “dinlerim” demiştiniz. Biz de konuşmayı severiz.',
+  ihbar: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce mülakatta kimi arayacağınızı söylemiştiniz. Unutmadık. Kurul\'da da dostlarımız var.',
+  torpil: 'Hoş geldiniz Sayın Başkan. Yirmi yıl önce sizi biz geçirdik. Borcunuzu zamanı gelince hatırlatacağız.'
+};
+function examWord(x) {
+  if (x.torpil) return 'Bizden.';
+  if (x.sakla || (x.side === 'devlet' && x.tel === 'dinle')) return 'Kullanışlı.';
+  if (x.side === 'devlet' || x.tel === 'dinle') return 'Uygun.';
+  if (x.tel === 'ihbar') return 'Tehlikeli.';
+  if (x.side === 'ikisi') return 'Zeki. Dikkat.';
+  return 'Sert.';
+}
+const EXAM_PASS = 72;
+async function exam() {
+  const d = overlay(`<div class="exm" role="dialog" aria-label="Hâkimlik mülakatı"><div class="exm-top"><span class="exm-k">YİRMİ YIL ÖNCE · ADALET AKADEMİSİ</span><button class="ik-skip">Atla ›</button></div>
+    <div class="exm-stage"><div class="exm-em">${sirkiyeEmblem()}</div><div class="exm-p p1"></div><div class="exm-p p2"></div><div class="exm-p p3"></div><div class="exm-table"><span>BAŞKAN</span><span>ÜYE</span><span>ÜYE</span><i class="exm-pen"></i></div></div>
+    <div class="exm-dots"></div>
+    <div class="ik-card exm-card"><div class="ik-who"></div><div class="ik-q"></div><div class="ik-ops"></div></div></div>`, 'ov-exam');
+  $('#hud').classList.add('off');
+  const K = introKit(d), { q$, q, ops } = K;
+  const pp = { rifat: q$('.p1'), leman: q$('.p2'), ucuncu: q$('.p3') };
+  const face = (k, expr) => { pp[k].innerHTML = portrait(EXAM[k].p, { expr: expr || 'neutral', sil: k === 'ucuncu' }); };
+  face('rifat', 'calm'); face('leman'); face('ucuncu');
+  const focus = k => Object.entries(pp).forEach(([x, n]) => { n.classList.toggle('on', x === k); n.classList.toggle('dim', !!k && x !== k); });
+  const setDots = n => { q$('.exm-dots').innerHTML = '<i></i>'.repeat(n); };
+  const dot = n => $$('.exm-dots i', d).forEach((x, i) => { x.className = i < n - 1 ? 'done' : i === n - 1 ? 'on' : ''; });
+  const head = (k, expr, fk) => { if (EXAM[k] && expr) face(k, expr); focus(fk || (EXAM[k] ? k : null)); K.setWho(EXAM[k] && EXAM[k].name, EXAM[k] && EXAM[k].role, !EXAM[k]); };
+  const say = async (k, text, expr, fk) => { head(k, expr, fk); await K.line(text); };
+  const ask = async (k, text, opts, expr) => { head(k, expr); return K.choice(text, opts); };
+  const X = { p: 0, v: 0, fx: {}, law: 0 };
+  const take = o => { X.p += o.p || 0; X.v += o.v || 0; for (const k of MKEYS) if (o[k]) X.fx[k] = (X.fx[k] || 0) + o[k]; if (o.sakla) X.sakla = 1; if (o.laugh) { X.laugh = 1; ach('mars'); } };
+  async function result(score, pass, place, stampTxt) {
     $$('.exm-dots i', d).forEach(x => { x.className = 'done'; });
-    const score = 60 + R.p;
     head('nar'); q.classList.add('res'); focus(null);
-    q.innerHTML = `<span class="exm-rl">MÜLAKAT NOTU</span><b class="exm-n">0</b><span class="exm-as">İlk görev yeri: Karaburun Asliye Ceza<br><small>Frigya'nın en uzak ilçesi</small></span><div class="exm-stamp">ATANDIN</div>`;
-    ops.innerHTML = '<span class="exm-nx">Devam ›</span>';
+    q.innerHTML = `<span class="exm-rl">MÜLAKAT NOTU</span><b class="exm-n">0</b><span class="exm-as">${place}</span><div class="exm-stamp${pass ? '' : ' no'}">${stampTxt}</div>`;
+    ops.innerHTML = '<span class="ik-nx">Devam ›</span>';
     const n = q$('.exm-n');
     if (!AUTO) { for (let i = 0; i <= 24; i++) { n.textContent = Math.round(score * i / 24); await sleep(30); } }
-    n.textContent = score;
-    await sleep(250); q$('.exm-stamp').classList.add('in'); Sfx.stamp();
-    await race(tapNext());
-    await say('nar', `Çıkarken göz ucuyla üçüncü üyenin defterine bakıyorsun. Adının yanında tek bir kelime yazıyor: “${EXAM_WORD[tel]}”`, null, 'ucuncu');
+    n.textContent = score; await sleep(250); q$('.exm-stamp').classList.add('in'); Sfx.stamp();
+    await K.race(K.tapNext());
+  }
+  let out = { full: false };
+  try {
+    setDots(7);
+    await say('nar', 'Yirmi yıl önce. Yazılı sınavdan 82 almışsın. Önünde tek bir kapı kaldı: mülakat. Koridordaki saat 10.40\'ı gösteriyor.');
+    const g = await ask('nar', 'Görevli listeden adını okuyup kapıyı aralıyor:', [{ t: '“Aday Hanım, buyurun.”', g: 'k' }, { t: '“Aday Bey, buyurun.”', g: 'e' }]);
+    G.g = g.g; out.g = 1;
+    await say('rifat', 'Oturun {hitap}, rahat olun. Yedi soru soracağız, sonra gidebilirsiniz. Kimse sizi yemeyecek.', 'calm');
+    await say('nar', 'Masada üç kişi var. Başkan gülümsüyor, ortadaki profesör gözlüğünü düzeltiyor. En sağdaki adam kendini tanıtmıyor. Sadece yazıyor.', null, 'ucuncu');
+    const law = shuffle(EXAM_LAW.slice()), fun = pick(EXAM_FUN);
+    let a;
+    const lawQ = async (n, i) => { dot(n); a = await ask('leman', (i === 0 ? 'İlk soru benden. ' : '') + law[i].q, shuffle(law[i].o.slice()), 'neutral'); take(a); X.law += a.p; await say(...a.r); };
+    await lawQ(1, 0); await lawQ(2, 1);
+    dot(3); a = await ask(EXAM_PHONE.who, EXAM_PHONE.q, EXAM_PHONE.o, 'neutral'); take(a); X.tel = a.tel; await say(...a.r);
+    await say('nar', 'En sağdaki adam ilk kez başını kaldırıp sana bakıyor. Sonra defterine uzun bir şey yazıyor.', null, 'ucuncu');
+    await lawQ(4, 2);
+    if (X.sakla) await say('nar', 'En sağdaki adamın kalemi duruyor. Hafifçe gülümsüyor. Bir şey daha yazıyor.', null, 'ucuncu');
+    dot(5); a = await ask(fun.who, fun.q, fun.o, 'calm'); take(a); await say(...a.r);
+    dot(6);
+    await say('nar', 'En sağdaki adam defterini kapatıyor. Sesi beklediğinden yumuşak.', null, 'ucuncu');
+    a = await ask('ucuncu', '“M. Okan Özen sizden bahsetti. Tanır mısınız?”', [
+      { t: 'Evet, tanırım.', okan: 'evet', r: ['ucuncu', '“Doğru insanları tanıyorsunuz.”'] },
+      { t: 'Hayır. Kim o?', okan: 'hayir', r: ['ucuncu', '“Herkes onu tanır. Siz de tanıyacaksınız.”'] },
+      { t: 'Tanırım ama torpil istemem.', okan: 'torpil', r: ['rifat', 'Hah! Bu cevabı çerçeveletip odama asacağım. Arkadaşımızın kaşları çatıldı ama.', 'happy'] }]);
+    X.okan = a.okan; ach('okan'); await say(...a.r);
+    dot(7);
+    a = await ask('ucuncu', '“Son soruyu ben soracağım. Devlet mi, hukuk mu?”', [
+      { t: 'Hukuk.', side: 'hukuk', r: ['ucuncu', '“Not ediyorum.”'] },
+      { t: 'Devlet.', side: 'devlet', r: ['ucuncu', '“Güzel.” Defterine kısa bir şey yazıyor.'] },
+      { t: 'Hukuk devleti.', side: 'ikisi', r: ['ucuncu', '“Akıllıca. Akıllılar en zorlarıdır.”'] }]);
+    X.side = a.side; await say(...a.r);
+    let score = clamp(45 + X.p, 0, 99), place;
+    if (AUTO && !location.hash.includes('exam') && score < EXAM_PASS && !(X.side === 'devlet' || X.tel === 'dinle' || X.sakla)) score = EXAM_PASS;
+    if (score < EXAM_PASS && (X.side === 'devlet' || X.tel === 'dinle' || X.sakla)) {
+      await say('rifat', 'Notlarınız... Açık konuşayım, baraj puanının altında kaldınız. Üzgünüm.', 'sad');
+      await say('ucuncu', '“Bu aday geçsin.”', null, 'ucuncu');
+      await say('rifat', 'Ama not...', 'scared');
+      await say('ucuncu', '“Geçsin dedim.” Kalemini cebine koyuyor.', null, 'ucuncu');
+      X.torpil = 1; ach('torpil');
+      await result(EXAM_PASS, true, 'İlk görev yeri: Merkez Asliye Ceza<br><small>Koridorda herkes şaşırdı</small>', 'ATANDIN');
+    } else if (score < EXAM_PASS) {
+      await result(score, false, `Baraj puanı: ${EXAM_PASS}<br><small>Bu yıl olmadı</small>`, 'KALDI');
+      await say('nar', 'Bir yıl. Dershane, soğuk çay, kalın kitaplar. Aynı koridor, aynı saat. Bu kez kapıyı biraz daha sert çalıyorsun.');
+      pp.ucuncu.style.visibility = 'hidden';
+      await say('rifat', 'Yine siz! Hoş geldiniz. Bu sefer üç soru, ikinci şansınız.', 'calm');
+      await say('nar', 'En sağdaki sandalye boş. Ne adam var, ne defter.');
+      setDots(3); X.law = 0;
+      const law2 = shuffle(EXAM_LAW.slice(2).concat(EXAM_LAW.slice(0, 2))).slice(0, 3);
+      for (let i = 0; i < 3; i++) { dot(i + 1); a = await ask('leman', law2[i].q, shuffle(law2[i].o.slice()), 'neutral'); X.law += a.p; await say(...a.r); }
+      score = 45 + X.law + 15;
+      if (score < EXAM_PASS) {
+        await result(score, false, 'İki kez kaldın<br><small>Kürsü bu sefer de olmadı</small>', 'KALDI');
+        await say('rifat', 'Avukatlık da güzel meslek evladım. Karşı taraftan bakarsınız. Belki daha iyi görürsünüz.', 'sad');
+        ach('avukat'); out.end = 'avukat';
+        store.set('hk_exam', 1); $('#hud').classList.remove('off'); await closeOv(d);
+        return out;
+      }
+      await result(score, true, 'İlk görev yeri: Karaburun Asliye Ceza<br><small>Bir yıl geç ama geldin</small>', 'ATANDIN');
+    } else {
+      place = score >= 85 ? 'Birincilikle atandın<br><small>İlk görev yeri: Kumsal Asliye Ceza</small>' : 'İlk görev yeri: Karaburun Asliye Ceza<br><small>Frigya\'nın en uzak ilçesi</small>';
+      if (score >= 85) X.fx.para = (X.fx.para || 0) + 10;
+      await result(score, true, place, 'ATANDIN');
+    }
+    const word = examWord(X);
+    await say('nar', `Çıkarken göz ucuyla üçüncü üyenin masasına bakıyorsun. Defteri açık kalmış. Adının yanında tek bir kelime: “${word}”`, null, 'ucuncu');
+    await say('nar', 'Kapıdaki görevli adını sorar gibi bakıyor. “O adam kim?” diyorsun. “Hamdi Bey,” diyor. “Bakanlıktan. Her yıl gelir, hiç konuşmaz.”');
     d.classList.add('fade');
     await say('nar', 'Yirmi yıl geçti.');
-    full = true;
-    G.exam = { tel, puan: score, word: EXAM_WORD[tel] };
-    for (const k of MKEYS) if (R.fx[k]) G.m[k] = k === 'para' ? G.m[k] + R.fx[k] : clamp(G.m[k] + R.fx[k], 5, 95);
-    G.vicdan = clamp(G.vicdan + R.v, 0, 100);
+    G.exam = { tel: X.tel, side: X.side, okan: X.okan, torpil: X.torpil || 0, puan: score, word };
+    for (const k of MKEYS) if (X.fx[k]) G.m[k] = k === 'para' ? G.m[k] + X.fx[k] : clamp(G.m[k] + X.fx[k], 5, 95);
+    G.vicdan = clamp(G.vicdan + X.v, 0, 100);
+    if (X.torpil) G.suphe = (G.suphe || 0) + 15;
+    out.full = true;
   } catch (e) { if (e !== SKIP) throw e; }
   store.set('hk_exam', 1);
   $('#hud').classList.remove('off');
   await closeOv(d);
-  return full;
+  return out;
+}
+
+/* ---------- Boğazkent Adliyesi: giriş ---------- */
+function courthouseSVG() {
+  const cols = [0, 1, 2, 3, 4, 5].map(i => { const x = 80 + i * 46; return `<rect x="${x}" y="298" width="18" height="170" fill="#ece5d6"/><rect x="${x + 12}" y="298" width="6" height="170" fill="#cfc5b1"/><rect x="${x - 3}" y="292" width="24" height="7" fill="#ddd3bf"/><rect x="${x - 3}" y="466" width="24" height="6" fill="#ddd3bf"/>`; }).join('');
+  const steps = [0, 1, 2, 3, 4].map(i => `<rect x="${52 - i * 8}" y="${472 + i * 10}" width="${296 + i * 16}" height="10" fill="${i % 2 ? '#d8cfbc' : '#e4dccb'}"/>`).join('');
+  const press = [0, 1, 2, 3, 4].map(i => { const x = 248 + i * 17, y = 530 + (i % 2) * 6; return `<g><circle cx="${x}" cy="${y}" r="4.2" fill="#2a2420"/><rect x="${x - 5}" y="${y + 4}" width="10" height="17" rx="3" fill="${['#3a4656', '#4a3a3a', '#2f3a30', '#3a3a46', '#463a2a'][i]}"/><rect x="${x + 2}" y="${y - 1}" width="7" height="5" fill="#111"/><circle class="cth-fl" cx="${x + 9}" cy="${y + 1}" r="3.5" fill="#fff" style="animation-delay:${(i * .73) % 2.4}s"/></g>`; }).join('');
+  const walkers = [0, 1, 2].map(i => `<g class="cth-walk" style="animation-duration:${14 + i * 5}s;animation-delay:-${i * 4}s"><circle cx="0" cy="${598 + i * 22}" r="4.5" fill="#2a2420"/><rect x="-4.5" y="${602 + i * 22}" width="9" height="18" rx="3" fill="${['#4a3a55', '#2f4a4a', '#5a3a2a'][i]}"/></g>`).join('');
+  const birds = [0, 1, 2].map(i => `<path class="cth-bird" style="animation-delay:-${i * 3}s;animation-duration:${11 + i * 3}s" d="M0 ${150 + i * 26}q5 -5 10 0q5 -5 10 0" stroke="#3a3430" stroke-width="1.6" fill="none"/>`).join('');
+  const pigeons = [[70, 590], [96, 600], [300, 612], [330, 596]].map(([x, y], i) => `<g class="cth-pig" style="animation-delay:-${i * .7}s"><ellipse cx="${x}" cy="${y}" rx="5.5" ry="3.6" fill="#7a7a82"/><circle cx="${x + 5}" cy="${y - 3}" r="2.2" fill="#6a6a72"/></g>`).join('');
+  const flagStar = `<polygon points="${star8(0, 0, 6.5, 3.2)}" fill="#c0262d"/>`;
+  return `<svg class="cth-svg" viewBox="0 0 400 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="cthSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa3c4"/><stop offset=".55" stop-color="#e9cfa6"/><stop offset="1" stop-color="#f4dcb4"/></linearGradient></defs>
+  <rect width="400" height="700" fill="url(#cthSky)"/><circle cx="330" cy="300" r="70" fill="#ffe8b8" opacity=".55"/><circle cx="330" cy="300" r="30" fill="#fff3d6" opacity=".8"/>
+  <g class="cth-cloud"><ellipse cx="80" cy="120" rx="46" ry="11" fill="#fff" opacity=".55"/><ellipse cx="110" cy="112" rx="28" ry="10" fill="#fff" opacity=".5"/></g><g class="cth-cloud c2"><ellipse cx="300" cy="80" rx="40" ry="9" fill="#fff" opacity=".45"/></g>
+  <g fill="#8e98a6" opacity=".55"><rect x="0" y="360" width="34" height="110"/><rect x="30" y="330" width="22" height="140"/><rect x="352" y="340" width="26" height="130"/><rect x="376" y="372" width="30" height="98"/></g>
+  <g fill="#3c5a3a"><ellipse cx="24" cy="470" rx="13" ry="62"/><ellipse cx="376" cy="470" rx="13" ry="62"/></g>
+  <path d="M200 112V206" stroke="#bdb6aa" stroke-width="3"/><circle cx="200" cy="110" r="3.4" fill="#e2c27c"/>
+  <path fill="#c0262d" d="M202 114Q232 106 262 114T322 114V156Q292 164 262 156T202 156Z"><animate attributeName="d" dur="2.4s" repeatCount="indefinite" values="M202 114Q232 106 262 114T322 114V156Q292 164 262 156T202 156Z;M202 114Q232 122 262 114T322 114V156Q292 148 262 156T202 156Z;M202 114Q232 106 262 114T322 114V156Q292 164 262 156T202 156Z"/></path>
+  <g transform="translate(246 135)"><circle r="11" fill="#fff"/>${flagStar}<animateTransform attributeName="transform" type="translate" dur="2.4s" repeatCount="indefinite" values="246 133;246 138;246 133"/></g>
+  <rect x="66" y="298" width="268" height="172" fill="#cdbfa6"/>
+  ${[0, 1, 2, 3, 4].map(i => `<rect x="${102 + i * 46}" y="330" width="20" height="40" rx="10" fill="#4a5a6a" opacity=".8"/><rect x="${102 + i * 46}" y="392" width="20" height="40" fill="#4a5a6a" opacity=".8"/>`).join('')}
+  <path d="M182 470V398Q200 378 218 398V470Z" fill="#3a2716"/><path d="M200 386V470" stroke="#2a1a0e" stroke-width="1.5"/>
+  ${cols}
+  <path d="M54 272L200 204L346 272Z" fill="#e6dccb"/><path d="M76 266L200 212L324 266Z" fill="#d7ccb6"/><polygon points="${star8(200, 246, 10, 5)}" fill="#c8b48c"/>
+  <rect x="58" y="270" width="284" height="24" fill="#ece4d4"/><text x="200" y="287" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" font-weight="700" letter-spacing="3" fill="#5a4a36">BOĞAZKENT ADLİYESİ</text>
+  ${steps}
+  <rect x="0" y="522" width="400" height="178" fill="#bfb29b"/><path d="M0 560H400M0 610H400M0 660H400" stroke="#ad9f86" stroke-width="1"/>
+  <g transform="translate(52 552)"><path d="M-6 -30Q16 -44 38 -30Z" fill="#b8312f"/><path d="M16 -36V0" stroke="#5a4a3a" stroke-width="1.6"/><rect x="0" y="0" width="32" height="18" rx="2" fill="#8a3a2a"/>${[0, 1, 2].map(i => `<circle cx="${7 + i * 9}" cy="-3" r="4" fill="none" stroke="#c08a4a" stroke-width="2.4"/>`).join('')}<circle cx="6" cy="22" r="4" fill="#333"/><circle cx="26" cy="22" r="4" fill="#333"/></g>
+  ${press}${pigeons}${walkers}${birds}
+  </svg>`;
+}
+async function courthouse() {
+  const d = overlay(`<div class="cth" role="dialog" aria-label="Boğazkent Adliyesi"><div class="cth-art">${courthouseSVG()}</div><div class="cth-hall"><div class="cth-doors"></div><div class="cth-plate"><b>4. CEZA MAHKEMESİ</b><span>Mahkeme Başkanı</span><i>Hâkim ${G.g === 'e' ? 'Bey' : 'Hanım'}</i></div><div class="cth-door"><i></i><i></i></div></div>
+    <div class="cth-top"><span class="exm-k">BOĞAZKENT · 14 ARALIK, 08.52</span><button class="ik-skip">Atla ›</button></div>
+    <div class="ik-card cth-card"><div class="ik-who"></div><div class="ik-q"></div><div class="ik-ops"></div></div></div>`, 'ov-cth');
+  $('#hud').classList.add('off');
+  const K = introKit(d);
+  try {
+    K.setWho('', '', true);
+    await K.line('Boğazkent. Frigya\'nın en kalabalık şehri. Adliye binası sabah güneşinde.');
+    await K.line('Merdivenlerin dibinde kameralar. Kimi bekliyorlar? Belki de seni.');
+    await K.choice('Cübbe çantanda. Bayrak tepende dalgalanıyor.', [{ t: 'Kapıdan gir' }]);
+    d.classList.add('in'); Sfx.whoosh(); await sleep(AUTO ? 0 : 1100); d.classList.add('hall');
+    K.setWho('Güvenlik görevlisi', 'X-ray', false);
+    await K.line('Hoş geldiniz Başkanım. Çantanızı banda koyar mısınız? ...Şaka şaka, buyurun geçin. Herkes sizi bekliyor.');
+    K.setWho('', '', true);
+    await K.line('Uzun bir koridor. Kapıların önünde sıra bekleyenler, dosya taşıyan kâtipler. Sonunda, kapının üstünde adın değil, unvanın yazıyor.');
+    await K.choice('Kapının arkasından çay bardaklarının sesi geliyor.', [{ t: 'Kapıyı aç' }]);
+  } catch (e) { if (e !== SKIP) throw e; }
+  $('#hud').classList.remove('off');
+  await closeOv(d);
 }
 
 /* ---------- state ---------- */
@@ -5077,6 +5450,7 @@ async function playCase(c, resume) {
   const P = resume ? G.pending : null, part = resume ? c.celse2 : c;
   S = { c, ev: P ? P.ev : c.ev, ev2: P ? P.ev2 : (c.ev2 || 0), notes: P ? P.notes : [], flags: P ? P.flags : {}, press: P ? P.press : {}, var: (G.vars || {})[c.id], time: Math.max(3, (part.time || c.time) + bonus + 3), max: Math.max(3, (part.time || c.time) + bonus + 3), done: new Set(), step: 0, fired: new Set(P ? [1, 2] : []), clock: c.clock || 570, vic: P ? P.vic : 0, second: !!resume };
   if (resume) G.pending = null;
+  setProsecutor(c.id);
   Scene.court(); Scene.tone(c.tone); Scene.audience(c.audience, c.seed); Scene.lawyer(c.lawyer); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(S.clock);
   await Scene.stand(null);
   hideExhibit(); chip(resume ? `${caseChip()} · 2. celse` : caseChip()); renderTime(true); tools(false); speaker(null); $('#dlg-t').textContent = ''; $('#ch').innerHTML = '';
@@ -5113,6 +5487,7 @@ async function playCase(c, resume) {
   tools(false);
   if (res.legal != null && res.sicil == null) res.sicil = res.legal ? 2 : -2;
   if (res.sicilX) res.sicil = res.sicilX;
+  if (c.id === 'musavir' && res.flag && res.flag.musavirV === 'sinan') ach('melih');
   const apIdx = applyAppeal(c, res);
   await results(res);
   if (resume) (G.extraNews = G.extraNews || []).push({ k: 'Dünkü karar', t: res.paper.head }); else G.lastPaper = res.paper;
@@ -5160,13 +5535,13 @@ async function evening(prevId) {
       await eveningOut(where);
       if (G.flags.promiseHome) { G.flags.promiseHome = 0; await applyFx({ aile: -5 }); toast('Deniz: “Hani erken gelecektin?”', 'home', 'ag'); }
     } else { G.flags.promiseHome = 0; await applyFx({ aile: 3 }); }
-  } else G.flags.promiseHome = 0;
+  } else { G.flags.promiseHome = 0; await durmusText(); }
   let z = await lastChance(); if (z) return z;
   Scene.home(); Scene.tone('night'); chip(`${G.day}. gün · Gece`);
   await A.lines([['ic', home ? pick(EVE_INTRO) : pick(LATE_INTRO)]]);
   if (G.day === 1 && !G.flags.hook) {
     G.flags.hook = 1;
-    const hm = G.exam && EXAM_HOOK[G.exam.tel], ms = (hm ? [hm, 'Bu şehirde herkesin bir fiyatı var. Sizinki ne?'] : ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
+    const hm = G.exam && EXAM_HOOK[G.exam.torpil ? 'torpil' : G.exam.tel], ms = (hm ? [hm, 'Bu şehirde herkesin bir fiyatı var. Sizinki ne?'] : ['Hoş geldiniz Sayın Başkan. Bu şehirde herkesin bir fiyatı var. Sizinki ne?']);
     await notify({ from: 'bilinmeyen', msgs: ms });
     logMsg('bilinmeyen', ms);
     await A.lines(hm ? [['ic', 'Yirmi yıl önceki mülakat. En sağdaki adam. Defterindeki o tek kelime.'], ['ic', 'Numara gizli. Telefonu ters çeviriyorsun. Uyuyamıyorsun.']] : [['ic', '“Bu şehirde herkesin bir fiyatı var. Sizinki ne?” Numara gizli.'], ['ic', 'Telefonu ters çeviriyorsun. Uyuyamıyorsun.']]);
@@ -5192,9 +5567,11 @@ async function prologue() {
   Scene.court(); Scene.tone('morning'); Scene.audience(.12, 3); Scene.lawyer(null); Scene.complainant(null); Scene.detained(false); Scene.clock(540);
   await Scene.stand(null); chip(''); tools(false); renderTime(true);
   const ex = await exam();
-  if (!G.g) G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
+  if (ex.end) return ENDINGS[ex.end];
+  if (!ex.g) G.g = await choose([{ label: 'Hâkim Hanım', icon: 'scale', value: 'k' }, { label: 'Hâkim Bey', icon: 'scale', value: 'e' }], { prompt: 'Cübbeni giyiyorsun. Adliyede sana nasıl hitap edecekler?' });
+  await courthouse();
   await A.lines([
-    ex ? ['ic', 'O mülakattan çıktığında annen kapıda ağlıyordu. “Adaletli ol,” demişti, “gerisi gelir.” Aradan yirmi yıl, dört şehir ve binlerce dosya geçti.'] : ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
+    ex.full ? ['ic', 'O mülakattan çıktığında annen kapıda ağlıyordu. “Adaletli ol,” demişti, “gerisi gelir.” Aradan yirmi yıl, dört şehir ve binlerce dosya geçti.'] : ['ic', 'Yirmi yıl önce cübbeni ilk giydiğinde annen ağlamıştı. “Adaletli ol,” demişti, “gerisi gelir.”'],
     ['ic', 'Bugün Boğazkent\'teki yeni görev yerinde ilk günün. Frigya\'nın en kalabalık şehri, en ağır dosyaları.'],
     ['@stand', 'katip', 'happy'],
     ['katip', 'Hoş geldiniz Başkanım. Ben zabıt kâtibiniz Zeynep. Çayınızı koydum.', { e: 'happy' }],
@@ -5215,7 +5592,7 @@ async function career() {
   applyPlan();
   while (G.caseIdx < CASES.length) {
     const c0 = CASES[G.caseIdx], c = c0.skip && c0.skip(G) ? BOS : c0;
-    G.day = G.caseIdx + 1;
+    G.day = G.caseIdx + 1; setProsecutor(null);
     Scene.court(); Scene.tone(c.tone || 'morning'); Scene.audience(c.audience == null ? .4 : c.audience, c.seed || 3); Scene.lawyer(c.lawyer || null); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(c.clock || 540);
     hideExhibit(); renderTime(true); tools(false); speaker(null); $('#dlg-t').textContent = ''; $('#ch').innerHTML = ''; chip(caseChip());
     Sfx.ambient(true);
@@ -5255,7 +5632,7 @@ async function main(data) {
   await splash();
   for (;;) {
     const a = await titleScreen();
-    if (!(a === 'cont' && load())) { await disclaimer(); newGame(); applyDiff(await pickDiff()); renderMeters(); await prologue(); }
+    if (!(a === 'cont' && load())) { await disclaimer(); newGame(); applyDiff(await pickDiff()); renderMeters(); const pe = await prologue(); if (pe) { await endingScreen(pe); continue; } }
     renderMeters(); Sfx.ambient(true);
     await career();
   }
