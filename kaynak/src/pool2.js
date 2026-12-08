@@ -50,7 +50,7 @@ const C_SES = {
     ['tarkan', 'Cevriye Teyze... Özür dilerim. Gerçekten.', { e: 'sad' }]
   ],
   verdicts: () => [
-    { id: 'mahk', label: 'Mahkûmiyet: dolandırıcılığa iştirak', sub: '4 yıl 2 ay hapis', decree: 'Sanık Tarkan Yel\'in CK 158/1-f uyarınca 4 YIL 2 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [36, 120], label: 'Mahkûmiyet: dolandırıcılığa iştirak', sub: '4 yıl 2 ay hapis', decree: 'Sanık Tarkan Yel\'in CK 158/1-f uyarınca 4 YIL 2 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'yard', label: 'Mahkûmiyet: yardım eden', sub: '2 yıl 1 ay hapis', decree: 'Sanık Tarkan Yel\'in CK 158/1-f ve 39 uyarınca yardım eden sıfatıyla 2 YIL 1 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Kast ispatlanamadı', decree: 'Sanık Tarkan Yel\'in üzerine atılı suçu işlediği sabit olmadığından BERAATİNE,' }
   ],
@@ -101,7 +101,7 @@ const C_ASISTAN = {
     ['sena', 'Hüsnü Bey\'in ailesinden özür dilerim. Her gece o sıfırı görüyorum.', { e: 'sad' }]
   ],
   verdicts: S => [
-    { id: 'mahk', label: 'Mahkûmiyet', sub: '2 yıl hapis', decree: 'Sanık Sena Korkmaz\'ın CK 85/1 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [24, 72], label: 'Mahkûmiyet', sub: '2 yıl hapis', decree: 'Sanık Sena Korkmaz\'ın CK 85/1 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'hagb', label: 'Mahkûmiyet, HAGB + başhekim hakkında suç duyurusu', sub: S.flags.bashekim ? 'Kusur oranı gözetilir, yönetim sorgulanır' : 'Başhekimin rolü dosyada henüz yok', dis: !S.flags.bashekim, decree: 'Sanık Sena Korkmaz\'ın CK 85/1 uyarınca 10 ay hapis cezası ile cezalandırılmasına, CMK 231 uyarınca HÜKMÜN AÇIKLANMASININ GERİ BIRAKILMASINA; hastane başhekimi hakkında SUÇ DUYURUSUNDA BULUNULMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Sistem suçlu, hekim değil', decree: 'Sanık Sena Korkmaz\'ın BERAATİNE,' }
   ],
@@ -153,7 +153,7 @@ const C_KIRACI = {
     ['perihan', 'Ben bir şey istemiyorum. Fotoğrafımı geri versinler, camı kırık da olsa.', { e: 'sad' }]
   ],
   verdicts: S => [
-    { id: 'mahk', label: 'Mahkûmiyet', sub: 'Konut dokunulmazlığı + tehdit, 1 yıl 8 ay', decree: 'Sanık Uğur Tanrıverdi\'nin CK 116 ve 106 uyarınca toplam 1 YIL 8 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [12, 36], label: 'Mahkûmiyet', sub: 'Konut dokunulmazlığı + tehdit, 1 yıl 8 ay', decree: 'Sanık Uğur Tanrıverdi\'nin CK 116 ve 106 uyarınca toplam 1 YIL 8 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'suc', label: 'Mahkûmiyet + Karahan Yapı hakkında suç duyurusu', sub: S.flags.karahanEmir ? 'Talimat zincirini savcılığa gönder' : 'Talimatı gösteren delil henüz yok', dis: !S.flags.karahanEmir, decree: 'Sanık Uğur Tanrıverdi\'nin toplam 1 YIL 8 AY HAPİS CEZASI İLE CEZALANDIRILMASINA; talimat veren Karahan Yapı yöneticileri hakkında SUÇ DUYURUSUNDA BULUNULMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Tahliye tebligatı vardı', decree: 'Sanık Uğur Tanrıverdi\'nin BERAATİNE,' }
   ],
@@ -204,7 +204,7 @@ const C_YAYIN = {
     ['basak', 'Tamam, hata yaptım. Ama ben gittim oraya! Ben gittim!', { e: 'sad' }]
   ],
   verdicts: () => [
-    { id: 'mahk', label: 'Mahkûmiyet: nitelikli dolandırıcılık', sub: '4 yıl 2 ay hapis + adli para cezası', decree: 'Sanık Başak Er\'in CK 158/1-d uyarınca 4 YIL 2 AY HAPİS ve 5.000 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [36, 120], label: 'Mahkûmiyet: nitelikli dolandırıcılık', sub: '4 yıl 2 ay hapis + adli para cezası', decree: 'Sanık Başak Er\'in CK 158/1-d uyarınca 4 YIL 2 AY HAPİS ve 5.000 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'guv', label: 'Güveni kötüye kullanma', sub: '1 yıl 6 ay, iade şartıyla erteleme', decree: 'Sanık Başak Er\'in CK 155 uyarınca 1 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, cezanın zararın giderilmesi şartıyla ERTELENMESİNE,' },
     { id: 'ber', label: 'Beraat', sub: 'Kötü niyet yok', decree: 'Sanık Başak Er\'in BERAATİNE,' }
   ],
@@ -257,7 +257,7 @@ const C_HAKEM = {
     ['ezgi', 'Ben yine sahaya çıkacağım. Yeter ki kardeşim tribünde korkmasın.', { e: 'neutral' }]
   ],
   verdicts: () => [
-    { id: 'mahk', label: 'Mahkûmiyet + seyir yasağı', sub: '2 yıl 6 ay hapis, 2 yıl stadyum yasağı', decree: 'Sanık Nihat Kara\'nın CK 86 uyarınca 2 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, 2 YIL SÜREYLE SPOR MÜSABAKALARINI SEYİRDEN YASAKLANMASINA,' },
+    { id: 'mahk', range: [12, 36], label: 'Mahkûmiyet + seyir yasağı', sub: '2 yıl 6 ay hapis, 2 yıl stadyum yasağı', decree: 'Sanık Nihat Kara\'nın CK 86 uyarınca 2 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, 2 YIL SÜREYLE SPOR MÜSABAKALARINI SEYİRDEN YASAKLANMASINA,' },
     { id: 'para', label: 'Adli para cezası', sub: 'Tahrik indirimiyle, 60 bin ₺', decree: 'Sanık Nihat Kara\'nın tahrik indirimi uygulanarak 60.000 ₺ ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Kast yok', decree: 'Sanık Nihat Kara\'nın BERAATİNE,' }
   ],

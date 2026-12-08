@@ -900,6 +900,48 @@ html.tab-l .exm-stage{height:min(40vh,320px)}
 .cth-door i{position:relative;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#5a3d24,#6b4a2c 50%,#56391f);box-shadow:inset 0 0 0 6px rgba(0,0,0,.18),inset 0 0 0 7px rgba(212,174,98,.18)}
 .cth-door i::after{content:'';position:absolute;top:52%;width:5px;height:22px;border-radius:3px;background:linear-gradient(#f3dc9c,#a7813c)}
 .cth-door i:first-child::after{right:9px}.cth-door i:last-child::after{left:9px}
+
+#notif .n-act{display:flex;gap:6px;flex:none;margin-left:auto}
+#notif .n-act i{font:700 12.5px var(--f-ui);font-style:normal;padding:7px 11px;border-radius:9px;background:rgba(255,255,255,.1);color:#f0f0f3}
+#notif .n-act i[data-a=open]{background:#2f8a5f}
+#menu-b.has-n{position:relative}
+#menu-b.has-n::after{content:attr(data-n);position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#d8423a;color:#fff;font:700 11px/18px var(--f-ui);text-align:center;box-shadow:0 0 0 2px #120c08}
+
+.mag{width:min(100%,380px);max-height:100%;overflow:auto;background:linear-gradient(180deg,#1d130c,#120c08);border:1px solid rgba(212,174,98,.35);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.mag h3{margin:0;font:700 22px var(--f-disp);color:var(--brass-hi)}
+.mag h4{margin:10px 0 2px;font:700 11.5px var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.mg-n{margin:0;font:400 13px/1.45 var(--f-ui);color:var(--ink-2)}
+.mg-l{display:flex;flex-direction:column;gap:7px}
+.mg-i{display:flex;align-items:center;gap:11px;padding:10px 11px;border-radius:12px;background:rgba(212,174,98,.06);border:1px solid rgba(212,174,98,.16)}
+.mg-sw{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.mg-sw.pk{border-radius:9px;background:rgba(212,174,98,.14);color:var(--brass-hi)}.mg-sw.pk svg{width:20px;height:20px}
+.mg-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.mg-t b{font:700 14.5px var(--f-ui);color:var(--ink)}.mg-t span{font:400 12px/1.35 var(--f-ui);color:var(--mute)}
+.mg-b{flex:none;padding:8px 12px;border-radius:9px;border:1px solid rgba(212,174,98,.4);background:transparent;color:var(--brass-hi);font:700 12.5px var(--f-ui);cursor:pointer}
+.mg-b.buy{background:linear-gradient(#f3dc9c,#c9a45c);color:#1a120b;border:0}
+.mg-soon,.mg-on{flex:none;font:600 11.5px var(--f-ui);color:var(--mute);padding:6px 8px}
+.mg-on{color:var(--good)}
+.rev-b{margin-top:8px}.rev-n{margin:4px 0 0;text-align:center;font:400 12px var(--f-ui);color:var(--mute)}
+.ttl-row{flex-wrap:wrap}
+.sp{width:min(100%,380px);background:linear-gradient(180deg,#1d130c,#120c08);border:1px solid rgba(212,174,98,.35);border-radius:16px;padding:18px 16px 14px;display:flex;flex-direction:column;gap:10px;text-align:center}
+.sp-k{font:600 11px var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.sp h3{margin:0;font:700 22px var(--f-disp);color:var(--brass-hi)}
+.sp-r{font:400 13px var(--f-ui);color:var(--ink-2)}.sp-r b{color:var(--ink)}
+.sp-v{font:700 34px var(--f-disp);color:var(--ink);transition:color .2s}.sp-v.hi{color:#f08a6a}
+.sp-tr{position:relative;height:34px;display:flex;align-items:center}
+.sp-z{position:absolute;left:0;top:50%;height:8px;margin-top:-4px;border-radius:4px;background:rgba(136,203,145,.25);pointer-events:none}
+.sp-tr::before{content:'';position:absolute;left:0;right:0;top:50%;height:8px;margin-top:-4px;border-radius:4px;background:linear-gradient(90deg,rgba(136,203,145,.15),rgba(236,106,96,.35));pointer-events:none}
+.sp input[type=range]{position:relative;width:100%;margin:0;-webkit-appearance:none;appearance:none;background:transparent;height:34px}
+.sp input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3cf,#c9a45c);border:2px solid #1a120b;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+.sp input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#e2c27c;border:2px solid #1a120b}
+.sp-lb{display:flex;justify-content:space-between;font:500 11px var(--f-ui);color:var(--mute);margin-top:-4px}
+.sp-h{margin:2px 0 0;font:400 12.5px/1.45 var(--f-ui);color:var(--ink-2)}
+.sp-q{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.sp-q button{padding:9px 0;border-radius:10px;border:1px solid rgba(212,174,98,.3);background:rgba(212,174,98,.06);color:var(--ink);font:600 13px var(--f-ui);cursor:pointer}
+.sp .holdrow{display:flex;gap:8px;margin-top:4px}.sp .holdrow .back{flex:0 0 auto}.sp .holdrow .btn{flex:1}
+.ttl-best{margin:2px 0 0;text-align:center;font:600 12px var(--f-ui);letter-spacing:.08em;color:var(--brass)}
+.cont-b{margin-top:8px}
+.ttl-row{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 </style>
 </head>
 <body>
@@ -1797,6 +1839,22 @@ async function notify(o) {
   await Promise.race([new Promise(r => { n.onclick = e => { e.stopPropagation(); r(); }; }), sleep(2000)]);
   n.classList.remove('on'); n.onclick = null; Scene.phone(false);
 }
+async function phoneAsk(o) {
+  const c = CONTACT[o.from] || { name: o.from }, n = $('#notif');
+  Scene.phone(true); Sfx.buzz();
+  n.innerHTML = `<span class="ni">${ICON.speak}</span><span class="nt"><b></b><span></span></span><span class="n-act"><i data-a="open">Oku</i><i data-a="later">Sonra</i></span>`;
+  n.querySelector('b').textContent = c.name; n.querySelector('.nt span').textContent = o.photo ? 'Bir fotoğraf gönderdi' : fmt(o.msgs[0]);
+  n.classList.add('on', 'ask');
+  const r = AUTO ? Math.random() < .6 : await Promise.race([new Promise(res => { n.onclick = e => { e.stopPropagation(); const a = e.target.closest('[data-a]'); Sfx.click(); res(!a || a.dataset.a === 'open'); }; }), sleep(9000).then(() => false)]);
+  n.classList.remove('on', 'ask'); n.onclick = null; Scene.phone(false);
+  await sleep(AUTO ? 0 : 250);
+  return r;
+}
+function unread(d) {
+  if (!G) return;
+  if (d !== undefined) G.unread = d === 0 ? 0 : (G.unread || 0) + d;
+  const b = $('#menu-b'); if (b) { b.dataset.n = G.unread || ''; b.classList.toggle('has-n', !!G.unread); }
+}
 async function phoneChat(o) {
   const c = CONTACT[o.from], mins = S ? S.clock : 1260, tm = `${String(Math.floor(mins / 60) % 24).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`;
   const d = overlay(`<div class="phone" role="dialog" aria-label="Telefon"><div class="ph-in"><div class="ph-sb"><span>${tm}</span><span>%${Math.max(9, 78 - G.day * 9)}</span></div><div class="ph-hd"><div class="ph-av" style="background:${c.col}">${c.av}</div><div><div class="ph-nm"></div><div class="ph-sub"></div></div></div><div class="ph-ms"></div><div class="ph-rp"></div></div></div>`);
@@ -1897,6 +1955,25 @@ async function decreeParas(c, paras) {
   await closeOv(d);
   return true;
 }
+const ayStr = m => { const y = Math.floor(m / 12), a = m % 12; return [y && `${y} yıl`, a && `${a} ay`].filter(Boolean).join(' ') || '0 ay'; };
+function sentSub(t, m, up) { const s = ayStr(m); return String(t || '').replace(/\d+ (YIL|yıl)( \d+ (AY|ay))?|\d+ (AY|ay)/, x => up ? s.toLocaleUpperCase('tr') : s); }
+async function sentencePick(c, o) {
+  const [mn, mx] = o.range, mid = Math.round(mn + (mx - mn) * .5);
+  let v = AUTO ? mn + Math.floor(Math.random() * (mx - mn + 1)) : mn;
+  if (AUTO) return v;
+  const d = overlay(`<div class="sp" role="dialog" aria-label="Ceza miktarı"><div class="sp-k">${c.crime}</div><h3>Cezayı belirle</h3><div class="sp-r">Kanuni aralık: <b>${ayStr(mn)}</b> – <b>${ayStr(mx)}</b></div><div class="sp-v">${ayStr(v)}</div>
+    <div class="sp-tr"><i class="sp-z" style="width:50%"></i><input type="range" min="${mn}" max="${mx}" step="1" value="${v}" aria-label="Ceza miktarı"></div><div class="sp-lb"><span>Alt sınır</span><span>Orta</span><span>Üst sınır</span></div>
+    <p class="sp-h">Ağırlaştırıcı bir sebep yoksa ceza alt sınıra yakın belirlenir. Üst sınıra yaklaştıkça istinafta “gerekçesiz” bulunma riski artar.</p>
+    <div class="sp-q"><button data-q="${mn}">Alt</button><button data-q="${mid}">Orta</button><button data-q="${mx}">Üst</button></div>
+    <div class="holdrow"><button class="back">Geri</button><button class="btn sp-go">Bu cezayı ver</button></div></div>`, 'ov-sp');
+  const inp = d.querySelector('input'), out = d.querySelector('.sp-v');
+  const upd = () => { v = +inp.value; out.textContent = ayStr(v); out.classList.toggle('hi', (v - mn) / (mx - mn || 1) > .6); };
+  inp.addEventListener('input', () => { upd(); if (v % 6 === 0) Sfx.tick(); });
+  d.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); inp.value = b.dataset.q; upd(); Sfx.click(); }));
+  const r = await new Promise(res => { d.querySelector('.sp-go').addEventListener('click', e => { e.stopPropagation(); res(v); }); d.querySelector('.back').addEventListener('click', e => { e.stopPropagation(); res(null); }); });
+  await closeOv(d);
+  return r;
+}
 async function verdictScreen(c) {
   Sfx.drone(true);
   const blocks = c.blocks ? c.blocks(S) : [{ key: c.def, evKey: 'a', opts: c.verdicts(S), warn: c.warn }];
@@ -1907,7 +1984,13 @@ async function verdictScreen(c) {
   const go = d.querySelector('.go');
   const out = await new Promise(res => {
     let busy = false;
-    const tryDecree = async () => { if (busy) return; busy = true; const ok = await decree(c, blocks, sel); busy = false; if (ok) res(Object.assign({}, sel)); };
+    const tryDecree = async () => {
+      if (busy) return; busy = true;
+      const o = !multi && blocks[0].opts.find(x => x.id === sel[blocks[0].key]);
+      if (o && o.range) { const m = await sentencePick(c, o); if (m == null) { busy = false; return; } S.sent = { m, min: o.range[0], max: o.range[1] }; o.decree = sentSub(o.decree, m, true); }
+      else S.sent = null;
+      const ok = await decree(c, blocks, sel); busy = false; if (ok) res(Object.assign({}, sel));
+    };
     d.addEventListener('click', e => {
       e.stopPropagation();
       const b = e.target.closest('.vo button');
@@ -1953,7 +2036,7 @@ function statsHTML() {
   return `<div class="stats">${st.map(x => `<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>${G.frozen ? '<p class="st-w">Hakkında soruşturma var: terfi dosyan donduruldu.</p>' : ''}${G.icra ? '<p class="st-w">İcra uyarısı: kasa ekside.</p>' : ''}`;
 }
 function menuView() {
-  const d = overlay(`<div class="menu" role="dialog" aria-label="Menü"><h3>Menü</h3>${statsHTML()}<div class="mrow"><button class="btn ghost" data-a="phone">${ICON.phone} Telefon</button><button class="btn ghost" data-a="board">${ICON.notes} Pano</button></div><button class="btn ghost" data-a="shop">${ICON.coin} Harcamalar</button><button class="btn ghost" data-a="cal">${ICON.cal} Duruşma takvimi</button><div class="mrow"><button class="btn ghost" data-a="snd"></button><button class="btn ghost" data-a="spd"></button></div><div class="mrow"><button class="btn ghost" data-a="how">Rehber</button><button class="btn ghost" data-a="ach">${ICON.star} Başarımlar</button></div><button class="btn ghost" data-a="home">Ana menüye dön</button><button class="btn" data-a="x">Kapat</button></div>`);
+  const d = overlay(`<div class="menu" role="dialog" aria-label="Menü"><h3>Menü</h3>${statsHTML()}<div class="mrow"><button class="btn ghost" data-a="phone">${ICON.phone} Telefon</button><button class="btn ghost" data-a="board">${ICON.notes} Pano</button></div><div class="mrow"><button class="btn ghost" data-a="shop">${ICON.coin} Harcamalar</button><button class="btn ghost" data-a="mag">${ICON.star} Mağaza</button></div><button class="btn ghost" data-a="cal">${ICON.cal} Duruşma takvimi</button><div class="mrow"><button class="btn ghost" data-a="snd"></button><button class="btn ghost" data-a="spd"></button></div><div class="mrow"><button class="btn ghost" data-a="how">Rehber</button><button class="btn ghost" data-a="ach">${ICON.star} Başarımlar</button></div><button class="btn ghost" data-a="home">Ana menüye dön</button>${G && G.endless ? `<button class="btn ghost" data-a="retire">${G.retire ? 'Emeklilik dilekçesi verildi' : 'Emekli ol'}</button>` : ''}<button class="btn" data-a="x">Kapat</button></div>`);
   const upd = () => { d.querySelector('[data-a=snd]').innerHTML = (Sfx.muted ? ICON.mute : ICON.sound) + (Sfx.muted ? ' Ses kapalı' : ' Ses açık'); d.querySelector('[data-a=spd]').textContent = Settings.fast ? 'Yazı: hızlı' : 'Yazı: normal'; $$('.btn svg', d).forEach(s => { s.style.width = '20px'; s.style.height = '20px'; }); };
   upd();
   d.addEventListener('click', e => {
@@ -1965,8 +2048,10 @@ function menuView() {
     else if (a === 'ach') achView();
     else if (a === 'phone') phoneHub();
     else if (a === 'shop') { closeOv(d); shopView(); }
+    else if (a === 'mag') { closeOv(d); magazaView(); }
     else if (a === 'board') boardView();
     else if (a === 'home') location.reload();
+    else if (a === 'retire') { G.retire = !G.retire; toast(G.retire ? 'Bu akşam son mesain. Yarın emeklisin.' : 'Dilekçeni geri çektin.', 'scale', 'le'); closeOv(d); }
     else closeOv(d);
   });
 }
@@ -1979,11 +2064,13 @@ async function titleScreen() {
   $('#hud').classList.add('off'); tools(false);
   if (AUTO) return 'new';
   const has = !!(store.get(SAVE) || {}).m;
-  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Nasıl oynanır?</button><button class="btn ghost sm" data-a="ach">Başarımlar</button></div><p class="ttl-foot">Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
+  if (has && store.get('hk_autocont')) { store.del('hk_autocont'); $('#hud').classList.remove('off'); return 'cont'; }
+  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Rehber</button><button class="btn ghost sm" data-a="ach">Başarımlar</button><button class="btn ghost sm" data-a="mag">Mağaza</button></div>${store.get('hk_best') ? `<p class="ttl-best">En uzun kariyer: ${store.get('hk_best')} gün</p>` : ''}<p class="ttl-foot">Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
   for (;;) {
     const b = await waitPick(d, '[data-a]'); const a = b.dataset.a; Sfx.init();
     if (a === 'how') { await howto(); continue; }
     if (a === 'ach') { await achView(); continue; }
+    if (a === 'mag') { await magazaView(); continue; }
     await closeOv(d); $('#hud').classList.remove('off');
     return a;
   }
@@ -1991,10 +2078,17 @@ async function titleScreen() {
 async function endingScreen(E) {
   Sfx.ambient(false); Sfx.drone(false); Sfx.sting();
   checkAch(E);
+  if (AUTO && location.hash.includes('endless') && E.cont && !G.endless) { Object.assign(G, { endless: 1, storyEnd: E.t, route: 'endless', finaleDone: 1, trialEnd: 0 }); G.caseIdx = Math.max(G.caseIdx, CASES.length); return career(); }
+  if (G && G.day) store.set('hk_best', Math.max(store.get('hk_best') || 0, G.day));
+  const snap = store.get(SAVE), revOK = !AUTO && snap && snap.m && !(snap.flags && snap.flags.revived) && ['iflas', 'bosev', 'surgun', 'linc', 'kelepce', 'itiraf'].some(k => ENDINGS[k] === E);
   store.del(SAVE); tools(false); chip('');
   const vd = G.vicdan >= 75 ? 'rahat' : G.vicdan >= 55 ? 'huzurlu sayılır' : G.vicdan >= 40 ? 'huzursuz' : 'ağır';
   const rev = G.history.map(h => `<div class="rev"><div class="rev-h"><span class="rev-t">${h.title}</span><span class="rev-v">${h.v}</span></div>${h.legal == null ? '' : `<span class="rev-l ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Karar onandı' : 'Karar bozuldu'}</span>`}<div class="rev-g"><b>Gerçek</b> · ${h.truth}</div><div class="rev-e">${h.epi}</div></div>`).join('');
-  const d = overlay(`<div class="end"><svg class="end-art" viewBox="0 0 240 112" aria-hidden="true"><path d="M120 18V100" stroke="#c9a45c" stroke-width="3"/><path d="M92 103H148" stroke="#c9a45c" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="15" r="4.5" fill="#f0d48e"/><g transform="rotate(${clamp((50 - G.vicdan) * .3, -14, 14)} 120 22)"><path d="M40 22H200" stroke="#ecca82" stroke-width="3.4" stroke-linecap="round"/><path d="M40 22L24 62M40 22L56 62M200 22L184 62M200 22L216 62" stroke="#a7813c" stroke-width="1.3"/><path d="M18 62H62Q60 76 40 76Q20 76 18 62ZM178 62H222Q220 76 200 76Q180 76 178 62Z" fill="#c9a45c"/></g></svg><div class="end-k">${E.k}</div><h2 class="end-t">${E.t}</h2><p class="end-x">${fmt(E.x)}</p>${E.x2 ? `<p class="end-x x2">${fmt(E.x2)}</p>` : ''}${G.day >= 5 && typeof kursuBack === 'function' ? kursuBack(E) : ''}<div class="end-m">${MKEYS.map(k => `<div><b>${G.m[k]}</b><span>${k === 'para' ? 'bin ₺' : MLABEL[k]}</span></div>`).join('')}<div class="vc"><b>${G.vicdan}</b><span>Vicdan</span></div></div><p class="end-x" style="font-size:15.5px">Gizli tuttuğun puan artık senin de önünde: vicdanın <b>${vd}</b>.</p><h3>Dosyalar ve gerçekler</h3>${rev || '<p class="end-x">Hiçbir davayı bitiremedin.</p>'}<button class="btn">Ana menüye dön</button></div>`, 'ov-end');
+  const d = overlay(`<div class="end"><svg class="end-art" viewBox="0 0 240 112" aria-hidden="true"><path d="M120 18V100" stroke="#c9a45c" stroke-width="3"/><path d="M92 103H148" stroke="#c9a45c" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="15" r="4.5" fill="#f0d48e"/><g transform="rotate(${clamp((50 - G.vicdan) * .3, -14, 14)} 120 22)"><path d="M40 22H200" stroke="#ecca82" stroke-width="3.4" stroke-linecap="round"/><path d="M40 22L24 62M40 22L56 62M200 22L184 62M200 22L216 62" stroke="#a7813c" stroke-width="1.3"/><path d="M18 62H62Q60 76 40 76Q20 76 18 62ZM178 62H222Q220 76 200 76Q180 76 178 62Z" fill="#c9a45c"/></g></svg><div class="end-k">${E.k}</div><h2 class="end-t">${E.t}</h2><p class="end-x">${fmt(E.x)}</p>${E.x2 ? `<p class="end-x x2">${fmt(E.x2)}</p>` : ''}${G.day >= 5 && typeof kursuBack === 'function' ? kursuBack(E) : ''}<div class="end-m">${MKEYS.map(k => `<div><b>${G.m[k]}</b><span>${k === 'para' ? 'bin ₺' : MLABEL[k]}</span></div>`).join('')}<div class="vc"><b>${G.vicdan}</b><span>Vicdan</span></div></div><p class="end-x" style="font-size:15.5px">Gizli tuttuğun puan artık senin de önünde: vicdanın <b>${vd}</b>.</p><h3>Dosyalar ve gerçekler</h3>${rev || '<p class="end-x">Hiçbir davayı bitiremedin.</p>'}<button class="btn">Ana menüye dön</button>${E.cont && !G.endless && !AUTO ? '<button class="btn ghost cont-b">Kürsüde kal · kariyere devam</button><p class="rev-n">Hikâye bitti, kürsü bitmedi. Sınırsız günler, yeni davalar, terfiler.</p>' : ''}${revOK ? `<button class="btn ghost rev-b">${NATIVE ? 'Reklam izle, dünü geri al' : 'Dünü geri al'}</button><p class="rev-n">Bir oyunda bir kez. Dünün sonuna dönersin.</p>` : ''}</div>`, 'ov-end');
+  const cb = d.querySelector('.cont-b');
+  if (cb) cb.addEventListener('click', e => { e.stopPropagation(); Object.assign(G, { endless: 1, storyEnd: E.t, route: 'endless', finaleDone: 1, trialEnd: 0, carkTrial: G.carkTrial }); G.caseIdx = Math.max(G.caseIdx, CASES.length); save(); store.set('hk_autocont', 1); location.reload(); });
+  const rb = d.querySelector('.rev-b');
+  if (rb) rb.addEventListener('click', async e => { e.stopPropagation(); rb.disabled = true; rb.textContent = 'Bekleniyor…'; if (await rewardedAd()) { snap.flags = snap.flags || {}; snap.flags.revived = 1; store.set(SAVE, snap); store.set('hk_autocont', 1); location.reload(); } else { rb.textContent = 'Reklam şu an yüklenemedi'; } });
   $('#hud').classList.add('off');
   if (AUTO) { window.__done = { ending: E.t, m: G.m, x: { day: G.day, kademe: G.kademe, sicil: G.sicil, suphe: G.suphe, borc: G.borc, casino: G.casinoVisits, seri: G.seri }, v: G.vicdan, hist: G.history.map(h => h.id + ':' + h.v + ':' + h.legal) }; return new Promise(() => {}); }
   await waitClick(d.querySelector('.btn'));
@@ -2187,7 +2281,7 @@ const CASES = [
     ['ic', 'Sesi titriyor mu, yoksa sıkılmış mı? Anlayamıyorsun.']
   ],
   verdicts: () => [
-    { id: 'mahk', label: 'Mahkûmiyet', sub: 'Taksirle öldürme, 5 yıl hapis', decree: 'Sanık Kaan Erbil\'in taksirle öldürme suçundan CK 85/1 ve 22/3 uyarınca 5 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [24, 72], label: 'Mahkûmiyet', sub: 'Taksirle öldürme, 5 yıl hapis', decree: 'Sanık Kaan Erbil\'in taksirle öldürme suçundan CK 85/1 ve 22/3 uyarınca 5 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Delil yetersizliği', decree: 'Sanık Kaan Erbil\'in üzerine atılı suçu işlediği sabit olmadığından BERAATİNE,' }
   ],
   resolve(S, v) {
@@ -4207,15 +4301,15 @@ async function payday() {
   await receipt(items, { title: 'Haftanın hesabı', sub: `${dayDate(G.day).week}. hafta · maaş yattı`, extra });
 }
 async function kurul() {
-  if (G.day % 10 || G.day > 20) return;
+  if (G.day % 10 || (G.day > 20 && !G.endless)) return;
   if ((G.backlog || []).length >= 4) { G.sicil -= 3; toast('Kurul: Biriken dosyalar sicile işlendi (−3)', 'star', 'ag'); }
-  const need = G.day === 10 ? 14 : 30, din = Math.min(2, G.flags.selcukDin || 0), score = G.sicil + din;
+  const need = G.day === 10 ? 14 : G.day === 20 ? 30 : 30 + Math.round((G.day - 20) * 1.2), din = Math.min(2, G.flags.selcukDin || 0), score = G.sicil + din;
   let text, ok = false;
-  if (G.kademe >= 3) return;
+  if (G.kademe >= (G.endless ? 6 : 3)) return;
   if (G.frozen) text = 'Terfi listesi yayımlandı. Adın yok. Hakkındaki soruşturma sürdükçe dosyan donduruldu.';
   else if (G.m.devlet < 40) text = `Terfi listesi yayımlandı. Adın yok. Sicilin ★ ${G.sicil}. Gerekçe yazılmadı; yazılmasına gerek de yoktu.`;
   else if (score < need) text = `Terfi listesi yayımlandı. Adın yok. Kurul\'a göre sicilin yetersiz: ★ ${G.sicil} / ${need}.`;
-  else { ok = true; G.kademe++; G.maas = G.kademe === 2 ? 35 : 40; G.flags.promoted = G.day; text = `Kararname yayımlandı: ${G.kademe}. kademeye yükseldin. Yeni maaşın haftalık ${TL(G.maas)}.${din ? ' Selçuk\'un yemeklerinde adın birkaç kez anılmış.' : ''}`; }
+  else { ok = true; G.kademe++; G.maas = [30, 30, 35, 40, 46, 52, 60][G.kademe] || 60; G.flags.promoted = G.day; text = `Kararname yayımlandı: ${G.kademe}. kademeye yükseldin. Yeni maaşın haftalık ${TL(G.maas)}.${din ? ' Selçuk\'un yemeklerinde adın birkaç kez anılmış.' : ''}`; }
   await eventCard({ who: 'kurul', text, ch: [{ l: ok ? 'Deniz\'e haber ver' : 'Telefonu bırak', fx: ok ? { aile: 4, devlet: 2 } : {} }] });
 }
 async function exposureRoll() {
@@ -4322,6 +4416,7 @@ const SOC_POS = ['Bu ülkede hâlâ hâkim var demek.', 'Helal olsun, ilk kez bi
 const SOC_NEG = ['Bu mu adalet? Ayıp.', 'Telefon nereden geldi acaba?', 'Kararı kim yazdı, onu merak ediyorum.', 'Hâkimin adını unutmayacağız.'];
 async function phoneHub() {
   if (!G) return;
+  unread(0);
   ensureTruth();
   const apps = [['msg', 'Mesajlar', 'speak', '#3a7a5a'], ['news', 'Haberler', 'news', '#a4232a'], ['bank', 'Banka', 'bank', '#2a4a7a'], ['soc', 'Kuşbakışı', 'mega', '#3a6ab0'], ['gal', 'Ada\'nın çizimleri', 'gift', '#c2573f'], ['kisi', 'Kişiler', 'witness', '#5a4a7a'], ['board', 'Pano', 'notes', '#8a6424']];
   const d = overlay(`<div class="phone hub" role="dialog" aria-label="Telefon"><div class="ph-in"><div class="ph-sb"><span>${dayDate(G.day).day}</span><span>%${Math.max(9, 78 - G.day * 7)}</span></div><div class="hub-b"></div><button class="hub-x">Telefonu bırak</button></div></div>`);
@@ -4621,6 +4716,19 @@ function routePlan(r) {
   for (let d = G.plan.length + 1; d <= 30; d++) { if (!R2[d]) break; G.plan.push(R2[d]); }
   applyPlan();
 }
+function endlessExtend() {
+  const played = G.history.map(h => h.id), all = ['mama', 'vitrin', 'cete', 'mesru', 'atolye', 'kan', 'musavir'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : []).filter(id => ALLC[id]);
+  for (let i = 0; i < 6; i++) {
+    const d = G.plan.length + 1;
+    if (d % 3) { G.plan.push('bos'); continue; }
+    const recent = G.plan.slice(-12), fresh = all.filter(id => !played.includes(id) && !G.plan.includes(id));
+    const pickFrom = fresh.length ? fresh : all.filter(id => !recent.includes(id));
+    const id = pick(pickFrom.length ? pickFrom : all);
+    if (ALLC[id].vars) G.vars[id] = pick(ALLC[id].vars);
+    G.plan.push(id);
+  }
+  applyPlan();
+}
 function applyPlan() { if (!G.plan) buildPlan(); CASES.splice(0, CASES.length, ...G.plan.map(id => ALLC[id] || BOS)); }
 NEWS.forEach(n => { if (n.days) n.days = [Math.max(1, Math.round(n.days[0] * 2.4) - 1), Math.round(n.days[1] * 2.4)]; });
 
@@ -4807,7 +4915,7 @@ async function durmusCafe() {
   await applyFx({ aile: -1, kamuoyu: 1 });
 }
 async function durmusText() {
-  if (AUTO || Math.random() > .35) return;
+  if (AUTO || Math.random() > .2) return;
   const j = pick(DURMUS_JOKES);
   await notify({ from: 'durmus', msgs: [j] }); logMsg('durmus', [j]);
 }
@@ -4861,6 +4969,7 @@ function friendNews() {
   const ib = ibrahimNews(); if (ib) out.push(ib);
   if (G.day === 5) out.push({ k: 'Kültür', t: 'Yazar Durmuş Bozkurt yeni romanı “Kürsü” için adliyede: “Duruşmaları izleyeceğim. Kimse korkmasın, isim vermem; sadece espri yaparım.”' });
   if (G.day === 18) out.push({ k: 'Kürsü\'den bir bölüm', t: fmt(kursuExcerpt()) });
+  if (G.day === 40) out.push({ k: 'Kültür', t: 'Durmuş Bozkurt\'un ikinci romanı “Tabure” çıktı: “Bu kez daha alçakgönüllüyüm. Kitap da kısa.”' });
   if (G.day === 6) out.push({ k: 'Kayıp ilanı', t: 'M. Okan Özen\'in kalemi kaybolmuştur. Bulana ödül: bir oyun.' });
   return out;
 }
@@ -4908,7 +5017,7 @@ const MUSAVIR = {
     ['melih', 'Son sözüm şu, Başkanım: Rakamlar yalan söylemez. İnsanlar söyler. Ben rakamın yanında durdum.', { e: 'calm' }]
   ],
   verdicts: () => [
-    { id: 'sinan', label: 'Sinan mahkûm, Melih beraat', sub: 'Sinan: 3 yıl hapis · Melih: beraat', decree: 'Sanık Sinan Eroğlu\'nun VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Melih Sarıkaya\'nın üzerine atılı suçu işlemediği sabit olduğundan BERAATİNE,' },
+    { id: 'sinan', range: [18, 60], label: 'Sinan mahkûm, Melih beraat', sub: 'Sinan: 3 yıl hapis · Melih: beraat', decree: 'Sanık Sinan Eroğlu\'nun VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Melih Sarıkaya\'nın üzerine atılı suçu işlemediği sabit olduğundan BERAATİNE,' },
     { id: 'ikisi', label: 'İkisi de mahkûm', sub: 'Sinan: 3 yıl · Melih: 2 yıl (iştirak)', decree: 'Sanıklar Sinan Eroğlu ve Melih Sarıkaya\'nın VUK 359/b uyarınca sırasıyla 3 YIL ve 2 YIL HAPİS CEZALARI İLE CEZALANDIRILMALARINA,' },
     { id: 'melih', label: 'Melih mahkûm, Sinan beraat', sub: 'Müşavir suçu üstlensin', decree: 'Sanık Melih Sarıkaya\'nın VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Sinan Eroğlu\'nun BERAATİNE,' },
     { id: 'ber', label: 'İkisi de beraat', sub: 'Delil yetersizliği', decree: 'Sanıklar Sinan Eroğlu ve Melih Sarıkaya\'nın üzerlerine atılı suçu işledikleri sabit olmadığından BERAATLERİNE,' }
@@ -4941,6 +5050,66 @@ Object.assign(ENDINGS, {
   avukat: { k: 'Mülakat', t: 'Öbür Taraf', x: 'İki kez kaldın. Hâkim olamadın; avukat oldun. Yirmi yıl sonra Boğazkent Adliyesi\'nde, kürsüdeki bir hâkimin karşısında savunma yapıyorsun. Hâkim sana dönüp soruyor: “Tutuklama bir ceza mıdır, avukat bey?” Bu sefer cevabı biliyorsun.' }
 });
 ACH.push(['okan', 'Yapımcıyı tanıyor', 'Mülakatta M. Okan Özen\'in adını duy.'], ['torpil', 'Torpilli', 'Mülakattan “birilerinin” sayesinde geç.'], ['avukat', 'Öbür taraf', 'Mülakatta iki kez kal.'], ['melih', 'Rakamın yanında', 'Melih Sarıkaya\'yı haksız cezadan kurtar.'], ['durmus', 'Kafe Kürsü müdavimi', 'Durmuş\'la beş akşam geçir.']);
+
+/* ---------- Mağaza: ek paketler, kozmetik, ödüllü reklam ----------
+   Android uygulamasında window.HukumNative (Store.java) Google Play satın alma ve AdMob ile konuşur.
+   Tarayıcıda köprü yoktur: satın alma "Android uygulamasında" der, ödüllü reklam ücretsiz geçer. */
+const NATIVE = (() => { try { return window.HukumNative || null; } catch (e) { return null; } })();
+const MAGAZA = [
+  { grp: 'Dava paketleri', items: [
+    { id: 'paket_liman', t: 'Liman Davaları', s: '5 büyük dava ve bir kaçakçılık hikâyesi. Gümrük, konteynerler, gece vardiyası.', soon: 1 },
+    { id: 'paket_secim', t: 'Boğazkent\'te Seçim', s: 'Seçim haftası: sandık, oy pusulası, bir aday ve senin kürsün.', soon: 1 },
+    { id: 'sehir_kumsal', t: 'Yeni şehir: Kumsal', s: 'Başka bir şehirde yeni bir 30 gün, yeni bir örgüt.', soon: 1 }] },
+  { grp: 'Kürsü teması', items: [
+    { id: 'tema_pirinc', t: 'Pirinç', s: 'Varsayılan tema', free: 1, theme: ['#d4ae62', '#a7813c', '#f3dc9c'] },
+    { id: 'tema_gumus', t: 'Gümüş', s: 'Soğuk ve sakin bir kürsü', theme: ['#c9ccd2', '#8f949c', '#eef1f5'] },
+    { id: 'tema_zumrut', t: 'Zümrüt', s: 'Eski bir kütüphane yeşili', theme: ['#6cc497', '#2f8a5f', '#c2f0d8'] },
+    { id: 'tema_bordo', t: 'Bordo', s: 'Kadife perde, ağır karar', theme: ['#d77a84', '#9c3a46', '#f6c8ce'] }] },
+  { grp: 'Karar mührü', items: [
+    { id: 'muhur_kirmizi', t: 'Kırmızı mühür', s: 'Varsayılan', free: 1, seal: '#a4232a' },
+    { id: 'muhur_altin', t: 'Altın mühür', s: 'Kararların altın yaldızla', seal: '#b8902f' },
+    { id: 'muhur_lacivert', t: 'Lacivert mühür', s: 'Mürekkep mavisi', seal: '#2a4a8a' }] }
+];
+const magItem = id => MAGAZA.flatMap(g => g.items).find(x => x.id === id);
+function ownedSet() { const s = new Set(store.get('hk_owned') || []); try { if (NATIVE) NATIVE.owned().split(',').filter(Boolean).forEach(x => s.add(x)); } catch (e) {} return s; }
+const owns = id => { const it = magItem(id); return !!(it && it.free) || ownedSet().has(id); };
+function addOwned(id) { const s = ownedSet(); s.add(id); store.set('hk_owned', [...s]); }
+window.__hkOwned = list => { (list || '').split(',').filter(Boolean).forEach(addOwned); applyCosmetics(); };
+let buyWait = null, adWait = null;
+window.__hkPurchase = (id, ok) => { if (ok) addOwned(id); if (buyWait) { const f = buyWait; buyWait = null; f(!!ok); } };
+window.__hkRewarded = ok => { if (adWait) { const f = adWait; adWait = null; f(!!ok); } };
+function buyItem(id) {
+  if (!NATIVE) { toast('Satın alma Android uygulamasında açılacak', 'coin', 'le'); return Promise.resolve(false); }
+  return new Promise(res => { buyWait = res; try { NATIVE.buy(id); } catch (e) { buyWait = null; res(false); } });
+}
+function rewardedAd() {
+  if (!NATIVE) return Promise.resolve(true);
+  return new Promise(res => { adWait = res; try { NATIVE.rewarded(); } catch (e) { adWait = null; res(false); } });
+}
+let SEAL_C = '#a4232a';
+function applyCosmetics() {
+  const th = magItem(store.get('hk_theme') || 'tema_pirinc'), se = magItem(store.get('hk_seal') || 'muhur_kirmizi');
+  const t = th && owns(th.id) ? th.theme : MAGAZA[1].items[0].theme, r = document.documentElement.style;
+  r.setProperty('--brass', t[0]); r.setProperty('--brass-2', t[1]); r.setProperty('--brass-hi', t[2]);
+  SEAL_C = se && owns(se.id) ? se.seal : '#a4232a';
+}
+{ const base = sealSVG; sealSVG = function () { return base().replace(/#a4232a/g, SEAL_C); }; }
+async function magazaView() {
+  const render = () => MAGAZA.map(g => `<h4>${g.grp}</h4>` + g.items.map(it => {
+    const own = owns(it.id), using = (it.theme && (store.get('hk_theme') || 'tema_pirinc') === it.id) || (it.seal && (store.get('hk_seal') || 'muhur_kirmizi') === it.id);
+    const sw = it.theme ? `<i class="mg-sw" style="background:linear-gradient(135deg,${it.theme[2]},${it.theme[0]} 50%,${it.theme[1]})"></i>` : it.seal ? `<i class="mg-sw" style="border:3px solid ${it.seal};background:transparent"></i>` : `<i class="mg-sw pk">${ICON.brief}</i>`;
+    const btn = it.soon ? '<span class="mg-soon">Yakında</span>' : using ? '<span class="mg-on">Kullanılıyor</span>' : own ? `<button class="mg-b" data-use="${it.id}">Kullan</button>` : `<button class="mg-b buy" data-buy="${it.id}">${NATIVE ? 'Satın al' : 'Android\'de'}</button>`;
+    return `<div class="mg-i">${sw}<div class="mg-t"><b>${it.t}</b><span>${it.s}</span></div>${btn}</div>`;
+  }).join('')).join('');
+  const d = overlay(`<div class="mag" role="dialog" aria-label="Mağaza"><h3>Mağaza</h3><p class="mg-n">Oyunun tamamı ücretsiz. Buradakiler isteğe bağlı: yeni dava paketleri ve görünüm.</p><div class="mg-l">${render()}</div><button class="btn">Kapat</button></div>`);
+  d.addEventListener('click', async e => {
+    const u = e.target.closest('[data-use]'), b = e.target.closest('[data-buy]');
+    if (u) { e.stopPropagation(); const it = magItem(u.dataset.use); store.set(it.theme ? 'hk_theme' : 'hk_seal', it.id); applyCosmetics(); Sfx.click(); d.querySelector('.mg-l').innerHTML = render(); }
+    if (b) { e.stopPropagation(); b.disabled = true; b.textContent = '…'; const ok = await buyItem(b.dataset.buy); if (ok) { const it = magItem(b.dataset.buy); store.set(it.theme ? 'hk_theme' : 'hk_seal', it.id); applyCosmetics(); toast('Satın alındı: ' + it.t, 'star', 'le'); } d.querySelector('.mg-l').innerHTML = render(); }
+  });
+  await waitClick(d.querySelector('.btn')); await closeOv(d);
+}
+applyCosmetics();
 
 /* ---------- dava havuzu, ikinci dalga: 5 büyük dava, 10 yeni şablon, 10 seri dosya ---------- */
 Object.assign(CH, {
@@ -4994,7 +5163,7 @@ const C_SES = {
     ['tarkan', 'Cevriye Teyze... Özür dilerim. Gerçekten.', { e: 'sad' }]
   ],
   verdicts: () => [
-    { id: 'mahk', label: 'Mahkûmiyet: dolandırıcılığa iştirak', sub: '4 yıl 2 ay hapis', decree: 'Sanık Tarkan Yel\'in CK 158/1-f uyarınca 4 YIL 2 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [36, 120], label: 'Mahkûmiyet: dolandırıcılığa iştirak', sub: '4 yıl 2 ay hapis', decree: 'Sanık Tarkan Yel\'in CK 158/1-f uyarınca 4 YIL 2 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'yard', label: 'Mahkûmiyet: yardım eden', sub: '2 yıl 1 ay hapis', decree: 'Sanık Tarkan Yel\'in CK 158/1-f ve 39 uyarınca yardım eden sıfatıyla 2 YIL 1 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Kast ispatlanamadı', decree: 'Sanık Tarkan Yel\'in üzerine atılı suçu işlediği sabit olmadığından BERAATİNE,' }
   ],
@@ -5045,7 +5214,7 @@ const C_ASISTAN = {
     ['sena', 'Hüsnü Bey\'in ailesinden özür dilerim. Her gece o sıfırı görüyorum.', { e: 'sad' }]
   ],
   verdicts: S => [
-    { id: 'mahk', label: 'Mahkûmiyet', sub: '2 yıl hapis', decree: 'Sanık Sena Korkmaz\'ın CK 85/1 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [24, 72], label: 'Mahkûmiyet', sub: '2 yıl hapis', decree: 'Sanık Sena Korkmaz\'ın CK 85/1 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'hagb', label: 'Mahkûmiyet, HAGB + başhekim hakkında suç duyurusu', sub: S.flags.bashekim ? 'Kusur oranı gözetilir, yönetim sorgulanır' : 'Başhekimin rolü dosyada henüz yok', dis: !S.flags.bashekim, decree: 'Sanık Sena Korkmaz\'ın CK 85/1 uyarınca 10 ay hapis cezası ile cezalandırılmasına, CMK 231 uyarınca HÜKMÜN AÇIKLANMASININ GERİ BIRAKILMASINA; hastane başhekimi hakkında SUÇ DUYURUSUNDA BULUNULMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Sistem suçlu, hekim değil', decree: 'Sanık Sena Korkmaz\'ın BERAATİNE,' }
   ],
@@ -5097,7 +5266,7 @@ const C_KIRACI = {
     ['perihan', 'Ben bir şey istemiyorum. Fotoğrafımı geri versinler, camı kırık da olsa.', { e: 'sad' }]
   ],
   verdicts: S => [
-    { id: 'mahk', label: 'Mahkûmiyet', sub: 'Konut dokunulmazlığı + tehdit, 1 yıl 8 ay', decree: 'Sanık Uğur Tanrıverdi\'nin CK 116 ve 106 uyarınca toplam 1 YIL 8 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [12, 36], label: 'Mahkûmiyet', sub: 'Konut dokunulmazlığı + tehdit, 1 yıl 8 ay', decree: 'Sanık Uğur Tanrıverdi\'nin CK 116 ve 106 uyarınca toplam 1 YIL 8 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'suc', label: 'Mahkûmiyet + Karahan Yapı hakkında suç duyurusu', sub: S.flags.karahanEmir ? 'Talimat zincirini savcılığa gönder' : 'Talimatı gösteren delil henüz yok', dis: !S.flags.karahanEmir, decree: 'Sanık Uğur Tanrıverdi\'nin toplam 1 YIL 8 AY HAPİS CEZASI İLE CEZALANDIRILMASINA; talimat veren Karahan Yapı yöneticileri hakkında SUÇ DUYURUSUNDA BULUNULMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Tahliye tebligatı vardı', decree: 'Sanık Uğur Tanrıverdi\'nin BERAATİNE,' }
   ],
@@ -5148,7 +5317,7 @@ const C_YAYIN = {
     ['basak', 'Tamam, hata yaptım. Ama ben gittim oraya! Ben gittim!', { e: 'sad' }]
   ],
   verdicts: () => [
-    { id: 'mahk', label: 'Mahkûmiyet: nitelikli dolandırıcılık', sub: '4 yıl 2 ay hapis + adli para cezası', decree: 'Sanık Başak Er\'in CK 158/1-d uyarınca 4 YIL 2 AY HAPİS ve 5.000 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [36, 120], label: 'Mahkûmiyet: nitelikli dolandırıcılık', sub: '4 yıl 2 ay hapis + adli para cezası', decree: 'Sanık Başak Er\'in CK 158/1-d uyarınca 4 YIL 2 AY HAPİS ve 5.000 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'guv', label: 'Güveni kötüye kullanma', sub: '1 yıl 6 ay, iade şartıyla erteleme', decree: 'Sanık Başak Er\'in CK 155 uyarınca 1 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, cezanın zararın giderilmesi şartıyla ERTELENMESİNE,' },
     { id: 'ber', label: 'Beraat', sub: 'Kötü niyet yok', decree: 'Sanık Başak Er\'in BERAATİNE,' }
   ],
@@ -5201,7 +5370,7 @@ const C_HAKEM = {
     ['ezgi', 'Ben yine sahaya çıkacağım. Yeter ki kardeşim tribünde korkmasın.', { e: 'neutral' }]
   ],
   verdicts: () => [
-    { id: 'mahk', label: 'Mahkûmiyet + seyir yasağı', sub: '2 yıl 6 ay hapis, 2 yıl stadyum yasağı', decree: 'Sanık Nihat Kara\'nın CK 86 uyarınca 2 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, 2 YIL SÜREYLE SPOR MÜSABAKALARINI SEYİRDEN YASAKLANMASINA,' },
+    { id: 'mahk', range: [12, 36], label: 'Mahkûmiyet + seyir yasağı', sub: '2 yıl 6 ay hapis, 2 yıl stadyum yasağı', decree: 'Sanık Nihat Kara\'nın CK 86 uyarınca 2 YIL 6 AY HAPİS CEZASI İLE CEZALANDIRILMASINA, 2 YIL SÜREYLE SPOR MÜSABAKALARINI SEYİRDEN YASAKLANMASINA,' },
     { id: 'para', label: 'Adli para cezası', sub: 'Tahrik indirimiyle, 60 bin ₺', decree: 'Sanık Nihat Kara\'nın tahrik indirimi uygulanarak 60.000 ₺ ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Kast yok', decree: 'Sanık Nihat Kara\'nın BERAATİNE,' }
   ],
@@ -5680,7 +5849,11 @@ const A = {
     toast(who ? who + msg : msg[0].toLocaleUpperCase('tr') + msg.slice(1), 'scale', d > 0 ? 'ag' : 'le');
   },
   press(kind, o) { S.press[kind] = Object.assign(S.press[kind] || {}, o); },
-  async phone(o) { await notify(o); const r = await phoneChat(o); if (r.fx) await applyFx(r.fx); return r.v; },
+  async phone(o) {
+    const go = await phoneAsk(o);
+    if (!go) { logMsg(o.from, o.photo ? ['[Fotoğraf]', ...o.msgs] : o.msgs, null); unread(1); toast('Mesaj telefonda bekliyor', 'speak', 'le'); return 'none'; }
+    const r = await phoneChat(o); if (r.fx) await applyFx(r.fx); return r.v;
+  },
   async recess(fn) { Scene.tone('recess'); chip('Ara verildi · 10 dakika'); await fn(); Scene.tone(S.c.tone); chip(caseChip()); await Scene.stand(S.c.def); },
   async bribe(o) {
     showExhibit({ t: 'env' });
@@ -5702,7 +5875,7 @@ const A = {
 };
 
 /* ---------- one case, from the file to the morning paper ---------- */
-function caseChip() { const n = G.day; return `${n}. gün · ${dayDate(n).day} · ${n <= 10 ? 'I' : n <= 20 ? 'II' : 'III'}. perde`; }
+function caseChip() { const n = G.day; return `${n}. gün · ${dayDate(n).day} · ${G.endless ? 'Kariyer' : (n <= 10 ? 'I' : n <= 20 ? 'II' : 'III') + '. perde'}`; }
 async function fire(c, step) {
   if (!c.events) return;
   for (const k of Object.keys(c.events).map(Number).sort((a, b) => a - b)) {
@@ -5734,6 +5907,16 @@ async function runStatement(a) {
   if (a.exhibit) hideExhibit();
 }
 async function askQ(q) { if (q.exhibit) showExhibit(val(q.exhibit)); await A.lines(val(q.lines)); gain(q); if (q.run2) await q.run2(A, S); if (q.exhibit) hideExhibit(); }
+/* the case tells itself first: charges, defence and the defendants' own statements, free of time */
+async function autoOpen(c, H, part) {
+  const defs = c.defs || [c.def], order = ['savci', c.lawyer, ...defs];
+  for (const k of order) if (k && H.open[k] && !H.seen[k + ':o']) { H.seen[k + ':o'] = 1; await A.lines(H.open[k]); }
+  for (const k of defs) {
+    const a = part.actions.find(x => x.stand === k && !S.done.has(x.id) && (!x.cond || x.cond(S)) && !x.run);
+    if (!a) continue;
+    S.done.add(a.id); await runStatement(a);
+  }
+}
 async function hearingLoop(c, H, part) {
   const stOf = k => part.actions.filter(a => a.stand === k && (!a.cond || a.cond(S)));
   const qsLeft = k => stOf(k).filter(a => S.done.has(a.id)).flatMap(a => (a.qs || []).filter(q => !H.asked.has(q) && (!q.cond || q.cond(S))));
@@ -5751,7 +5934,7 @@ async function hearingLoop(c, H, part) {
     const ev = evid();
     if (ev.length) opts.push({ label: 'Delilleri incele', sub: ev.map(a => a.label).slice(0, 2).join(' · ') + (ev.length > 2 ? ' …' : ''), icon: 'doc', value: { ev: 1 } });
     opts.push({ label: 'Hükme geç', icon: 'scale', value: 'END', cls: 'stop' });
-    const v = await choose(opts, { prompt: guard === 1 ? 'Salona bak. Kiminle konuşacaksın?' : pick(PROMPTS) });
+    const v = await choose(opts, { prompt: guard === 1 ? 'Olay bu. Kimi daha dinlemek istersin? Yeterliyse hükme geç.' : pick(PROMPTS) });
     if (v === 'END') break;
     if (v.ev) {
       const a = await choose([...ev.map(a => ({ label: a.label, sub: a.sub, icon: a.icon || 'doc', cost: 1, value: a })), { label: 'Geri', icon: 'exit', value: 'BACK' }], { prompt: 'Hangi delile bakacaksın?' });
@@ -5838,9 +6021,10 @@ async function playCase(c, resume) {
     const H = buildHearing(c, part);
     await Scene.stand(c.def);
     await A.lines(H.intro);
+    await autoOpen(c, H, part);
     if (tired) toast('Gece nöbetinden yorgunsun: −1 duruşma süresi', 'moon', 'ag');
     else if (bonus > 0) toast('Dün gece dosyayı çalıştın: +1 duruşma süresi', 'hour', 'le');
-    if (!G.tips || !G.tips.talk) tip('talk', 'Salondaki kişilere dokun: Sadece dokunduğun kişi konuşur. Her ifade ve soru kum saatinden bir dilim yer.');
+    if (!G.tips || !G.tips.talk) tip('talk', 'Olayı dinledin. Daha fazlası için kişilere ya da delillere dokun; her ek ifade ve soru kum saatinden bir dilim yer. İstersen hemen hükme geçebilirsin.');
     await hearingLoop(c, H, part);
     if (!resume) await fire(c, 99);
     if (S.time <= 0) await A.lines([['katip', 'Başkanım, duruşma süresi doldu. Hükme geçiyoruz.']]);
@@ -5857,6 +6041,14 @@ async function playCase(c, resume) {
     const v = (c.blocks || c.cblocks) ? sel : sel[c.def];
     if (c.post) await c.post(A, S, v);
     res = c.resolve(S, v);
+    if (S.sent && res.reasons) {
+      const f = (S.sent.m - S.sent.min) / ((S.sent.max - S.sent.min) || 1), s = ayStr(S.sent.m);
+      res.label = sentSub(res.label, S.sent.m);
+      if (res.paper) { res.paper.sub = sentSub(res.paper.sub, S.sent.m); res.paper.head = sentSub(res.paper.head, S.sent.m); }
+      if (f > .6) { res.reasons.push({ k: 'kamuoyu', d: 3, t: `${s}: ağır ceza kamuoyunda karşılık buldu.` }); if (res.legal) { res.sicilX = 1; res.reasons.push({ k: 'vicdan', d: -2, t: 'İstinaf, üst sınıra yakın cezayı gerekçesiz bularak indirdi.' }); } }
+      else if (f < .15 && (S.press.kamuoyu || {}).up) res.reasons.push({ k: 'kamuoyu', d: -3, t: `${s}: “Alt sınırdan ceza” tepkisi.` });
+      else if (res.legal) res.reasons.push({ k: 'vicdan', d: 2, t: `${s}: ölçülü bir ceza.` });
+    }
     await A.lines(res.react || []);
   }
   tools(false);
@@ -5960,12 +6152,19 @@ async function prologue() {
 async function finish(fe) {
   const fin = finalEnding();
   await morningPaper(null, { final: true });
-  if (!fe) return endingScreen(fin);
-  return endingScreen(Object.assign({}, fe, { x2: `Kariyerinin geri kalanı: “${fin.t}”. ${fin.x}` }));
+  if (!fe) return endingScreen(Object.assign({}, fin, { cont: 1 }));
+  const no = [ENDINGS.kacak, ENDINGS.disli_itiraf, ENDINGS.sadik].includes(fe);
+  return endingScreen(Object.assign({}, fe, { x2: `Kariyerinin geri kalanı: “${fin.t}”. ${fin.x}`, cont: !no }));
+}
+function retireEnding() {
+  const ok = G.history.filter(h => h.legal === true).length, n = G.history.length, s = (G.seri.ok || 0) + (G.seri.bad || 0);
+  const tail = G.vicdan >= 70 ? 'Veda töreninde Zeynep ağladı. Doğukan Bozan bir konuşma yaptı; “Kürsüye hiç eğilmeden oturdu,” dedi.' : G.vicdan >= 45 ? 'Veda töreni kısa sürdü. Kimse kötü bir şey söylemedi; bu da bir şeydir.' : 'Veda törenine pek kimse gelmedi. Telefonun hâlâ ters duruyor.';
+  return { k: 'Emeklilik', t: 'Son Celse', x: `${G.day} gün kürsüde kaldın. ${n} büyük dava, ${s} seri dosya; ${ok} kararın onandı. Son gün cübbeni katlayıp çekmeceye koydun. ${tail}` };
 }
 async function career() {
-  applyPlan();
-  while (G.caseIdx < CASES.length) {
+  applyPlan(); unread();
+  while (G.caseIdx < CASES.length || G.endless) {
+    if (G.endless && G.caseIdx >= CASES.length) endlessExtend();
     const c0 = CASES[G.caseIdx], c = c0.skip && c0.skip(G) ? BOS : c0;
     G.day = G.caseIdx + 1; setProsecutor(null);
     Scene.court(); Scene.tone(c.tone || 'morning'); Scene.audience(c.audience == null ? .4 : c.audience, c.seed || 3); Scene.lawyer(c.lawyer || null); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(c.clock || 540);
@@ -5980,6 +6179,8 @@ async function career() {
     G.caseIdx++;
     if (G.trialEnd && c.id === 'cark2') return finish(ENDINGS['trial_' + G.trialEnd]);
     z = await evening(c.id); if (z) return endingScreen(z);
+    if (AUTO && G.endless && G.day >= 48) G.retire = 1;
+    if (G.retire) { save(); return endingScreen(retireEnding()); }
     if (G.day === 24 && !G.finaleDone) { G.finaleDone = 1; await finale(); routePlan(G.carkTrial ? 'trial' : G.route || 'sus'); }
     if (G.route === 'sus' && G.day === 27 && !G.carkTrial) { const e = await secondChance(); if (e) return finish(e); routePlan('gec'); }
     save();

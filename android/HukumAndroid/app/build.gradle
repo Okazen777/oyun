@@ -19,3 +19,9 @@ android {
         targetCompatibility JavaVersion.VERSION_17
     }
 }
+dependencies {
+    // Google Play üzerinden satın alma (ek dava paketleri, kozmetik)
+    implementation 'com.android.billingclient:billing:7.1.1'
+    // AdMob ödüllü reklam ("reklam izle, son günü geri al")
+    implementation 'com.google.android.gms:play-services-ads:23.6.0'
+}

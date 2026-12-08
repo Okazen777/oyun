@@ -184,7 +184,7 @@ const CASES = [
     ['ic', 'Sesi titriyor mu, yoksa sıkılmış mı? Anlayamıyorsun.']
   ],
   verdicts: () => [
-    { id: 'mahk', label: 'Mahkûmiyet', sub: 'Taksirle öldürme, 5 yıl hapis', decree: 'Sanık Kaan Erbil\'in taksirle öldürme suçundan CK 85/1 ve 22/3 uyarınca 5 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+    { id: 'mahk', range: [24, 72], label: 'Mahkûmiyet', sub: 'Taksirle öldürme, 5 yıl hapis', decree: 'Sanık Kaan Erbil\'in taksirle öldürme suçundan CK 85/1 ve 22/3 uyarınca 5 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
     { id: 'ber', label: 'Beraat', sub: 'Delil yetersizliği', decree: 'Sanık Kaan Erbil\'in üzerine atılı suçu işlediği sabit olmadığından BERAATİNE,' }
   ],
   resolve(S, v) {

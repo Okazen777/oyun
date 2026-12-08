@@ -56,7 +56,7 @@ async function durmusCafe() {
   await applyFx({ aile: -1, kamuoyu: 1 });
 }
 async function durmusText() {
-  if (AUTO || Math.random() > .35) return;
+  if (AUTO || Math.random() > .2) return;
   const j = pick(DURMUS_JOKES);
   await notify({ from: 'durmus', msgs: [j] }); logMsg('durmus', [j]);
 }
@@ -110,6 +110,7 @@ function friendNews() {
   const ib = ibrahimNews(); if (ib) out.push(ib);
   if (G.day === 5) out.push({ k: 'Kültür', t: 'Yazar Durmuş Bozkurt yeni romanı “Kürsü” için adliyede: “Duruşmaları izleyeceğim. Kimse korkmasın, isim vermem; sadece espri yaparım.”' });
   if (G.day === 18) out.push({ k: 'Kürsü\'den bir bölüm', t: fmt(kursuExcerpt()) });
+  if (G.day === 40) out.push({ k: 'Kültür', t: 'Durmuş Bozkurt\'un ikinci romanı “Tabure” çıktı: “Bu kez daha alçakgönüllüyüm. Kitap da kısa.”' });
   if (G.day === 6) out.push({ k: 'Kayıp ilanı', t: 'M. Okan Özen\'in kalemi kaybolmuştur. Bulana ödül: bir oyun.' });
   return out;
 }
@@ -157,7 +158,7 @@ const MUSAVIR = {
     ['melih', 'Son sözüm şu, Başkanım: Rakamlar yalan söylemez. İnsanlar söyler. Ben rakamın yanında durdum.', { e: 'calm' }]
   ],
   verdicts: () => [
-    { id: 'sinan', label: 'Sinan mahkûm, Melih beraat', sub: 'Sinan: 3 yıl hapis · Melih: beraat', decree: 'Sanık Sinan Eroğlu\'nun VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Melih Sarıkaya\'nın üzerine atılı suçu işlemediği sabit olduğundan BERAATİNE,' },
+    { id: 'sinan', range: [18, 60], label: 'Sinan mahkûm, Melih beraat', sub: 'Sinan: 3 yıl hapis · Melih: beraat', decree: 'Sanık Sinan Eroğlu\'nun VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Melih Sarıkaya\'nın üzerine atılı suçu işlemediği sabit olduğundan BERAATİNE,' },
     { id: 'ikisi', label: 'İkisi de mahkûm', sub: 'Sinan: 3 yıl · Melih: 2 yıl (iştirak)', decree: 'Sanıklar Sinan Eroğlu ve Melih Sarıkaya\'nın VUK 359/b uyarınca sırasıyla 3 YIL ve 2 YIL HAPİS CEZALARI İLE CEZALANDIRILMALARINA,' },
     { id: 'melih', label: 'Melih mahkûm, Sinan beraat', sub: 'Müşavir suçu üstlensin', decree: 'Sanık Melih Sarıkaya\'nın VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, sanık Sinan Eroğlu\'nun BERAATİNE,' },
     { id: 'ber', label: 'İkisi de beraat', sub: 'Delil yetersizliği', decree: 'Sanıklar Sinan Eroğlu ve Melih Sarıkaya\'nın üzerlerine atılı suçu işledikleri sabit olmadığından BERAATLERİNE,' }

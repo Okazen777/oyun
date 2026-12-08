@@ -83,7 +83,11 @@ const A = {
     toast(who ? who + msg : msg[0].toLocaleUpperCase('tr') + msg.slice(1), 'scale', d > 0 ? 'ag' : 'le');
   },
   press(kind, o) { S.press[kind] = Object.assign(S.press[kind] || {}, o); },
-  async phone(o) { await notify(o); const r = await phoneChat(o); if (r.fx) await applyFx(r.fx); return r.v; },
+  async phone(o) {
+    const go = await phoneAsk(o);
+    if (!go) { logMsg(o.from, o.photo ? ['[Fotoğraf]', ...o.msgs] : o.msgs, null); unread(1); toast('Mesaj telefonda bekliyor', 'speak', 'le'); return 'none'; }
+    const r = await phoneChat(o); if (r.fx) await applyFx(r.fx); return r.v;
+  },
   async recess(fn) { Scene.tone('recess'); chip('Ara verildi · 10 dakika'); await fn(); Scene.tone(S.c.tone); chip(caseChip()); await Scene.stand(S.c.def); },
   async bribe(o) {
     showExhibit({ t: 'env' });
@@ -105,7 +109,7 @@ const A = {
 };
 
 /* ---------- one case, from the file to the morning paper ---------- */
-function caseChip() { const n = G.day; return `${n}. gün · ${dayDate(n).day} · ${n <= 10 ? 'I' : n <= 20 ? 'II' : 'III'}. perde`; }
+function caseChip() { const n = G.day; return `${n}. gün · ${dayDate(n).day} · ${G.endless ? 'Kariyer' : (n <= 10 ? 'I' : n <= 20 ? 'II' : 'III') + '. perde'}`; }
 async function fire(c, step) {
   if (!c.events) return;
   for (const k of Object.keys(c.events).map(Number).sort((a, b) => a - b)) {
@@ -137,6 +141,16 @@ async function runStatement(a) {
   if (a.exhibit) hideExhibit();
 }
 async function askQ(q) { if (q.exhibit) showExhibit(val(q.exhibit)); await A.lines(val(q.lines)); gain(q); if (q.run2) await q.run2(A, S); if (q.exhibit) hideExhibit(); }
+/* the case tells itself first: charges, defence and the defendants' own statements, free of time */
+async function autoOpen(c, H, part) {
+  const defs = c.defs || [c.def], order = ['savci', c.lawyer, ...defs];
+  for (const k of order) if (k && H.open[k] && !H.seen[k + ':o']) { H.seen[k + ':o'] = 1; await A.lines(H.open[k]); }
+  for (const k of defs) {
+    const a = part.actions.find(x => x.stand === k && !S.done.has(x.id) && (!x.cond || x.cond(S)) && !x.run);
+    if (!a) continue;
+    S.done.add(a.id); await runStatement(a);
+  }
+}
 async function hearingLoop(c, H, part) {
   const stOf = k => part.actions.filter(a => a.stand === k && (!a.cond || a.cond(S)));
   const qsLeft = k => stOf(k).filter(a => S.done.has(a.id)).flatMap(a => (a.qs || []).filter(q => !H.asked.has(q) && (!q.cond || q.cond(S))));
@@ -154,7 +168,7 @@ async function hearingLoop(c, H, part) {
     const ev = evid();
     if (ev.length) opts.push({ label: 'Delilleri incele', sub: ev.map(a => a.label).slice(0, 2).join(' · ') + (ev.length > 2 ? ' …' : ''), icon: 'doc', value: { ev: 1 } });
     opts.push({ label: 'Hükme geç', icon: 'scale', value: 'END', cls: 'stop' });
-    const v = await choose(opts, { prompt: guard === 1 ? 'Salona bak. Kiminle konuşacaksın?' : pick(PROMPTS) });
+    const v = await choose(opts, { prompt: guard === 1 ? 'Olay bu. Kimi daha dinlemek istersin? Yeterliyse hükme geç.' : pick(PROMPTS) });
     if (v === 'END') break;
     if (v.ev) {
       const a = await choose([...ev.map(a => ({ label: a.label, sub: a.sub, icon: a.icon || 'doc', cost: 1, value: a })), { label: 'Geri', icon: 'exit', value: 'BACK' }], { prompt: 'Hangi delile bakacaksın?' });
@@ -241,9 +255,10 @@ async function playCase(c, resume) {
     const H = buildHearing(c, part);
     await Scene.stand(c.def);
     await A.lines(H.intro);
+    await autoOpen(c, H, part);
     if (tired) toast('Gece nöbetinden yorgunsun: −1 duruşma süresi', 'moon', 'ag');
     else if (bonus > 0) toast('Dün gece dosyayı çalıştın: +1 duruşma süresi', 'hour', 'le');
-    if (!G.tips || !G.tips.talk) tip('talk', 'Salondaki kişilere dokun: Sadece dokunduğun kişi konuşur. Her ifade ve soru kum saatinden bir dilim yer.');
+    if (!G.tips || !G.tips.talk) tip('talk', 'Olayı dinledin. Daha fazlası için kişilere ya da delillere dokun; her ek ifade ve soru kum saatinden bir dilim yer. İstersen hemen hükme geçebilirsin.');
     await hearingLoop(c, H, part);
     if (!resume) await fire(c, 99);
     if (S.time <= 0) await A.lines([['katip', 'Başkanım, duruşma süresi doldu. Hükme geçiyoruz.']]);
@@ -260,6 +275,14 @@ async function playCase(c, resume) {
     const v = (c.blocks || c.cblocks) ? sel : sel[c.def];
     if (c.post) await c.post(A, S, v);
     res = c.resolve(S, v);
+    if (S.sent && res.reasons) {
+      const f = (S.sent.m - S.sent.min) / ((S.sent.max - S.sent.min) || 1), s = ayStr(S.sent.m);
+      res.label = sentSub(res.label, S.sent.m);
+      if (res.paper) { res.paper.sub = sentSub(res.paper.sub, S.sent.m); res.paper.head = sentSub(res.paper.head, S.sent.m); }
+      if (f > .6) { res.reasons.push({ k: 'kamuoyu', d: 3, t: `${s}: ağır ceza kamuoyunda karşılık buldu.` }); if (res.legal) { res.sicilX = 1; res.reasons.push({ k: 'vicdan', d: -2, t: 'İstinaf, üst sınıra yakın cezayı gerekçesiz bularak indirdi.' }); } }
+      else if (f < .15 && (S.press.kamuoyu || {}).up) res.reasons.push({ k: 'kamuoyu', d: -3, t: `${s}: “Alt sınırdan ceza” tepkisi.` });
+      else if (res.legal) res.reasons.push({ k: 'vicdan', d: 2, t: `${s}: ölçülü bir ceza.` });
+    }
     await A.lines(res.react || []);
   }
   tools(false);
@@ -363,12 +386,19 @@ async function prologue() {
 async function finish(fe) {
   const fin = finalEnding();
   await morningPaper(null, { final: true });
-  if (!fe) return endingScreen(fin);
-  return endingScreen(Object.assign({}, fe, { x2: `Kariyerinin geri kalanı: “${fin.t}”. ${fin.x}` }));
+  if (!fe) return endingScreen(Object.assign({}, fin, { cont: 1 }));
+  const no = [ENDINGS.kacak, ENDINGS.disli_itiraf, ENDINGS.sadik].includes(fe);
+  return endingScreen(Object.assign({}, fe, { x2: `Kariyerinin geri kalanı: “${fin.t}”. ${fin.x}`, cont: !no }));
+}
+function retireEnding() {
+  const ok = G.history.filter(h => h.legal === true).length, n = G.history.length, s = (G.seri.ok || 0) + (G.seri.bad || 0);
+  const tail = G.vicdan >= 70 ? 'Veda töreninde Zeynep ağladı. Doğukan Bozan bir konuşma yaptı; “Kürsüye hiç eğilmeden oturdu,” dedi.' : G.vicdan >= 45 ? 'Veda töreni kısa sürdü. Kimse kötü bir şey söylemedi; bu da bir şeydir.' : 'Veda törenine pek kimse gelmedi. Telefonun hâlâ ters duruyor.';
+  return { k: 'Emeklilik', t: 'Son Celse', x: `${G.day} gün kürsüde kaldın. ${n} büyük dava, ${s} seri dosya; ${ok} kararın onandı. Son gün cübbeni katlayıp çekmeceye koydun. ${tail}` };
 }
 async function career() {
-  applyPlan();
-  while (G.caseIdx < CASES.length) {
+  applyPlan(); unread();
+  while (G.caseIdx < CASES.length || G.endless) {
+    if (G.endless && G.caseIdx >= CASES.length) endlessExtend();
     const c0 = CASES[G.caseIdx], c = c0.skip && c0.skip(G) ? BOS : c0;
     G.day = G.caseIdx + 1; setProsecutor(null);
     Scene.court(); Scene.tone(c.tone || 'morning'); Scene.audience(c.audience == null ? .4 : c.audience, c.seed || 3); Scene.lawyer(c.lawyer || null); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(c.clock || 540);
@@ -383,6 +413,8 @@ async function career() {
     G.caseIdx++;
     if (G.trialEnd && c.id === 'cark2') return finish(ENDINGS['trial_' + G.trialEnd]);
     z = await evening(c.id); if (z) return endingScreen(z);
+    if (AUTO && G.endless && G.day >= 48) G.retire = 1;
+    if (G.retire) { save(); return endingScreen(retireEnding()); }
     if (G.day === 24 && !G.finaleDone) { G.finaleDone = 1; await finale(); routePlan(G.carkTrial ? 'trial' : G.route || 'sus'); }
     if (G.route === 'sus' && G.day === 27 && !G.carkTrial) { const e = await secondChance(); if (e) return finish(e); routePlan('gec'); }
     save();

@@ -163,6 +163,22 @@ async function notify(o) {
   await Promise.race([new Promise(r => { n.onclick = e => { e.stopPropagation(); r(); }; }), sleep(2000)]);
   n.classList.remove('on'); n.onclick = null; Scene.phone(false);
 }
+async function phoneAsk(o) {
+  const c = CONTACT[o.from] || { name: o.from }, n = $('#notif');
+  Scene.phone(true); Sfx.buzz();
+  n.innerHTML = `<span class="ni">${ICON.speak}</span><span class="nt"><b></b><span></span></span><span class="n-act"><i data-a="open">Oku</i><i data-a="later">Sonra</i></span>`;
+  n.querySelector('b').textContent = c.name; n.querySelector('.nt span').textContent = o.photo ? 'Bir fotoğraf gönderdi' : fmt(o.msgs[0]);
+  n.classList.add('on', 'ask');
+  const r = AUTO ? Math.random() < .6 : await Promise.race([new Promise(res => { n.onclick = e => { e.stopPropagation(); const a = e.target.closest('[data-a]'); Sfx.click(); res(!a || a.dataset.a === 'open'); }; }), sleep(9000).then(() => false)]);
+  n.classList.remove('on', 'ask'); n.onclick = null; Scene.phone(false);
+  await sleep(AUTO ? 0 : 250);
+  return r;
+}
+function unread(d) {
+  if (!G) return;
+  if (d !== undefined) G.unread = d === 0 ? 0 : (G.unread || 0) + d;
+  const b = $('#menu-b'); if (b) { b.dataset.n = G.unread || ''; b.classList.toggle('has-n', !!G.unread); }
+}
 async function phoneChat(o) {
   const c = CONTACT[o.from], mins = S ? S.clock : 1260, tm = `${String(Math.floor(mins / 60) % 24).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`;
   const d = overlay(`<div class="phone" role="dialog" aria-label="Telefon"><div class="ph-in"><div class="ph-sb"><span>${tm}</span><span>%${Math.max(9, 78 - G.day * 9)}</span></div><div class="ph-hd"><div class="ph-av" style="background:${c.col}">${c.av}</div><div><div class="ph-nm"></div><div class="ph-sub"></div></div></div><div class="ph-ms"></div><div class="ph-rp"></div></div></div>`);
@@ -263,6 +279,25 @@ async function decreeParas(c, paras) {
   await closeOv(d);
   return true;
 }
+const ayStr = m => { const y = Math.floor(m / 12), a = m % 12; return [y && `${y} yıl`, a && `${a} ay`].filter(Boolean).join(' ') || '0 ay'; };
+function sentSub(t, m, up) { const s = ayStr(m); return String(t || '').replace(/\d+ (YIL|yıl)( \d+ (AY|ay))?|\d+ (AY|ay)/, x => up ? s.toLocaleUpperCase('tr') : s); }
+async function sentencePick(c, o) {
+  const [mn, mx] = o.range, mid = Math.round(mn + (mx - mn) * .5);
+  let v = AUTO ? mn + Math.floor(Math.random() * (mx - mn + 1)) : mn;
+  if (AUTO) return v;
+  const d = overlay(`<div class="sp" role="dialog" aria-label="Ceza miktarı"><div class="sp-k">${c.crime}</div><h3>Cezayı belirle</h3><div class="sp-r">Kanuni aralık: <b>${ayStr(mn)}</b> – <b>${ayStr(mx)}</b></div><div class="sp-v">${ayStr(v)}</div>
+    <div class="sp-tr"><i class="sp-z" style="width:50%"></i><input type="range" min="${mn}" max="${mx}" step="1" value="${v}" aria-label="Ceza miktarı"></div><div class="sp-lb"><span>Alt sınır</span><span>Orta</span><span>Üst sınır</span></div>
+    <p class="sp-h">Ağırlaştırıcı bir sebep yoksa ceza alt sınıra yakın belirlenir. Üst sınıra yaklaştıkça istinafta “gerekçesiz” bulunma riski artar.</p>
+    <div class="sp-q"><button data-q="${mn}">Alt</button><button data-q="${mid}">Orta</button><button data-q="${mx}">Üst</button></div>
+    <div class="holdrow"><button class="back">Geri</button><button class="btn sp-go">Bu cezayı ver</button></div></div>`, 'ov-sp');
+  const inp = d.querySelector('input'), out = d.querySelector('.sp-v');
+  const upd = () => { v = +inp.value; out.textContent = ayStr(v); out.classList.toggle('hi', (v - mn) / (mx - mn || 1) > .6); };
+  inp.addEventListener('input', () => { upd(); if (v % 6 === 0) Sfx.tick(); });
+  d.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); inp.value = b.dataset.q; upd(); Sfx.click(); }));
+  const r = await new Promise(res => { d.querySelector('.sp-go').addEventListener('click', e => { e.stopPropagation(); res(v); }); d.querySelector('.back').addEventListener('click', e => { e.stopPropagation(); res(null); }); });
+  await closeOv(d);
+  return r;
+}
 async function verdictScreen(c) {
   Sfx.drone(true);
   const blocks = c.blocks ? c.blocks(S) : [{ key: c.def, evKey: 'a', opts: c.verdicts(S), warn: c.warn }];
@@ -273,7 +308,13 @@ async function verdictScreen(c) {
   const go = d.querySelector('.go');
   const out = await new Promise(res => {
     let busy = false;
-    const tryDecree = async () => { if (busy) return; busy = true; const ok = await decree(c, blocks, sel); busy = false; if (ok) res(Object.assign({}, sel)); };
+    const tryDecree = async () => {
+      if (busy) return; busy = true;
+      const o = !multi && blocks[0].opts.find(x => x.id === sel[blocks[0].key]);
+      if (o && o.range) { const m = await sentencePick(c, o); if (m == null) { busy = false; return; } S.sent = { m, min: o.range[0], max: o.range[1] }; o.decree = sentSub(o.decree, m, true); }
+      else S.sent = null;
+      const ok = await decree(c, blocks, sel); busy = false; if (ok) res(Object.assign({}, sel));
+    };
     d.addEventListener('click', e => {
       e.stopPropagation();
       const b = e.target.closest('.vo button');
@@ -319,7 +360,7 @@ function statsHTML() {
   return `<div class="stats">${st.map(x => `<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div>${G.frozen ? '<p class="st-w">Hakkında soruşturma var: terfi dosyan donduruldu.</p>' : ''}${G.icra ? '<p class="st-w">İcra uyarısı: kasa ekside.</p>' : ''}`;
 }
 function menuView() {
-  const d = overlay(`<div class="menu" role="dialog" aria-label="Menü"><h3>Menü</h3>${statsHTML()}<div class="mrow"><button class="btn ghost" data-a="phone">${ICON.phone} Telefon</button><button class="btn ghost" data-a="board">${ICON.notes} Pano</button></div><button class="btn ghost" data-a="shop">${ICON.coin} Harcamalar</button><button class="btn ghost" data-a="cal">${ICON.cal} Duruşma takvimi</button><div class="mrow"><button class="btn ghost" data-a="snd"></button><button class="btn ghost" data-a="spd"></button></div><div class="mrow"><button class="btn ghost" data-a="how">Rehber</button><button class="btn ghost" data-a="ach">${ICON.star} Başarımlar</button></div><button class="btn ghost" data-a="home">Ana menüye dön</button><button class="btn" data-a="x">Kapat</button></div>`);
+  const d = overlay(`<div class="menu" role="dialog" aria-label="Menü"><h3>Menü</h3>${statsHTML()}<div class="mrow"><button class="btn ghost" data-a="phone">${ICON.phone} Telefon</button><button class="btn ghost" data-a="board">${ICON.notes} Pano</button></div><div class="mrow"><button class="btn ghost" data-a="shop">${ICON.coin} Harcamalar</button><button class="btn ghost" data-a="mag">${ICON.star} Mağaza</button></div><button class="btn ghost" data-a="cal">${ICON.cal} Duruşma takvimi</button><div class="mrow"><button class="btn ghost" data-a="snd"></button><button class="btn ghost" data-a="spd"></button></div><div class="mrow"><button class="btn ghost" data-a="how">Rehber</button><button class="btn ghost" data-a="ach">${ICON.star} Başarımlar</button></div><button class="btn ghost" data-a="home">Ana menüye dön</button>${G && G.endless ? `<button class="btn ghost" data-a="retire">${G.retire ? 'Emeklilik dilekçesi verildi' : 'Emekli ol'}</button>` : ''}<button class="btn" data-a="x">Kapat</button></div>`);
   const upd = () => { d.querySelector('[data-a=snd]').innerHTML = (Sfx.muted ? ICON.mute : ICON.sound) + (Sfx.muted ? ' Ses kapalı' : ' Ses açık'); d.querySelector('[data-a=spd]').textContent = Settings.fast ? 'Yazı: hızlı' : 'Yazı: normal'; $$('.btn svg', d).forEach(s => { s.style.width = '20px'; s.style.height = '20px'; }); };
   upd();
   d.addEventListener('click', e => {
@@ -331,8 +372,10 @@ function menuView() {
     else if (a === 'ach') achView();
     else if (a === 'phone') phoneHub();
     else if (a === 'shop') { closeOv(d); shopView(); }
+    else if (a === 'mag') { closeOv(d); magazaView(); }
     else if (a === 'board') boardView();
     else if (a === 'home') location.reload();
+    else if (a === 'retire') { G.retire = !G.retire; toast(G.retire ? 'Bu akşam son mesain. Yarın emeklisin.' : 'Dilekçeni geri çektin.', 'scale', 'le'); closeOv(d); }
     else closeOv(d);
   });
 }
@@ -345,11 +388,13 @@ async function titleScreen() {
   $('#hud').classList.add('off'); tools(false);
   if (AUTO) return 'new';
   const has = !!(store.get(SAVE) || {}).m;
-  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Nasıl oynanır?</button><button class="btn ghost sm" data-a="ach">Başarımlar</button></div><p class="ttl-foot">Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
+  if (has && store.get('hk_autocont')) { store.del('hk_autocont'); $('#hud').classList.remove('off'); return 'cont'; }
+  const d = overlay(`<div class="ttl"><div class="ttl-bg">${titleSVG()}</div><div class="grain"></div><div class="ttl-top"><h1 class="logo">HÜKÜM</h1><p class="ttl-sub">Delil mi, vicdan mı?</p></div><div class="ttl-act"><button class="btn" data-a="new">Kürsüye çık</button>${has ? '<button class="btn ghost" data-a="cont">Kaldığın yerden devam et</button>' : ''}<div class="ttl-row"><button class="btn ghost sm" data-a="how">Rehber</button><button class="btn ghost sm" data-a="ach">Başarımlar</button><button class="btn ghost sm" data-a="mag">Mağaza</button></div>${store.get('hk_best') ? `<p class="ttl-best">En uzun kariyer: ${store.get('hk_best')} gün</p>` : ''}<p class="ttl-foot">Kurgudur. Frigya hayali bir ülkedir; gerçek kişi ve kurumlarla ilgisi yoktur.</p></div></div>`, 'ov-title');
   for (;;) {
     const b = await waitPick(d, '[data-a]'); const a = b.dataset.a; Sfx.init();
     if (a === 'how') { await howto(); continue; }
     if (a === 'ach') { await achView(); continue; }
+    if (a === 'mag') { await magazaView(); continue; }
     await closeOv(d); $('#hud').classList.remove('off');
     return a;
   }
@@ -357,10 +402,17 @@ async function titleScreen() {
 async function endingScreen(E) {
   Sfx.ambient(false); Sfx.drone(false); Sfx.sting();
   checkAch(E);
+  if (AUTO && location.hash.includes('endless') && E.cont && !G.endless) { Object.assign(G, { endless: 1, storyEnd: E.t, route: 'endless', finaleDone: 1, trialEnd: 0 }); G.caseIdx = Math.max(G.caseIdx, CASES.length); return career(); }
+  if (G && G.day) store.set('hk_best', Math.max(store.get('hk_best') || 0, G.day));
+  const snap = store.get(SAVE), revOK = !AUTO && snap && snap.m && !(snap.flags && snap.flags.revived) && ['iflas', 'bosev', 'surgun', 'linc', 'kelepce', 'itiraf'].some(k => ENDINGS[k] === E);
   store.del(SAVE); tools(false); chip('');
   const vd = G.vicdan >= 75 ? 'rahat' : G.vicdan >= 55 ? 'huzurlu sayılır' : G.vicdan >= 40 ? 'huzursuz' : 'ağır';
   const rev = G.history.map(h => `<div class="rev"><div class="rev-h"><span class="rev-t">${h.title}</span><span class="rev-v">${h.v}</span></div>${h.legal == null ? '' : `<span class="rev-l ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Karar onandı' : 'Karar bozuldu'}</span>`}<div class="rev-g"><b>Gerçek</b> · ${h.truth}</div><div class="rev-e">${h.epi}</div></div>`).join('');
-  const d = overlay(`<div class="end"><svg class="end-art" viewBox="0 0 240 112" aria-hidden="true"><path d="M120 18V100" stroke="#c9a45c" stroke-width="3"/><path d="M92 103H148" stroke="#c9a45c" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="15" r="4.5" fill="#f0d48e"/><g transform="rotate(${clamp((50 - G.vicdan) * .3, -14, 14)} 120 22)"><path d="M40 22H200" stroke="#ecca82" stroke-width="3.4" stroke-linecap="round"/><path d="M40 22L24 62M40 22L56 62M200 22L184 62M200 22L216 62" stroke="#a7813c" stroke-width="1.3"/><path d="M18 62H62Q60 76 40 76Q20 76 18 62ZM178 62H222Q220 76 200 76Q180 76 178 62Z" fill="#c9a45c"/></g></svg><div class="end-k">${E.k}</div><h2 class="end-t">${E.t}</h2><p class="end-x">${fmt(E.x)}</p>${E.x2 ? `<p class="end-x x2">${fmt(E.x2)}</p>` : ''}${G.day >= 5 && typeof kursuBack === 'function' ? kursuBack(E) : ''}<div class="end-m">${MKEYS.map(k => `<div><b>${G.m[k]}</b><span>${k === 'para' ? 'bin ₺' : MLABEL[k]}</span></div>`).join('')}<div class="vc"><b>${G.vicdan}</b><span>Vicdan</span></div></div><p class="end-x" style="font-size:15.5px">Gizli tuttuğun puan artık senin de önünde: vicdanın <b>${vd}</b>.</p><h3>Dosyalar ve gerçekler</h3>${rev || '<p class="end-x">Hiçbir davayı bitiremedin.</p>'}<button class="btn">Ana menüye dön</button></div>`, 'ov-end');
+  const d = overlay(`<div class="end"><svg class="end-art" viewBox="0 0 240 112" aria-hidden="true"><path d="M120 18V100" stroke="#c9a45c" stroke-width="3"/><path d="M92 103H148" stroke="#c9a45c" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="15" r="4.5" fill="#f0d48e"/><g transform="rotate(${clamp((50 - G.vicdan) * .3, -14, 14)} 120 22)"><path d="M40 22H200" stroke="#ecca82" stroke-width="3.4" stroke-linecap="round"/><path d="M40 22L24 62M40 22L56 62M200 22L184 62M200 22L216 62" stroke="#a7813c" stroke-width="1.3"/><path d="M18 62H62Q60 76 40 76Q20 76 18 62ZM178 62H222Q220 76 200 76Q180 76 178 62Z" fill="#c9a45c"/></g></svg><div class="end-k">${E.k}</div><h2 class="end-t">${E.t}</h2><p class="end-x">${fmt(E.x)}</p>${E.x2 ? `<p class="end-x x2">${fmt(E.x2)}</p>` : ''}${G.day >= 5 && typeof kursuBack === 'function' ? kursuBack(E) : ''}<div class="end-m">${MKEYS.map(k => `<div><b>${G.m[k]}</b><span>${k === 'para' ? 'bin ₺' : MLABEL[k]}</span></div>`).join('')}<div class="vc"><b>${G.vicdan}</b><span>Vicdan</span></div></div><p class="end-x" style="font-size:15.5px">Gizli tuttuğun puan artık senin de önünde: vicdanın <b>${vd}</b>.</p><h3>Dosyalar ve gerçekler</h3>${rev || '<p class="end-x">Hiçbir davayı bitiremedin.</p>'}<button class="btn">Ana menüye dön</button>${E.cont && !G.endless && !AUTO ? '<button class="btn ghost cont-b">Kürsüde kal · kariyere devam</button><p class="rev-n">Hikâye bitti, kürsü bitmedi. Sınırsız günler, yeni davalar, terfiler.</p>' : ''}${revOK ? `<button class="btn ghost rev-b">${NATIVE ? 'Reklam izle, dünü geri al' : 'Dünü geri al'}</button><p class="rev-n">Bir oyunda bir kez. Dünün sonuna dönersin.</p>` : ''}</div>`, 'ov-end');
+  const cb = d.querySelector('.cont-b');
+  if (cb) cb.addEventListener('click', e => { e.stopPropagation(); Object.assign(G, { endless: 1, storyEnd: E.t, route: 'endless', finaleDone: 1, trialEnd: 0, carkTrial: G.carkTrial }); G.caseIdx = Math.max(G.caseIdx, CASES.length); save(); store.set('hk_autocont', 1); location.reload(); });
+  const rb = d.querySelector('.rev-b');
+  if (rb) rb.addEventListener('click', async e => { e.stopPropagation(); rb.disabled = true; rb.textContent = 'Bekleniyor…'; if (await rewardedAd()) { snap.flags = snap.flags || {}; snap.flags.revived = 1; store.set(SAVE, snap); store.set('hk_autocont', 1); location.reload(); } else { rb.textContent = 'Reklam şu an yüklenemedi'; } });
   $('#hud').classList.add('off');
   if (AUTO) { window.__done = { ending: E.t, m: G.m, x: { day: G.day, kademe: G.kademe, sicil: G.sicil, suphe: G.suphe, borc: G.borc, casino: G.casinoVisits, seri: G.seri }, v: G.vicdan, hist: G.history.map(h => h.id + ':' + h.v + ':' + h.legal) }; return new Promise(() => {}); }
   await waitClick(d.querySelector('.btn'));

@@ -72,6 +72,7 @@ const SOC_POS = ['Bu ülkede hâlâ hâkim var demek.', 'Helal olsun, ilk kez bi
 const SOC_NEG = ['Bu mu adalet? Ayıp.', 'Telefon nereden geldi acaba?', 'Kararı kim yazdı, onu merak ediyorum.', 'Hâkimin adını unutmayacağız.'];
 async function phoneHub() {
   if (!G) return;
+  unread(0);
   ensureTruth();
   const apps = [['msg', 'Mesajlar', 'speak', '#3a7a5a'], ['news', 'Haberler', 'news', '#a4232a'], ['bank', 'Banka', 'bank', '#2a4a7a'], ['soc', 'Kuşbakışı', 'mega', '#3a6ab0'], ['gal', 'Ada\'nın çizimleri', 'gift', '#c2573f'], ['kisi', 'Kişiler', 'witness', '#5a4a7a'], ['board', 'Pano', 'notes', '#8a6424']];
   const d = overlay(`<div class="phone hub" role="dialog" aria-label="Telefon"><div class="ph-in"><div class="ph-sb"><span>${dayDate(G.day).day}</span><span>%${Math.max(9, 78 - G.day * 7)}</span></div><div class="hub-b"></div><button class="hub-x">Telefonu bırak</button></div></div>`);

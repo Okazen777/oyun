@@ -103,5 +103,18 @@ function routePlan(r) {
   for (let d = G.plan.length + 1; d <= 30; d++) { if (!R2[d]) break; G.plan.push(R2[d]); }
   applyPlan();
 }
+function endlessExtend() {
+  const played = G.history.map(h => h.id), all = ['mama', 'vitrin', 'cete', 'mesru', 'atolye', 'kan', 'musavir'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : []).filter(id => ALLC[id]);
+  for (let i = 0; i < 6; i++) {
+    const d = G.plan.length + 1;
+    if (d % 3) { G.plan.push('bos'); continue; }
+    const recent = G.plan.slice(-12), fresh = all.filter(id => !played.includes(id) && !G.plan.includes(id));
+    const pickFrom = fresh.length ? fresh : all.filter(id => !recent.includes(id));
+    const id = pick(pickFrom.length ? pickFrom : all);
+    if (ALLC[id].vars) G.vars[id] = pick(ALLC[id].vars);
+    G.plan.push(id);
+  }
+  applyPlan();
+}
 function applyPlan() { if (!G.plan) buildPlan(); CASES.splice(0, CASES.length, ...G.plan.map(id => ALLC[id] || BOS)); }
 NEWS.forEach(n => { if (n.days) n.days = [Math.max(1, Math.round(n.days[0] * 2.4) - 1), Math.round(n.days[1] * 2.4)]; });

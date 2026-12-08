@@ -308,15 +308,15 @@ async function payday() {
   await receipt(items, { title: 'Haftanın hesabı', sub: `${dayDate(G.day).week}. hafta · maaş yattı`, extra });
 }
 async function kurul() {
-  if (G.day % 10 || G.day > 20) return;
+  if (G.day % 10 || (G.day > 20 && !G.endless)) return;
   if ((G.backlog || []).length >= 4) { G.sicil -= 3; toast('Kurul: Biriken dosyalar sicile işlendi (−3)', 'star', 'ag'); }
-  const need = G.day === 10 ? 14 : 30, din = Math.min(2, G.flags.selcukDin || 0), score = G.sicil + din;
+  const need = G.day === 10 ? 14 : G.day === 20 ? 30 : 30 + Math.round((G.day - 20) * 1.2), din = Math.min(2, G.flags.selcukDin || 0), score = G.sicil + din;
   let text, ok = false;
-  if (G.kademe >= 3) return;
+  if (G.kademe >= (G.endless ? 6 : 3)) return;
   if (G.frozen) text = 'Terfi listesi yayımlandı. Adın yok. Hakkındaki soruşturma sürdükçe dosyan donduruldu.';
   else if (G.m.devlet < 40) text = `Terfi listesi yayımlandı. Adın yok. Sicilin ★ ${G.sicil}. Gerekçe yazılmadı; yazılmasına gerek de yoktu.`;
   else if (score < need) text = `Terfi listesi yayımlandı. Adın yok. Kurul\'a göre sicilin yetersiz: ★ ${G.sicil} / ${need}.`;
-  else { ok = true; G.kademe++; G.maas = G.kademe === 2 ? 35 : 40; G.flags.promoted = G.day; text = `Kararname yayımlandı: ${G.kademe}. kademeye yükseldin. Yeni maaşın haftalık ${TL(G.maas)}.${din ? ' Selçuk\'un yemeklerinde adın birkaç kez anılmış.' : ''}`; }
+  else { ok = true; G.kademe++; G.maas = [30, 30, 35, 40, 46, 52, 60][G.kademe] || 60; G.flags.promoted = G.day; text = `Kararname yayımlandı: ${G.kademe}. kademeye yükseldin. Yeni maaşın haftalık ${TL(G.maas)}.${din ? ' Selçuk\'un yemeklerinde adın birkaç kez anılmış.' : ''}`; }
   await eventCard({ who: 'kurul', text, ch: [{ l: ok ? 'Deniz\'e haber ver' : 'Telefonu bırak', fx: ok ? { aile: 4, devlet: 2 } : {} }] });
 }
 async function exposureRoll() {
