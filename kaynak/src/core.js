@@ -89,7 +89,7 @@ const Sfx = (() => {
 
 /* ---------- light dust floating in the window beams ---------- */
 const Dust = (() => {
-  let cv, cx, W = 1, H = 1, dpr = 1, P = [], on = false, last = 0;
+  let cv, cx, W = 1, H = 1, dpr = 1, P = [], B = [], on = false, last = 0;
   function size() { const r = cv.getBoundingClientRect(); dpr = Math.min(2, window.devicePixelRatio || 1); W = Math.max(1, r.width * dpr); H = Math.max(1, r.height * dpr); cv.width = W; cv.height = H; cx.fillStyle = '#ffe1ad'; }
   function make() { return { x: Math.random() * W, y: Math.random() * H, r: (.5 + Math.random() * 1.5) * dpr, vx: (.04 + Math.random() * .13) * dpr, vy: (Math.random() - .5) * .08 * dpr, a: .12 + Math.random() * .45, p: Math.random() * 6.28 }; }
   function loop(t) {
@@ -104,8 +104,13 @@ const Dust = (() => {
       if (al < .02) continue;
       cx.globalAlpha = al; cx.beginPath(); cx.arc(q.x, q.y, q.r, 0, 6.2832); cx.fill();
     }
+    for (let i = B.length - 1; i >= 0; i--) {
+      const b = B[i]; b.x += b.vx; b.y += b.vy; b.vy += .06 * dpr; b.vx *= .97; b.life -= 1;
+      if (b.life <= 0) { B.splice(i, 1); continue; }
+      cx.globalAlpha = Math.min(1, b.life / 30) * .7; cx.beginPath(); cx.arc(b.x, b.y, b.r, 0, 6.2832); cx.fill();
+    }
   }
-  return { init() { cv = $('#dust'); if (!cv || AUTO) return; cx = cv.getContext('2d'); size(); P = Array.from({ length: 44 }, make); on = true; requestAnimationFrame(loop); const ro = new ResizeObserver(() => { size(); P.forEach(q => { q.x = Math.random() * W; q.y = Math.random() * H; }); }); ro.observe(cv); } };
+  return { burst() { if (!on) return; for (let i = 0; i < 34; i++) { const a = Math.PI + Math.random() * Math.PI, sp = (1 + Math.random() * 3.2) * dpr; B.push({ x: W * .5 + (Math.random() - .5) * 40 * dpr, y: H * .9, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 1.3, r: (.8 + Math.random() * 1.8) * dpr, life: 40 + Math.random() * 40 }); } }, init() { cv = $('#dust'); if (!cv || AUTO) return; cx = cv.getContext('2d'); size(); P = Array.from({ length: 44 }, make); on = true; requestAnimationFrame(loop); const ro = new ResizeObserver(() => { size(); P.forEach(q => { q.x = Math.random() * W; q.y = Math.random() * H; }); }); ro.observe(cv); } };
 })();
 
 function makeGrain() {

@@ -241,9 +241,10 @@ ${pin('ev', 344, 470, 'home', 'Ev', '#f3dc9c', '#ffcf7a')}
 /* ---------- scene controller ---------- */
 const Scene = {
   mode: '', cur: null, expr: null,
-  court() { if (this.mode === 'court') return; $('#scene').innerHTML = courtSVG(); this.mode = 'court'; this.cur = null; },
-  home() { $('#scene').innerHTML = homeSVG(); this.mode = 'home'; this.cur = null; },
-  city() { $('#scene').innerHTML = citySVG(); this.mode = 'city'; this.cur = null; },
+  setMode(m) { this.mode = m; this.cur = null; const s = $('#stage'); if (s) { s.dataset.mode = m; s.dataset.cam = ''; } },
+  court() { if (this.mode === 'court') return; $('#scene').innerHTML = courtSVG(); this.setMode('court'); },
+  home() { $('#scene').innerHTML = homeSVG(); this.setMode('home'); },
+  city() { $('#scene').innerHTML = citySVG(); this.setMode('city'); },
   tone(t) { $('#tint').className = 't-' + (t || 'noon'); },
   audience(level, seed) { if (this.mode !== 'court') return; $('#sc-aud').innerHTML = audienceSVG(level, seed); $('#sc-standers').innerHTML = standersSVG(level, seed); },
   slot(sel, key, x, y, sc) { const g = $(sel); if (!g) return; if (!key) { g.innerHTML = ''; return; } const r = portraitParts(CH[key].p, { expr: CH[key].expr }); g.innerHTML = `<g transform="translate(${x} ${y}) scale(${sc})"><defs>${r.defs}</defs>${r.body}</g>`; },
@@ -262,7 +263,7 @@ const Scene = {
     g.classList.remove('out', 'in'); g.innerHTML = key ? this.draw(key, expr) : '';
     void g.getBoundingClientRect(); if (key) g.classList.add('in');
   },
-  setExpr(expr) { if (!this.cur || !expr || this.expr === expr || this.mode !== 'court') return; this.expr = expr; const g = $('#sc-stand'); if (g) g.innerHTML = this.draw(this.cur, expr); },
+  setExpr(expr) { if (!this.cur || !expr || this.expr === expr || this.mode !== 'court') return; this.expr = expr; const g = $('#sc-stand'); if (!g) return; g.innerHTML = this.draw(this.cur, expr); if (['shock', 'angry', 'scared', 'grief'].includes(expr)) { g.classList.remove('jolt'); void g.getBoundingClientRect(); g.classList.add('jolt'); } },
   spot(on) { const s = $('#sc-spot'); if (s) s.style.opacity = on ? '1' : '.55'; },
   phone(on) { const p = $('#sc-phone'); if (p) p.classList.toggle('alert', !!on); }
 };

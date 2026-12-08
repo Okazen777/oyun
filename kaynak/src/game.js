@@ -275,6 +275,7 @@ async function playCase(c, resume) {
     const v = (c.blocks || c.cblocks) ? sel : sel[c.def];
     if (c.post) await c.post(A, S, v);
     res = c.resolve(S, v);
+    camFocus('bench', 2200); impact(); await sleep(700);
     if (S.sent && res.reasons) {
       const f = (S.sent.m - S.sent.min) / ((S.sent.max - S.sent.min) || 1), s = ayStr(S.sent.m);
       res.label = sentSub(res.label, S.sent.m);

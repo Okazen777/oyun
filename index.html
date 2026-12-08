@@ -942,6 +942,30 @@ html.tab-l .exm-stage{height:min(40vh,320px)}
 .ttl-best{margin:2px 0 0;text-align:center;font:600 12px var(--f-ui);letter-spacing:.08em;color:var(--brass)}
 .cont-b{margin-top:8px}
 .ttl-row{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+
+/* ===== görsel güncelleme: konuşan ağız, hafif kamera, ışık hüzmeleri, darbe ===== */
+#scene{transition:transform 1.3s cubic-bezier(.33,0,.2,1);transform-origin:50% 60%;will-change:transform}
+#stage[data-cam=stand] #scene{transform:scale(1.035) translateY(-.6%)}
+#stage[data-cam=left] #scene{transform:scale(1.025) translateX(1.2%)}
+#stage[data-cam=right] #scene{transform:scale(1.025) translateX(-1.2%)}
+#stage[data-cam=bench] #scene{transform:scale(1.06) translateY(1.5%)}
+.talk .mth{animation:talk .16s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 35%}
+@keyframes talk{from{transform:scaleY(1) scaleX(1)}to{transform:scaleY(2.1) scaleX(.9)}}
+#sc-stand.jolt>g{animation:jolt .42s cubic-bezier(.3,1.6,.5,1)}
+@keyframes jolt{0%{transform:translate(120px,270px) scale(.8)}35%{transform:translate(120px,262px) scale(.82)}100%{transform:translate(120px,270px) scale(.8)}}
+#rays{position:absolute;inset:0;pointer-events:none;overflow:hidden;mix-blend-mode:screen;opacity:.85;transition:opacity 1.4s}
+#rays i{position:absolute;top:-20%;width:16%;height:120%;background:linear-gradient(180deg,rgba(255,226,170,.22),rgba(255,226,170,.05) 60%,transparent);filter:blur(6px);transform-origin:50% 0;animation:ray 9s ease-in-out infinite alternate}
+#rays i:nth-child(1){left:6%;transform:rotate(-18deg)}
+#rays i:nth-child(2){left:20%;width:9%;transform:rotate(-16deg);animation-delay:-3s;opacity:.7}
+#rays i:nth-child(3){right:8%;transform:rotate(18deg);animation-delay:-6s}
+@keyframes ray{from{opacity:.45}to{opacity:1}}
+#stage:has(#tint.t-night) #rays,#stage:has(#tint.t-recess) #rays{opacity:0}
+#stage:has(#tint.t-evening) #rays i{background:linear-gradient(180deg,rgba(255,160,90,.24),rgba(255,140,60,.05) 60%,transparent)}
+#stage:has(#tint.t-morning) #rays i{background:linear-gradient(180deg,rgba(210,225,255,.2),rgba(210,225,255,.04) 60%,transparent)}
+#stage.hit #scene{animation:hit .38s cubic-bezier(.2,.9,.3,1)}
+@keyframes hit{0%{filter:brightness(1.35)}100%{filter:none}}
+#stage:not([data-mode=court]) #rays{opacity:0}
+#sc-stand{filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
 </style>
 </head>
 <body>
@@ -953,6 +977,7 @@ html.tab-l .exm-stage{height:min(40vh,320px)}
   </header>
   <main id="stage">
     <div id="scene"></div>
+    <div id="rays" aria-hidden="true"><i></i><i></i><i></i></div>
     <canvas id="dust" aria-hidden="true"></canvas>
     <div id="tint" class="t-noon"></div>
     <div class="grain"></div>
@@ -1064,7 +1089,7 @@ const Sfx = (() => {
 
 /* ---------- light dust floating in the window beams ---------- */
 const Dust = (() => {
-  let cv, cx, W = 1, H = 1, dpr = 1, P = [], on = false, last = 0;
+  let cv, cx, W = 1, H = 1, dpr = 1, P = [], B = [], on = false, last = 0;
   function size() { const r = cv.getBoundingClientRect(); dpr = Math.min(2, window.devicePixelRatio || 1); W = Math.max(1, r.width * dpr); H = Math.max(1, r.height * dpr); cv.width = W; cv.height = H; cx.fillStyle = '#ffe1ad'; }
   function make() { return { x: Math.random() * W, y: Math.random() * H, r: (.5 + Math.random() * 1.5) * dpr, vx: (.04 + Math.random() * .13) * dpr, vy: (Math.random() - .5) * .08 * dpr, a: .12 + Math.random() * .45, p: Math.random() * 6.28 }; }
   function loop(t) {
@@ -1079,8 +1104,13 @@ const Dust = (() => {
       if (al < .02) continue;
       cx.globalAlpha = al; cx.beginPath(); cx.arc(q.x, q.y, q.r, 0, 6.2832); cx.fill();
     }
+    for (let i = B.length - 1; i >= 0; i--) {
+      const b = B[i]; b.x += b.vx; b.y += b.vy; b.vy += .06 * dpr; b.vx *= .97; b.life -= 1;
+      if (b.life <= 0) { B.splice(i, 1); continue; }
+      cx.globalAlpha = Math.min(1, b.life / 30) * .7; cx.beginPath(); cx.arc(b.x, b.y, b.r, 0, 6.2832); cx.fill();
+    }
   }
-  return { init() { cv = $('#dust'); if (!cv || AUTO) return; cx = cv.getContext('2d'); size(); P = Array.from({ length: 44 }, make); on = true; requestAnimationFrame(loop); const ro = new ResizeObserver(() => { size(); P.forEach(q => { q.x = Math.random() * W; q.y = Math.random() * H; }); }); ro.observe(cv); } };
+  return { burst() { if (!on) return; for (let i = 0; i < 34; i++) { const a = Math.PI + Math.random() * Math.PI, sp = (1 + Math.random() * 3.2) * dpr; B.push({ x: W * .5 + (Math.random() - .5) * 40 * dpr, y: H * .9, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp * 1.3, r: (.8 + Math.random() * 1.8) * dpr, life: 40 + Math.random() * 40 }); } }, init() { cv = $('#dust'); if (!cv || AUTO) return; cx = cv.getContext('2d'); size(); P = Array.from({ length: 44 }, make); on = true; requestAnimationFrame(loop); const ro = new ResizeObserver(() => { size(); P.forEach(q => { q.x = Math.random() * W; q.y = Math.random() * H; }); }); ro.observe(cv); } };
 })();
 
 function makeGrain() {
@@ -1315,7 +1345,7 @@ function portraitParts(p, o) {
     h += `<g transform="translate(0 ${dy})" stroke="${shade(hc === HC.white || hc === HC.gray ? '#6a645e' : hc, -.05)}" stroke-width="${child ? 2.6 : 3.4}" stroke-linecap="round" fill="none"><path d="${BROWS[ex.b][0]}"/><path d="${BROWS[ex.b][1]}"/></g>`;
     h += `<g transform="translate(0 ${child ? 2 : 0})"><path d="M101 112Q97 124 95.5 128.5Q100 132 105 129.5" stroke="${sk3}" stroke-width="1.6" fill="none" stroke-linecap="round"/><ellipse cx="104" cy="129" rx="3" ry="1.6" fill="rgba(0,0,0,.08)"/></g>`;
     if (p.beard) h += beardSVG(p.beard, bc);
-    h += `<g transform="translate(0 ${child ? -3 : 0})">` + (ex.m === 'open' ? `<ellipse cx="100" cy="147" rx="6.5" ry="5" fill="#3b1612"/><path d="M95 145h10" stroke="#f1ece4" stroke-width="1.6"/>` : `<path d="${MOUTHS[ex.m]}" stroke="${shade(skin, -.5)}" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M95 150.5Q100 152 105 150.5" stroke="${shade(skin, -.12)}" stroke-width="1.4" fill="none" opacity=".7"/>`) + `</g>`;
+    h += `<g transform="translate(0 ${child ? -3 : 0})"><g class="mth">` + (ex.m === 'open' ? `<ellipse cx="100" cy="147" rx="6.5" ry="5" fill="#3b1612"/><path d="M95 145h10" stroke="#f1ece4" stroke-width="1.6"/>` : `<path d="${MOUTHS[ex.m]}" stroke="${shade(skin, -.5)}" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M95 150.5Q100 152 105 150.5" stroke="${shade(skin, -.12)}" stroke-width="1.4" fill="none" opacity=".7"/>`) + `</g></g>`;
   }
   if (scarf) h += `<path d="M58 104C58 60 142 60 142 104C142 72 124 57 100 57C76 57 58 72 58 104Z" fill="${scarf}"/><path d="M61 100C62 68 138 68 139 100" stroke="${shade(scarf, .25)}" stroke-width="1.6" fill="none" opacity=".45"/>`;
   else h += hairFront(p.hair || {}, hc);
@@ -1648,9 +1678,10 @@ ${pin('ev', 344, 470, 'home', 'Ev', '#f3dc9c', '#ffcf7a')}
 /* ---------- scene controller ---------- */
 const Scene = {
   mode: '', cur: null, expr: null,
-  court() { if (this.mode === 'court') return; $('#scene').innerHTML = courtSVG(); this.mode = 'court'; this.cur = null; },
-  home() { $('#scene').innerHTML = homeSVG(); this.mode = 'home'; this.cur = null; },
-  city() { $('#scene').innerHTML = citySVG(); this.mode = 'city'; this.cur = null; },
+  setMode(m) { this.mode = m; this.cur = null; const s = $('#stage'); if (s) { s.dataset.mode = m; s.dataset.cam = ''; } },
+  court() { if (this.mode === 'court') return; $('#scene').innerHTML = courtSVG(); this.setMode('court'); },
+  home() { $('#scene').innerHTML = homeSVG(); this.setMode('home'); },
+  city() { $('#scene').innerHTML = citySVG(); this.setMode('city'); },
   tone(t) { $('#tint').className = 't-' + (t || 'noon'); },
   audience(level, seed) { if (this.mode !== 'court') return; $('#sc-aud').innerHTML = audienceSVG(level, seed); $('#sc-standers').innerHTML = standersSVG(level, seed); },
   slot(sel, key, x, y, sc) { const g = $(sel); if (!g) return; if (!key) { g.innerHTML = ''; return; } const r = portraitParts(CH[key].p, { expr: CH[key].expr }); g.innerHTML = `<g transform="translate(${x} ${y}) scale(${sc})"><defs>${r.defs}</defs>${r.body}</g>`; },
@@ -1669,7 +1700,7 @@ const Scene = {
     g.classList.remove('out', 'in'); g.innerHTML = key ? this.draw(key, expr) : '';
     void g.getBoundingClientRect(); if (key) g.classList.add('in');
   },
-  setExpr(expr) { if (!this.cur || !expr || this.expr === expr || this.mode !== 'court') return; this.expr = expr; const g = $('#sc-stand'); if (g) g.innerHTML = this.draw(this.cur, expr); },
+  setExpr(expr) { if (!this.cur || !expr || this.expr === expr || this.mode !== 'court') return; this.expr = expr; const g = $('#sc-stand'); if (!g) return; g.innerHTML = this.draw(this.cur, expr); if (['shock', 'angry', 'scared', 'grief'].includes(expr)) { g.classList.remove('jolt'); void g.getBoundingClientRect(); g.classList.add('jolt'); } },
   spot(on) { const s = $('#sc-spot'); if (s) s.style.opacity = on ? '1' : '.55'; },
   phone(on) { const p = $('#sc-phone'); if (p) p.classList.toggle('alert', !!on); }
 };
@@ -1744,6 +1775,18 @@ function renderTime(hide) {
   h.setAttribute('aria-label', `Kalan duruşma süresi: ${S.time}`); h.setAttribute('role', 'img');
 }
 function tools(on) { $('#b-notes').hidden = !on; $('#b-file').hidden = !on; }
+/* gentle camera: a small lean toward whoever speaks, never more than a few percent */
+function cam(who) {
+  const s = $('#stage'); if (!s || Scene.mode !== 'court') { if (s) s.dataset.cam = ''; return; }
+  const k = !who || who === 'ic' || who === 'katip' ? '' : who === Scene.cur ? 'stand' : who === (S && S.c && S.c.lawyer) ? 'left' : who === (S && S.c && S.c.cmp) ? 'right' : '';
+  s.dataset.cam = k;
+}
+function camFocus(k, ms) { const s = $('#stage'); if (!s) return; s.dataset.cam = k; if (ms) setTimeout(() => { if (s.dataset.cam === k) s.dataset.cam = ''; }, ms); }
+function impact() {
+  const s = $('#stage'); if (!s) return;
+  s.classList.remove('hit'); void s.offsetWidth; s.classList.add('hit');
+  if (typeof Dust !== 'undefined' && Dust.burst) Dust.burst();
+}
 function shake() { const a = $('#app'); a.classList.remove('shake'); void a.offsetWidth; a.classList.add('shake'); }
 
 /* ---------- dialogue ---------- */
@@ -1780,7 +1823,11 @@ async function say(who, text, o) {
   speaker(who, o.e);
   if (o.whisper) $('#dlg').classList.add('whisper');
   $('#ch').innerHTML = '';
+  cam(who);
+  const st = $('#sc-stand'), talk = st && who && who === Scene.cur && !o.whisper;
+  if (talk) st.classList.add('talk');
   await typeText(fmt(text));
+  if (st) st.classList.remove('talk');
   if (AUTO) return;
   const d = $('#dlg'); d.classList.add('wait');
   await new Promise(r => { tapFn = r; });
@@ -1951,7 +1998,7 @@ async function decreeParas(c, paras) {
   if (ok) G.signs = (G.signs || 0) + 1;
   if (!ok) { await closeOv(d); return false; }
   d.querySelector('.dec').classList.add('signed');
-  await sleep(1000); Sfx.stamp(); shake(); await sleep(1200);
+  await sleep(1000); Sfx.stamp(); shake(); impact(); await sleep(1200);
   await closeOv(d);
   return true;
 }
@@ -6041,6 +6088,7 @@ async function playCase(c, resume) {
     const v = (c.blocks || c.cblocks) ? sel : sel[c.def];
     if (c.post) await c.post(A, S, v);
     res = c.resolve(S, v);
+    camFocus('bench', 2200); impact(); await sleep(700);
     if (S.sent && res.reasons) {
       const f = (S.sent.m - S.sent.min) / ((S.sent.max - S.sent.min) || 1), s = ayStr(S.sent.m);
       res.label = sentSub(res.label, S.sent.m);

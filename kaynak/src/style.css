@@ -927,3 +927,27 @@ html.tab-l .exm-stage{height:min(40vh,320px)}
 .ttl-best{margin:2px 0 0;text-align:center;font:600 12px var(--f-ui);letter-spacing:.08em;color:var(--brass)}
 .cont-b{margin-top:8px}
 .ttl-row{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+
+/* ===== görsel güncelleme: konuşan ağız, hafif kamera, ışık hüzmeleri, darbe ===== */
+#scene{transition:transform 1.3s cubic-bezier(.33,0,.2,1);transform-origin:50% 60%;will-change:transform}
+#stage[data-cam=stand] #scene{transform:scale(1.035) translateY(-.6%)}
+#stage[data-cam=left] #scene{transform:scale(1.025) translateX(1.2%)}
+#stage[data-cam=right] #scene{transform:scale(1.025) translateX(-1.2%)}
+#stage[data-cam=bench] #scene{transform:scale(1.06) translateY(1.5%)}
+.talk .mth{animation:talk .16s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 35%}
+@keyframes talk{from{transform:scaleY(1) scaleX(1)}to{transform:scaleY(2.1) scaleX(.9)}}
+#sc-stand.jolt>g{animation:jolt .42s cubic-bezier(.3,1.6,.5,1)}
+@keyframes jolt{0%{transform:translate(120px,270px) scale(.8)}35%{transform:translate(120px,262px) scale(.82)}100%{transform:translate(120px,270px) scale(.8)}}
+#rays{position:absolute;inset:0;pointer-events:none;overflow:hidden;mix-blend-mode:screen;opacity:.85;transition:opacity 1.4s}
+#rays i{position:absolute;top:-20%;width:16%;height:120%;background:linear-gradient(180deg,rgba(255,226,170,.22),rgba(255,226,170,.05) 60%,transparent);filter:blur(6px);transform-origin:50% 0;animation:ray 9s ease-in-out infinite alternate}
+#rays i:nth-child(1){left:6%;transform:rotate(-18deg)}
+#rays i:nth-child(2){left:20%;width:9%;transform:rotate(-16deg);animation-delay:-3s;opacity:.7}
+#rays i:nth-child(3){right:8%;transform:rotate(18deg);animation-delay:-6s}
+@keyframes ray{from{opacity:.45}to{opacity:1}}
+#stage:has(#tint.t-night) #rays,#stage:has(#tint.t-recess) #rays{opacity:0}
+#stage:has(#tint.t-evening) #rays i{background:linear-gradient(180deg,rgba(255,160,90,.24),rgba(255,140,60,.05) 60%,transparent)}
+#stage:has(#tint.t-morning) #rays i{background:linear-gradient(180deg,rgba(210,225,255,.2),rgba(210,225,255,.04) 60%,transparent)}
+#stage.hit #scene{animation:hit .38s cubic-bezier(.2,.9,.3,1)}
+@keyframes hit{0%{filter:brightness(1.35)}100%{filter:none}}
+#stage:not([data-mode=court]) #rays{opacity:0}
+#sc-stand{filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}

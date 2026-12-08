@@ -210,7 +210,7 @@ function portraitParts(p, o) {
     h += `<g transform="translate(0 ${dy})" stroke="${shade(hc === HC.white || hc === HC.gray ? '#6a645e' : hc, -.05)}" stroke-width="${child ? 2.6 : 3.4}" stroke-linecap="round" fill="none"><path d="${BROWS[ex.b][0]}"/><path d="${BROWS[ex.b][1]}"/></g>`;
     h += `<g transform="translate(0 ${child ? 2 : 0})"><path d="M101 112Q97 124 95.5 128.5Q100 132 105 129.5" stroke="${sk3}" stroke-width="1.6" fill="none" stroke-linecap="round"/><ellipse cx="104" cy="129" rx="3" ry="1.6" fill="rgba(0,0,0,.08)"/></g>`;
     if (p.beard) h += beardSVG(p.beard, bc);
-    h += `<g transform="translate(0 ${child ? -3 : 0})">` + (ex.m === 'open' ? `<ellipse cx="100" cy="147" rx="6.5" ry="5" fill="#3b1612"/><path d="M95 145h10" stroke="#f1ece4" stroke-width="1.6"/>` : `<path d="${MOUTHS[ex.m]}" stroke="${shade(skin, -.5)}" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M95 150.5Q100 152 105 150.5" stroke="${shade(skin, -.12)}" stroke-width="1.4" fill="none" opacity=".7"/>`) + `</g>`;
+    h += `<g transform="translate(0 ${child ? -3 : 0})"><g class="mth">` + (ex.m === 'open' ? `<ellipse cx="100" cy="147" rx="6.5" ry="5" fill="#3b1612"/><path d="M95 145h10" stroke="#f1ece4" stroke-width="1.6"/>` : `<path d="${MOUTHS[ex.m]}" stroke="${shade(skin, -.5)}" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M95 150.5Q100 152 105 150.5" stroke="${shade(skin, -.12)}" stroke-width="1.4" fill="none" opacity=".7"/>`) + `</g></g>`;
   }
   if (scarf) h += `<path d="M58 104C58 60 142 60 142 104C142 72 124 57 100 57C76 57 58 72 58 104Z" fill="${scarf}"/><path d="M61 100C62 68 138 68 139 100" stroke="${shade(scarf, .25)}" stroke-width="1.6" fill="none" opacity=".45"/>`;
   else h += hairFront(p.hair || {}, hc);

@@ -68,6 +68,18 @@ function renderTime(hide) {
   h.setAttribute('aria-label', `Kalan duruşma süresi: ${S.time}`); h.setAttribute('role', 'img');
 }
 function tools(on) { $('#b-notes').hidden = !on; $('#b-file').hidden = !on; }
+/* gentle camera: a small lean toward whoever speaks, never more than a few percent */
+function cam(who) {
+  const s = $('#stage'); if (!s || Scene.mode !== 'court') { if (s) s.dataset.cam = ''; return; }
+  const k = !who || who === 'ic' || who === 'katip' ? '' : who === Scene.cur ? 'stand' : who === (S && S.c && S.c.lawyer) ? 'left' : who === (S && S.c && S.c.cmp) ? 'right' : '';
+  s.dataset.cam = k;
+}
+function camFocus(k, ms) { const s = $('#stage'); if (!s) return; s.dataset.cam = k; if (ms) setTimeout(() => { if (s.dataset.cam === k) s.dataset.cam = ''; }, ms); }
+function impact() {
+  const s = $('#stage'); if (!s) return;
+  s.classList.remove('hit'); void s.offsetWidth; s.classList.add('hit');
+  if (typeof Dust !== 'undefined' && Dust.burst) Dust.burst();
+}
 function shake() { const a = $('#app'); a.classList.remove('shake'); void a.offsetWidth; a.classList.add('shake'); }
 
 /* ---------- dialogue ---------- */
@@ -104,7 +116,11 @@ async function say(who, text, o) {
   speaker(who, o.e);
   if (o.whisper) $('#dlg').classList.add('whisper');
   $('#ch').innerHTML = '';
+  cam(who);
+  const st = $('#sc-stand'), talk = st && who && who === Scene.cur && !o.whisper;
+  if (talk) st.classList.add('talk');
   await typeText(fmt(text));
+  if (st) st.classList.remove('talk');
   if (AUTO) return;
   const d = $('#dlg'); d.classList.add('wait');
   await new Promise(r => { tapFn = r; });
@@ -275,7 +291,7 @@ async function decreeParas(c, paras) {
   if (ok) G.signs = (G.signs || 0) + 1;
   if (!ok) { await closeOv(d); return false; }
   d.querySelector('.dec').classList.add('signed');
-  await sleep(1000); Sfx.stamp(); shake(); await sleep(1200);
+  await sleep(1000); Sfx.stamp(); shake(); impact(); await sleep(1200);
   await closeOv(d);
   return true;
 }
