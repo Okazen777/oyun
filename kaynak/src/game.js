@@ -408,7 +408,7 @@ async function career() {
   applyPlan(); unread();
   while (G.caseIdx < CASES.length || G.endless) {
     if (G.endless && G.caseIdx >= CASES.length) endlessExtend();
-    const c0 = CASES[G.caseIdx], c = c0.skip && c0.skip(G) ? BOS : c0;
+    const c0 = CASES[G.caseIdx], done0 = c0.id !== 'bos' && (G.history || []).some(h => h.id === c0.id), c = done0 || (c0.skip && c0.skip(G)) ? BOS : c0;
     G.day = G.caseIdx + 1; setProsecutor(null);
     Scene.court(); Scene.tone(c.tone || 'morning'); Scene.audience(c.audience == null ? .4 : c.audience, c.seed || 3); Scene.lawyer(c.lawyer || null); Scene.complainant(c.cmp || null); Scene.detained(!!c.detained); Scene.clock(c.clock || 540);
     hideExhibit(); renderTime(true); tools(false); speaker(null); $('#dlg-t').textContent = ''; $('#ch').innerHTML = ''; chip(caseChip());

@@ -121,7 +121,11 @@ const GEN = [
 let genN = 0;
 function genFile() {
   const pool = GEN.slice(0, -1), terror = G && G.day >= 16;
-  const f = (terror && Math.random() < .35 ? GEN[GEN.length - 1] : gR(pool))();
+  /* no template twice in a run until every one has been used */
+  const used = G.genT || (G.genT = []); let free = pool.map((_, i) => i).filter(i => !used.includes(i));
+  if (!free.length) { used.length = 0; free = pool.map((_, i) => i); }
+  const ti = gR(free); if (!(terror && Math.random() < .35)) used.push(ti);
+  const f = (terror && Math.random() < .35 ? GEN[GEN.length - 1] : pool[ti])();
   f.id = 'g' + (++genN) + '_' + G.day; f.no = '2027/' + gRI(1000, 4999); f.opts = shuffle(f.opts); f.gen = 1;
   return f;
 }

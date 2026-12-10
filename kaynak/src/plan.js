@@ -90,16 +90,22 @@ const ROUTES = {
 function buildPlan() {
   const recent = store.get('hk_recent') || [];
   let pool = shuffle(['mama', 'vitrin', 'cete', 'mesru', 'atolye'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : []));
-  const seenC = store.get('hk_seenCases') || [];
-  pool = [...pool.filter(x => !seenC.includes(x) && !recent.includes(x)), ...pool.filter(x => seenC.includes(x) && !recent.includes(x)), ...pool.filter(x => recent.includes(x))];
+  /* a case is never in the pool twice, and never in the pool if the story already places it on a fixed day */
+  const fixed = new Set([...Object.values(SPINE), ...(typeof LIMAN_DAYS !== 'undefined' ? Object.values(LIMAN_DAYS) : []), ...Object.values(ROUTES).flatMap(r => Object.values(r)), 'basamak1', 'basamak2', 'basamak3']);
+  pool = [...new Set(pool)].filter(x => ALLC[x] && !fixed.has(x));
+  /* across runs: cases you have not seen come first; once you have seen them all, a new round starts */
+  let seenC = store.get('hk_seenCases') || [];
+  if (pool.every(x => seenC.includes(x))) { seenC = []; store.set('hk_seenCases', []); }
+  pool = [...pool.filter(x => !seenC.includes(x) && !recent.includes(x)), ...pool.filter(x => !seenC.includes(x) && recent.includes(x)), ...pool.filter(x => seenC.includes(x) && !recent.includes(x)), ...pool.filter(x => seenC.includes(x) && recent.includes(x))];
   if (pool.includes('carsi') && !seenC.includes('carsi')) { pool.splice(pool.indexOf('carsi'), 1); pool.splice(1, 0, 'carsi'); }
-  if (pool.includes('armutlu') && !recent.includes('armutlu')) { pool.splice(pool.indexOf('armutlu'), 1); pool.splice(3, 0, 'armutlu'); }
-  if (Math.random() < .25) pool.splice(2, 0, 'kan');
-  store.set('hk_recent', pool.slice(0, POOLDAYS.length));
+  if (pool.includes('armutlu') && !recent.includes('armutlu') && !seenC.includes('armutlu')) { pool.splice(pool.indexOf('armutlu'), 1); pool.splice(3, 0, 'armutlu'); }
+  if (Math.random() < .25 && !pool.includes('kan') && !seenC.includes('kan')) pool.splice(2, 0, 'kan');
+  const basOn = typeof BASAMAK_ON !== 'undefined' && BASAMAK_ON && ALLC.basamak1, PD = POOLDAYS.filter(d => !(basOn && (d === 20 || d === 24)));
+  store.set('hk_recent', pool.slice(0, PD.length));
   const plan = [];
-  for (let d = 1; d <= 24; d++) plan.push(SPINE[d] || (POOLDAYS.includes(d) ? pool[POOLDAYS.indexOf(d)] : 'bos'));
+  for (let d = 1; d <= 24; d++) plan.push(SPINE[d] || (PD.includes(d) ? pool[PD.indexOf(d)] : 'bos'));
   if (typeof limanOn === 'function' && limanOn()) for (const d in LIMAN_DAYS) if (plan[d - 1] === 'bos') plan[d - 1] = LIMAN_DAYS[d];
-  if (typeof BASAMAK_ON !== 'undefined' && BASAMAK_ON && ALLC.basamak1) { plan[19] = 'basamak1'; plan[21] = 'basamak2'; plan[23] = 'basamak3'; }
+  if (basOn) { plan[19] = 'basamak1'; plan[21] = 'basamak2'; plan[23] = 'basamak3'; }
   G.plan = plan; G.vars = {};
   plan.forEach(id => { const c = ALLC[id]; if (c && c.vars) G.vars[id] = pick(c.vars); });
 }
@@ -113,13 +119,15 @@ function endlessExtend() {
   for (let i = 0; i < 6; i++) {
     const d = G.plan.length + 1;
     if (d % 3) { G.plan.push('bos'); continue; }
-    const recent = G.plan.slice(-12), fresh = all.filter(id => !played.includes(id) && !G.plan.includes(id));
-    const pickFrom = fresh.length ? fresh : all.filter(id => !recent.includes(id));
-    const id = pick(pickFrom.length ? pickFrom : all);
+    const fresh = all.filter(id => !played.includes(id) && !G.plan.includes(id));
+    if (!fresh.length) { G.plan.push('bos'); continue; }   /* no repeats, ever: when the files run out, the day is quick files */
+    const id = pick(fresh);
     if (ALLC[id].vars) G.vars[id] = pick(ALLC[id].vars);
     G.plan.push(id);
   }
   applyPlan();
 }
-function applyPlan() { if (!G.plan) buildPlan(); CASES.splice(0, CASES.length, ...G.plan.map(id => ALLC[id] || BOS)); }
+/* hard guard: a case id appears at most once in a run's plan */
+function dedupePlan(plan) { const seen = new Set(); return plan.map(id => { if (!id || id === 'bos') return 'bos'; if (seen.has(id)) return 'bos'; seen.add(id); return id; }); }
+function applyPlan() { if (!G.plan) buildPlan(); G.plan = dedupePlan(G.plan); CASES.splice(0, CASES.length, ...G.plan.map(id => ALLC[id] || BOS)); }
 NEWS.forEach(n => { if (n.days) n.days = [Math.max(1, Math.round(n.days[0] * 2.4) - 1), Math.round(n.days[1] * 2.4)]; });
