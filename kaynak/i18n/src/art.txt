@@ -1,3 +1,5 @@
+@@S46327e4
+`<path d="M${y > 230 ? 10 : 20} ${y}Q60 ${y - 7} 98 ${y - 2}M102 ${y - 2}Q140 ${y - 7} ${y > 230 ? 190 : 180} ${y}" stroke="${shade(c, -.4)}" stroke-width="1.6" fill="none" opacity=".8"/><path d="M${y > 230 ? 14 : 24} ${y - 4}Q60 ${y - 11} 96 ${y - 6}M104 ${y - 6}Q140 ${y - 11} ${y > 230 ? 186 : 176} ${y - 4}" stroke="rgba(255,240,220,.12)" stroke-width="2" fill="none"/>`
 @@Saa0955e
 `<path d="${head}" fill="${skin}"/><g clip-path="url(#${id}hc)"><rect x="50" y="40" width="100" height="132" fill="url(#${id}sh)"/>${sil ? '' : `<ellipse cx="80" cy="129" rx="9" ry="5" fill="#d9705f" opacity=".11"/><ellipse cx="120" cy="129" rx="9" ry="5" fill="#d9705f" opacity=".08"/>` + ageSVG(p.age || 0, sk3)}<path d="M56 146Q100 192 144 146L144 176L56 176Z" fill="rgba(0,0,0,.07)"/>${p.fat ? `<path d="M74 162Q100 178 126 162" stroke="${sk3}" stroke-width="1.2" fill="none" opacity=".4"/>` : ''}</g>`
 @@S36c57c2

@@ -218,20 +218,24 @@ async function retTalebi(c) {
   if (r === 'ret') { S.time = Math.max(1, S.time - 1); renderTime(); await A.lines([['katip', 'Talep reddedildi, Başkanım. Dosya itiraz için üst mahkemeye gidecek.']]); }
   else { S.time = Math.max(1, S.time - 1); renderTime(); G.sicil += 1; await A.lines([['katip', 'Gerekçeyi yazdım Başkanım. Üç sayfa oldu.'], ['ic', 'Avukat başını sallıyor. Bu sefer zaman kazanamadı.']]); }
 }
-/* İstinaf: political files follow power; ordinary files are appealed only sometimes, and the answer comes days later. */
+/* The verdict is yours. Most decisions simply become final; only a wrong one is sometimes appealed, and the answer comes days later. */
+const APPEAL_RX = /(istinaf|yargıtay|bozul|bozdu|onand|onadı|üst mahkeme)/i;
+function stripAppeal(t) { if (!t) return t; const parts = String(t).split(/(?<=[.!?])\s+/); const k = parts.filter(x => !APPEAL_RX.test(x)); return k.length ? k.join(' ') : ''; }
 function applyAppeal(c, res) {
-  if (res.legal == null || c.trial || c.noAppeal) return null;
-  if (c.political) {
-    const dp = S.press.devlet, aligned = !!(dp && res.reasons.some(r => r.k === 'devlet' && r.d > 0 && r.t === dp.okT));
-    res.legal = aligned; res.sicil = aligned ? 2 : -1;
-    res.ist = aligned ? { cls: 'ok', text: 'İstinaf kararı bir haftada onadı. Yukarısı memnun.' } : { cls: 'no', text: 'İstinaf kararı bozdu. Gerekçe: “eksik inceleme.” Asıl gerekçeyi herkes biliyor.' };
-    return 'pol';
+  if (res.legal == null || c.trial) return null;
+  const big = !!c.political || (c.audience || 0) >= .85 || !!c.cblocks;
+  const appeal = !c.noAppeal && !res.legal && Math.random() < (big ? .35 : .2);
+  if (appeal) {
+    const acq = /beraat|düşme|çekil|tahliye/i.test(res.label || '');
+    (G.appeals = G.appeals || []).push({ id: c.id, title: c.title, legal: false, partial: !!(res.ist && res.ist.partial), why: res.legalWhy || '', due: G.day + 2 + Math.floor(Math.random() * 3) });
+    res.ist = { cls: 'mid', text: 'Kararını verdin. ' + (acq ? 'Savcılık' : 'Savunma') + ' karara itiraz etti; istinafın cevabını birkaç gün içinde gazetede okuyacaksın.' }; res.sicil = 0;
+    return 'bekle';
   }
-  const acq = /beraat|düşme|çekil|tahliye/i.test(res.label || '');
-  if (Math.random() >= (acq ? .45 : .65)) { res.ist = { cls: 'mid', text: 'Taraflar itiraz etmedi. Karar kesinleşti.' }; res.sicil = res.legal ? 1 : 0; return 'kesin'; }
-  (G.appeals = G.appeals || []).push({ id: c.id, title: c.title, legal: res.legal, partial: !!(res.ist && res.ist.cls === 'mid'), why: res.legalWhy || '', due: G.day + 2 + Math.floor(Math.random() * 3) });
-  res.ist = { cls: 'mid', text: (acq ? 'Savcılık' : 'Savunma') + ' itiraz etti. Dosya istinafta; sonucu birkaç gün içinde gazetede okuyacaksın.' }; res.sicil = 0;
-  return 'bekle';
+  res.epi = stripAppeal(res.epi);
+  if (res.ist && res.ist.counts) return 'kesin';
+  res.ist = res.legal ? { cls: 'ok', text: 'Karar kesinleşti. Hukuka uygun bir hüküm verdin.' } : { cls: 'mid', text: 'Karar kesinleşti. Hukuki not: ' + (res.legalWhy || 'Bu hüküm kanunla tam örtüşmüyordu.') + ' Müfettiş dosyayı not aldı.' };
+  if (!res.legal) res.sicil = -1;
+  return 'kesin';
 }
 function dueAppeals() {
   const out = [], keep = [];
@@ -269,7 +273,8 @@ async function playCase(c, resume) {
     if (!resume) await fire(c, 99);
     if (S.time <= 0) await A.lines([['katip', 'Başkanım, duruşma süresi doldu. Hükme geçiyoruz.']]);
     renderTime(true); hideExhibit();
-    const sel = c.cblocks ? await countsVerdict(c) : await verdictScreen(c);
+    let sel = c.cblocks ? await countsVerdict(c) : c.blocks ? await countsVerdict(blocksAsCounts(c)) : await verdictScreen(c);
+    if (c.blocks && !c.cblocks && sel && typeof sel === 'object') { const o = {}; for (const k in sel) o[k] = sel[k].v; sel = o; }
     if (sel === 'ERTELE') {
       G.pending = { id: c.id, ev: S.ev, ev2: S.ev2, notes: S.notes, flags: S.flags, press: S.press, vic: S.vic };
       await A.lines([['katip', 'Duruşma ertelendi, Başkanım. Bir sonraki duruşma günü ilk iş bu dosya.'], ['ic', c.celse2.wait || 'Dosya bekleyecek. Sanık da.']]);
@@ -286,7 +291,7 @@ async function playCase(c, resume) {
       const f = (S.sent.m - S.sent.min) / ((S.sent.max - S.sent.min) || 1), s = ayStr(S.sent.m);
       res.label = sentSub(res.label, S.sent.m);
       if (res.paper) { res.paper.sub = sentSub(res.paper.sub, S.sent.m); res.paper.head = sentSub(res.paper.head, S.sent.m); }
-      if (f > .6) { res.reasons.push({ k: 'kamuoyu', d: 3, t: `${s}: ağır ceza kamuoyunda karşılık buldu.` }); if (res.legal) { res.sicilX = 1; res.reasons.push({ k: 'vicdan', d: -2, t: 'İstinaf, üst sınıra yakın cezayı gerekçesiz bularak indirdi.' }); } }
+      if (f > .6) { res.reasons.push({ k: 'kamuoyu', d: 3, t: `${s}: ağır ceza kamuoyunda karşılık buldu.` }); if (res.legal) { res.sicilX = 1; res.reasons.push({ k: 'vicdan', d: -2, t: 'Üst sınıra yakın ceza için yeterli gerekçe yoktu.' }); } }
       else if (f < .15 && (S.press.kamuoyu || {}).up) res.reasons.push({ k: 'kamuoyu', d: -3, t: `${s}: “Alt sınırdan ceza” tepkisi.` });
       else if (res.legal) res.reasons.push({ k: 'vicdan', d: 2, t: `${s}: ölçülü bir ceza.` });
     }

@@ -16,6 +16,8 @@ PRE = [  # applied to the Turkish source before translation
     ("const L = { mahk: 'mahkûm', tahrik: 'indirimli (HAGB)', ber: 'beraat' };", "const L = { mahk: 'convicted', tahrik: 'reduced (deferred verdict)', ber: 'acquitted' };"),
 ]
 JS = [
+    ('<h2 class="vd-h">Hüküm zamanı</h2>', '<h2 class="vd-h">Time for the verdict</h2>'),
+    ("a && `${a} ay`].filter(Boolean).join(' ') || '0 ay'", "a && `${a} ${a === 1 ? 'month' : 'months'}`].filter(Boolean).join(' ') || '0 months'"),
     ("{ k: 'Mahalle',", "{ k: 'Neighbourhood',"),
     ("{ k: 'Sokaktan',", "{ k: 'Street life',"),
     ("{ k: 'Okur mektubu',", "{ k: 'Letters',"),

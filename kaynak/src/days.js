@@ -62,10 +62,11 @@ async function seriFile(f, i, n, o) {
   const x = f.opts[+b.dataset.k]; const lt2 = d.querySelector('.sr-later'); if (lt2) lt2.remove();
   d.querySelector('.sr-o').classList.add('done'); $$('.sr-o button', d).forEach(y => { y.classList.toggle('on', y === b); y.disabled = true; });
   const r = d.querySelector('.sr-r');
-  const pol = !!f.political, ok = pol ? !!x.dev : x.ok, kesin = !pol && !o.night && Math.random() < .4;
-  const why = pol ? (ok ? 'İstinaf kararı bir haftada onadı. Yukarısı memnun.' + (x.fx && x.fx.vicdan ? ' Vicdanın o kadar değil.' : '') : 'İstinaf kararı bozdu: “eksik inceleme.” Kimse asıl gerekçeyi yazmadı. Ama sen doğruyu yaptın.') : kesin ? 'Taraflar itiraz etmedi; karar kesinleşti. Doğru muydu? Bunu belki hiç öğrenmeyeceksin.' : x.why;
-  const sc = kesin ? (ok ? 1 : 0) : ok ? 1 : -1;
-  r.innerHTML = `<div class="sr-st ${kesin ? 'k' : ok ? 'ok' : 'no'}"><small>${kesin ? 'İtiraz yok' : 'İstinaf incelemesi'}</small>${kesin ? 'KESİNLEŞTİ' : ok ? 'ONANDI' : 'BOZULDU'}</div><p>${why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${sc > 0 ? '+1' : sc < 0 ? '−1' : '±0'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`;
+  /* quick files: the decision is final; the note says whether it was right. "Upstairs" only reacts, it never overturns. */
+  const pol = !!f.political, ok = !!x.ok, clean = t => String(t || '').replace(/\s*(Kısmen bozuldu|Bozuldu)\.?/g, '').replace(/^\s+/, '').trim();
+  const why = (clean(x.why) || (ok ? 'Doğru karar.' : 'Bu hüküm kanunla örtüşmüyordu.')) + (pol ? (x.dev ? ' Yukarısı memnun.' : ' Yukarısı memnun değil.') : '');
+  const sc = ok ? 1 : -1;
+  r.innerHTML = `<div class="sr-st ${ok ? 'ok' : 'k'}"><small>Karar kesinleşti</small>${ok ? 'HUKUKA UYGUN' : 'HUKUKİ NOT'}</div><p>${why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${sc > 0 ? '+1' : sc < 0 ? '−1' : '±0'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`;
   await sleep(250); Sfx.stamp();
   G.sicil += sc; G.seri[x.ok ? 'ok' : 'bad']++;
   if (x.set) Object.assign(G.flags, x.set);

@@ -300,3 +300,23 @@ Once per game. You go back to the end of yesterday.
 `<button class="btn ghost" data-a="retire">${G.retire ? 'Retirement request submitted' : 'Retire'}</button>`
 @@Sa4af7ee
 `<span class="rev-l ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Verdict upheld' : 'Verdict overturned'}</span>`
+@@S99b9406
+'Interim ruling'
+@@S6e58edf
+'Time for the verdict'
+@@S39dab35
+'<p class="cb-i">This is an interim ruling. The case continues; you will give the verdict at a later hearing.</p>'
+@@Sba55d4c
+`<button class="btn ghost dly">${ICON.hour} Interim ruling: adjourn the hearing<small>${c.celse2.why}</small></button>`
+@@S09dc177
+`<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'The verdict is final. A lawful judgment.') : 'The verdict is final. Legal note: ' + (res.legalWhy || '')}</span></div>`
+@@S5753f5e
+'The verdict is final. A lawful judgment.'
+@@S9961b2f
+'The verdict is final. Legal note: '
+@@S2735647
+`<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'The verdict went on your record as a credit.' : 'An inspector’s note went on your record.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Record ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>`
+@@Se99a475
+'The verdict went on your record as a credit.'
+@@S6bf87b2
+'An inspector’s note went on your record.'

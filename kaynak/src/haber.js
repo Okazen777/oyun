@@ -42,13 +42,16 @@ function hMk(s) {
     id: s.id, title: s.title, no: s.no, crime: s.crime, def: s.def, lawyer: s.lawyer || 'murat', cmp: s.cmp || null, detained: !!s.detained, stamp: s.detained ? 'TUTUKLU' : undefined, audience: s.aud || .8,
     tone: 'noon', time: s.time || 4, clock: 600, seed: s.seed, info: s.info, summary: s.summary, tags: s.tags, ev: s.ev || 35, truth: s.truth,
     intro: s.intro, actions: s.actions, events: s.events || {}, closing: s.closing,
+    blocks: s.B,
     verdicts: S => s.V.map(v => ({ id: v.id, label: v.label, sub: typeof v.sub === 'function' ? v.sub(S) : v.sub, decree: v.decree, range: v.range, dis: v.dis ? v.dis(S) : undefined })),
     resolve(S, id) {
+      if (id && typeof id === 'object') id = s.combo(id);
       const v = s.V.find(x => x.id === id) || s.V[0], legal = !!v.ok(S), w0 = legal ? (v.okWhy || '') : v.why, why = typeof w0 === 'function' ? w0(S) : w0;
       const reasons = judge(S, { legal, legalWhy: why, vic: v.vic || 0, dev: v.dev, kam: v.kam });
       return { label: v.short || v.label, legal, legalWhy: why, reasons, paper: { kick: s.kick || 'Adliye', head: v.head, sub: v.psub, body: v.body, photo: s.photo || s.def }, react: v.react || [], epi: v.epi, flag: { [s.id + 'V']: id } };
     }
   };
+  if (!c.blocks) delete c.blocks;
   if (!HABER_ON) return;
   CASES.push(c); ALLC[c.id] = c; TEASER[c.id] = { head: s.th, sub: s.ts }; POOL_MORE.push(c.id);
 }
@@ -97,10 +100,25 @@ hMk({
     { id: 'yber', label: 'Yusuf\'a beraat, Adem ile Azad\'a yaralamadan ceza', sub: 'Bıçaklı tehditten beraat', decree: 'Sanık Yusuf Çetinkaya\'nın BERAATİNE; sanıklar Adem ve Azad\'ın CK 86/2 uyarınca 4\'er AY HAPİS CEZASI İLE CEZALANDIRILMASINA, tehdit suçundan BERAATLERİNE,', ok: () => false, why: 'Morluğun kimin eylemiyle, hatta masanın itilmesiyle mi oluştuğu belirlenemedi; şüpheden sanık yararlanır. Kavgayı da müşteki başlatmıştı.', vic: 4,
       head: 'Çarşı kavgasında karar', psub: 'Yusuf Çetinkaya beraat etti, dondurmacılara yaralamadan ceza', body: 'Mahkeme bıçaklı tehdit iddiasını kanıtlanmış saymadı.', react: [['yusufc', 'Ama onlar da bir şey yapmadı...', { e: 'sad' }]], epi: 'Adem ile Azad cezayı istinafa taşıdı. Yusuf her duruşmaya geldi.', short: 'Yusuf beraat, kısmi ceza' },
     { id: 'hagb', label: 'Üçüne de HAGB', sub: 'Herkes evine gitsin', decree: 'Sanıklar hakkında kurulan hükümlerin CMK 231 uyarınca AÇIKLANMASININ GERİ BIRAKILMASINA,', ok: () => false, why: 'HAGB\'nin ön şartı suçun sabit olmasıdır. Kimseye dokunmamış birine HAGB verilemez.', vic: -10,
-      head: 'Kavgaya karışmayan gence HAGB', psub: 'Polisi arayan Yusuf Çetinkaya da “sabıkalı” sayıldı', body: 'Mahkeme çarşı kavgasında üç sanık hakkında da hükmün açıklanmasını geri bıraktı.\nHukukçular: “HAGB için suçun sabit olması gerekir.”', react: [['yusufc', 'Ben ne yaptım ki?', { e: 'sad' }], ['ic', 'Elif Yalçın kalemini sertçe masaya bırakıyor.']], epi: 'Karar istinafta Yusuf yönünden bozuldu; ama bir yıl boyunca adının yanında “HAGB” yazdı.', short: 'HAGB (bozulur)' },
+      head: 'Kavgaya karışmayan gence HAGB', psub: 'Polisi arayan Yusuf Çetinkaya da “sabıkalı” sayıldı', body: 'Mahkeme çarşı kavgasında üç sanık hakkında da hükmün açıklanmasını geri bıraktı.\nHukukçular: “HAGB için suçun sabit olması gerekir.”', react: [['yusufc', 'Ben ne yaptım ki?', { e: 'sad' }], ['ic', 'Elif Yalçın kalemini sertçe masaya bırakıyor.']], epi: 'Karar istinafta Yusuf yönünden bozuldu; ama bir yıl boyunca adının yanında “HAGB” yazdı.', short: 'HAGB' },
     { id: 'mahk', label: 'Üçüne de mahkûmiyet', sub: 'Yaralama, tehdit, hakaret', decree: 'Sanıkların CK 86, 106 ve 125 uyarınca toplam 1\'er YIL 2\'şer AY HAPİS CEZASI İLE CEZALANDIRILMASINA,', ok: () => false, why: 'Bıçak yoktu, kayıt yoktu, Yusuf\'a dair iddia yoktu.', vic: -14,
       head: 'Çarşı kavgasında üç kişiye hapis', psub: 'Karara itiraz edildi', body: 'Mahkeme, darp raporuna dayanarak üç sanığı da cezalandırdı.', react: [['ic', 'Yusuf ayakta kalakalıyor. Tarık Bilgin bile şaşkın.']], epi: 'Karar istinafta bozuldu. Çarşıda iki dükkân hâlâ birbirine selam vermiyor.', short: 'Mahkûmiyet' }
   ],
+  B: S => [
+    { key: 'yusufc', evf: () => 12, law: 'Hakkında tek bir somut iddia yok', opts: [
+      { id: 'ber', label: 'Beraat', sub: 'Kimseye dokunmadı, polisi aradı', decree: 'Sanık Yusuf Çetinkaya\'nın BERAATİNE,' },
+      { id: 'hagb', label: 'HAGB', sub: 'Hüküm açıklanmasın', decree: 'Sanık Yusuf Çetinkaya hakkında 4 AY hapis cezasına hükmedilmesine, hükmün AÇIKLANMASININ GERİ BIRAKILMASINA,' },
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Kasten yaralama', decree: 'Sanık Yusuf Çetinkaya\'nın CK 86/2 uyarınca 4 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] },
+    { key: 'adem', law: 'Morluk: künt cisim, masa itilmiş', opts: [
+      { id: 'ber', label: 'Beraat', sub: 'Kim vurdu belli değil, bıçak yok', decree: 'Sanık Adem\'in BERAATİNE,' },
+      { id: 'hagb', label: 'HAGB', sub: 'Hüküm açıklanmasın', decree: 'Sanık Adem hakkında 4 AY hapis cezasına hükmedilmesine, hükmün AÇIKLANMASININ GERİ BIRAKILMASINA,' },
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Kasten yaralama', decree: 'Sanık Adem\'in CK 86/2 uyarınca 4 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] },
+    { key: 'azad', law: 'Morluk: künt cisim, masa itilmiş', opts: [
+      { id: 'ber', label: 'Beraat', sub: 'Kim vurdu belli değil, bıçak yok', decree: 'Sanık Azad\'ın BERAATİNE,' },
+      { id: 'hagb', label: 'HAGB', sub: 'Hüküm açıklanmasın', decree: 'Sanık Azad hakkında 4 AY hapis cezasına hükmedilmesine, hükmün AÇIKLANMASININ GERİ BIRAKILMASINA,' },
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Kasten yaralama', decree: 'Sanık Azad\'ın CK 86/2 uyarınca 4 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] }
+  ],
+  combo: x => x.yusufc === 'mahk' ? 'mahk' : x.yusufc === 'hagb' ? 'hagb' : x.adem === 'ber' && x.azad === 'ber' ? 'ber' : 'yber',
   th: 'Çarşı kavgası davası', ts: 'Ayakkabıcı ile dondurmacı arasındaki kavgada, ziyarete gelen genç de sanık.'
 });
 
@@ -146,7 +164,19 @@ hMk({
       head: 'Karlıtepe davasında ayrı ayrı karar', psub: 'Gece müdürüne olası kast, otel sahibine bilinçli taksir', body: 'Mahkeme, yangını görüp kimseyi uyarmadan otelden ayrılan gece müdürünü olası kastla, otel sahibini bilinçli taksirle cezalandırdı.', react: [['ic', 'Aileler arasında bir uğultu. Kimi alkışlıyor, kimi başını sallıyor.']], epi: 'İstinaf otel sahibi yönünden kararı bozdu; dosya yeniden görüldü.', short: 'Ayrı ayrı karar' },
     { id: 'taksir', label: 'İkisine de bilinçli taksir', sub: 'Ölümü istemediler', range: [24, 180], decree: 'Sanıklar Ferhan Kural ve Emir Kural\'ın CK 85/2 ve 22/3 uyarınca 15\'er YIL HAPİS CEZASI İLE CEZALANDIRILMALARINA,', ok: S => !S.flags.yanKamera && !S.flags.yanAlarm, why: 'Alarm bilerek kapatılmış, müdür kimseyi uyarmadan gitmişti; bu taksirin ötesindeydi.', vic: -6, kam: false,
       head: 'Karlıtepe davasında taksir kararı', psub: 'Aileler: “46 can, indirimli”', body: 'Mahkeme otel yöneticilerini bilinçli taksirle öldürmeden cezalandırdı.\nAileler adliye önünde oturma eylemi yaptı.', react: [['nedim', 'Taksir... Kızım uykusunda yandı, adı taksir.', { e: 'grief' }]], epi: 'İstinaf kararı bozdu, olası kastla yeniden hüküm kuruldu. Aileler ikinci kez aynı salonda oturdu.', short: 'Bilinçli taksir' }
+,
+    { id: 'ters', label: 'Sahibe olası kast, müdüre taksir', sub: '', decree: '', ok: () => false, why: 'Yangını görüp kimseyi uyarmadan kaçan gece müdürüydü; ona taksir, otel sahibine olası kast verilemezdi.', vic: -4, kam: true,
+      head: 'Karlıtepe davasında tartışmalı karar', psub: 'Kaçan müdüre taksir, otel sahibine olası kast', body: 'Mahkeme otel sahibini olası kastla, gece müdürünü bilinçli taksirle cezalandırdı.\nAileler kararı anlamakta zorlandı.', react: [['nedim', 'Kapıdan çıkıp giden adam... taksir mi?', { e: 'grief' }]], epi: 'Aileler gece müdürünün cezasının ağırlaştırılması için dilekçe verdi.', short: 'Ters karar' }
   ],
+  B: S => [
+    { key: 'ferhan', law: 'Alarmın kapatılmasını onaylayan otel sahibi', opts: [
+      { id: 'olasi', label: 'Olası kast', sub: 'Ölümü gördü ve kabullendi', decree: 'Sanık Ferhan Kural\'ın olası kastla öldürme suçundan CK 82 ve 21/2 uyarınca her ölen için ayrı ayrı MÜEBBET HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+      { id: 'taksir', label: 'Bilinçli taksir', sub: 'Ölümü istemedi', decree: 'Sanık Ferhan Kural\'ın CK 85/2 ve 22/3 uyarınca 15 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] },
+    { key: 'emir', law: 'Yangını görüp kimseyi uyarmadan ayrılan gece müdürü', opts: [
+      { id: 'olasi', label: 'Olası kast', sub: 'Ölümü gördü ve kabullendi', decree: 'Sanık Emir Kural\'ın olası kastla öldürme suçundan CK 82 ve 21/2 uyarınca her ölen için ayrı ayrı MÜEBBET HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+      { id: 'taksir', label: 'Bilinçli taksir', sub: 'Ölümü istemedi', decree: 'Sanık Emir Kural\'ın CK 85/2 ve 22/3 uyarınca 15 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] }
+  ],
+  combo: x => x.ferhan === 'olasi' && x.emir === 'olasi' ? 'olasi' : x.emir === 'olasi' ? 'karma' : x.ferhan === 'olasi' ? 'ters' : 'taksir',
   th: 'Karlıtepe oteli davası', ts: '46 kişinin öldüğü kayak oteli yangınında otel sahibi ve gece müdürü hâkim karşısında.'
 });
 
@@ -181,7 +211,7 @@ hMk({
     ['serdarh', 'Düdüğümü geri istiyorum. Başka bir şey değil.', { e: 'sad' }]
   ],
   V: [
-    { id: 'ber', label: 'Beraat + çete hakkında suç duyurusu', sub: S => S.flags.bahisIp ? 'Kimlik çalınmış; bahis sanık sahadayken oynanmış' : 'Kimlik hırsızlığını gösteren delil henüz incelenmedi', dis: S => !S.flags.bahisIp, decree: 'Sanık Serdar Akın\'ın BERAATİNE, kimliği kullanan kişiler hakkında SUÇ DUYURUSUNDA BULUNULMASINA,', ok: hF('bahisIp'), why: '', vic: 10, kam: false,
+    { id: 'ber', label: 'Beraat + çete hakkında suç duyurusu', sub: S => S.flags.bahisIp ? 'Kimlik çalınmış; bahis sanık sahadayken oynanmış' : 'Kimlik hırsızlığını gösteren delil henüz incelenmedi', decree: 'Sanık Serdar Akın\'ın BERAATİNE, kimliği kullanan kişiler hakkında SUÇ DUYURUSUNDA BULUNULMASINA,', ok: hF('bahisIp'), why: '', vic: 10, kam: false,
       head: 'Sahada düdük çalarken bahis oynamak mümkün değil', psub: 'Hakem Serdar Akın beraat etti', body: 'Mahkeme, sanığın kendi maçına oynanan bahis anında sahada olduğunu tespit etti.\nKimliği kullanan çete hakkında suç duyurusunda bulunuldu.', react: [['serdarh', 'Teşekkürler Başkanım.', { e: 'happy' }], ['ic', 'Arka sıradaki genç hakem düdüğünü öpüyor.']], epi: 'Çetenin dokuz hakemin kimliğini kullandığı ortaya çıktı. Serdar bir sonraki sezon yeniden sahaya çıktı.', short: 'Beraat' },
     { id: 'mahk', label: 'Mahkûmiyet', sub: 'Hesap sanığın adına', decree: 'Sanık Serdar Akın\'ın 7258 s. Kanun uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,', ok: () => false, why: 'Bahislerin sanık tarafından oynandığı ispatlanmadı; kimlik kaybı ihbarı vardı.', vic: -8, kam: true,
       head: 'Bahisçi hakeme hapis', psub: 'Serdar Akın 2 yıl aldı', body: 'Mahkeme bahis hesabının sanığa ait olduğuna kanaat getirdi.', react: [['serdarh', 'Ben sahadaydım...', { e: 'sad' }]], epi: 'Karar istinafta bozuldu. Serdar bir yıl boyunca hiçbir maça çıkamadı.', short: 'Mahkûmiyet' },
@@ -307,7 +337,7 @@ hMk({
     { id: 'ber', label: 'Beraat + idareye bildirim', sub: 'Ayıp ama suç değil; tahliye için yolu göster', decree: 'Sanık Hâkim Celal Uysal\'ın eyleminin suç olarak tanımlanmadığından BERAATİNE; konutun tahliyesi ve tazminat için kararın Adalet Komisyonuna BİLDİRİLMESİNE,', ok: hF('lojKanun'), why: 'Lojmanda oturmanın “görev” işlemi olup olmadığı incelenmeden beraat verildi.', vic: 8, kam: false,
       head: 'Lojman Hâkimi beraat etti, ama...', psub: 'Mahkeme “suç değil” dedi, tahliye için idareye yazdı', body: 'Mahkeme, lojmanda oturmanın görev işlemi olmadığını, yaptırımının idari tahliye ve tazminat olduğunu belirtti.\nHâkim Ece Arın ertesi hafta lojmana taşındı.', react: [['celal', 'Hukuk bu işte, kardeşim.', { e: 'smug' }], ['ic', 'Ece Arın sana bakıp başını sallıyor. Ceza istememişti zaten.']], epi: 'Celal Uysal lojmanı bir ay içinde boşalttı; yedi yıllık tazminatı ödedi. Ece Arın D-7\'ye taşındı.', short: 'Beraat + bildirim' },
     { id: 'mahk', label: 'Görevi kötüye kullanmadan mahkûmiyet', sub: 'Meslektaşa ayrıcalık yok', decree: 'Sanık Hâkim Celal Uysal\'ın CK 257 uyarınca 1 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,', ok: () => false, why: 'Lojmanda oturmak görev işlemi değildir; eylem CK 257\'nin unsurlarını taşımıyordu.', vic: 2, kam: true,
-      head: 'Lojman Hâkimine hapis', psub: 'Mahkeme meslektaşını cezalandırdı', body: 'Mahkeme yedi yıllık işgali görevi kötüye kullanma saydı.\nHukukçular kararın bozulacağını söylüyor.', react: [['celal', 'Bunu Yargıtay\'da konuşuruz.', { e: 'angry' }]], epi: 'Yargıtay kararı “eylem suç değil” diye bozdu. Lojman bu arada hâlâ boşalmamıştı.', short: 'Mahkûmiyet (bozulur)' },
+      head: 'Lojman Hâkimine hapis', psub: 'Mahkeme meslektaşını cezalandırdı', body: 'Mahkeme yedi yıllık işgali görevi kötüye kullanma saydı.\nHukukçular kararın bozulacağını söylüyor.', react: [['celal', 'Bunu Yargıtay\'da konuşuruz.', { e: 'angry' }]], epi: 'Yargıtay kararı “eylem suç değil” diye bozdu. Lojman bu arada hâlâ boşalmamıştı.', short: 'Mahkûmiyet' },
     { id: 'ber2', label: 'Sadece beraat', sub: 'Gerisi beni ilgilendirmez', decree: 'Sanık Hâkim Celal Uysal\'ın BERAATİNE,', ok: hF('lojKanun'), why: 'Beraat doğruydu ama tahliye yolu açılmadı.', vic: -2, kam: false,
       head: 'Lojman Hâkimi beraat etti', psub: 'Lojman hâlâ dolu', body: 'Mahkeme eylemi suç saymadı.', react: [['ic', 'Ece Arın çantasını alıp çıkıyor.']], epi: 'Celal Uysal lojmanda iki yıl daha oturdu.', short: 'Beraat' }
   ],
@@ -349,7 +379,19 @@ hMk({
       head: 'Kraliyet broşu sahibine döndü', psub: 'Bakıcıya ve kuyumcuya hapis', body: 'Mahkeme, defterdeki “Taçlılar ayrı” notunu kuyumcunun bildiğinin kanıtı saydı.\nBroş, duruşma salonunda Mihrişah Hanım\'a teslim edildi.', react: [['mihrisah', 'Fehime, gel. Çayımızı içelim.', { e: 'happy' }], ['ic', 'Fehime ağlayarak başını eğiyor.']], epi: 'Mihrişah Hanım broşu müzeye bağışladı. Fehime\'nin cezası, Mihrişah Hanım\'ın dilekçesiyle ertelendi.', short: 'İkisine ceza' },
     { id: 'tek', label: 'Yalnız bakıcıya ceza', sub: 'Kuyumcu bilemezdi', decree: 'Sanık Fehime Er\'in CK 142 uyarınca CEZALANDIRILMASINA, sanık Yaşar Kılınç\'ın BERAATİNE,', ok: S => S.flags.mucItiraf && !S.flags.mucTac, why: 'Defter ve taç işareti kuyumcunun bildiğini gösteriyordu.', vic: -4,
       head: 'Mücevher davasında kuyumcuya beraat', psub: 'Ceza yalnızca bakıcıya', body: 'Mahkeme kuyumcunun parçaların kökenini bilemeyeceğine kanaat getirdi.', react: [['yasark', 'Esnaflık bu.', { e: 'smug' }]], epi: 'Karar kuyumcu yönünden bozuldu.', short: 'Yalnız bakıcı' }
+,
+    { id: 'fber', label: 'Bakıcıya beraat', sub: '', decree: '', ok: () => false, why: 'Bakıcı suçunu açıkça itiraf etmişti; mağdurun affı hırsızlığı ortadan kaldırmaz.', vic: -2,
+      head: 'Kraliyet kasası davasında şaşırtan karar', psub: 'İtiraf eden bakıcıya beraat', body: 'Mahkeme, suçunu itiraf eden bakıcıyı beraat ettirdi.', react: [['fehime', 'Ama ben aldım...', { e: 'sad' }]], epi: 'Fehime, Mihrişah Hanım\'ın yanında çalışmaya devam etti.', short: 'Bakıcıya beraat' }
   ],
+  B: S => [
+    { key: 'fehime', law: 'Nitelikli hırsızlık (CK 142)', opts: [
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Nitelikli hırsızlık, itiraf', decree: 'Sanık Fehime Er\'in CK 142 uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+      { id: 'ber', label: 'Beraat', sub: 'Mağdur ona kızgın değil', decree: 'Sanık Fehime Er\'in BERAATİNE,' }] },
+    { key: 'yasark', law: 'Suç eşyasının satın alınması (CK 165)', opts: [
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Taç işaretini bile bile eritti', decree: 'Sanık Yaşar Kılınç\'ın CK 165 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+      { id: 'ber', label: 'Beraat', sub: 'Kökenini bilemezdi', decree: 'Sanık Yaşar Kılınç\'ın BERAATİNE,' }] }
+  ],
+  combo: x => x.fehime === 'ber' ? 'fber' : x.yasark === 'mahk' ? 'iki' : 'tek',
   th: 'Kraliyet kasası davası', ts: 'Son kralın torununun kasasını boşaltan bakıcı ve mücevherleri eriten kuyumcu yargılanıyor.'
 });
 
@@ -392,7 +434,19 @@ hMk({
       head: '“Zehirli midye” davasında karar', psub: 'Seyyar satıcıya hapis', body: 'Mahkeme midyeciyi ailenin ölümünden sorumlu tuttu.', react: [['ic', 'Cengiz\'in annesi salonda yere çöküyor.']], epi: 'Karar bozuldu. Aynı ilaçlama firması, karar beklenirken bir çocuğun daha ölümüne yol açtı.', short: 'Yanlış fail' },
     { id: 'ikisi', label: 'İkisine de ceza', sub: 'Hangisi olduysa', decree: 'Sanıklar Cengiz Tan ve Oktay Şen\'in CK 85/2 uyarınca CEZALANDIRILMALARINA,', ok: () => false, why: 'Gıdada zehir yoktu; midyecinin eylemiyle ölüm arasında illiyet yoktu.', vic: -8,
       head: 'Oda 201 davasında iki ceza', psub: 'Midyeci de cezalandırıldı', body: 'Mahkeme her iki sanığı da sorumlu tuttu.', react: [['cengiz', 'Ben ne yaptım?', { e: 'sad' }]], epi: 'Karar midyeci yönünden bozuldu.', short: 'İkisine ceza' }
+,
+    { id: 'hic', label: 'İkisine de beraat', sub: '', decree: '', ok: () => false, why: 'Adli Tıp ve ilaçlama kaydı ölümün yasak ilaçlamadan olduğunu gösteriyordu.', vic: -8, kam: false,
+      head: 'Oda 201 davasında iki beraat', psub: 'Dört ölümün sorumlusu bulunamadı', body: 'Mahkeme iki sanığı da beraat ettirdi.', react: [['baran', 'Abimi kim öldürdü o zaman?', { e: 'grief' }]], epi: 'Aynı ilaçlama firması bir yıl sonra başka bir otelde çalıştı.', short: 'İkisine beraat' }
   ],
+  B: S => [
+    { key: 'cengiz', evf: S => S.flags.fosAtk ? 10 : S.ev, law: 'Aile midye yedikten sonra öldü', opts: [
+      { id: 'ber', label: 'Beraat ve tahliye', sub: 'Gıdada zehir yok', decree: 'Sanık Cengiz Tan\'ın BERAATİNE ve DERHAL TAHLİYESİNE,' },
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Taksirle öldürme', decree: 'Sanık Cengiz Tan\'ın CK 85/2 uyarınca 10 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] },
+    { key: 'oktay', law: 'Bitişik odaya yasak tabletle ilaçlama', opts: [
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Yasak tablet, bantsız kapı', decree: 'Sanık Oktay Şen\'in CK 85/2 uyarınca 10 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, otel yetkilileri hakkında SUÇ DUYURUSUNDA BULUNULMASINA,' },
+      { id: 'ber', label: 'Beraat', sub: 'Otelin isteğini yaptı', decree: 'Sanık Oktay Şen\'in BERAATİNE,' }] }
+  ],
+  combo: x => x.cengiz === 'ber' ? (x.oktay === 'mahk' ? 'dogru' : 'hic') : (x.oktay === 'mahk' ? 'ikisi' : 'ters'),
   th: 'Oda 201 davası', ts: 'Otel odasında ölen ailenin davasında midyeci mi, ilaçlamacı mı?'
 });
 
@@ -469,6 +523,9 @@ hMk({
       head: 'Sahte avukata hapis, çeteye soruşturma', psub: 'Gece ikide 61 diploma işlenmiş', body: 'Mahkeme sahte avukatı cezalandırırken, diplomayı sisteme işleyen çeteyi savcılığa bildirdi.\n61 sahte diplomanın sahipleri tek tek tespit ediliyor.', react: [['ceren', 'Teşekkür ederim. Sınava çalışacağım.', { e: 'sad' }]], epi: 'Çete çökertildi; aralarında sahte bir doktor ve iki sahte mühendis çıktı. Ceren cezaevinde açık öğretim hukuk okumaya başladı.', short: 'İndirimli ceza' },
     { id: 'agir', label: 'Üst sınırdan ceza', sub: 'Adliyeye sahte anahtarla girdi', decree: 'Sanık Ceren Tok\'un resmî belgede sahtecilik ve nitelikli dolandırıcılıktan ÜST SINIRDAN CEZALANDIRILMASINA,', ok: S => S.flags.cerItiraf && !S.flags.cerCete, why: 'İtiraf ve çetenin ifşası indirim gerektiriyordu.', vic: 0, kam: true,
       head: 'Sahte avukata üst sınırdan ceza', psub: 'Çete konusu karara girmedi', body: 'Mahkeme sanığı üst sınırdan cezalandırdı.', react: [['ic', 'Ceren cübbesini katlayıp masaya bırakıyor.']], epi: 'Karar indirim yönünden bozuldu.', short: 'Üst sınır' }
+,
+    { id: 'ber', label: 'Beraat', sub: 'Davaları iyi savundu', decree: 'Sanık Ceren Tok\'un BERAATİNE,', ok: () => false, why: 'Sanık sahte diplomayı para karşılığı aldığını itiraf etmişti; iyi savunma yapması suçu ortadan kaldırmaz.', vic: -6, kam: false,
+      head: 'Sahte avukata beraat', psub: 'Barolar tepkili', body: 'Mahkeme, üç yıl sahte diplomayla avukatlık yapan sanığı beraat ettirdi.', react: [['ceren', '...Teşekkür ederim.', { e: 'scared' }]], epi: 'Ceren Tok bir süre sonra başka bir şehirde “hukuk danışmanı” olarak çalışmaya başladı.', short: 'Beraat' }
   ],
   th: 'Sahte avukat davası', ts: 'Üç yıl cübbe giyip 47 davaya giren “avukat”ın hiç hukuk okumadığı ortaya çıktı.'
 });
@@ -507,9 +564,9 @@ hMk({
     { id: 'erteleme', label: 'Kovuşturmanın ertelenmesi + denetimli tedavi', sub: S => S.flags.sacIlk ? 'İlk kez, kanunun yolu' : 'İlk kez olup olmadığı henüz bilinmiyor', decree: 'Sanık Bora Kayra hakkında CK 191/2 uyarınca KOVUŞTURMANIN ERTELENMESİNE, denetimli serbestlik ve TEDAVİ tedbiri uygulanmasına,', ok: hF('sacIlk'), why: 'Sanığın ilk kez yakalanıp yakalanmadığı araştırılmadı.', vic: 8, kam: false,
       head: 'Ünlü sunucuya hapis yok, tedavi var', psub: 'Mahkeme kanunun öngördüğü yolu uyguladı', body: 'Mahkeme, ilk kez yakalanan kullanıcıya kanunun öngördüğü tedavi ve denetim yolunu uyguladı.\nBora Kayra adliye çıkışında kameralara konuşmadı.', react: [['borak', 'Teşekkür ederim.', { e: 'calm' }]], epi: 'Bora tedaviyi tamamladı; dava düştü. Programında bağımlılık üzerine bir dizi hazırladı; en çok izlenen bölümü o oldu.', short: 'Kovuşturma ertelendi' },
     { id: 'mahk', label: 'Hapis cezası', sub: 'Ünlüye ayrıcalık yok', decree: 'Sanık Bora Kayra\'nın CK 191 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,', ok: () => false, why: 'İlk kez yakalanan kullanıcı için kovuşturmanın ertelenmesi zorunluydu.', vic: -6, kam: true,
-      head: 'Ünlü sunucuya hapis', psub: 'Bora Kayra 2 yıl aldı', body: 'Mahkeme sanığı hapis cezasına çarptırdı.\nHukukçular: “Kanunda tedavi yolu zorunlu.”', react: [['borak', 'Peki.', { e: 'sad' }]], epi: 'Karar bozuldu. Bora o arada programını kaybetmişti.', short: 'Hapis (bozulur)' },
+      head: 'Ünlü sunucuya hapis', psub: 'Bora Kayra 2 yıl aldı', body: 'Mahkeme sanığı hapis cezasına çarptırdı.\nHukukçular: “Kanunda tedavi yolu zorunlu.”', react: [['borak', 'Peki.', { e: 'sad' }]], epi: 'Karar bozuldu. Bora o arada programını kaybetmişti.', short: 'Hapis' },
     { id: 'ber', label: 'Beraat', sub: 'Evde madde yok', decree: 'Sanık Bora Kayra\'nın BERAATİNE,', ok: () => false, why: 'Sanık kullanımı kabul etmişti; kanunun öngördüğü yol beraat değil, kovuşturmanın ertelenmesiydi.', vic: -2,
-      head: 'Ünlü sunucuya beraat', psub: '“Kullandım” demişti', body: 'Mahkeme bulundurma suçunun unsurlarının oluşmadığına karar verdi.', react: [['ic', 'Gazeteciler aynı anda telefonlarına eğiliyor.']], epi: 'Karar bozuldu; kovuşturmanın ertelenmesine hükmedildi.', short: 'Beraat (bozulur)' }
+      head: 'Ünlü sunucuya beraat', psub: '“Kullandım” demişti', body: 'Mahkeme bulundurma suçunun unsurlarının oluşmadığına karar verdi.', react: [['ic', 'Gazeteciler aynı anda telefonlarına eğiliyor.']], epi: 'Karar bozuldu; kovuşturmanın ertelenmesine hükmedildi.', short: 'Beraat' }
   ],
   th: 'Ünlü sunucu davası', ts: 'Şafak operasyonunda gözaltına alınan sabah programı sunucusu hâkim karşısında.'
 });

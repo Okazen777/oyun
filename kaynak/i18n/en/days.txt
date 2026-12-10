@@ -362,3 +362,17 @@ Stand
 `<span class="cl-b ${h.legal ? 'ok' : 'no'}">${h.legal ? 'Upheld' : 'Overturned'}</span>`
 @@S188c37c
 `<div class="cl-r ${st}"><div class="cl-d"><b>${dt.d.getDate()}</b><span>${dt.day.slice(0, 3)}</span></div><div class="cl-n"></div><div class="cl-c">${badge}${body}${dots}${isPay(day) ? `<div class="cl-pay">${ICON.coin}Payday</div>` : ''}</div></div>`
+@@S4182f33
+'The right call.'
+@@S47e6961
+'This judgment did not fit the law.'
+@@S1611094
+' Upstairs is pleased.'
+@@S02c14d4
+' Upstairs is not pleased.'
+@@S23e7093
+`<div class="sr-st ${ok ? 'ok' : 'k'}"><small>The verdict is final</small>${ok ? 'LAWFUL' : 'LEGAL NOTE'}</div><p>${why}</p><div class="sr-fx"><span class="st">${ICON.star}Record ${sc > 0 ? '+1' : sc < 0 ? '−1' : '±0'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Go home' : i + 1 < n ? 'Next file' : 'To the courtroom'}</button>`
+@@S901bb77
+'LAWFUL'
+@@S89bf605
+'LEGAL NOTE'

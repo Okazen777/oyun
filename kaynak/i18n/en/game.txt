@@ -208,3 +208,13 @@
 `You sat on the bench for ${G.day} days. ${n} big cases, ${s} quick files; ${ok} of your verdicts upheld. On the last day you folded your robe into a drawer. ${tail}`
 @@S4062948
 'An error occurred: '
+@@Sa9f1d1f
+'You gave your verdict. '
+@@S20c4d18
+' appealed; you will read the appeal court’s answer in the paper in a few days.'
+@@Sfe03fce
+'This judgment did not fully fit the law.'
+@@S5634ca9
+' The inspector made a note of the file.'
+@@S535e501
+'There was not enough reasoning for a sentence near the upper limit.'

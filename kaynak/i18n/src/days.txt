@@ -50,20 +50,20 @@
 '<button class="sr-later">Yarına ertele</button>'
 @@Sa5b2c5a
 '.sr-o button'
-@@Sdf4af23
-'İstinaf kararı bir haftada onadı. Yukarısı memnun.'
-@@Sd3ba5ef
-' Vicdanın o kadar değil.'
-@@S6804352
-'İstinaf kararı bozdu: “eksik inceleme.” Kimse asıl gerekçeyi yazmadı. Ama sen doğruyu yaptın.'
-@@S3d53988
-'Taraflar itiraz etmedi; karar kesinleşti. Doğru muydu? Bunu belki hiç öğrenmeyeceksin.'
-@@S7ec7dda
-'İtiraz yok'
-@@Seebfa6e
-'İstinaf incelemesi'
-@@S34ecb9e
-'KESİNLEŞTİ'
+@@S4182f33
+'Doğru karar.'
+@@S47e6961
+'Bu hüküm kanunla örtüşmüyordu.'
+@@S1611094
+' Yukarısı memnun.'
+@@S02c14d4
+' Yukarısı memnun değil.'
+@@S23e7093
+`<div class="sr-st ${ok ? 'ok' : 'k'}"><small>Karar kesinleşti</small>${ok ? 'HUKUKA UYGUN' : 'HUKUKİ NOT'}</div><p>${why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${sc > 0 ? '+1' : sc < 0 ? '−1' : '±0'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`
+@@S901bb77
+'HUKUKA UYGUN'
+@@S89bf605
+'HUKUKİ NOT'
 @@S6eb0c98
 'Eve dön'
 @@S3b56114
@@ -342,8 +342,6 @@ Kısa kısa
 SON DAKİKA
 @@Faaa3e1d
 Yarına ertele
-@@F7d3e7b0
-btn sm
 @@F4a449aa
 Kumarhane
 @@Fc4cd0ff

@@ -77,7 +77,7 @@ const C_ARMUTLU = {
       : v === 'cekil' ? [['ic', 'Salonda bir uğultu. Murat Tekin gülümsüyor; savcı kalemini masaya bırakıyor.']]
         : [['halit', 'Ben söylemiştim. Vizyon kazandı.', { e: 'smug' }], ['ic', 'Arka sıradaki yaşlı bir adam, elindeki eski otogar fotoğrafını katlayıp cebine koyuyor.']];
     const epi = { mahk: 'Karar onandı. Rezidansın önündeki küçük boşluk meydan oldu; adı “Eski Otogar Meydanı”. Kemal Aydemir göreve iade edildi.', gkk: 'İstinaf rüşvetten beraati bozdu; dosya yeniden görüldü. Rezidansın ışıkları geceleri hâlâ yanıyor.', hagb: 'Karar bozuldu, dosya geri döndü. Halit Öztürk o arada bir rezidans daha açtı.', ber: 'Halit Öztürk bir sonraki seçimde yeni partisinden yeniden aday oldu. Armutlu\'nun meydanı hâlâ yok.', cekil: 'Dosya başka bir hâkime gitti ve iki yıl sürdü. Adliyede adın “çekilen hâkim” diye anıldı.' }[v];
-    return { label: { mahk: 'Mahkûmiyet, rüşvet', gkk: 'Görevi kötüye kullanma', hagb: 'HAGB (bozulur)', ber: 'Beraat', cekil: 'Çekilme' }[v], legal, legalWhy: why, reasons, paper: P, react, epi, flag: { armutluV: v } };
+    return { label: { mahk: 'Mahkûmiyet, rüşvet', gkk: 'Görevi kötüye kullanma', hagb: 'HAGB', ber: 'Beraat', cekil: 'Çekilme' }[v], legal, legalWhy: why, reasons, paper: P, react, epi, flag: { armutluV: v } };
   }
 };
 CASES.push(C_ARMUTLU); ALLC[C_ARMUTLU.id] = C_ARMUTLU;

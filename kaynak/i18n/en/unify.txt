@@ -1,0 +1,26 @@
+@@Saad9853
+`Sentence: ${ayStr(o.range[0])} – ${ayStr(o.range[1])}`
+@@Sf7d0f85
+'Defendant Sevgi Tan IS SENTENCED to AGGRAVATED LIFE IMPRISONMENT under PC 82,'
+@@Sfa501cc
+`Defendant Sevgi Tan IS SENTENCED, with the unjust provocation reduction, to ${o.y} YEARS IN PRISON,`
+@@Sd80c102
+'Defendant Sevgi Tan IS ACQUITTED, having acted within the limits of self-defence,'
+@@S99ecbfc
+'41 fake invoices, signed by Sinan Eroğlu'
+@@S957c21e
+'Using fake invoices'
+@@Scb2100e
+'Defendant Sinan Eroğlu IS SENTENCED under Tax Procedure Law 359/b to 3 YEARS IN PRISON,'
+@@S886a80c
+'Defendant Sinan Eroğlu IS ACQUITTED,'
+@@Se8ca7e7
+'Accountant: warning emails and logs'
+@@S87b0e7e
+'Accessory'
+@@S2016f36
+'Defendant Melih Sarıkaya IS SENTENCED under Tax Procedure Law 359/b and PC 39 to 2 YEARS IN PRISON,'
+@@Sb0f20df
+'He warned and did not sign'
+@@S7bb3bb2
+'Defendant Melih Sarıkaya IS ACQUITTED,'

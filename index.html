@@ -2043,7 +2043,7 @@ async function verdictScreen(c) {
   const blocks = c.blocks ? c.blocks(S) : [{ key: c.def, evKey: 'a', opts: c.verdicts(S), warn: c.warn }];
   const sel = {}, multi = blocks.length > 1;
   const notes = S.notes.length ? `<ul>${S.notes.map(n => `<li>${ICON.notes}<span>${n}</span></li>`).join('')}</ul>` : '<p class="evt">Not almadın.</p>';
-  const d = overlay(`<div class="vd" role="dialog" aria-label="Hüküm"><h2 class="vd-h">Hüküm zamanı</h2><div class="vd-s">${c.title} · Esas no. ${c.no}</div>${blocks.map((b, bi) => { const ev = b.evKey === 'b' ? S.ev2 : S.ev, w = b.warn ? b.warn(S) : ''; return `<div class="vb"><div class="vb-h"><div class="vb-av">${portrait(CH[b.key].p, { expr: CH[b.key].expr, still: 1 })}</div><div><div class="vb-n">${CH[b.key].name}</div><div class="vb-r">${CH[b.key].role}</div></div></div>${scaleSVG('sc' + bi)}<div class="evb"><i style="width:0%"></i><b></b></div><div class="evt">${evText(ev)}</div>${w ? `<div class="evw">${w}</div>` : ''}<div class="vo">${b.opts.map(o => `<button data-b="${bi}" data-o="${o.id}" class="${o.dis ? 'dis' : ''}"><b>${o.label}</b><span>${o.sub || ''}</span></button>`).join('')}</div></div>`; }).join('')}<div class="vs"><h4>Baskılar</h4>${pressureList()}</div><div class="vs"><h4>Notların</h4>${notes}</div>${multi ? '<button class="btn go" disabled style="opacity:.45">Hükmü yaz</button>' : ''}</div>`, 'ov-v');
+  const d = overlay(`<div class="vd" role="dialog" aria-label="Hüküm"><h2 class="vd-h">${c.interim ? 'Ara karar' : 'Hüküm zamanı'}</h2><div class="vd-s">${c.title} · Esas no. ${c.no}</div>${c.interim ? '<p class="cb-i">Bu bir ara karar. Dava sürüyor; hükmü sonraki celsede vereceksin.</p>' : ''}${blocks.map((b, bi) => { const ev = b.evKey === 'b' ? S.ev2 : S.ev, w = b.warn ? b.warn(S) : ''; return `<div class="vb"><div class="vb-h"><div class="vb-av">${portrait(CH[b.key].p, { expr: CH[b.key].expr, still: 1 })}</div><div><div class="vb-n">${CH[b.key].name}</div><div class="vb-r">${CH[b.key].role}</div></div></div>${scaleSVG('sc' + bi)}<div class="evb"><i style="width:0%"></i><b></b></div><div class="evt">${evText(ev)}</div>${w ? `<div class="evw">${w}</div>` : ''}<div class="vo">${b.opts.map(o => `<button data-b="${bi}" data-o="${o.id}" class="${o.dis ? 'dis' : ''}"><b>${o.label}</b><span>${o.sub || ''}</span></button>`).join('')}</div></div>`; }).join('')}<div class="vs"><h4>Baskılar</h4>${pressureList()}</div><div class="vs"><h4>Notların</h4>${notes}</div>${c.celse2 && !S.second ? `<button class="btn ghost dly">${ICON.hour} Ara karar: Duruşmayı ertele<small>${c.celse2.why}</small></button>` : ''}${multi ? '<button class="btn go" disabled style="opacity:.45">Hükmü yaz</button>' : ''}</div>`, 'ov-v');
   setTimeout(() => blocks.forEach((b, bi) => { const ev = b.evKey === 'b' ? S.ev2 : S.ev; tiltScale('sc' + bi, ev); const bar = d.querySelectorAll('.evb i')[bi]; if (bar) bar.style.width = ev + '%'; }), AUTO ? 0 : 120);
   const go = d.querySelector('.go');
   const out = await new Promise(res => {
@@ -2065,7 +2065,9 @@ async function verdictScreen(c) {
         else if (Object.keys(sel).length === blocks.length) { go.disabled = false; go.style.opacity = ''; }
       }
       if (e.target.closest('.go') && Object.keys(sel).length === blocks.length) tryDecree();
+      if (e.target.closest('.dly')) res('ERTELE');
     });
+    if (AUTO && c.celse2 && !S.second && Math.random() < .35) { res('ERTELE'); return; }
     if (AUTO) { blocks.forEach(b => { const en = b.opts.filter(o => !o.dis); sel[b.key] = en[Math.floor(Math.random() * en.length)].id; }); tryDecree(); }
   });
   Sfx.drone(false);
@@ -2076,7 +2078,7 @@ async function verdictScreen(c) {
 /* ---------- the next morning ---------- */
 async function results(res) {
   const allRows = res.reasons.filter(r => r.k !== 'vicdan' && r.d), rows = allRows.slice().sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 3), rest = allRows.filter(r => !rows.includes(r));
-  const d = overlay(`<div class="res" role="dialog" aria-label="Sonuçlar"><h3>Sonuçlar</h3>${res.ist ? `<div class="ist ${res.ist.cls}">${res.ist.cls === 'no' ? ICON.x : res.ist.cls === 'ok' ? ICON.check : ICON.alert}<span>${res.ist.text}</span></div>` : `<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'İstinaf mahkemesi kararı onadı.') : 'İstinaf mahkemesi kararı bozdu. ' + (res.legalWhy || '')}</span></div>`}${rows.map((r, i) => `<div class="rr" style="animation-delay:${150 + i * 170}ms">${miniMeter(r.k)}<span>${r.t}</span><span class="d ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '+' : ''}${r.d}</span></div>`).join('')}${res.sicil ? `<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Onanan karar sicil dosyana işlendi.' : 'Bozulan karar sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>` : ''}${res.vicLine ? `<p class="vic">${res.vicLine}</p>` : ''}<button class="btn">Devam</button></div>`);
+  const d = overlay(`<div class="res" role="dialog" aria-label="Sonuçlar"><h3>Sonuçlar</h3>${res.ist ? `<div class="ist ${res.ist.cls}">${res.ist.cls === 'no' ? ICON.x : res.ist.cls === 'ok' ? ICON.check : ICON.alert}<span>${res.ist.text}</span></div>` : `<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'Karar kesinleşti. Hukuka uygun bir hüküm verdin.') : 'Karar kesinleşti. Hukuki not: ' + (res.legalWhy || '')}</span></div>`}${rows.map((r, i) => `<div class="rr" style="animation-delay:${150 + i * 170}ms">${miniMeter(r.k)}<span>${r.t}</span><span class="d ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '+' : ''}${r.d}</span></div>`).join('')}${res.sicil ? `<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Karar sicil dosyana olumlu işlendi.' : 'Müfettiş notu sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>` : ''}${res.vicLine ? `<p class="vic">${res.vicLine}</p>` : ''}<button class="btn">Devam</button></div>`);
   for (const r of rows) { await sleep(250); await applyFx({ [r.k]: r.d }); }
   if (rest.length) { const fx = {}; rest.forEach(r => fx[r.k] = (fx[r.k] || 0) + r.d); await applyFx(fx); }
   if (res.sicil) G.sicil = (G.sicil || 0) + res.sicil;
@@ -3984,8 +3986,9 @@ function countsJudge(S, cb, sel) {
     out.defs[b.key] = { total: t, ok: okN, bad: badN, str: sentStr(t) }; if (t.y + t.m / 12 >= 1000 && G) G.flags.bin = 1;
   }
   out.legal = out.bad === 0; out.partial = out.bad > 0 && out.ok > 0;
-  out.sicil = out.legal ? 2 : out.bad * 3 <= out.all ? 0 : -2;
-  out.ist = out.legal ? null : { cls: out.partial ? 'mid' : 'no', text: (out.partial ? `İstinaf kararı kısmen bozdu (${out.bad}/${out.all} suç): ` : 'İstinaf kararı bozdu: ') + out.why.slice(0, 3).join('; ') + (out.why.length > 3 ? '…' : '') + '.' };
+  out.sicil = out.legal ? 2 : out.bad * 3 <= out.all ? 0 : -1;
+  out.ist = { counts: 1, partial: out.partial, cls: out.legal ? 'ok' : 'mid', text: out.legal ? 'Karar kesinleşti. Her suç için hukuka uygun hüküm verdin.' : `Karar kesinleşti. Hukuki not (${out.bad}/${out.all} suç): ` + out.why.slice(0, 3).join('; ') + (out.why.length > 3 ? '…' : '') + '.' };
+  out.legalWhy = out.why.slice(0, 3).join('; ');
   return out;
 }
 
@@ -3996,7 +3999,7 @@ async function countsVerdict(c) {
   cb.forEach(b => { sel[b.key] = {}; });
   const canDelay = c.celse2 && !S.second;
   const notes = S.notes.length ? `<ul>${S.notes.map(n => `<li>${ICON.notes}<span>${n}</span></li>`).join('')}</ul>` : '<p class="evt">Not almadın.</p>';
-  const body = cb.map((b, bi) => `<div class="vb cb" data-b="${bi}"><div class="vb-h"><div class="vb-av">${portrait(CH[b.key].p, { expr: CH[b.key].expr, still: 1, sil: CH[b.key].sil })}</div><div><div class="vb-n">${b.name || CH[b.key].name}</div><div class="vb-r">${b.role || CH[b.key].role || ''}</div></div></div>${b.counts.map((ct, ci) => { const e = evLabel(cntEv(S, ct)); return `<div class="cn"><div class="cn-h"><b>${ci + 1}. ${ct.t}</b>${(ct.n || 1) > 1 ? `<span class="cn-x">× ${ct.n}</span>` : ''}<span class="cn-ev ${e[0]}">${e[1]}</span></div>${ct.law ? `<div class="cn-l">${ct.law}${(ct.n || 1) > 1 ? ` · ${ct.n} ayrı suç, her biri için ayrı ceza` : ''}</div>` : ''}<div class="cn-o">${ct.opts.map(o => `<button data-b="${bi}" data-c="${ct.id}" data-o="${o.id}"><b>${o.l}</b>${optSent(o) ? `<span>${(ct.n || 1) > 1 ? ct.n + ' × ' : ''}${optSent(o)}</span>` : o.s ? `<span>${o.s}</span>` : ''}</button>`).join('')}</div></div>`; }).join('')}<div class="cb-t">Toplam: <b>—</b></div></div>`).join('');
+  const body = cb.map((b, bi) => `<div class="vb cb" data-b="${bi}"><div class="vb-h"><div class="vb-av">${portrait(CH[b.key].p, { expr: CH[b.key].expr, still: 1, sil: CH[b.key].sil })}</div><div><div class="vb-n">${b.name || CH[b.key].name}</div><div class="vb-r">${b.role || CH[b.key].role || ''}</div></div></div>${b.counts.map((ct, ci) => { const e = evLabel(cntEv(S, ct)); return `<div class="cn"><div class="cn-h"><b>${ci + 1}. ${ct.t}</b>${(ct.n || 1) > 1 ? `<span class="cn-x">× ${ct.n}</span>` : ''}<span class="cn-ev ${e[0]}">${e[1]}</span></div>${ct.law ? `<div class="cn-l">${ct.law}${(ct.n || 1) > 1 ? ` · ${ct.n} ayrı suç, her biri için ayrı ceza` : ''}</div>` : ''}<div class="cn-o">${ct.opts.map(o => `<button data-b="${bi}" data-c="${ct.id}" data-o="${o.id}"><b>${o.l}</b>${o.ad ? (o.s ? `<span>${o.s}</span>` : '') : optSent(o) ? `<span>${(ct.n || 1) > 1 ? ct.n + ' × ' : ''}${optSent(o)}</span>` : o.s ? `<span>${o.s}</span>` : ''}</button>`).join('')}</div></div>`; }).join('')}<div class="cb-t">Toplam: <b>—</b></div></div>`).join('');
   const d = overlay(`<div class="vd" role="dialog" aria-label="Hüküm"><h2 class="vd-h">Hüküm zamanı</h2><div class="vd-s">${c.title} · Esas no. ${c.no}</div><p class="cb-i">Her suç ayrı yargılanır, cezalar toplanır. Bir suçta yanlış hüküm, kararın o kısmını bozdurur.</p>${body}<div class="vs"><h4>Baskılar</h4>${pressureList()}</div><div class="vs"><h4>Notların</h4>${notes}</div>${canDelay ? `<button class="btn ghost dly">${ICON.hour} Ara karar: Duruşmayı ertele<small>${c.celse2.why}</small></button>` : ''}<button class="btn go" disabled style="opacity:.45">Hükmü yaz</button></div>`, 'ov-v');
   const go = d.querySelector('.go');
   const total = () => {
@@ -4011,6 +4014,7 @@ async function countsVerdict(c) {
     return all;
   };
   const paras = () => cb.map(b => {
+    if (b.counts.length === 1 && b.counts[0].opts[0].ad) { const o = b.counts[0].opts.find(x => x.id === sel[b.key][b.counts[0].id]); return o.decree; }
     const parts = b.counts.map((ct, ci) => { const o = ct.opts.find(x => x.id === sel[b.key][ct.id]), n = ct.n || 1; return `${ci + 1}- ${ct.t.toLocaleLowerCase('tr')} suçundan ${isConv(o) ? `${n > 1 ? n + ' KEZ ' : ''}${optSent(o).toLocaleUpperCase('tr')} ${o.agm || o.mu ? 'HAPİS CEZASI' : 'HAPİS CEZASI'} İLE CEZALANDIRILMASINA` : o.id === 'ber' || !isConv(o) ? (o.dtext || 'BERAATİNE') : ''}`; });
     const t = addSent({ y: 0, m: 0, agm: 0, mu: 0 }, { y: 0 }, 1); b.counts.forEach(ct => { const o = ct.opts.find(x => x.id === sel[b.key][ct.id]); if (isConv(o)) addSent(t, o, ct.n || 1); });
     return `${b.name ? b.name + ' hakkında' : `Sanık ${CH[b.key].name}'in`}; ${parts.join('; ')}.${isConv({ y: t.y, m: t.m, agm: t.agm, mu: t.mu }) ? ` Toplam: ${sentStr(t, true)}.` : ''}`;
@@ -4039,7 +4043,7 @@ async function readVerdict(c, cb, sel) {
   cb.forEach(b => {
     lines.push({ h: b.name || CH[b.key].name, who: b.key, g: !!b.name });
     const t = { y: 0, m: 0, agm: 0, mu: 0 };
-    b.counts.forEach(ct => { const o = ct.opts.find(x => x.id === sel[b.key][ct.id]), n = ct.n || 1; if (isConv(o)) addSent(t, o, n); lines.push({ t: ct.t, v: isConv(o) ? `${n > 1 ? n + ' kez ' : ''}${optSent(o)}` : (o.rtext || 'Beraat'), conv: isConv(o) }); });
+    b.counts.forEach(ct => { const o = ct.opts.find(x => x.id === sel[b.key][ct.id]), n = ct.n || 1; if (isConv(o)) addSent(t, o, n); lines.push({ t: o.ad ? o.l : ct.t, v: isConv(o) ? (optSent(o) ? `${n > 1 ? n + ' kez ' : ''}${optSent(o)}` : o.l) : (o.rtext || 'Beraat'), conv: isConv(o) }); });
     lines.push({ tot: sentStr(t), conv: isConv(t) || t.y || t.m });
   });
   const d = overlay(`<div class="rv" role="dialog" aria-label="Karar okunuyor"><div class="rv-k">Karar okunuyor</div><div class="rv-l"></div><div class="tapc">Devam etmek için dokun</div></div>`, 'ov-read');
@@ -4057,6 +4061,17 @@ async function readVerdict(c, cb, sel) {
   }
   Sfx.drone(false); Sfx.murmur();
   await waitClick(d); await closeOv(d);
+}
+
+/* one screen for every file with more than one defendant: per-defendant choices are shown on the count-by-count screen */
+function decreeSent(d) {
+  d = String(d || ''); const o = {};
+  if (/AĞIRLAŞTIRILMIŞ MÜEBBET/i.test(d)) o.agm = 1; else if (/MÜEBBET/i.test(d)) o.mu = 1;
+  else { const m = d.match(/(\d+)(?:'\S+)?\s*(?:YIL|yıl)(?:\s*(\d+)(?:'\S+)?\s*(?:AY|ay))?|(\d+)(?:'\S+)?\s*(?:AY|ay)/); if (m) { if (m[1]) { o.y = +m[1]; o.m = +(m[2] || 0); } else o.m = +m[3]; } }
+  return o;
+}
+function blocksAsCounts(c) {
+  return Object.assign(Object.create(c), { cblocks: S => c.blocks(S).map(b => ({ key: b.key, name: b.name, role: b.role, counts: [{ id: 'v', t: 'Hüküm', law: b.law || c.crime, ev: S2 => b.evf ? b.evf(S2) : b.evKey === 'b' ? S2.ev2 : S2.ev, opts: b.opts.map(o => Object.assign({ id: o.id, l: o.label, s: o.sub, decree: o.decree, rtext: o.label, ad: 1, conv: !/^(ber|cekil)/.test(o.id) }, /^(ber|cekil)/.test(o.id) ? {} : decreeSent(o.decree))) }] })) });
 }
 
 /* ---------- a hearing day: the card, the morning paper, the quick files ---------- */
@@ -4123,10 +4138,11 @@ async function seriFile(f, i, n, o) {
   const x = f.opts[+b.dataset.k]; const lt2 = d.querySelector('.sr-later'); if (lt2) lt2.remove();
   d.querySelector('.sr-o').classList.add('done'); $$('.sr-o button', d).forEach(y => { y.classList.toggle('on', y === b); y.disabled = true; });
   const r = d.querySelector('.sr-r');
-  const pol = !!f.political, ok = pol ? !!x.dev : x.ok, kesin = !pol && !o.night && Math.random() < .4;
-  const why = pol ? (ok ? 'İstinaf kararı bir haftada onadı. Yukarısı memnun.' + (x.fx && x.fx.vicdan ? ' Vicdanın o kadar değil.' : '') : 'İstinaf kararı bozdu: “eksik inceleme.” Kimse asıl gerekçeyi yazmadı. Ama sen doğruyu yaptın.') : kesin ? 'Taraflar itiraz etmedi; karar kesinleşti. Doğru muydu? Bunu belki hiç öğrenmeyeceksin.' : x.why;
-  const sc = kesin ? (ok ? 1 : 0) : ok ? 1 : -1;
-  r.innerHTML = `<div class="sr-st ${kesin ? 'k' : ok ? 'ok' : 'no'}"><small>${kesin ? 'İtiraz yok' : 'İstinaf incelemesi'}</small>${kesin ? 'KESİNLEŞTİ' : ok ? 'ONANDI' : 'BOZULDU'}</div><p>${why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${sc > 0 ? '+1' : sc < 0 ? '−1' : '±0'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`;
+  /* quick files: the decision is final; the note says whether it was right. "Upstairs" only reacts, it never overturns. */
+  const pol = !!f.political, ok = !!x.ok, clean = t => String(t || '').replace(/\s*(Kısmen bozuldu|Bozuldu)\.?/g, '').replace(/^\s+/, '').trim();
+  const why = (clean(x.why) || (ok ? 'Doğru karar.' : 'Bu hüküm kanunla örtüşmüyordu.')) + (pol ? (x.dev ? ' Yukarısı memnun.' : ' Yukarısı memnun değil.') : '');
+  const sc = ok ? 1 : -1;
+  r.innerHTML = `<div class="sr-st ${ok ? 'ok' : 'k'}"><small>Karar kesinleşti</small>${ok ? 'HUKUKA UYGUN' : 'HUKUKİ NOT'}</div><p>${why}</p><div class="sr-fx"><span class="st">${ICON.star}Sicil ${sc > 0 ? '+1' : sc < 0 ? '−1' : '±0'}</span>${o.pay ? `<span class="st">${ICON.coin}+${TL(o.pay)}</span>` : ''}<span class="fxd">${fxDots(x.fx)}</span></div><button class="btn sm">${o.night ? 'Eve dön' : i + 1 < n ? 'Sıradaki dosya' : 'Duruşma salonuna geç'}</button>`;
   await sleep(250); Sfx.stamp();
   G.sicil += sc; G.seri[x.ok ? 'ok' : 'bad']++;
   if (x.set) Object.assign(G.flags, x.set);
@@ -6018,7 +6034,7 @@ const C_ARMUTLU = {
       : v === 'cekil' ? [['ic', 'Salonda bir uğultu. Murat Tekin gülümsüyor; savcı kalemini masaya bırakıyor.']]
         : [['halit', 'Ben söylemiştim. Vizyon kazandı.', { e: 'smug' }], ['ic', 'Arka sıradaki yaşlı bir adam, elindeki eski otogar fotoğrafını katlayıp cebine koyuyor.']];
     const epi = { mahk: 'Karar onandı. Rezidansın önündeki küçük boşluk meydan oldu; adı “Eski Otogar Meydanı”. Kemal Aydemir göreve iade edildi.', gkk: 'İstinaf rüşvetten beraati bozdu; dosya yeniden görüldü. Rezidansın ışıkları geceleri hâlâ yanıyor.', hagb: 'Karar bozuldu, dosya geri döndü. Halit Öztürk o arada bir rezidans daha açtı.', ber: 'Halit Öztürk bir sonraki seçimde yeni partisinden yeniden aday oldu. Armutlu\'nun meydanı hâlâ yok.', cekil: 'Dosya başka bir hâkime gitti ve iki yıl sürdü. Adliyede adın “çekilen hâkim” diye anıldı.' }[v];
-    return { label: { mahk: 'Mahkûmiyet, rüşvet', gkk: 'Görevi kötüye kullanma', hagb: 'HAGB (bozulur)', ber: 'Beraat', cekil: 'Çekilme' }[v], legal, legalWhy: why, reasons, paper: P, react, epi, flag: { armutluV: v } };
+    return { label: { mahk: 'Mahkûmiyet, rüşvet', gkk: 'Görevi kötüye kullanma', hagb: 'HAGB', ber: 'Beraat', cekil: 'Çekilme' }[v], legal, legalWhy: why, reasons, paper: P, react, epi, flag: { armutluV: v } };
   }
 };
 CASES.push(C_ARMUTLU); ALLC[C_ARMUTLU.id] = C_ARMUTLU;
@@ -6069,13 +6085,16 @@ function hMk(s) {
     id: s.id, title: s.title, no: s.no, crime: s.crime, def: s.def, lawyer: s.lawyer || 'murat', cmp: s.cmp || null, detained: !!s.detained, stamp: s.detained ? 'TUTUKLU' : undefined, audience: s.aud || .8,
     tone: 'noon', time: s.time || 4, clock: 600, seed: s.seed, info: s.info, summary: s.summary, tags: s.tags, ev: s.ev || 35, truth: s.truth,
     intro: s.intro, actions: s.actions, events: s.events || {}, closing: s.closing,
+    blocks: s.B,
     verdicts: S => s.V.map(v => ({ id: v.id, label: v.label, sub: typeof v.sub === 'function' ? v.sub(S) : v.sub, decree: v.decree, range: v.range, dis: v.dis ? v.dis(S) : undefined })),
     resolve(S, id) {
+      if (id && typeof id === 'object') id = s.combo(id);
       const v = s.V.find(x => x.id === id) || s.V[0], legal = !!v.ok(S), w0 = legal ? (v.okWhy || '') : v.why, why = typeof w0 === 'function' ? w0(S) : w0;
       const reasons = judge(S, { legal, legalWhy: why, vic: v.vic || 0, dev: v.dev, kam: v.kam });
       return { label: v.short || v.label, legal, legalWhy: why, reasons, paper: { kick: s.kick || 'Adliye', head: v.head, sub: v.psub, body: v.body, photo: s.photo || s.def }, react: v.react || [], epi: v.epi, flag: { [s.id + 'V']: id } };
     }
   };
+  if (!c.blocks) delete c.blocks;
   if (!HABER_ON) return;
   CASES.push(c); ALLC[c.id] = c; TEASER[c.id] = { head: s.th, sub: s.ts }; POOL_MORE.push(c.id);
 }
@@ -6124,10 +6143,25 @@ hMk({
     { id: 'yber', label: 'Yusuf\'a beraat, Adem ile Azad\'a yaralamadan ceza', sub: 'Bıçaklı tehditten beraat', decree: 'Sanık Yusuf Çetinkaya\'nın BERAATİNE; sanıklar Adem ve Azad\'ın CK 86/2 uyarınca 4\'er AY HAPİS CEZASI İLE CEZALANDIRILMASINA, tehdit suçundan BERAATLERİNE,', ok: () => false, why: 'Morluğun kimin eylemiyle, hatta masanın itilmesiyle mi oluştuğu belirlenemedi; şüpheden sanık yararlanır. Kavgayı da müşteki başlatmıştı.', vic: 4,
       head: 'Çarşı kavgasında karar', psub: 'Yusuf Çetinkaya beraat etti, dondurmacılara yaralamadan ceza', body: 'Mahkeme bıçaklı tehdit iddiasını kanıtlanmış saymadı.', react: [['yusufc', 'Ama onlar da bir şey yapmadı...', { e: 'sad' }]], epi: 'Adem ile Azad cezayı istinafa taşıdı. Yusuf her duruşmaya geldi.', short: 'Yusuf beraat, kısmi ceza' },
     { id: 'hagb', label: 'Üçüne de HAGB', sub: 'Herkes evine gitsin', decree: 'Sanıklar hakkında kurulan hükümlerin CMK 231 uyarınca AÇIKLANMASININ GERİ BIRAKILMASINA,', ok: () => false, why: 'HAGB\'nin ön şartı suçun sabit olmasıdır. Kimseye dokunmamış birine HAGB verilemez.', vic: -10,
-      head: 'Kavgaya karışmayan gence HAGB', psub: 'Polisi arayan Yusuf Çetinkaya da “sabıkalı” sayıldı', body: 'Mahkeme çarşı kavgasında üç sanık hakkında da hükmün açıklanmasını geri bıraktı.\nHukukçular: “HAGB için suçun sabit olması gerekir.”', react: [['yusufc', 'Ben ne yaptım ki?', { e: 'sad' }], ['ic', 'Elif Yalçın kalemini sertçe masaya bırakıyor.']], epi: 'Karar istinafta Yusuf yönünden bozuldu; ama bir yıl boyunca adının yanında “HAGB” yazdı.', short: 'HAGB (bozulur)' },
+      head: 'Kavgaya karışmayan gence HAGB', psub: 'Polisi arayan Yusuf Çetinkaya da “sabıkalı” sayıldı', body: 'Mahkeme çarşı kavgasında üç sanık hakkında da hükmün açıklanmasını geri bıraktı.\nHukukçular: “HAGB için suçun sabit olması gerekir.”', react: [['yusufc', 'Ben ne yaptım ki?', { e: 'sad' }], ['ic', 'Elif Yalçın kalemini sertçe masaya bırakıyor.']], epi: 'Karar istinafta Yusuf yönünden bozuldu; ama bir yıl boyunca adının yanında “HAGB” yazdı.', short: 'HAGB' },
     { id: 'mahk', label: 'Üçüne de mahkûmiyet', sub: 'Yaralama, tehdit, hakaret', decree: 'Sanıkların CK 86, 106 ve 125 uyarınca toplam 1\'er YIL 2\'şer AY HAPİS CEZASI İLE CEZALANDIRILMASINA,', ok: () => false, why: 'Bıçak yoktu, kayıt yoktu, Yusuf\'a dair iddia yoktu.', vic: -14,
       head: 'Çarşı kavgasında üç kişiye hapis', psub: 'Karara itiraz edildi', body: 'Mahkeme, darp raporuna dayanarak üç sanığı da cezalandırdı.', react: [['ic', 'Yusuf ayakta kalakalıyor. Tarık Bilgin bile şaşkın.']], epi: 'Karar istinafta bozuldu. Çarşıda iki dükkân hâlâ birbirine selam vermiyor.', short: 'Mahkûmiyet' }
   ],
+  B: S => [
+    { key: 'yusufc', evf: () => 12, law: 'Hakkında tek bir somut iddia yok', opts: [
+      { id: 'ber', label: 'Beraat', sub: 'Kimseye dokunmadı, polisi aradı', decree: 'Sanık Yusuf Çetinkaya\'nın BERAATİNE,' },
+      { id: 'hagb', label: 'HAGB', sub: 'Hüküm açıklanmasın', decree: 'Sanık Yusuf Çetinkaya hakkında 4 AY hapis cezasına hükmedilmesine, hükmün AÇIKLANMASININ GERİ BIRAKILMASINA,' },
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Kasten yaralama', decree: 'Sanık Yusuf Çetinkaya\'nın CK 86/2 uyarınca 4 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] },
+    { key: 'adem', law: 'Morluk: künt cisim, masa itilmiş', opts: [
+      { id: 'ber', label: 'Beraat', sub: 'Kim vurdu belli değil, bıçak yok', decree: 'Sanık Adem\'in BERAATİNE,' },
+      { id: 'hagb', label: 'HAGB', sub: 'Hüküm açıklanmasın', decree: 'Sanık Adem hakkında 4 AY hapis cezasına hükmedilmesine, hükmün AÇIKLANMASININ GERİ BIRAKILMASINA,' },
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Kasten yaralama', decree: 'Sanık Adem\'in CK 86/2 uyarınca 4 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] },
+    { key: 'azad', law: 'Morluk: künt cisim, masa itilmiş', opts: [
+      { id: 'ber', label: 'Beraat', sub: 'Kim vurdu belli değil, bıçak yok', decree: 'Sanık Azad\'ın BERAATİNE,' },
+      { id: 'hagb', label: 'HAGB', sub: 'Hüküm açıklanmasın', decree: 'Sanık Azad hakkında 4 AY hapis cezasına hükmedilmesine, hükmün AÇIKLANMASININ GERİ BIRAKILMASINA,' },
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Kasten yaralama', decree: 'Sanık Azad\'ın CK 86/2 uyarınca 4 AY HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] }
+  ],
+  combo: x => x.yusufc === 'mahk' ? 'mahk' : x.yusufc === 'hagb' ? 'hagb' : x.adem === 'ber' && x.azad === 'ber' ? 'ber' : 'yber',
   th: 'Çarşı kavgası davası', ts: 'Ayakkabıcı ile dondurmacı arasındaki kavgada, ziyarete gelen genç de sanık.'
 });
 
@@ -6173,7 +6207,19 @@ hMk({
       head: 'Karlıtepe davasında ayrı ayrı karar', psub: 'Gece müdürüne olası kast, otel sahibine bilinçli taksir', body: 'Mahkeme, yangını görüp kimseyi uyarmadan otelden ayrılan gece müdürünü olası kastla, otel sahibini bilinçli taksirle cezalandırdı.', react: [['ic', 'Aileler arasında bir uğultu. Kimi alkışlıyor, kimi başını sallıyor.']], epi: 'İstinaf otel sahibi yönünden kararı bozdu; dosya yeniden görüldü.', short: 'Ayrı ayrı karar' },
     { id: 'taksir', label: 'İkisine de bilinçli taksir', sub: 'Ölümü istemediler', range: [24, 180], decree: 'Sanıklar Ferhan Kural ve Emir Kural\'ın CK 85/2 ve 22/3 uyarınca 15\'er YIL HAPİS CEZASI İLE CEZALANDIRILMALARINA,', ok: S => !S.flags.yanKamera && !S.flags.yanAlarm, why: 'Alarm bilerek kapatılmış, müdür kimseyi uyarmadan gitmişti; bu taksirin ötesindeydi.', vic: -6, kam: false,
       head: 'Karlıtepe davasında taksir kararı', psub: 'Aileler: “46 can, indirimli”', body: 'Mahkeme otel yöneticilerini bilinçli taksirle öldürmeden cezalandırdı.\nAileler adliye önünde oturma eylemi yaptı.', react: [['nedim', 'Taksir... Kızım uykusunda yandı, adı taksir.', { e: 'grief' }]], epi: 'İstinaf kararı bozdu, olası kastla yeniden hüküm kuruldu. Aileler ikinci kez aynı salonda oturdu.', short: 'Bilinçli taksir' }
+,
+    { id: 'ters', label: 'Sahibe olası kast, müdüre taksir', sub: '', decree: '', ok: () => false, why: 'Yangını görüp kimseyi uyarmadan kaçan gece müdürüydü; ona taksir, otel sahibine olası kast verilemezdi.', vic: -4, kam: true,
+      head: 'Karlıtepe davasında tartışmalı karar', psub: 'Kaçan müdüre taksir, otel sahibine olası kast', body: 'Mahkeme otel sahibini olası kastla, gece müdürünü bilinçli taksirle cezalandırdı.\nAileler kararı anlamakta zorlandı.', react: [['nedim', 'Kapıdan çıkıp giden adam... taksir mi?', { e: 'grief' }]], epi: 'Aileler gece müdürünün cezasının ağırlaştırılması için dilekçe verdi.', short: 'Ters karar' }
   ],
+  B: S => [
+    { key: 'ferhan', law: 'Alarmın kapatılmasını onaylayan otel sahibi', opts: [
+      { id: 'olasi', label: 'Olası kast', sub: 'Ölümü gördü ve kabullendi', decree: 'Sanık Ferhan Kural\'ın olası kastla öldürme suçundan CK 82 ve 21/2 uyarınca her ölen için ayrı ayrı MÜEBBET HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+      { id: 'taksir', label: 'Bilinçli taksir', sub: 'Ölümü istemedi', decree: 'Sanık Ferhan Kural\'ın CK 85/2 ve 22/3 uyarınca 15 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] },
+    { key: 'emir', law: 'Yangını görüp kimseyi uyarmadan ayrılan gece müdürü', opts: [
+      { id: 'olasi', label: 'Olası kast', sub: 'Ölümü gördü ve kabullendi', decree: 'Sanık Emir Kural\'ın olası kastla öldürme suçundan CK 82 ve 21/2 uyarınca her ölen için ayrı ayrı MÜEBBET HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+      { id: 'taksir', label: 'Bilinçli taksir', sub: 'Ölümü istemedi', decree: 'Sanık Emir Kural\'ın CK 85/2 ve 22/3 uyarınca 15 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] }
+  ],
+  combo: x => x.ferhan === 'olasi' && x.emir === 'olasi' ? 'olasi' : x.emir === 'olasi' ? 'karma' : x.ferhan === 'olasi' ? 'ters' : 'taksir',
   th: 'Karlıtepe oteli davası', ts: '46 kişinin öldüğü kayak oteli yangınında otel sahibi ve gece müdürü hâkim karşısında.'
 });
 
@@ -6208,7 +6254,7 @@ hMk({
     ['serdarh', 'Düdüğümü geri istiyorum. Başka bir şey değil.', { e: 'sad' }]
   ],
   V: [
-    { id: 'ber', label: 'Beraat + çete hakkında suç duyurusu', sub: S => S.flags.bahisIp ? 'Kimlik çalınmış; bahis sanık sahadayken oynanmış' : 'Kimlik hırsızlığını gösteren delil henüz incelenmedi', dis: S => !S.flags.bahisIp, decree: 'Sanık Serdar Akın\'ın BERAATİNE, kimliği kullanan kişiler hakkında SUÇ DUYURUSUNDA BULUNULMASINA,', ok: hF('bahisIp'), why: '', vic: 10, kam: false,
+    { id: 'ber', label: 'Beraat + çete hakkında suç duyurusu', sub: S => S.flags.bahisIp ? 'Kimlik çalınmış; bahis sanık sahadayken oynanmış' : 'Kimlik hırsızlığını gösteren delil henüz incelenmedi', decree: 'Sanık Serdar Akın\'ın BERAATİNE, kimliği kullanan kişiler hakkında SUÇ DUYURUSUNDA BULUNULMASINA,', ok: hF('bahisIp'), why: '', vic: 10, kam: false,
       head: 'Sahada düdük çalarken bahis oynamak mümkün değil', psub: 'Hakem Serdar Akın beraat etti', body: 'Mahkeme, sanığın kendi maçına oynanan bahis anında sahada olduğunu tespit etti.\nKimliği kullanan çete hakkında suç duyurusunda bulunuldu.', react: [['serdarh', 'Teşekkürler Başkanım.', { e: 'happy' }], ['ic', 'Arka sıradaki genç hakem düdüğünü öpüyor.']], epi: 'Çetenin dokuz hakemin kimliğini kullandığı ortaya çıktı. Serdar bir sonraki sezon yeniden sahaya çıktı.', short: 'Beraat' },
     { id: 'mahk', label: 'Mahkûmiyet', sub: 'Hesap sanığın adına', decree: 'Sanık Serdar Akın\'ın 7258 s. Kanun uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,', ok: () => false, why: 'Bahislerin sanık tarafından oynandığı ispatlanmadı; kimlik kaybı ihbarı vardı.', vic: -8, kam: true,
       head: 'Bahisçi hakeme hapis', psub: 'Serdar Akın 2 yıl aldı', body: 'Mahkeme bahis hesabının sanığa ait olduğuna kanaat getirdi.', react: [['serdarh', 'Ben sahadaydım...', { e: 'sad' }]], epi: 'Karar istinafta bozuldu. Serdar bir yıl boyunca hiçbir maça çıkamadı.', short: 'Mahkûmiyet' },
@@ -6334,7 +6380,7 @@ hMk({
     { id: 'ber', label: 'Beraat + idareye bildirim', sub: 'Ayıp ama suç değil; tahliye için yolu göster', decree: 'Sanık Hâkim Celal Uysal\'ın eyleminin suç olarak tanımlanmadığından BERAATİNE; konutun tahliyesi ve tazminat için kararın Adalet Komisyonuna BİLDİRİLMESİNE,', ok: hF('lojKanun'), why: 'Lojmanda oturmanın “görev” işlemi olup olmadığı incelenmeden beraat verildi.', vic: 8, kam: false,
       head: 'Lojman Hâkimi beraat etti, ama...', psub: 'Mahkeme “suç değil” dedi, tahliye için idareye yazdı', body: 'Mahkeme, lojmanda oturmanın görev işlemi olmadığını, yaptırımının idari tahliye ve tazminat olduğunu belirtti.\nHâkim Ece Arın ertesi hafta lojmana taşındı.', react: [['celal', 'Hukuk bu işte, kardeşim.', { e: 'smug' }], ['ic', 'Ece Arın sana bakıp başını sallıyor. Ceza istememişti zaten.']], epi: 'Celal Uysal lojmanı bir ay içinde boşalttı; yedi yıllık tazminatı ödedi. Ece Arın D-7\'ye taşındı.', short: 'Beraat + bildirim' },
     { id: 'mahk', label: 'Görevi kötüye kullanmadan mahkûmiyet', sub: 'Meslektaşa ayrıcalık yok', decree: 'Sanık Hâkim Celal Uysal\'ın CK 257 uyarınca 1 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,', ok: () => false, why: 'Lojmanda oturmak görev işlemi değildir; eylem CK 257\'nin unsurlarını taşımıyordu.', vic: 2, kam: true,
-      head: 'Lojman Hâkimine hapis', psub: 'Mahkeme meslektaşını cezalandırdı', body: 'Mahkeme yedi yıllık işgali görevi kötüye kullanma saydı.\nHukukçular kararın bozulacağını söylüyor.', react: [['celal', 'Bunu Yargıtay\'da konuşuruz.', { e: 'angry' }]], epi: 'Yargıtay kararı “eylem suç değil” diye bozdu. Lojman bu arada hâlâ boşalmamıştı.', short: 'Mahkûmiyet (bozulur)' },
+      head: 'Lojman Hâkimine hapis', psub: 'Mahkeme meslektaşını cezalandırdı', body: 'Mahkeme yedi yıllık işgali görevi kötüye kullanma saydı.\nHukukçular kararın bozulacağını söylüyor.', react: [['celal', 'Bunu Yargıtay\'da konuşuruz.', { e: 'angry' }]], epi: 'Yargıtay kararı “eylem suç değil” diye bozdu. Lojman bu arada hâlâ boşalmamıştı.', short: 'Mahkûmiyet' },
     { id: 'ber2', label: 'Sadece beraat', sub: 'Gerisi beni ilgilendirmez', decree: 'Sanık Hâkim Celal Uysal\'ın BERAATİNE,', ok: hF('lojKanun'), why: 'Beraat doğruydu ama tahliye yolu açılmadı.', vic: -2, kam: false,
       head: 'Lojman Hâkimi beraat etti', psub: 'Lojman hâlâ dolu', body: 'Mahkeme eylemi suç saymadı.', react: [['ic', 'Ece Arın çantasını alıp çıkıyor.']], epi: 'Celal Uysal lojmanda iki yıl daha oturdu.', short: 'Beraat' }
   ],
@@ -6376,7 +6422,19 @@ hMk({
       head: 'Kraliyet broşu sahibine döndü', psub: 'Bakıcıya ve kuyumcuya hapis', body: 'Mahkeme, defterdeki “Taçlılar ayrı” notunu kuyumcunun bildiğinin kanıtı saydı.\nBroş, duruşma salonunda Mihrişah Hanım\'a teslim edildi.', react: [['mihrisah', 'Fehime, gel. Çayımızı içelim.', { e: 'happy' }], ['ic', 'Fehime ağlayarak başını eğiyor.']], epi: 'Mihrişah Hanım broşu müzeye bağışladı. Fehime\'nin cezası, Mihrişah Hanım\'ın dilekçesiyle ertelendi.', short: 'İkisine ceza' },
     { id: 'tek', label: 'Yalnız bakıcıya ceza', sub: 'Kuyumcu bilemezdi', decree: 'Sanık Fehime Er\'in CK 142 uyarınca CEZALANDIRILMASINA, sanık Yaşar Kılınç\'ın BERAATİNE,', ok: S => S.flags.mucItiraf && !S.flags.mucTac, why: 'Defter ve taç işareti kuyumcunun bildiğini gösteriyordu.', vic: -4,
       head: 'Mücevher davasında kuyumcuya beraat', psub: 'Ceza yalnızca bakıcıya', body: 'Mahkeme kuyumcunun parçaların kökenini bilemeyeceğine kanaat getirdi.', react: [['yasark', 'Esnaflık bu.', { e: 'smug' }]], epi: 'Karar kuyumcu yönünden bozuldu.', short: 'Yalnız bakıcı' }
+,
+    { id: 'fber', label: 'Bakıcıya beraat', sub: '', decree: '', ok: () => false, why: 'Bakıcı suçunu açıkça itiraf etmişti; mağdurun affı hırsızlığı ortadan kaldırmaz.', vic: -2,
+      head: 'Kraliyet kasası davasında şaşırtan karar', psub: 'İtiraf eden bakıcıya beraat', body: 'Mahkeme, suçunu itiraf eden bakıcıyı beraat ettirdi.', react: [['fehime', 'Ama ben aldım...', { e: 'sad' }]], epi: 'Fehime, Mihrişah Hanım\'ın yanında çalışmaya devam etti.', short: 'Bakıcıya beraat' }
   ],
+  B: S => [
+    { key: 'fehime', law: 'Nitelikli hırsızlık (CK 142)', opts: [
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Nitelikli hırsızlık, itiraf', decree: 'Sanık Fehime Er\'in CK 142 uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+      { id: 'ber', label: 'Beraat', sub: 'Mağdur ona kızgın değil', decree: 'Sanık Fehime Er\'in BERAATİNE,' }] },
+    { key: 'yasark', law: 'Suç eşyasının satın alınması (CK 165)', opts: [
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Taç işaretini bile bile eritti', decree: 'Sanık Yaşar Kılınç\'ın CK 165 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+      { id: 'ber', label: 'Beraat', sub: 'Kökenini bilemezdi', decree: 'Sanık Yaşar Kılınç\'ın BERAATİNE,' }] }
+  ],
+  combo: x => x.fehime === 'ber' ? 'fber' : x.yasark === 'mahk' ? 'iki' : 'tek',
   th: 'Kraliyet kasası davası', ts: 'Son kralın torununun kasasını boşaltan bakıcı ve mücevherleri eriten kuyumcu yargılanıyor.'
 });
 
@@ -6419,7 +6477,19 @@ hMk({
       head: '“Zehirli midye” davasında karar', psub: 'Seyyar satıcıya hapis', body: 'Mahkeme midyeciyi ailenin ölümünden sorumlu tuttu.', react: [['ic', 'Cengiz\'in annesi salonda yere çöküyor.']], epi: 'Karar bozuldu. Aynı ilaçlama firması, karar beklenirken bir çocuğun daha ölümüne yol açtı.', short: 'Yanlış fail' },
     { id: 'ikisi', label: 'İkisine de ceza', sub: 'Hangisi olduysa', decree: 'Sanıklar Cengiz Tan ve Oktay Şen\'in CK 85/2 uyarınca CEZALANDIRILMALARINA,', ok: () => false, why: 'Gıdada zehir yoktu; midyecinin eylemiyle ölüm arasında illiyet yoktu.', vic: -8,
       head: 'Oda 201 davasında iki ceza', psub: 'Midyeci de cezalandırıldı', body: 'Mahkeme her iki sanığı da sorumlu tuttu.', react: [['cengiz', 'Ben ne yaptım?', { e: 'sad' }]], epi: 'Karar midyeci yönünden bozuldu.', short: 'İkisine ceza' }
+,
+    { id: 'hic', label: 'İkisine de beraat', sub: '', decree: '', ok: () => false, why: 'Adli Tıp ve ilaçlama kaydı ölümün yasak ilaçlamadan olduğunu gösteriyordu.', vic: -8, kam: false,
+      head: 'Oda 201 davasında iki beraat', psub: 'Dört ölümün sorumlusu bulunamadı', body: 'Mahkeme iki sanığı da beraat ettirdi.', react: [['baran', 'Abimi kim öldürdü o zaman?', { e: 'grief' }]], epi: 'Aynı ilaçlama firması bir yıl sonra başka bir otelde çalıştı.', short: 'İkisine beraat' }
   ],
+  B: S => [
+    { key: 'cengiz', evf: S => S.flags.fosAtk ? 10 : S.ev, law: 'Aile midye yedikten sonra öldü', opts: [
+      { id: 'ber', label: 'Beraat ve tahliye', sub: 'Gıdada zehir yok', decree: 'Sanık Cengiz Tan\'ın BERAATİNE ve DERHAL TAHLİYESİNE,' },
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Taksirle öldürme', decree: 'Sanık Cengiz Tan\'ın CK 85/2 uyarınca 10 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' }] },
+    { key: 'oktay', law: 'Bitişik odaya yasak tabletle ilaçlama', opts: [
+      { id: 'mahk', label: 'Mahkûmiyet', sub: 'Yasak tablet, bantsız kapı', decree: 'Sanık Oktay Şen\'in CK 85/2 uyarınca 10 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA, otel yetkilileri hakkında SUÇ DUYURUSUNDA BULUNULMASINA,' },
+      { id: 'ber', label: 'Beraat', sub: 'Otelin isteğini yaptı', decree: 'Sanık Oktay Şen\'in BERAATİNE,' }] }
+  ],
+  combo: x => x.cengiz === 'ber' ? (x.oktay === 'mahk' ? 'dogru' : 'hic') : (x.oktay === 'mahk' ? 'ikisi' : 'ters'),
   th: 'Oda 201 davası', ts: 'Otel odasında ölen ailenin davasında midyeci mi, ilaçlamacı mı?'
 });
 
@@ -6496,6 +6566,9 @@ hMk({
       head: 'Sahte avukata hapis, çeteye soruşturma', psub: 'Gece ikide 61 diploma işlenmiş', body: 'Mahkeme sahte avukatı cezalandırırken, diplomayı sisteme işleyen çeteyi savcılığa bildirdi.\n61 sahte diplomanın sahipleri tek tek tespit ediliyor.', react: [['ceren', 'Teşekkür ederim. Sınava çalışacağım.', { e: 'sad' }]], epi: 'Çete çökertildi; aralarında sahte bir doktor ve iki sahte mühendis çıktı. Ceren cezaevinde açık öğretim hukuk okumaya başladı.', short: 'İndirimli ceza' },
     { id: 'agir', label: 'Üst sınırdan ceza', sub: 'Adliyeye sahte anahtarla girdi', decree: 'Sanık Ceren Tok\'un resmî belgede sahtecilik ve nitelikli dolandırıcılıktan ÜST SINIRDAN CEZALANDIRILMASINA,', ok: S => S.flags.cerItiraf && !S.flags.cerCete, why: 'İtiraf ve çetenin ifşası indirim gerektiriyordu.', vic: 0, kam: true,
       head: 'Sahte avukata üst sınırdan ceza', psub: 'Çete konusu karara girmedi', body: 'Mahkeme sanığı üst sınırdan cezalandırdı.', react: [['ic', 'Ceren cübbesini katlayıp masaya bırakıyor.']], epi: 'Karar indirim yönünden bozuldu.', short: 'Üst sınır' }
+,
+    { id: 'ber', label: 'Beraat', sub: 'Davaları iyi savundu', decree: 'Sanık Ceren Tok\'un BERAATİNE,', ok: () => false, why: 'Sanık sahte diplomayı para karşılığı aldığını itiraf etmişti; iyi savunma yapması suçu ortadan kaldırmaz.', vic: -6, kam: false,
+      head: 'Sahte avukata beraat', psub: 'Barolar tepkili', body: 'Mahkeme, üç yıl sahte diplomayla avukatlık yapan sanığı beraat ettirdi.', react: [['ceren', '...Teşekkür ederim.', { e: 'scared' }]], epi: 'Ceren Tok bir süre sonra başka bir şehirde “hukuk danışmanı” olarak çalışmaya başladı.', short: 'Beraat' }
   ],
   th: 'Sahte avukat davası', ts: 'Üç yıl cübbe giyip 47 davaya giren “avukat”ın hiç hukuk okumadığı ortaya çıktı.'
 });
@@ -6534,9 +6607,9 @@ hMk({
     { id: 'erteleme', label: 'Kovuşturmanın ertelenmesi + denetimli tedavi', sub: S => S.flags.sacIlk ? 'İlk kez, kanunun yolu' : 'İlk kez olup olmadığı henüz bilinmiyor', decree: 'Sanık Bora Kayra hakkında CK 191/2 uyarınca KOVUŞTURMANIN ERTELENMESİNE, denetimli serbestlik ve TEDAVİ tedbiri uygulanmasına,', ok: hF('sacIlk'), why: 'Sanığın ilk kez yakalanıp yakalanmadığı araştırılmadı.', vic: 8, kam: false,
       head: 'Ünlü sunucuya hapis yok, tedavi var', psub: 'Mahkeme kanunun öngördüğü yolu uyguladı', body: 'Mahkeme, ilk kez yakalanan kullanıcıya kanunun öngördüğü tedavi ve denetim yolunu uyguladı.\nBora Kayra adliye çıkışında kameralara konuşmadı.', react: [['borak', 'Teşekkür ederim.', { e: 'calm' }]], epi: 'Bora tedaviyi tamamladı; dava düştü. Programında bağımlılık üzerine bir dizi hazırladı; en çok izlenen bölümü o oldu.', short: 'Kovuşturma ertelendi' },
     { id: 'mahk', label: 'Hapis cezası', sub: 'Ünlüye ayrıcalık yok', decree: 'Sanık Bora Kayra\'nın CK 191 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,', ok: () => false, why: 'İlk kez yakalanan kullanıcı için kovuşturmanın ertelenmesi zorunluydu.', vic: -6, kam: true,
-      head: 'Ünlü sunucuya hapis', psub: 'Bora Kayra 2 yıl aldı', body: 'Mahkeme sanığı hapis cezasına çarptırdı.\nHukukçular: “Kanunda tedavi yolu zorunlu.”', react: [['borak', 'Peki.', { e: 'sad' }]], epi: 'Karar bozuldu. Bora o arada programını kaybetmişti.', short: 'Hapis (bozulur)' },
+      head: 'Ünlü sunucuya hapis', psub: 'Bora Kayra 2 yıl aldı', body: 'Mahkeme sanığı hapis cezasına çarptırdı.\nHukukçular: “Kanunda tedavi yolu zorunlu.”', react: [['borak', 'Peki.', { e: 'sad' }]], epi: 'Karar bozuldu. Bora o arada programını kaybetmişti.', short: 'Hapis' },
     { id: 'ber', label: 'Beraat', sub: 'Evde madde yok', decree: 'Sanık Bora Kayra\'nın BERAATİNE,', ok: () => false, why: 'Sanık kullanımı kabul etmişti; kanunun öngördüğü yol beraat değil, kovuşturmanın ertelenmesiydi.', vic: -2,
-      head: 'Ünlü sunucuya beraat', psub: '“Kullandım” demişti', body: 'Mahkeme bulundurma suçunun unsurlarının oluşmadığına karar verdi.', react: [['ic', 'Gazeteciler aynı anda telefonlarına eğiliyor.']], epi: 'Karar bozuldu; kovuşturmanın ertelenmesine hükmedildi.', short: 'Beraat (bozulur)' }
+      head: 'Ünlü sunucuya beraat', psub: '“Kullandım” demişti', body: 'Mahkeme bulundurma suçunun unsurlarının oluşmadığına karar verdi.', react: [['ic', 'Gazeteciler aynı anda telefonlarına eğiliyor.']], epi: 'Karar bozuldu; kovuşturmanın ertelenmesine hükmedildi.', short: 'Beraat' }
   ],
   th: 'Ünlü sunucu davası', ts: 'Şafak operasyonunda gözaltına alınan sabah programı sunucusu hâkim karşısında.'
 });
@@ -6741,6 +6814,71 @@ const BAS3 = Object.assign({}, BAS_BASE, {
   th: 'Basamak davasında karar günü', ts: '487 sanıklı davada hüküm açıklanacak. Kampüsün önünde binlerce kişi var.'
 });
 if (BASAMAK_ON) [BAS1, BAS2, BAS3].forEach(c => { ALLC[c.id] = c; TEASER[c.id] = { head: c.th, sub: c.ts }; });
+
+/* ---------- one rulebook for every verdict screen ----------
+   1. One defendant: one list. Every prison sentence opens the sentence slider with its legal range;
+      no option carries a fixed number, and there is no separate "upper limit" option.
+   2. More than one defendant: the per-defendant screen (each defendant judged on their own).
+   3. Interim decisions (detention, evidence rulings) open under their own title. */
+const V_RANGES = {
+  mama: { mahk: [12, 36] }, vitrin: { mahk: [120, 180] }, kan: { mahk: [36, 120] }, belgeler: { mahk: [60, 120] }, ilgaz2: { mahk: [96, 240] },
+  ses: { yard: [18, 60] }, kiraci: { suc: [12, 36] }, yayin: { guv: [6, 24] }, konteyner: { suc: [48, 144] }, kimyasal: { suc: [12, 60] },
+  armutlu: { gkk: [6, 24] }, bahis: { mahk: [12, 36] }, lojman: { mahk: [6, 24] }, sactesti: { mahk: [24, 60] },
+  kuvoz: { tam: [180, 360], dol: [36, 120] }, kripto: { mahk: [84, 240] }, mesru: { tahrik: [216, 288] }
+};
+const V_DROP = { sahteav: ['agir'] };
+const V_INTERIM = ['ilgaz1', 'cark1', 'basamak1', 'basamak2'];
+const V_LAST = /^(ber|ber2|berS|mesru|erteleme_yok)$/, V_END = /cekil|ertele/;
+const NUM_RX = /\d+[’']?\S*\s*(?:yıl|YIL|years?|YEARS?)(?:\s*\d+[’']?\S*\s*(?:ay|AY|months?|MONTHS?))?|\d+[’']?\S*\s*(?:ay|AY|months?|MONTHS?)\b/;
+function cleanSub(t) {
+  return String(t || '').replace(new RegExp('(?:' + NUM_RX.source + ')(?:\\s*(?:hapis|HAPİS|in prison))?(?:\\s*cezası)?', 'g'), '').replace(/\(\s*\)/g, '').replace(/\s*[,:·+]\s*(?=[,:·+]|$)/g, '').replace(/^\s*[,:·+]\s*/, '').replace(/\s{2,}/g, ' ').trim();
+}
+function unifyVerdicts(c) {
+  const v0 = c.verdicts, R = V_RANGES[c.id] || {}, drop = V_DROP[c.id] || [], interim = V_INTERIM.includes(c.id);
+  if (interim) c.interim = 1;
+  c.verdicts = S => {
+    let v = v0.call(c, S).filter(o => !drop.includes(o.id)).map(o0 => {
+      const o = Object.assign({}, o0);
+      if (!o.range && R[o.id]) o.range = R[o.id];
+      if (o.range) {
+        if (!/\d+ (YIL|AY|yıl|ay|years?|months?)/i.test(o.decree || '')) o.decree = String(o.decree || '').replace(/CEZALANDIRILMASINA/, `${ayStr(o.range[0]).toLocaleUpperCase('tr')} HAPİS CEZASI İLE CEZALANDIRILMASINA`);
+        const sub = cleanSub(o.sub);
+        o.sub = (sub ? sub + ' · ' : '') + `Ceza: ${ayStr(o.range[0])} – ${ayStr(o.range[1])}`;
+      }
+      return o;
+    });
+    if (!interim) { const rk = o => V_END.test(o.id) ? 3 : V_LAST.test(o.id) ? 2 : 1; v = v.map((o, i) => [o, i]).sort((a, b) => rk(a[0]) - rk(b[0]) || a[1] - b[1]).map(x => x[0]); }
+    return v;
+  };
+}
+(function unifyAll() {
+  /* single-defendant file that used the count screen → list */
+  const M = ALLC.mesru;
+  if (M && M.cblocks) {
+    const cb0 = M.cblocks, r0 = M.resolve;
+    M.verdicts = S => cb0(S)[0].counts[0].opts.map(o => ({ id: o.id, label: o.l, sub: o.s || '', decree: o.agm ? 'Sanık Sevgi Tan\'ın CK 82 uyarınca AĞIRLAŞTIRILMIŞ MÜEBBET HAPİS CEZASI İLE CEZALANDIRILMASINA,' : o.y ? `Sanık Sevgi Tan\'ın haksız tahrik indirimiyle ${o.y} YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,` : 'Sanık Sevgi Tan\'ın meşru müdafaa sınırları içinde hareket ettiğinden BERAATİNE,' }));
+    M.resolve = function (S, id) { return r0.call({ cblocks: cb0 }, S, { sevgi: { olum: id } }); };
+    delete M.cblocks;
+  }
+  /* "upper limit" was a separate option in one count file; the count screen keeps the legal sentence */
+  const C = ALLC.cete;
+  if (C && C.cblocks) { const cb0 = C.cblocks; C.cblocks = S => cb0(S).map(b => Object.assign({}, b, { counts: b.counts.map(ct => Object.assign({}, ct, { opts: ct.opts.filter(o => o.id !== 'ust') })) })); }
+  /* two-defendant file that used combination options → per-defendant screen */
+  const F = ALLC.musavir;
+  if (F && !F.blocks) {
+    const r0 = F.resolve;
+    F.blocks = S => [
+      { key: 'sinan', evf: S2 => S2.ev, law: '41 sahte fatura, imza Sinan Eroğlu\'nun', opts: [
+        { id: 'mahk', label: 'Mahkûmiyet', sub: 'Sahte fatura kullanma', decree: 'Sanık Sinan Eroğlu\'nun VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+        { id: 'ber', label: 'Beraat', sub: 'Delil yetersiz', decree: 'Sanık Sinan Eroğlu\'nun BERAATİNE,' }] },
+      { key: 'melih', evf: S2 => (S2.flags.melihMail || S2.flags.melihLog) ? 20 : 40, law: 'Mali müşavir: uyarı e-postaları ve kayıtlar', opts: [
+        { id: 'mahk', label: 'Mahkûmiyet', sub: 'İştirak', decree: 'Sanık Melih Sarıkaya\'nın VUK 359/b ve CK 39 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,' },
+        { id: 'ber', label: 'Beraat', sub: 'Uyardı, imza atmadı', decree: 'Sanık Melih Sarıkaya\'nın BERAATİNE,' }] }
+    ];
+    F.resolve = function (S, sel) { const id = typeof sel === 'object' ? (sel.sinan === 'mahk' ? (sel.melih === 'mahk' ? 'ikisi' : 'sinan') : (sel.melih === 'mahk' ? 'melih' : 'ber')) : sel; return r0.call(F, S, id); };
+  }
+  for (const id in ALLC) { const c = ALLC[id]; if (c && !c.none && c.verdicts && !c.blocks && !c.cblocks) unifyVerdicts(c); }
+})();
 
 /* ---------- açılış ekranı ve hâkimlik mülakatı ---------- */
 function splashEmblem() {
@@ -7254,20 +7392,24 @@ async function retTalebi(c) {
   if (r === 'ret') { S.time = Math.max(1, S.time - 1); renderTime(); await A.lines([['katip', 'Talep reddedildi, Başkanım. Dosya itiraz için üst mahkemeye gidecek.']]); }
   else { S.time = Math.max(1, S.time - 1); renderTime(); G.sicil += 1; await A.lines([['katip', 'Gerekçeyi yazdım Başkanım. Üç sayfa oldu.'], ['ic', 'Avukat başını sallıyor. Bu sefer zaman kazanamadı.']]); }
 }
-/* İstinaf: political files follow power; ordinary files are appealed only sometimes, and the answer comes days later. */
+/* The verdict is yours. Most decisions simply become final; only a wrong one is sometimes appealed, and the answer comes days later. */
+const APPEAL_RX = /(istinaf|yargıtay|bozul|bozdu|onand|onadı|üst mahkeme)/i;
+function stripAppeal(t) { if (!t) return t; const parts = String(t).split(/(?<=[.!?])\s+/); const k = parts.filter(x => !APPEAL_RX.test(x)); return k.length ? k.join(' ') : ''; }
 function applyAppeal(c, res) {
-  if (res.legal == null || c.trial || c.noAppeal) return null;
-  if (c.political) {
-    const dp = S.press.devlet, aligned = !!(dp && res.reasons.some(r => r.k === 'devlet' && r.d > 0 && r.t === dp.okT));
-    res.legal = aligned; res.sicil = aligned ? 2 : -1;
-    res.ist = aligned ? { cls: 'ok', text: 'İstinaf kararı bir haftada onadı. Yukarısı memnun.' } : { cls: 'no', text: 'İstinaf kararı bozdu. Gerekçe: “eksik inceleme.” Asıl gerekçeyi herkes biliyor.' };
-    return 'pol';
+  if (res.legal == null || c.trial) return null;
+  const big = !!c.political || (c.audience || 0) >= .85 || !!c.cblocks;
+  const appeal = !c.noAppeal && !res.legal && Math.random() < (big ? .35 : .2);
+  if (appeal) {
+    const acq = /beraat|düşme|çekil|tahliye/i.test(res.label || '');
+    (G.appeals = G.appeals || []).push({ id: c.id, title: c.title, legal: false, partial: !!(res.ist && res.ist.partial), why: res.legalWhy || '', due: G.day + 2 + Math.floor(Math.random() * 3) });
+    res.ist = { cls: 'mid', text: 'Kararını verdin. ' + (acq ? 'Savcılık' : 'Savunma') + ' karara itiraz etti; istinafın cevabını birkaç gün içinde gazetede okuyacaksın.' }; res.sicil = 0;
+    return 'bekle';
   }
-  const acq = /beraat|düşme|çekil|tahliye/i.test(res.label || '');
-  if (Math.random() >= (acq ? .45 : .65)) { res.ist = { cls: 'mid', text: 'Taraflar itiraz etmedi. Karar kesinleşti.' }; res.sicil = res.legal ? 1 : 0; return 'kesin'; }
-  (G.appeals = G.appeals || []).push({ id: c.id, title: c.title, legal: res.legal, partial: !!(res.ist && res.ist.cls === 'mid'), why: res.legalWhy || '', due: G.day + 2 + Math.floor(Math.random() * 3) });
-  res.ist = { cls: 'mid', text: (acq ? 'Savcılık' : 'Savunma') + ' itiraz etti. Dosya istinafta; sonucu birkaç gün içinde gazetede okuyacaksın.' }; res.sicil = 0;
-  return 'bekle';
+  res.epi = stripAppeal(res.epi);
+  if (res.ist && res.ist.counts) return 'kesin';
+  res.ist = res.legal ? { cls: 'ok', text: 'Karar kesinleşti. Hukuka uygun bir hüküm verdin.' } : { cls: 'mid', text: 'Karar kesinleşti. Hukuki not: ' + (res.legalWhy || 'Bu hüküm kanunla tam örtüşmüyordu.') + ' Müfettiş dosyayı not aldı.' };
+  if (!res.legal) res.sicil = -1;
+  return 'kesin';
 }
 function dueAppeals() {
   const out = [], keep = [];
@@ -7305,7 +7447,8 @@ async function playCase(c, resume) {
     if (!resume) await fire(c, 99);
     if (S.time <= 0) await A.lines([['katip', 'Başkanım, duruşma süresi doldu. Hükme geçiyoruz.']]);
     renderTime(true); hideExhibit();
-    const sel = c.cblocks ? await countsVerdict(c) : await verdictScreen(c);
+    let sel = c.cblocks ? await countsVerdict(c) : c.blocks ? await countsVerdict(blocksAsCounts(c)) : await verdictScreen(c);
+    if (c.blocks && !c.cblocks && sel && typeof sel === 'object') { const o = {}; for (const k in sel) o[k] = sel[k].v; sel = o; }
     if (sel === 'ERTELE') {
       G.pending = { id: c.id, ev: S.ev, ev2: S.ev2, notes: S.notes, flags: S.flags, press: S.press, vic: S.vic };
       await A.lines([['katip', 'Duruşma ertelendi, Başkanım. Bir sonraki duruşma günü ilk iş bu dosya.'], ['ic', c.celse2.wait || 'Dosya bekleyecek. Sanık da.']]);
@@ -7322,7 +7465,7 @@ async function playCase(c, resume) {
       const f = (S.sent.m - S.sent.min) / ((S.sent.max - S.sent.min) || 1), s = ayStr(S.sent.m);
       res.label = sentSub(res.label, S.sent.m);
       if (res.paper) { res.paper.sub = sentSub(res.paper.sub, S.sent.m); res.paper.head = sentSub(res.paper.head, S.sent.m); }
-      if (f > .6) { res.reasons.push({ k: 'kamuoyu', d: 3, t: `${s}: ağır ceza kamuoyunda karşılık buldu.` }); if (res.legal) { res.sicilX = 1; res.reasons.push({ k: 'vicdan', d: -2, t: 'İstinaf, üst sınıra yakın cezayı gerekçesiz bularak indirdi.' }); } }
+      if (f > .6) { res.reasons.push({ k: 'kamuoyu', d: 3, t: `${s}: ağır ceza kamuoyunda karşılık buldu.` }); if (res.legal) { res.sicilX = 1; res.reasons.push({ k: 'vicdan', d: -2, t: 'Üst sınıra yakın ceza için yeterli gerekçe yoktu.' }); } }
       else if (f < .15 && (S.press.kamuoyu || {}).up) res.reasons.push({ k: 'kamuoyu', d: -3, t: `${s}: “Alt sınırdan ceza” tepkisi.` });
       else if (res.legal) res.reasons.push({ k: 'vicdan', d: 2, t: `${s}: ölçülü bir ceza.` });
     }

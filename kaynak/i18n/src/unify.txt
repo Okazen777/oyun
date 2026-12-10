@@ -1,0 +1,30 @@
+@@Sb3507d8
+')(?:\\s*(?:hapis|HAPİS|in prison))?(?:\\s*cezası)?'
+@@S8e126b8
+`${ayStr(o.range[0]).toLocaleUpperCase('tr')} HAPİS CEZASI İLE CEZALANDIRILMASINA`
+@@Saad9853
+`Ceza: ${ayStr(o.range[0])} – ${ayStr(o.range[1])}`
+@@Sf7d0f85
+'Sanık Sevgi Tan\'ın CK 82 uyarınca AĞIRLAŞTIRILMIŞ MÜEBBET HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@Sfa501cc
+`Sanık Sevgi Tan\'ın haksız tahrik indirimiyle ${o.y} YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,`
+@@Sd80c102
+'Sanık Sevgi Tan\'ın meşru müdafaa sınırları içinde hareket ettiğinden BERAATİNE,'
+@@S99ecbfc
+'41 sahte fatura, imza Sinan Eroğlu\'nun'
+@@S957c21e
+'Sahte fatura kullanma'
+@@Scb2100e
+'Sanık Sinan Eroğlu\'nun VUK 359/b uyarınca 3 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@S886a80c
+'Sanık Sinan Eroğlu\'nun BERAATİNE,'
+@@Se8ca7e7
+'Mali müşavir: uyarı e-postaları ve kayıtlar'
+@@S87b0e7e
+'İştirak'
+@@S2016f36
+'Sanık Melih Sarıkaya\'nın VUK 359/b ve CK 39 uyarınca 2 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA,'
+@@Sb0f20df
+'Uyardı, imza atmadı'
+@@S7bb3bb2
+'Sanık Melih Sarıkaya\'nın BERAATİNE,'

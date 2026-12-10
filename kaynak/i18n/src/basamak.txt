@@ -1,0 +1,610 @@
+@@S051d69e
+'Sabri Duman'
+@@Sb8b9663
+'Sanık · Boğazkent bölge sorumlusu, 61'
+@@Sa851508
+'Cemal Toker'
+@@S6e620d6
+'Sanık · eski istihbarat şube müdürü, 48'
+@@S1ac4681
+'Ömer Taşçı'
+@@S0a60718
+'Sanık · polis memuru, 27'
+@@Sa0b7ed4
+'Ferit Akgün'
+@@Sda31ced
+'Sanık · Kamu Sınav Kurumu eski daire başkanı, 55'
+@@S90158c1
+'Gökhan Arslan'
+@@Sbe82c1e
+'Sanık · komiser, 36'
+@@S882ad61
+'Zehra Kılıç'
+@@Sa869336
+'Sanık · öğretmen, 41'
+@@S609c8e3
+'Haluk Sever'
+@@Sdad2468
+'Sanık · eski banka genel müdür yardımcısı, 57'
+@@S25cf47b
+'Yasin Oral'
+@@S9b413fb
+'Sanık (etkin pişmanlık) · eski “emniyet sorumlusu”, 44'
+@@Se554eb6
+'Aysel Karadağ'
+@@S2ab0991
+'Tanık · polis memuru, Sis Gecesi telsiz kaydı'
+@@S4cb23ce
+'Gülay Tan'
+@@S0610bbf
+'Katılan · öldürülen güvenlik görevlisinin eşi'
+@@S99ce47d
+'Anayasal düzeni ortadan kaldırmaya teşebbüs (CK 309), silahlı örgüt (CK 314), terörün finansmanı ve diğerleri'
+@@Sf8ce122
+'487 kişi (213 tutuklu) · 112 firari için dosya ayrıldı'
+@@S7ec38b2
+'6.240 sayfa, 1.180 ek klasör'
+@@S584fff5
+'Örgüt'
+@@S247c8c6
+'“Basamak” yapılanması'
+@@S36d144b
+'Salon'
+@@Sa0d745a
+'Boğazkent Cezaevi Kampüsü, 1.200 kişilik duruşma salonu'
+@@Sb017b83
+'Basamak davası'
+@@Saa5b912
+'Basamak Davası · 1. celse'
+@@S8ba5c8c
+'Yirmi beş yılda yurtlar, dershaneler ve “sohbet evleri” üzerinden büyüyen Basamak yapılanması, iddianameye göre kamu sınavlarının sorularını sızdırarak emniyete, yargıya, üniversitelere ve bakanlıklara kendi mensuplarını yerleştirdi. Üç yıl önceki “Sis Gecesi”nde örgütün emniyet ve yargıdaki mensupları, sahte gözaltı kararlarıyla bakanları ve yüksek yargı kurulu üyelerini gözaltına almaya, devlet televizyonunu ele geçirmeye kalktı. Televizyon binasında bir güvenlik görevlisi ve bir polis memuru öldürüldü. Bu ilk celse dokuz gün sürecek: kimlik tespiti, iddianame özeti, savunmalar ve tutukluluk incelemesi.'
+@@S0663101
+'Ülkenin en büyük dosyası'
+@@S6b6e89d
+'487 sanık'
+@@Sb8ba861
+'6.240 sayfa'
+@@Sb0612d5
+'Yapı gerçekti ve Sis Gecesi bir darbe teşebbüsüydü. Ama 487 sanığın her biri aynı yerde durmuyordu.'
+@@S27efae8
+'Ülkenin en büyük davası bugün başlıyor'
+@@Sa346b24
+'487 sanık, 6.240 sayfa iddianame, 1.200 kişilik salon. Basamak davasında ilk celse dokuz gün sürecek.'
+@@S53d5823
+'Boğazkent Cezaevi Kampüsü\'ndeki salonda sabah 9\'da kimlik tespitiyle başlayacak duruşmayı 400\'e yakın avukat ve yüzlerce gazeteci izleyecek.\nSis Gecesi\'nde ölen iki kişinin aileleri katılan olarak salonda olacak.'
+@@Sc75e93d
+'2026/500 esas. Sanıkların kimlik tespiti tamamlandı, Başkanım. 213 tutuklu sanık salonda, 274 tutuksuz sanık ve 391 müdafi hazır. Katılanlar ve kurum vekilleri yerlerinde.'
+@@Sea9f6e9
+'Salon bir spor salonundan büyük. Sanıklar numaralı sıralarda oturuyor; her sırada iki jandarma. Arkada sanık yakınları, onların arkasında basın.'
+@@S15d0c93
+'Kimlik tespiti tek başına iki gün sürdü. Masanda 6.240 sayfanın 40 sayfalık özeti var.'
+@@Sac0b6d9
+'Bu dosya bir torpil dosyası olarak başladı, Sayın Başkan. Bir darbe teşebbüsü olarak bitti.'
+@@Sec543d5
+'Bu salonda 487 insan var. 487 ayrı dosya istiyoruz, tek bir etiket değil.'
+@@S6c950c4
+'İddianame özeti'
+@@Sa8549a0
+'Savcılık'
+@@S9da7b8c
+'İDDİANAME ÖZETİ'
+@@S9afe0a8
+'Basamak yapılanması'
+@@S5074c8d
+'Yapı: “Üstat” H. Sarıyıldız (firari) → bölge sorumluları → kurum “imamları” → hücreler.'
+@@S20e40e3
+'Yöntem: Kamu sınavı sorularının sızdırılması; mülakat komisyonlarına yerleşme; terfi listeleri.'
+@@S7ff8b57
+'Haberleşme: “Fısıltı” şifreli uygulaması. Finans: “himmet” ve örgüte bağlı banka.'
+@@S604c201
+'Sis Gecesi: Sahte gözaltı kararları, devlet televizyonuna baskın, 2 ölü.'
+@@S6da7280
+'Sınav sorusu çalarak memur olan, sonra o memuriyetle devleti ele geçirmeye kalkan bir yapı.'
+@@S0fbb263
+'İddianame: sızdırılan sınavlar, kurumlara yerleşme, Sis Gecesi.'
+@@S72068dd
+'Bölge sorumlusunu dinle'
+@@Scb4ed02
+'Ben bir eğitim gönüllüsüyüm. Yurt açtım, burs verdim. Darbe denen şeyi televizyondan öğrendim.'
+@@S7572323
+'Sis Gecesi saat 01.40\'ta kimi aradınız?'
+@@S50050d5
+'Hatırlamıyorum.'
+@@Sb95317a
+'HTS kaydına göre Cemal Toker\'i. Dört dakika.'
+@@Sb340f77
+'Geçmiş olsun demek için aramışımdır.'
+@@Sde86138
+'Sabri Duman Sis Gecesi 01.40\'ta istihbarat müdürünü aramış.'
+@@Sca9cb4c
+'Komiseri dinle'
+@@S1e1850c
+'Polis akademisine kendi çalışmamla girdim. Ders çalıştığım evin kime ait olduğunu nereden bileyim?'
+@@S62e8933
+'Akademi sınavında kaç doğrunuz vardı?'
+@@Sdf343db
+'120 sorudan 119.'
+@@S36e14a7
+'Lise son sınıf matematik notu: 2. Aynı sınavda il birincisi.'
+@@S0b984ef
+'Salonun ortasından bir uğultu geçiyor.'
+@@S7588b8d
+'Komiser akademi sınavında 120\'de 119 yapmış; lise matematik notu 2.'
+@@S003c242
+'Öğretmeni dinle'
+@@Sc48b917
+'Maaş hesabımı o bankada okul açtırdı. Oğlum o dershaneye gitti çünkü evimize en yakın oydu. Benim hakkımda başka hiçbir şey yok, iddianameye bakın.'
+@@Sc71ade8
+'Öğretmen: aleyhindeki tek delil banka hesabı ve çocuğunun dershanesi.'
+@@S56c0b4c
+'Telsiz tanığını dinle'
+@@S37a6f00
+'O gece 02.05\'te telsizden “bakanlık lojmanlarına intikal” emri geldi. Yazılı emri sordum. “Yazı sonra gelecek” dediler. Merkezi aradım, merkezin böyle bir emirden haberi yoktu. Telsize bunu söyledim. Kayıtta var.'
+@@S00887bf
+'Telsiz tanığı: emir yazısızdı; merkezin haberi yoktu.'
+@@S67b6b9b
+'İtirafçının ifadesi'
+@@S776adde
+'Yasin Oral · etkin pişmanlık'
+@@Sbfc3190
+'ETKİN PİŞMANLIK İFADESİ'
+@@S8561f72
+'Y. Oral, 41 sayfa'
+@@S22c2e75
+'Emniyetteki yapılanma 9 “hücre” hâlinde; her hücrede 5–7 kişi.'
+@@S852309f
+'Akademi sınavından önce sorular “sohbet evlerinde” çözülürdü.'
+@@S9458526
+'Sis Gecesi emri bana Cemal Toker\'den geldi; kimin “bizden” olduğunu biliyorduk.'
+@@S743ca68
+'Hücre listelerini teslim ediyorum: 214 isim.'
+@@S727a31b
+'İki yüz on dört isim. Her birinin yanında bir kod.'
+@@S7b3eed9
+'İtirafçı: sınav soruları sohbet evlerinde çözüldü; 214 isimlik hücre listesi.'
+@@Sf979f37
+'Eşim televizyon binasının gece bekçisiydi. Otuz yıl o kapıda durdu. Bu insanların hiçbirini tanımıyordu.'
+@@Scc9e52d
+'Katılan: öldürülen güvenlik görevlisi Şükrü Tan otuz yıldır o kapıdaydı.'
+@@Se8c2579
+'Başkanım, 312 numaralı sanık ayağa kalkıp slogan attı. Jandarma salondan çıkardı.'
+@@Sde33586
+'Duruşma tutanağına bir satır daha. Bu dosyada her şey satır satır.'
+@@S75e968a
+'Kampüsün önünde iki ayrı kalabalık var Başkanım. Bir yanda katılanlar, öbür yanda sanık yakınları. Polis arada.'
+@@Sab0bd70
+'Kamuoyu: kimse dışarı çıkmasın'
+@@S884ec7d
+'Katılanlar ara kararı sessizce karşıladı.'
+@@S8adfcbc
+'“Darbecilere tahliye” manşetleri.'
+@@Sfe73c07
+'Kaçma şüphesi somut: 112 sanık yurt dışında. Delil karartma riski sürüyor. Tutukluluğun devamını talep ederim.'
+@@Sc13e124
+'Aleyhinde yalnızca bir banka hesabı olan öğretmenler de iki yıldır tutuklu. Bireysel değerlendirme istiyoruz.'
+@@Sa94c4ca
+'Toplu tahliye talep ediyoruz. Bu tutukluluk artık cezaya dönüştü.'
+@@S0a8630f
+'Tutukluluğun devamı; zayıf delilli 40 sanığa adli kontrol'
+@@Sb7d7554
+'Herkese ayrı bakılır'
+@@S455d3d2
+'Tutuklu sanıklardan 173\'ünün TUTUKLULUK HÂLİNİN DEVAMINA; aleyhlerine yalnızca hesap ve dershane kaydı bulunan 40 sanığın yurt dışı çıkış yasağı ve imza yükümlülüğü ile TAHLİYESİNE,'
+@@Se80f395
+'Kısmi tahliye'
+@@S9b8126c
+'Basamak davasında ilk ara karar'
+@@S1bd3842
+'173 tutukluya devam, 40 sanığa adli kontrol'
+@@S2b55993
+'Dokuz gün süren ilk celsenin sonunda mahkeme, aleyhinde yalnızca banka hesabı ve dershane kaydı bulunan 40 sanığı yurt dışı yasağıyla tahliye etti.\nDuruşma, delillerin tartışılacağı ikinci celseye ertelendi.'
+@@S04ba21f
+'Arka sıralarda birkaç kadın birbirine sarılıyor. Ön sırada Gülay Tan hiç kıpırdamıyor.'
+@@Sa09ba66
+'Tahliye edilen 40 sanığın hiçbiri imza yükümlülüğünü aksatmadı.'
+@@S8ad5e57
+'Tüm tutukluların tutukluluğunun devamı'
+@@Sb003864
+'Dosya bütün olarak ağır'
+@@S91beb95
+'213 tutuklu sanığın TUTUKLULUK HÂLİNİN DEVAMINA,'
+@@S3e5a99f
+'Basamak davasında 213 tutukluya devam'
+@@Sf7a4e9a
+'Duruşma ikinci celseye ertelendi'
+@@S2b2d2ca
+'Mahkeme, dokuz gün süren ilk celsenin sonunda tüm tutuklu sanıkların tutukluluğunun devamına karar verdi.\nAvukatlar karara itiraz edeceklerini açıkladı.'
+@@Se99836c
+'İki yıl oldu...'
+@@S372b67d
+'Avukatların itirazı üst mahkemece reddedildi.'
+@@S3d25c9c
+'Toplu tahliye, adli kontrolle'
+@@S0aa2c39
+'Tutukluluk cezaya dönüştü'
+@@S0546079
+'Tutuklu sanıkların tamamının adli kontrol şartıyla TAHLİYESİNE,'
+@@S6946111
+'112 sanık firariyken kaçma şüphesi somuttu; Sis Gecesi sanıkları için tahliye hukuken savunulamazdı.'
+@@Se735061
+'Toplu tahliye'
+@@S4f4729d
+'Basamak davasında toplu tahliye'
+@@Sb913a3c
+'213 sanık serbest'
+@@S86051e9
+'Mahkeme tüm tutuklu sanıkları adli kontrolle tahliye etti.\nSavcılığın itirazı üzerine üst mahkeme kararı iki gün sonra kaldırdı; o arada 9 sanık yurt dışına çıktı.'
+@@Sfcb4a8c
+'Eşimi öldürenler bu akşam evlerinde yatacak.'
+@@Sd45c676
+'Tahliye kararı itiraz üzerine kaldırıldı. Dokuz sanık yakalanamadı.'
+@@S15314f3
+'Basamak davası başlıyor'
+@@S247b108
+'487 sanıklı dava cezaevi kampüsünde başladı. İlk celse dokuz gün sürecek.'
+@@Sd6825f6
+'Basamak Davası · 2. celse'
+@@S86c5660
+'Bu celse'
+@@Sa58ca31
+'Delillerin tartışılması, 21 gün'
+@@Sd3be8c4
+'İkinci celse delillere ayrıldı. Şifreli “Fısıltı” uygulamasının sunucu kayıtları, internet trafiği (IP) eşleşmeleri, sınav bilirkişi raporu, banka talimat analizi ve Sis Gecesi\'nin telsiz ve kamera kayıtları tek tek okunacak. Savunma, uygulama kayıtlarının yurt dışındaki bir sunucudan alındığını ve hukuka aykırı olduğunu söylüyor.'
+@@S0219f09
+'Fısıltı kayıtları'
+@@S75507f5
+'Sınav bilirkişisi'
+@@S4d39e02
+'Banka talimatı'
+@@S465e937
+'Uygulama kayıtları tek başına zayıftı; IP eşleşmesiyle birlikte güçlüydü. Bazı sanıklar hakkında ise hesap dışında hiçbir şey yoktu.'
+@@S5a48d98
+'2026/500 esas, ikinci celse. Bilirkişi raporları ve tespit tutanakları dosyada, Başkanım. Celse 21 gün sürecek.'
+@@S4e36443
+'Masanda dört klasör: Fısıltı, IP, sınav, banka. Bir de Sis Gecesi\'nin telsiz kaydı.'
+@@Sa472b14
+'Fısıltı tespit tutanakları'
+@@S2c493e6
+'Şifreli uygulama'
+@@S486e4ae
+'Fısıltı · “Emniyet-4” grubu'
+@@S5cdc8c6
+'Yarın 02.00. Sis.'
+@@Sf27fb42
+'Kimse telsize cevap vermeyecek. Talimat sözlü.'
+@@S58bae94
+'Anlaşıldı abi.'
+@@S685cfcc
+'Listedeki adreslere ikişer ekip.'
+@@S3b2bc9a
+'Sanıklardan 341\'inin kullanıcı adı listede. Ama liste yurt dışındaki bir sunucudan gelmiş.'
+@@Sca56319
+'Bu verinin zinciri yok, Sayın Başkan. Kim aldı, kim değiştirdi, bilmiyoruz.'
+@@S7118a97
+'Fısıltı: 341 sanığın kullanıcı adı listede; savunma zincirin eksik olduğunu söylüyor.'
+@@Sb2847a8
+'IP eşleşme raporu'
+@@Sfd4414e
+'İnternet trafiği'
+@@S8e12b31
+'BİLİRKİŞİ RAPORU · IP EŞLEŞMESİ'
+@@S016d331
+'Operatör kayıtları'
+@@Sa837829
+'341 kullanıcıdan 327\'sinin hattı, uygulamanın sunucusuna en az 30 kez bağlanmış.'
+@@Sb96a189
+'Bağlantı zamanları, uygulama kayıtlarındaki mesaj saatleriyle örtüşüyor.'
+@@S9e747be
+'14 kullanıcıda eşleşme yok.'
+@@S56e69ed
+'Uygulama kaydı yurt dışından geldi; ama operatör kaydı bu ülkenin. İkisi birbirini tutuyor.'
+@@S3b28707
+'IP eşleşmesi: 327 sanığın hattı uygulamanın sunucusuna bağlanmış; saatler örtüşüyor.'
+@@Sd0388ae
+'Sınav bilirkişi raporu'
+@@S5c4fe11
+'Kamu Sınav Kurumu'
+@@S787a238
+'SINAV BİLİRKİŞİ RAPORU'
+@@Saa0713b
+'2009–2016, 4 sınav'
+@@S994ffe9
+'Sohbet evi kayıtlı adayların ortalaması: 118/120. Genel ortalama: 54.'
+@@S9544f39
+'Sızan kitapçıktaki hatalı cevap anahtarını 1.412 aday aynen işaretlemiş.'
+@@S22f7d20
+'Bu adayların 1.380\'i sohbet evi kayıtlarında.'
+@@Sb902a95
+'Hatalı cevap anahtarını aynen işaretlemek. Soruyu önceden görmeyen kimse aynı hatayı yapamaz.'
+@@S279f73f
+'Sınav raporu: 1.412 aday sızan kitapçıktaki hatalı anahtarı aynen işaretlemiş.'
+@@S3d90e7f
+'Banka talimat analizi'
+@@Sa19db47
+'MASAK RAPORU'
+@@S1e2bebe
+'Talimat analizi ve para akışı'
+@@Se810f3a
+'“Üstat” çağrısından sonraki 72 saatte 18.400 hesaba para yatırılmış.'
+@@S526a96f
+'Banka hesabı olan 73 sanıktan 51\'i bu pencerede yatırmış ve himmet listelerinde adı var.'
+@@S8cd19c9
+'22 sanıkta hesap dışında hiçbir bulgu yok.'
+@@S4973a3a
+'Himmet paraları 39 şirket üzerinden yurt dışına aktarılmış.'
+@@S8e988b7
+'Elli bir kişi çağrıyla birlikte para yatırmış ve listede. Yirmi iki kişinin ise yalnızca bir hesabı var.'
+@@Sc5e6b46
+'MASAK: 73 hesap sahibinden 51\'i talimatla yatırmış; 22\'sinde başka bulgu yok. Para 39 şirketle yurt dışına.'
+@@S0f52f60
+'Sis Gecesi kayıtları'
+@@S11d5a37
+'Telsiz ve kamera'
+@@S388beee
+'SIS GECESİ TESPİT TUTANAĞI'
+@@Sad0c293
+'Telsiz, kamera, Fısıltı'
+@@S54fdece
+'38 sanık o gece görevli. 31\'i Fısıltı\'daki “Emniyet-4” grubunda.'
+@@Sd2b8531
+'Televizyon binası kamerası: Baskını yapan 9 kişi; ikisi silah kullanıyor.'
+@@Sb9d5610
+'7 polis memuru grupta yok; telsizde “yazılı emir” sormuşlar, amirleri “sözlü” demiş.'
+@@S9637536
+'Otuz bir kişi ne yaptığını biliyordu. Yedi kişi ise amirine güvenip arabaya binmiş.'
+@@S59240bc
+'Sis Gecesi: 38 görevliden 31\'i örgüt grubunda; 7 memur grupta değil, yazılı emir sormuş.'
+@@S989572e
+'Genç polisi dinle'
+@@S4008e84
+'Komiserim “bakanlığa koruma” dedi. Ben de bindim. Lojmanın önüne gelince durumu anladım, telsizden merkezi aradım. O kayıt da var.'
+@@S7eabf7d
+'Genç polis: “koruma” denerek götürülmüş; anlayınca merkezi aramış.'
+@@S3224cad
+'İtirafçıyı tanık olarak dinle'
+@@Sdea0751
+'Sorular sınavdan bir hafta önce gelirdi. Evlerde gece çözerdik, sabah kâğıtları yakardık. Ben de böyle girdim. On iki yıl “abi” oldum.'
+@@S9197252
+'İtirafçı: sorular sınavdan bir hafta önce sohbet evlerine gelirdi.'
+@@Sa18ffaa
+'Başkanım, savunma avukatlarından 60\'ı aynı dilekçeyle “Fısıltı verisinin delil dışı bırakılmasını” istedi.'
+@@Sc1662d0
+'Kamuoyu: delil tartışması'
+@@S35306d8
+'Hukukçular ara kararı “özenli” buldu.'
+@@S4f611a5
+'“Basamak davası çökertiliyor mu?” tartışması.'
+@@Sd3c68c9
+'Uygulama kaydı, IP kaydı, sınav raporu ve itiraf birbirini doğruluyor. Delillerin hükme esas alınmasını talep ederim.'
+@@S3e6b046
+'Uygulama kaydı hukuka aykırıdır, delil dışı bırakılmalıdır.'
+@@S889e560
+'En azından tek başına hiçbir şey ispat etmez.'
+@@S27410f3
+'Fısıltı kayıtları diğer delillerle birlikte değerlendirilsin'
+@@Sf9fae9a
+'IP eşleşmesiyle doğrulanan kayıt delildir'
+@@S22c9aa6
+'IP raporu henüz incelenmedi'
+@@Sde9e0c0
+'Fısıltı tespit tutanaklarının, IP eşleşme raporu ve diğer delillerle birlikte DEĞERLENDİRİLMESİNE; eşleşmesi bulunmayan 14 kullanıcı yönünden tek başına hükme esas alınmamasına, esas hakkında mütalaa için duruşmanın ERTELENMESİNE,'
+@@S93bc546
+'IP eşleşmesi incelenmeden uygulama kaydının doğrulandığı kabul edildi.'
+@@Seea34f5
+'Delil birlikte değerlendirilecek'
+@@S88a711f
+'Basamak davasında kritik ara karar'
+@@Sbf2e496
+'Fısıltı kayıtları IP verisiyle birlikte delil sayıldı'
+@@S96e2b98
+'21 gün süren ikinci celsenin sonunda mahkeme, şifreli uygulama kayıtlarını operatör verileriyle doğrulandığı ölçüde delil kabul etti.\nEşleşmesi olmayan 14 kullanıcı için kayıt tek başına yeterli sayılmadı.\nSavcılık esas hakkındaki mütalaasını bir sonraki celsede açıklayacak.'
+@@S03c525f
+'Ara karar istinaf incelemesinde örnek gösterildi.'
+@@Scd88eb5
+'Fısıltı kaydı tek başına yeterli'
+@@Se95be82
+'Listede olan örgüt üyesidir'
+@@Sab0e939
+'Fısıltı tespit tutanaklarının tek başına HÜKME ESAS ALINMASINA, mütalaa için duruşmanın ERTELENMESİNE,'
+@@Sc0259f0
+'Zinciri tartışmalı bir kayıt, doğrulanmadan tek başına mahkûmiyete yetmez.'
+@@S8cef0d9
+'Fısıltı tek başına yeterli'
+@@Sfba4dba
+'Basamak davasında “Fısıltı” kararı'
+@@S4dec18c
+'Uygulama kaydı tek başına delil sayıldı'
+@@Sa66f16f
+'Mahkeme şifreli uygulama kayıtlarını tek başına yeterli buldu. Hukukçular kararın istinafta tartışılacağını söylüyor.'
+@@Sc73299f
+'Karar sonradan istinafın gerekçesinde eleştirildi.'
+@@Sfddd5ce
+'Fısıltı kaydı delil dışı'
+@@S4d4a452
+'Yurt dışından, zincirsiz'
+@@S9c440e1
+'Fısıltı tespit tutanaklarının hukuka aykırı delil olarak DOSYADAN ÇIKARILMASINA,'
+@@Sb790748
+'Kayıt, ülkedeki operatör verisiyle doğrulanabiliyordu; tamamen dışlamak delilleri birlikte değerlendirme yükümlülüğüne aykırıydı.'
+@@Se7f4a84
+'Fısıltı delil dışı'
+@@Scc2012a
+'Basamak davasında Fısıltı delil dışı'
+@@Sd591fe3
+'Savcılık karara itiraz etti'
+@@Sde70179
+'Mahkeme şifreli uygulama kayıtlarını dosyadan çıkardı. Katılan avukatları kararı “davanın omurgasının kırılması” olarak niteledi.'
+@@S1c5578c
+'Bu dosyada hiç kimse bir şey yapmamış olacak, öyle mi?'
+@@Sf8d818f
+'Savcılığın itirazı üzerine kayıtlar yeniden dosyaya alındı.'
+@@Se826df2
+'Basamak davasında deliller'
+@@S9e5a624
+'487 sanıklı davada şifreli uygulama kayıtları, sınav raporu ve banka analizi okunuyor.'
+@@S2eb9211
+'Basamak Davası · Karar'
+@@S6cf8ab8
+'Mütalaa, savunmalar, son sözler, hüküm'
+@@S0acddc8
+'Savcılık 3.100 sayfalık esas hakkındaki mütalaasını açıkladı. Savunmalar, 487 sanığın son sözleri dört gün sürdü. Hüküm sanık grupları hâlinde kurulacak: yönetim, Sis Gecesi\'ni uygulayanlar, sınav ağı, kurumlardaki mensuplar, finans ve hakkında yalnızca banka kaydı olanlar. Her suç ayrı, cezalar toplanır.'
+@@Sba384d8
+'Ülke kararı bekliyor'
+@@S9456be9
+'Grup grup hüküm'
+@@S3899265
+'Yapı bir darbe teşebbüsünde bulundu. Ama herkes aynı suçu işlemedi; hukuk, her sanığı kendi eylemiyle yargılamayı istiyordu.'
+@@Sc8e3b99
+'2026/500 esas, karar duruşması. Mütalaa okundu, savunmalar ve son sözler tamamlandı. Hüküm için hazırız, Başkanım.'
+@@S14b12a8
+'Dört gün boyunca 487 kişi tek tek ayağa kalktı. Kimi bir dakika konuştu, kimi bir saat.'
+@@Sa2fb401
+'Mütalaa özeti'
+@@Sde9f7b8
+'Savcılık talepleri'
+@@Sa7c77c6
+'ESAS HAKKINDA MÜTALAA'
+@@Se7855b2
+'3.100 sayfa'
+@@S13fc14a
+'Yönetim ve Sis Gecesi: CK 309, ağırlaştırılmış müebbet; ölümler için ayrıca.'
+@@S7d6b7ea
+'Sınav ağı ve kurum mensupları: CK 314/2, örgüt üyeliği.'
+@@S2970ee7
+'Finans: CK 314/2 ve terörün finansmanı.'
+@@Sb091572
+'Yalnızca hesap kaydı olan 22 sanık: BERAAT talebi.'
+@@Seaadfdc
+'Yazılı emir soran 7 memur: BERAAT talebi.'
+@@S7bf28a3
+'Savcı bile herkes için ceza istemiyor.'
+@@S02c24be
+'Mütalaa: 22 hesap sahibi ve 7 memur için savcılık da beraat istiyor.'
+@@S16a8637
+'Son söz: Sabri Duman'
+@@S73c2a74
+'Tarih bizi başka yazacak.'
+@@S29fb2fa
+'Son söz: Gökhan Arslan'
+@@S3aa97a2
+'Sınava sorularla girdim. Kimseye söyleyemedim. Etkin pişmanlıktan yararlanmak istiyorum.'
+@@Sb356810
+'Komiser son sözünde sorularla sınava girdiğini kabul etti.'
+@@Sd0b4534
+'Son söz: Zehra Kılıç'
+@@S35da623
+'Ben yirmi yıldır öğretmenim. Hesabımı bile ben açmadım.'
+@@Sc72ad7d
+'Katılanın son sözü'
+@@S2683933
+'Kim ne yaptıysa onu ödesin. Ben bunu istiyorum.'
+@@S8dab772
+'Beraat çıkarsa kimse anlamaz.'
+@@Sba480a6
+'Yukarısı: hiç beraat çıkmasın'
+@@S469a3ef
+'Yukarısı memnun: “Tek bir beraat yok.”'
+@@Sd9cb1c2
+'“Darbecilere beraat” cümlesi bir yerde not edildi.'
+@@S36fa104
+'Başkanım, kampüsün önünde binlerce kişi var. Televizyonlar karar anını canlı verecek.'
+@@S1ad75f6
+'Katılanlar kararı ayakta dinledi.'
+@@S480145f
+'“Basamak davası sulandırıldı” tepkisi.'
+@@S7a04af7
+'Her sanık kendi eylemiyle. Mütalaamızı tekrar ediyoruz.'
+@@S373437c
+'Hepsi için beraat istemiyoruz. Her biri için ayrı bir karar istiyoruz.'
+@@S08a2d5c
+'A · Yönetim (7 sanık)'
+@@S5c0add0
+'Sabri Duman ve 6 bölge/kurum sorumlusu'
+@@S96d160e
+'Anayasal düzeni ortadan kaldırmaya teşebbüs'
+@@S47d3c96
+'CK 309 · yönetim, 7 sanık'
+@@S6487018
+'Silahlı örgüt yöneticiliği'
+@@S7a2b3b8
+'CK 314/1 · 7 sanık'
+@@Sd4d3b06
+'B · Sis Gecesi'
+@@S42c8866
+'Cemal Toker ve gece görevli olup örgüt grubunda olanlar'
+@@Sb023ee0
+`CK 309 · Sis Gecesi, ${sk ? 31 : 38} sanık`
+@@Se54d810
+'Kasten öldürme (televizyon binası)'
+@@Sd028b38
+'CK 82 · 9 sanık × 2 ölüm'
+@@Safae3a6
+'B2 · Yazılı emir soran 7 memur'
+@@Sa6898ff
+'Ömer Taşçı ve 6 polis memuru'
+@@Sb33b821
+'Darbe teşebbüsüne iştirak (yazılı emir soranlar)'
+@@S0cd6dac
+'CK 309 · 7 polis memuru'
+@@S5aff007
+'C · Sınav ağı (41 sanık)'
+@@S86cfbbc
+'Ferit Akgün ve soru sızdıranlar'
+@@S7881080
+'CK 314/2 · sınav ağı, 41 sanık'
+@@Sf335f6a
+'Sınav sorularını sızdırma (resmî belgede sahtecilik)'
+@@S80e777e
+'CK 204 · 41 sanık'
+@@S28af851
+'D · Kurumlardaki mensuplar'
+@@Se6c2d6b
+'Gökhan Arslan ve sorularla göreve girenler'
+@@S1b006d4
+'Silahlı örgüt üyeliği (kurumlardaki mensuplar)'
+@@S6aa8982
+`CK 314/2 · ${bk ? 340 : 289} sanık`
+@@Sb759529
+'E · Finans (39 sanık)'
+@@S38ca001
+'Haluk Sever, banka ve şirket yöneticileri'
+@@Sa47cece
+'CK 314/2 · finans, 39 sanık'
+@@Sd4f0e36
+'Terörün finansmanı'
+@@S1c339a0
+'6415 s. Kanun · 39 sanık'
+@@S64384ef
+'F · Yalnızca banka kaydı olanlar'
+@@Sae572a9
+'Zehra Kılıç ve hakkında başka bulgu olmayanlar'
+@@Scd215b3
+'Silahlı örgüt üyeliği (yalnızca banka kaydı)'
+@@Sa13dd48
+`CK 314/2 · ${bk ? 22 : 73} sanık`
+@@S02696fc
+`Basamak davasında karar: 487 sanığın 487'si mahkûm`
+@@S7a212e8
+`Basamak davasında karar: ${convP} sanığa hapis, ${berP} beraat`
+@@S53b9318
+`Toplam ${J.conv} suç için mahkûmiyet; ${cb.map(b => J.defs[b.key].str).filter(s => s !== 'ceza yok').length} sanık grubunda ceza`
+@@See336de
+`Üç celse ve 34 duruşma günü süren davada karar açıklandı. Yönetim kadrosuna ve Sis Gecesi sanıklarına ${J.defs.bsabri.str === 'ceza yok' ? 'beraat' : J.defs.bsabri.str.split(' + ')[0]} verildi.\nKarar televizyonlardan canlı yayımlandı. Gülay Tan kararı ayakta dinledi.`
+@@Sc32d50f
+'Salonun her köşesinde aynı anda ağlama sesi. Zehra Kılıç dizlerinin üstüne çöküyor.'
+@@S1689e95
+'Jandarma sanıkları sıra sıra dışarı çıkarıyor. Beraat edenlerin sırası en arkada; çoğu yerinden kalkamıyor.'
+@@S530df9e
+'Kim ne yaptıysa...'
+@@S02ac474
+'Yargıtay kararı iki yıl sonra büyük ölçüde onadı. '
+@@S6c7678f
+'Yargıtay kararı kısmen bozdu; dosyanın bir bölümü yeniden görüldü. '
+@@S89d02b1
+'Kamu Sınav Kurumu 2009–2016 arasındaki dört sınavın sonuçlarını iptal etti; 1.900 memur ihraç edildi. 112 firari için kırmızı bülten çıkarıldı.'
+@@S7bb6a00
+`${convP} mahkûm · ${berP} beraat`
+@@S1c9d9e8
+'Basamak davasında karar günü'
+@@S6c2d416
+'487 sanıklı davada hüküm açıklanacak. Kampüsün önünde binlerce kişi var.'

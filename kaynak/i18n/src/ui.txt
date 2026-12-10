@@ -110,6 +110,14 @@
 `${y} yıl`
 @@Sc9975e1
 '<p class="evt">Not almadın.</p>'
+@@S99b9406
+'Ara karar'
+@@S6e58edf
+'Hüküm zamanı'
+@@S39dab35
+'<p class="cb-i">Bu bir ara karar. Dava sürüyor; hükmü sonraki celsede vereceksin.</p>'
+@@Sba55d4c
+`<button class="btn ghost dly">${ICON.hour} Ara karar: Duruşmayı ertele<small>${c.celse2.why}</small></button>`
 @@S28bef1d
 '<button class="btn go" disabled style="opacity:.45">Hükmü yaz</button>'
 @@S6f2ad0c
@@ -118,18 +126,18 @@
 '.vo button'
 @@S3000320
 `.vo button[data-b="${bi}"]`
-@@S8de647a
-`<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'İstinaf mahkemesi kararı onadı.') : 'İstinaf mahkemesi kararı bozdu. ' + (res.legalWhy || '')}</span></div>`
-@@Sd561269
-'İstinaf mahkemesi kararı onadı.'
-@@S51599c9
-'İstinaf mahkemesi kararı bozdu. '
-@@S5e0bea7
-`<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Onanan karar sicil dosyana işlendi.' : 'Bozulan karar sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>`
-@@Sbd3d32c
-'Onanan karar sicil dosyana işlendi.'
-@@Sa5ccac5
-'Bozulan karar sicil dosyana işlendi.'
+@@S09dc177
+`<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'Karar kesinleşti. Hukuka uygun bir hüküm verdin.') : 'Karar kesinleşti. Hukuki not: ' + (res.legalWhy || '')}</span></div>`
+@@S5753f5e
+'Karar kesinleşti. Hukuka uygun bir hüküm verdin.'
+@@S9961b2f
+'Karar kesinleşti. Hukuki not: '
+@@S2735647
+`<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Karar sicil dosyana olumlu işlendi.' : 'Müfettiş notu sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>`
+@@Se99a475
+'Karar sicil dosyana olumlu işlendi.'
+@@S6bf87b2
+'Müfettiş notu sicil dosyana işlendi.'
 @@Sd1df94a
 `<div class="pad" role="dialog" aria-label="Notlar"><h3>Notların</h3>${n.length ? `<ol>${n.map(x => `<li>${x}</li>`).join('')}</ol>` : '<p class="empty">Henüz not almadın.</p>'}<button class="btn">Kapat</button></div>`
 @@S1fbacb3
@@ -278,14 +286,16 @@ btn sp-go
 Bu cezayı ver
 @@F6e4dd9f
 Hüküm
-@@F1aab305
-Hüküm zamanı
+@@Fc8ab79a
+Bu bir ara karar. Dava sürüyor; hükmü sonraki celsede vereceksin.
 @@Fc776cb3
  data-o=
 @@Fe4d865c
 Baskılar
 @@F48c6226
 Notların
+@@F3c05927
+btn ghost dly
 @@F0bed785
  disabled style=
 @@F92491f3

@@ -40,3 +40,11 @@
 'Defendant '
 @@Fbac86f8
 Each count is judged separately and sentences add up. A wrong ruling on one count gets that part of the verdict overturned.
+@@S31128ab
+'The verdict is final. A lawful judgment on every count.'
+@@S5e0e4e3
+`The verdict is final. Legal note (${out.bad}/${out.all} counts): `
+@@S956fff9
+`${b.name ? 'Regarding ' + b.name : `Defendant ${CH[b.key].name}`}; ${parts.join('; ')}.${isConv({ y: t.y, m: t.m, agm: t.agm, mu: t.mu }) ? ` Total: ${sentStr(t, true)}.` : ''}`
+@@Sd5ea6b6
+'Verdict'

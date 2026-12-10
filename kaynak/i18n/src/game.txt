@@ -100,16 +100,14 @@
 'Gerekçeyi yazdım Başkanım. Üç sayfa oldu.'
 @@Sd267a7c
 'Avukat başını sallıyor. Bu sefer zaman kazanamadı.'
-@@Sbfc3c5f
-'İstinaf kararı bozdu. Gerekçe: “eksik inceleme.” Asıl gerekçeyi herkes biliyor.'
-@@S9fa91e0
-'Taraflar itiraz etmedi. Karar kesinleşti.'
-@@Sa8549a0
-'Savcılık'
-@@Sf1c3021
-'Savunma'
-@@Se79371f
-' itiraz etti. Dosya istinafta; sonucu birkaç gün içinde gazetede okuyacaksın.'
+@@Sa9f1d1f
+'Kararını verdin. '
+@@S20c4d18
+' karara itiraz etti; istinafın cevabını birkaç gün içinde gazetede okuyacaksın.'
+@@Sfe03fce
+'Bu hüküm kanunla tam örtüşmüyordu.'
+@@S5634ca9
+' Müfettiş dosyayı not aldı.'
 @@S0b618ad
 'İstinaf'
 @@Se2b2c52
@@ -136,8 +134,8 @@
 'Bekleyenler sabırsız.'
 @@S57ccdac
 `${s}: ağır ceza kamuoyunda karşılık buldu.`
-@@S15a8e53
-'İstinaf, üst sınıra yakın cezayı gerekçesiz bularak indirdi.'
+@@S535e501
+'Üst sınıra yakın ceza için yeterli gerekçe yoktu.'
 @@S16510f2
 `${s}: “Alt sınırdan ceza” tepkisi.`
 @@Scd49e0e
