@@ -23,7 +23,7 @@ function countsJudge(S, cb, sel) {
     for (const ct of b.counts) {
       const o = ct.opts.find(x => x.id === sel[b.key][ct.id]), n = ct.n || 1, good = countOk(S, ct, o);
       if (isConv(o)) { addSent(t, o, n); out.conv++; }
-      out.all++; if (good) { okN++; out.ok++; } else { badN++; out.bad++; out.why.push(`${CH[b.key].name.replace(/^Av\. /, '')}: ${ct.t.toLocaleLowerCase('tr')}${ct.why ? ' (' + ct.why(S, o.id) + ')' : ''}`); }
+      out.all++; if (good) { okN++; out.ok++; } else { badN++; out.bad++; out.why.push(`${(b.name || CH[b.key].name).replace(/^Av\. /, '')}: ${ct.t.toLocaleLowerCase('tr')}${ct.why ? ' (' + ct.why(S, o.id) + ')' : ''}`); }
     }
     out.defs[b.key] = { total: t, ok: okN, bad: badN, str: sentStr(t) }; if (t.y + t.m / 12 >= 1000 && G) G.flags.bin = 1;
   }
@@ -40,7 +40,7 @@ async function countsVerdict(c) {
   cb.forEach(b => { sel[b.key] = {}; });
   const canDelay = c.celse2 && !S.second;
   const notes = S.notes.length ? `<ul>${S.notes.map(n => `<li>${ICON.notes}<span>${n}</span></li>`).join('')}</ul>` : '<p class="evt">Not almadın.</p>';
-  const body = cb.map((b, bi) => `<div class="vb cb" data-b="${bi}"><div class="vb-h"><div class="vb-av">${portrait(CH[b.key].p, { expr: CH[b.key].expr, still: 1, sil: CH[b.key].sil })}</div><div><div class="vb-n">${CH[b.key].name}</div><div class="vb-r">${CH[b.key].role || ''}</div></div></div>${b.counts.map((ct, ci) => { const e = evLabel(cntEv(S, ct)); return `<div class="cn"><div class="cn-h"><b>${ci + 1}. ${ct.t}</b>${(ct.n || 1) > 1 ? `<span class="cn-x">× ${ct.n}</span>` : ''}<span class="cn-ev ${e[0]}">${e[1]}</span></div>${ct.law ? `<div class="cn-l">${ct.law}${(ct.n || 1) > 1 ? ` · ${ct.n} ayrı suç, her biri için ayrı ceza` : ''}</div>` : ''}<div class="cn-o">${ct.opts.map(o => `<button data-b="${bi}" data-c="${ct.id}" data-o="${o.id}"><b>${o.l}</b>${optSent(o) ? `<span>${(ct.n || 1) > 1 ? ct.n + ' × ' : ''}${optSent(o)}</span>` : o.s ? `<span>${o.s}</span>` : ''}</button>`).join('')}</div></div>`; }).join('')}<div class="cb-t">Toplam: <b>—</b></div></div>`).join('');
+  const body = cb.map((b, bi) => `<div class="vb cb" data-b="${bi}"><div class="vb-h"><div class="vb-av">${portrait(CH[b.key].p, { expr: CH[b.key].expr, still: 1, sil: CH[b.key].sil })}</div><div><div class="vb-n">${b.name || CH[b.key].name}</div><div class="vb-r">${b.role || CH[b.key].role || ''}</div></div></div>${b.counts.map((ct, ci) => { const e = evLabel(cntEv(S, ct)); return `<div class="cn"><div class="cn-h"><b>${ci + 1}. ${ct.t}</b>${(ct.n || 1) > 1 ? `<span class="cn-x">× ${ct.n}</span>` : ''}<span class="cn-ev ${e[0]}">${e[1]}</span></div>${ct.law ? `<div class="cn-l">${ct.law}${(ct.n || 1) > 1 ? ` · ${ct.n} ayrı suç, her biri için ayrı ceza` : ''}</div>` : ''}<div class="cn-o">${ct.opts.map(o => `<button data-b="${bi}" data-c="${ct.id}" data-o="${o.id}"><b>${o.l}</b>${optSent(o) ? `<span>${(ct.n || 1) > 1 ? ct.n + ' × ' : ''}${optSent(o)}</span>` : o.s ? `<span>${o.s}</span>` : ''}</button>`).join('')}</div></div>`; }).join('')}<div class="cb-t">Toplam: <b>—</b></div></div>`).join('');
   const d = overlay(`<div class="vd" role="dialog" aria-label="Hüküm"><h2 class="vd-h">Hüküm zamanı</h2><div class="vd-s">${c.title} · Esas no. ${c.no}</div><p class="cb-i">Her suç ayrı yargılanır, cezalar toplanır. Bir suçta yanlış hüküm, kararın o kısmını bozdurur.</p>${body}<div class="vs"><h4>Baskılar</h4>${pressureList()}</div><div class="vs"><h4>Notların</h4>${notes}</div>${canDelay ? `<button class="btn ghost dly">${ICON.hour} Ara karar: Duruşmayı ertele<small>${c.celse2.why}</small></button>` : ''}<button class="btn go" disabled style="opacity:.45">Hükmü yaz</button></div>`, 'ov-v');
   const go = d.querySelector('.go');
   const total = () => {
@@ -57,7 +57,7 @@ async function countsVerdict(c) {
   const paras = () => cb.map(b => {
     const parts = b.counts.map((ct, ci) => { const o = ct.opts.find(x => x.id === sel[b.key][ct.id]), n = ct.n || 1; return `${ci + 1}- ${ct.t.toLocaleLowerCase('tr')} suçundan ${isConv(o) ? `${n > 1 ? n + ' KEZ ' : ''}${optSent(o).toLocaleUpperCase('tr')} ${o.agm || o.mu ? 'HAPİS CEZASI' : 'HAPİS CEZASI'} İLE CEZALANDIRILMASINA` : o.id === 'ber' || !isConv(o) ? (o.dtext || 'BERAATİNE') : ''}`; });
     const t = addSent({ y: 0, m: 0, agm: 0, mu: 0 }, { y: 0 }, 1); b.counts.forEach(ct => { const o = ct.opts.find(x => x.id === sel[b.key][ct.id]); if (isConv(o)) addSent(t, o, ct.n || 1); });
-    return `Sanık ${CH[b.key].name}'in; ${parts.join('; ')}.${isConv({ y: t.y, m: t.m, agm: t.agm, mu: t.mu }) ? ` Toplam: ${sentStr(t, true)}.` : ''}`;
+    return `${b.name ? b.name + ' hakkında' : `Sanık ${CH[b.key].name}'in`}; ${parts.join('; ')}.${isConv({ y: t.y, m: t.m, agm: t.agm, mu: t.mu }) ? ` Toplam: ${sentStr(t, true)}.` : ''}`;
   });
   const out = await new Promise(res => {
     let busy = false;
@@ -81,7 +81,7 @@ async function countsVerdict(c) {
 async function readVerdict(c, cb, sel) {
   const lines = [];
   cb.forEach(b => {
-    lines.push({ h: CH[b.key].name, who: b.key });
+    lines.push({ h: b.name || CH[b.key].name, who: b.key, g: !!b.name });
     const t = { y: 0, m: 0, agm: 0, mu: 0 };
     b.counts.forEach(ct => { const o = ct.opts.find(x => x.id === sel[b.key][ct.id]), n = ct.n || 1; if (isConv(o)) addSent(t, o, n); lines.push({ t: ct.t, v: isConv(o) ? `${n > 1 ? n + ' kez ' : ''}${optSent(o)}` : (o.rtext || 'Beraat'), conv: isConv(o) }); });
     lines.push({ tot: sentStr(t), conv: isConv(t) || t.y || t.m });
@@ -92,7 +92,7 @@ async function readVerdict(c, cb, sel) {
   Sfx.drone(true);
   for (const x of lines) {
     let el2;
-    if (x.h) { el2 = el('div', 'rv-h', `<i>${portrait(CH[x.who].p, { expr: 'stern', still: 1, sil: CH[x.who].sil })}</i><b></b>`); el2.querySelector('b').textContent = 'Sanık ' + x.h; }
+    if (x.h) { el2 = el('div', 'rv-h', `<i>${portrait(CH[x.who].p, { expr: 'stern', still: 1, sil: CH[x.who].sil })}</i><b></b>`); el2.querySelector('b').textContent = (x.g ? '' : 'Sanık ') + x.h; }
     else if (x.tot) el2 = el('div', 'rv-tot ' + (x.conv ? '' : 'z'), `<span>Toplam</span><b>${x.tot}</b>`);
     else el2 = el('div', 'rv-r ' + (x.conv ? 'rc' : 'rb'), `<span>${x.t}</span><b>${x.v}</b>`);
     L.appendChild(el2); L.scrollTop = L.scrollHeight;

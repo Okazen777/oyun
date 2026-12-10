@@ -99,6 +99,7 @@ function buildPlan() {
   const plan = [];
   for (let d = 1; d <= 24; d++) plan.push(SPINE[d] || (POOLDAYS.includes(d) ? pool[POOLDAYS.indexOf(d)] : 'bos'));
   if (typeof limanOn === 'function' && limanOn()) for (const d in LIMAN_DAYS) if (plan[d - 1] === 'bos') plan[d - 1] = LIMAN_DAYS[d];
+  if (typeof BASAMAK_ON !== 'undefined' && BASAMAK_ON && ALLC.basamak1) { plan[19] = 'basamak1'; plan[21] = 'basamak2'; plan[23] = 'basamak3'; }
   G.plan = plan; G.vars = {};
   plan.forEach(id => { const c = ALLC[id]; if (c && c.vars) G.vars[id] = pick(c.vars); });
 }
