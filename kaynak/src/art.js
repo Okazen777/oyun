@@ -74,6 +74,7 @@ const HEADS = {
   oval: 'M60 98C60 58 80 46 100 46C120 46 140 58 140 98C140 134 124 162 100 166C76 162 60 134 60 98Z',
   square: 'M60 96C60 56 80 46 100 46C120 46 140 56 140 96L139 128C137 152 120 164 100 166C80 164 63 152 61 128Z',
   round: 'M57 100C57 58 80 46 100 46C120 46 143 58 143 100C143 140 124 163 100 165C76 163 57 140 57 100Z',
+  long: 'M63 96C63 56 82 44 100 44C118 44 137 56 137 96C137 136 123 166 100 172C77 166 63 136 63 96Z',
   narrow: 'M63 98C63 58 82 46 100 46C118 46 137 58 137 98C137 134 122 162 100 167C78 162 63 134 63 98Z',
   child: 'M56 106C56 62 78 48 100 48C122 48 144 62 144 106C144 140 126 160 100 162C74 160 56 140 56 106Z'
 };
@@ -120,6 +121,11 @@ function torsoSVG(o, id, sh2) {
     case 'uniform': s += `<path d="M86 181L95 198L100 188L105 198L114 181" fill="${shade(c, .12)}"/><path d="M100 190V240" stroke="${shade(c, -.3)}" stroke-width="1.5"/><path d="M40 192L66 186L64 194L42 200Z" fill="${shade(c, .2)}"/><path d="M160 192L134 186L136 194L158 200Z" fill="${shade(c, .2)}"/><path d="M122 204l9 0 0 8q-4.5 5-9 0z" fill="#d8b45a"/>`; break;
     case 'sweater': s += `<path d="M83 181Q100 197 117 181" stroke="${shade(c, -.25)}" stroke-width="6" fill="none"/><path d="M30 228H170" stroke="${shade(c, -.2)}" stroke-width="1" opacity=".5"/>`; break;
     case 'vest': s += `<path d="M86 181L95 198L100 188L105 198L114 181" fill="${shade(sh, -.1)}"/><path d="M62 186L90 240H46Z" fill="${c}"/><path d="M138 186L110 240H154Z" fill="${shade(c, -.12)}"/><circle cx="96" cy="214" r="1.8" fill="#222"/><circle cx="96" cy="228" r="1.8" fill="#222"/>`; break;
+    case 'puffer':
+      s += `<path d="M85 182Q100 200 115 182L113 194Q100 204 87 194Z" fill="${sh}"/>`;
+      s += `<path d="M66 190Q70 172 84 174L92 196Q96 202 99 204L88 204Q74 200 66 190Z" fill="${shade(c, -.18)}"/><path d="M134 190Q130 172 116 174L108 196Q104 202 101 204L112 204Q126 200 134 190Z" fill="${shade(c, -.25)}"/><path d="M70 184Q78 176 85 178M130 184Q122 176 115 178" stroke="rgba(255,240,220,.15)" stroke-width="1.6" fill="none"/><path d="M100 204V240" stroke="${shade(c, -.5)}" stroke-width="2.4"/><rect x="98" y="204" width="4" height="7" rx="1" fill="#8d8a86"/><path d="M89 186Q100 197 111 186" stroke="${o.rim || '#c0503c'}" stroke-width="3.6" fill="none" stroke-linecap="round"/>`;
+      for (const y of [206, 222, 238]) s += `<path d="M${y > 230 ? 10 : 20} ${y}Q60 ${y - 7} 98 ${y - 2}M102 ${y - 2}Q140 ${y - 7} ${y > 230 ? 190 : 180} ${y}" stroke="${shade(c, -.4)}" stroke-width="1.6" fill="none" opacity=".8"/><path d="M${y > 230 ? 14 : 24} ${y - 4}Q60 ${y - 11} 96 ${y - 6}M104 ${y - 6}Q140 ${y - 11} ${y > 230 ? 186 : 176} ${y - 4}" stroke="rgba(255,240,220,.12)" stroke-width="2" fill="none"/>`;
+      break;
     case 'cardigan': s += `<path d="M86 182Q100 192 114 182L100 222Z" fill="${sh}"/><path d="M84 181L100 224L116 181" stroke="${shade(c, -.25)}" stroke-width="3" fill="none"/><circle cx="100" cy="230" r="2" fill="${shade(c, -.4)}"/>`; break;
     case 'blazer': s += `<path d="M86 182Q100 194 114 182L100 216Z" fill="${sh}"/>` + lap(72, 81); break;
     case 'coat': s += `<path d="M80 178L70 200L92 212L100 190Z" fill="${shade(c, .1)}"/><path d="M120 178L130 200L108 212L100 190Z" fill="${shade(c, -.08)}"/>`; break;
@@ -147,6 +153,8 @@ function hairFront(h, col) {
     case 'balding': return `<path d="M57 114C55 96 59 84 66 79L68 114Z" fill="${col}"/><path d="M143 114C145 96 141 84 134 79L132 114Z" fill="${col}"/><ellipse cx="90" cy="60" rx="16" ry="6" fill="#fff" opacity=".13"/>`;
     case 'bald': return `<ellipse cx="90" cy="60" rx="16" ry="6" fill="#fff" opacity=".15"/>`;
     case 'curly': { let d = `<path d="M58 100C56 62 82 50 100 50C118 50 144 62 142 100C136 80 122 70 100 70C78 70 64 80 58 100Z" fill="${col}"/>`; for (let i = 0; i <= 8; i++) { const a = Math.PI * (1 - i / 8); d += `<circle cx="${(100 + Math.cos(a) * 42).toFixed(1)}" cy="${(90 - Math.sin(a) * 42).toFixed(1)}" r="11" fill="${col}"/>`; } return d + `<path d="M72 60Q84 52 96 54" stroke="${hi}" stroke-width="1.4" fill="none" opacity=".5"/>`; }
+    case 'crop': return `<path d="M62 108C60 98 60 90 62 84L67 108Z" fill="${col}" opacity=".5"/><path d="M138 108C140 98 140 90 138 84L133 108Z" fill="${col}" opacity=".5"/><path d="M60 94C54 62 66 40 84 36C92 30 104 30 112 34C130 34 150 52 141 94C139 88 136 84 132 80L129 89L123 80L118 90L111 81L106 91L99 82L93 92L88 83L82 91L77 83L72 89L67 83C64 86 61 90 60 94Z" fill="${col}"/><path d="M70 56Q90 42 116 46M74 66Q98 54 130 60" stroke="${hi}" stroke-width="1.4" fill="none" opacity=".45"/><path d="M82 74L88 86M98 74L102 86M114 74L116 84M128 72L129 80" stroke="${shade(col, -.3)}" stroke-width="1.4" fill="none" opacity=".7"/>`;
+    case 'fringe': return `<path d="M58 102C54 60 80 42 102 42C126 42 148 58 142 102C140 92 137 85 133 80L128 84L124 77L118 83L112 76L106 82L100 75L94 82L88 76L82 83L76 77L71 84L66 80C62 86 59 93 58 102Z" fill="${col}"/><path d="M78 56Q100 47 124 54M84 64Q102 58 120 63" stroke="${hi}" stroke-width="1.3" fill="none" opacity=".5"/>`;
     case 'messy': return `<path d="M58 100L56 72L68 76L70 52L84 62L92 44L104 58L116 44L121 61L134 52L133 73L145 70L142 100C136 82 120 72 100 72C80 72 64 82 58 100Z" fill="${col}"/>`;
     case 'pompadour': return `<path d="M59 98C57 60 74 30 104 27C132 25 150 44 141 98C137 76 128 66 116 63C103 59 86 62 74 69C65 77 61 86 59 98Z" fill="${col}"/><path d="M78 44Q102 30 128 40M84 52Q104 42 126 50" stroke="${shade(col, .35)}" stroke-width="2" fill="none" opacity=".7"/><path d="M60 98C60 84 64 76 70 72" stroke="${shade(col, -.4)}" stroke-width="3" fill="none" opacity=".6"/>`;
     case 'long': return `<path d="M60 104C57 60 96 44 116 48C139 54 146 76 140 104C132 80 116 66 98 66C84 74 69 87 60 104Z" fill="${col}"/><path d="M82 56Q100 48 120 54" stroke="${hi}" stroke-width="1.4" fill="none" opacity=".5"/>`;
@@ -166,6 +174,7 @@ function beardSVG(t, col) {
     case 'thick': return thick;
     case 'full': return full + must;
     case 'stubble': return `<g opacity=".24">${full}${must}</g>`;
+    case 'shadow': return `<g opacity=".2">${full}</g><g opacity=".42">${must}<path d="M91 154Q100 166 109 154Q100 159 91 154Z" fill="${col}"/></g>`;
     case 'goatee': return `<path d="M91 152Q100 168 109 152Q100 157 91 152Z" fill="${col}"/>` + must;
     default: return '';
   }
@@ -202,12 +211,14 @@ function portraitParts(p, o) {
   b += body;
   if (scarf) b += `<path d="M66 148C72 172 88 184 100 185C112 184 128 172 134 148L146 160C140 186 120 200 100 201C80 200 60 186 54 160Z" fill="${shade(scarf, -.12)}"/>`;
   let h = '';
-  if (!scarf) h += `<ellipse cx="60" cy="${ey + 2}" rx="6.5" ry="11" fill="${skin}"/><ellipse cx="140" cy="${ey + 2}" rx="6.5" ry="11" fill="${sk2}"/><path d="M58 ${ey - 2}q3 4 0 8" stroke="${sk3}" stroke-width="1" fill="none" opacity=".5"/>`;
+  if (!scarf) h += p.ears === 'big' ? `<ellipse cx="58" cy="${ey + 1}" rx="8.5" ry="13.5" fill="${skin}" transform="rotate(-8 58 ${ey + 1})"/><ellipse cx="142" cy="${ey + 1}" rx="8.5" ry="13.5" fill="${sk2}" transform="rotate(8 142 ${ey + 1})"/>` : `<ellipse cx="60" cy="${ey + 2}" rx="6.5" ry="11" fill="${skin}"/><ellipse cx="140" cy="${ey + 2}" rx="6.5" ry="11" fill="${sk2}"/>`; h += `<path d="M58 ${ey - 2}q3 4 0 8" stroke="${sk3}" stroke-width="1" fill="none" opacity=".5"/>`;
   h += `<path d="${head}" fill="${skin}"/><g clip-path="url(#${id}hc)"><rect x="50" y="40" width="100" height="132" fill="url(#${id}sh)"/>${sil ? '' : `<ellipse cx="80" cy="129" rx="9" ry="5" fill="#d9705f" opacity=".11"/><ellipse cx="120" cy="129" rx="9" ry="5" fill="#d9705f" opacity=".08"/>` + ageSVG(p.age || 0, sk3)}<path d="M56 146Q100 192 144 146L144 176L56 176Z" fill="rgba(0,0,0,.07)"/>${p.fat ? `<path d="M74 162Q100 178 126 162" stroke="${sk3}" stroke-width="1.2" fill="none" opacity=".4"/>` : ''}</g>`;
   if (!sil) {
     const dy = ey - 108;
     h += `<g class="eyes"${o.still ? ' style="animation:none"' : ` style="animation-delay:-${(Math.random() * 5).toFixed(2)}s"`}>${eyesSVG(ex.e, ey, child)}</g>`;
     h += `<g transform="translate(0 ${dy})" stroke="${shade(hc === HC.white || hc === HC.gray ? '#6a645e' : hc, -.05)}" stroke-width="${child ? 2.6 : 3.4}" stroke-linecap="round" fill="none"><path d="${BROWS[ex.b][0]}"/><path d="${BROWS[ex.b][1]}"/></g>`;
+    if (p.bags) h += `<path d="M78 116Q86 121 95 117M105 117Q114 121 122 116" stroke="${sk3}" stroke-width="1.6" fill="none" opacity=".6"/>`;
+    if (p.nose === 'long') h += `<path d="M101 110Q98 124 95 131Q100 135 106 132" stroke="${sk3}" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M94 131q-2 -1 -3 1M107 131q2 -1 3 1" stroke="${sk3}" stroke-width="1.1" fill="none" opacity=".6"/><ellipse cx="104" cy="131" rx="3.4" ry="1.8" fill="rgba(0,0,0,.08)"/>`; else
     h += `<g transform="translate(0 ${child ? 2 : 0})"><path d="M101 112Q97 124 95.5 128.5Q100 132 105 129.5" stroke="${sk3}" stroke-width="1.6" fill="none" stroke-linecap="round"/><ellipse cx="104" cy="129" rx="3" ry="1.6" fill="rgba(0,0,0,.08)"/></g>`;
     if (p.beard) h += beardSVG(p.beard, bc);
     h += `<g transform="translate(0 ${child ? -3 : 0})"><g class="mth">` + (ex.m === 'open' ? `<ellipse cx="100" cy="147" rx="6.5" ry="5" fill="#3b1612"/><path d="M95 145h10" stroke="#f1ece4" stroke-width="1.6"/>` : `<path d="${MOUTHS[ex.m]}" stroke="${shade(skin, -.5)}" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M95 150.5Q100 152 105 150.5" stroke="${shade(skin, -.12)}" stroke-width="1.4" fill="none" opacity=".7"/>`) + `</g></g>`;

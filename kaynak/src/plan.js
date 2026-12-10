@@ -80,7 +80,7 @@ const BOS = { id: 'bos', none: 1, title: 'Seri duruşmalar', no: '—', crime: '
 ALLC.bos = BOS;
 /* 30 hearing days in three acts; the last six depend on the night at Lale */
 const SPINE = { 3: 'gece', 4: 'musavir', 7: 'ortak', 11: 'kopru', 14: 'belgeler', 16: 'ilgaz1', 17: 'otogar', 19: 'meydan', 23: 'ilgaz2' };
-const POOLDAYS = [1, 2, 5, 9, 13, 20, 21];
+const POOLDAYS = [1, 2, 5, 9, 10, 13, 15, 20, 21, 24];
 const ROUTES = {
   trial: { 25: 'bos', 26: 'cark1', 27: 'bos', 28: 'cark2' },
   katil: { 25: 'icerde1', 26: 'bos', 27: 'icerde2', 28: 'ihanet' },
@@ -90,7 +90,9 @@ const ROUTES = {
 function buildPlan() {
   const recent = store.get('hk_recent') || [];
   let pool = shuffle(['mama', 'vitrin', 'cete', 'mesru', 'atolye'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : []));
-  pool = [...pool.filter(x => !recent.includes(x)), ...pool.filter(x => recent.includes(x))];
+  const seenC = store.get('hk_seenCases') || [];
+  pool = [...pool.filter(x => !seenC.includes(x) && !recent.includes(x)), ...pool.filter(x => seenC.includes(x) && !recent.includes(x)), ...pool.filter(x => recent.includes(x))];
+  if (pool.includes('carsi') && !seenC.includes('carsi')) { pool.splice(pool.indexOf('carsi'), 1); pool.splice(1, 0, 'carsi'); }
   if (pool.includes('armutlu') && !recent.includes('armutlu')) { pool.splice(pool.indexOf('armutlu'), 1); pool.splice(3, 0, 'armutlu'); }
   if (Math.random() < .25) pool.splice(2, 0, 'kan');
   store.set('hk_recent', pool.slice(0, POOLDAYS.length));

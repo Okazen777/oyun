@@ -8,6 +8,9 @@ function save() { if (G) store.set(SAVE, G); }
 function load() { const s = store.get(SAVE); if (!s || !s.m) return false; G = Object.assign(FRESH(), s); applyPlan(); return true; }
 
 /* consequences of a verdict: appeal, pressure from above, the street, the envelope, conscience */
+/* 'upstairs' only leans on the political files; elsewhere nobody dares to text a judge */
+const UST_OK = ['cete', 'kopru', 'gece', 'belgeler', 'ilgaz1', 'ilgaz2', 'meydan', 'otogar', 'cark1', 'cark2', 'limansef', 'armutlu', 'basamak1', 'basamak2', 'basamak3'];
+const ustOK = () => !S || !S.c || UST_OK.includes(S.c.id);
 function judge(S, cfg) {
   const R = [];
   R.push({ k: 'devlet', d: 0, t: '' });
@@ -82,8 +85,9 @@ const A = {
     if (Math.abs(d) < 5) return;
     toast(who ? who + msg : msg[0].toLocaleUpperCase('tr') + msg.slice(1), 'scale', d > 0 ? 'ag' : 'le');
   },
-  press(kind, o) { S.press[kind] = Object.assign(S.press[kind] || {}, o); },
+  press(kind, o) { if (kind === 'devlet' && !ustOK()) return; S.press[kind] = Object.assign(S.press[kind] || {}, o); },
   async phone(o) {
+    if (o.from === 'bilinmeyen' && !ustOK()) return 'none';
     const go = await phoneAsk(o);
     if (!go) { logMsg(o.from, o.photo ? ['[Fotoğraf]', ...o.msgs] : o.msgs, null); unread(1); toast('Mesaj telefonda bekliyor', 'speak', 'le'); return 'none'; }
     const r = await phoneChat(o); if (r.fx) await applyFx(r.fx); return r.v;
@@ -296,6 +300,7 @@ async function playCase(c, resume) {
   await results(res);
   if (resume) (G.extraNews = G.extraNews || []).push({ k: 'Dünkü karar', t: res.paper.head }); else G.lastPaper = res.paper;
   { const vd = res.reasons.filter(r => r.k === 'vicdan').reduce((a, b) => a + b.d, 0); if (vd <= -8) G.nightmare = c.defs ? c.defs[0] : c.def; }
+  { const sc = store.get('hk_seenCases') || []; if (!sc.includes(c.id)) { sc.push(c.id); store.set('hk_seenCases', sc.slice(-80)); } }
   G.history.push({ id: c.id, ap: apIdx, title: c.title, v: res.label, legal: res.legal, truth: typeof c.truth === 'function' ? c.truth(S.var) : c.truth, epi: res.epi });
   if (res.flag) Object.assign(G.flags, res.flag);
 }
