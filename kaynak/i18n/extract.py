@@ -1,7 +1,7 @@
 import glob, sys, re, json, os, hashlib
 sys.path.insert(0, os.path.dirname(__file__))
 from tok import strings, TR
-FILES = ['core','art','scene','ui','content','daycontent','politics','pool','gen','terror','trial','counts','days','cark','extras','plan','arcs','people','shop','friends','magaza','pool2','liman','intro','game']
+FILES = ['core','art','scene','ui','content','daycontent','politics','pool','gen','terror','trial','counts','days','cark','extras','plan','arcs','people','shop','friends','magaza','pool2','liman','armutlu','intro','game']
 CODEY = re.compile(r'^[\w$.#:/%-]*$')
 def want(raw):
     if TR.search(raw): return True

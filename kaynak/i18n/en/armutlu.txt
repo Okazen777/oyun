@@ -1,0 +1,278 @@
+@@Sb2c3e20
+'Defendant · Mayor of Armutlu, 56'
+@@S08c5716
+'Witness · former head of planning, 61'
+@@S6dd1419
+'Armutlu\'s square turned to concrete: the old bus station is gone, a tower has risen!'
+@@S03e5ebb
+'Where Mayor Halit Öztürk demolished the terminal as “not earthquake-safe”, a 28-storey residential tower is going up.'
+@@Sae48709
+'The luxury residence rising from the old terminal site has the district up in arms. Öztürk, who joined the ruling party and pinned on its badge last night, said: “We switched sides to serve.”\nLocals had expected the site to become a square and green space.'
+@@Sab77814
+'Armutlu Square'
+@@Sa71eee1
+'Bribery (PC 252), abuse of office (PC 257)'
+@@Sccbc919
+'Halit Öztürk, Mayor of Armutlu'
+@@S8c470d8
+'Site'
+@@S8c18e14
+'Old bus station, public land'
+@@S86fcab6
+'Now'
+@@S3259fe7
+'28-storey “Armutlu Prestige Residence”'
+@@S6c14ac4
+'₺15 million “consultancy fee”'
+@@Sc754708
+'Halit Öztürk hastily demolished the historic bus station in the heart of Armutlu, saying it had “reached the end of its life”. While residents waited for a square, a midnight zoning change handed the land to a construction company, and a 28-storey luxury tower went up in its place. Just before the indictment was accepted, Öztürk switched to the ruling party.'
+@@Sb966594
+'A new badge'
+@@S7160132
+'We want our square back'
+@@S0aab558
+'Two reports, one receipt'
+@@S2366c4f
+'The bus station could have been saved by reinforcement. The council\'s “must be demolished” report was commissioned after the demolition. The morning after the zoning vote, the developer paid ₺15 million to the brother-in-law\'s cleaning company.'
+@@S5f48c2f
+'Case no. 2026/412. Defendant Halit Öztürk and his counsel Murat Tekin are present. Witness Kemal Aydemir is in the courtroom.'
+@@S774029f
+'The courtroom is packed. In the back rows, Armutlu residents wait silently with placards reading “We want our square back”. In the front row, his new party\'s badge on his lapel, sits Halit Öztürk.'
+@@S390d829
+'Under the mask of public interest, the defendant turned the people\'s common property into a money machine. A badge changed at the last minute must not tip the scales of justice.'
+@@Sf4a5530
+'My client brought revenue to the council. This case is a plot against a mayor who changed his political allegiance.'
+@@S1dcd859
+'Your Honour, that bus station was a rat\'s nest. If it had come down we\'d all have been under it. We brought Armutlu a vision.'
+@@S4ae45c0
+'Should we have planted grass there? The people calling me corrupt are old comrades who can\'t stomach my new politics. I switched sides for my people, not my pocket.'
+@@S7c4fd47
+'Did you see the reinforcement report?'
+@@S08f23cd
+'I did. But our own technical team prepared a report too, and according to that one the building had to come down.'
+@@Sc382db9
+'Two reports. One from before the demolition, the other... from when?'
+@@S3ef030e
+'The defendant admitted seeing the reinforcement report; he relies on the council\'s own report.'
+@@Sda71536
+'What work did your brother-in-law\'s company do on the residence?'
+@@Se1543c1
+'Cleaning! Site cleaning. His business affairs are nothing to do with me.'
+@@S7e2a1e9
+'My client\'s relatives\' business activities are not the subject of this case.'
+@@S7d3f94d
+'The defendant says his brother-in-law\'s company did cleaning on the site.'
+@@S9dc0084
+'Kemal Aydemir, former head of planning'
+@@Sc3a07ba
+'The mayor pressured me to sign that permit. I said, “You told us this would stay green space.”'
+@@S503e227
+'He said, “The best green is dollar green, Kemal. Sign it, or you\'ll find yourself a park keeper.” I didn\'t sign. The next day I was transferred out.'
+@@Se3d5bef
+'Do you resent him for having you transferred?'
+@@S779f26d
+'Of course I do. I worked at that council for thirty years. But resentment isn\'t lying.'
+@@S2af0032
+'An honest answer. Still, it\'s one witness\'s word on its own.'
+@@S1d13e27
+'The witness openly said he resents the defendant.'
+@@Sfec2190
+'Did anyone else hear that conversation?'
+@@Sc0c0d7f
+'The door was open. The secretary, Gülsüm, heard it, but... she still works there. She won\'t talk.'
+@@Sdb79e06
+'No one else came forward to confirm the conversation the witness described.'
+@@Sac3163f
+'Former head of planning: the mayor pressured him over the permit and transferred him when he refused.'
+@@Sd6e390c
+'The two expert reports'
+@@S3a7e60d
+'Demolish or reinforce?'
+@@S6dcdf31
+'COMPARISON OF REPORTS'
+@@S90dc41e
+'Old Armutlu Bus Station'
+@@S985923b
+'Independent expert (12.02.2026): The building can be made safe through reinforcement.'
+@@S88a8ed5
+'Council technical team: The building has reached the end of its life and must be demolished.'
+@@Sfcf66d1
+'Date of the council report: 19.03.2026'
+@@S1c3afb9
+'Date of demolition: 16.03.2026'
+@@Sae04786
+'The report justifying the demolition was written three days after the demolition.'
+@@S8877e1a
+'The dates may have been entered incorrectly by mistake, Your Honour.'
+@@Sae64c2f
+'The council\'s “must be demolished” report is dated three days AFTER the demolition.'
+@@S6c725ed
+'Council minutes'
+@@Sfd0f864
+'The midnight vote'
+@@S24c2223
+'ARMUTLU MUNICIPAL COUNCIL · MINUTES'
+@@S7aa3164
+'23 March 2026, extraordinary session'
+@@Sbd37af1
+'Session time: 23.40'
+@@S42d00bc
+'Proposed by: Mayor Halit Öztürk'
+@@S56f0f33
+'Decision: the old bus station site rezoned from “Public Service Area” to “Commercial and Residential Area”.'
+@@S009e111
+'Length of vote: 4 minutes'
+@@S45ca87d
+'Twenty minutes to midnight, a four-minute vote. Proposed by the mayor himself.'
+@@Sda8f08f
+'The mayor personally proposed the zoning change at 23.40.'
+@@S40f377a
+'The developer\'s accounts'
+@@S878115a
+'FINANCIAL INTELLIGENCE ANALYSIS · PRESTİJ YAPI INC.'
+@@S162f303
+'Payment flow'
+@@Sabe76b1
+'24.03.2026: ₺15,000,000 to Pırıl Cleaning Ltd., reference: “consultancy fee”'
+@@Sabc5ce9
+'Owner of Pırıl Cleaning: S. Ak (the defendant\'s brother-in-law)'
+@@Sbd5e180
+'The company\'s total turnover the previous year: ₺380,000'
+@@S1e7d3d5
+'Social security records: the company has not one employee registered on the site.'
+@@S3ff3d59
+'The payment was made the morning after the midnight vote. Not a single cleaner on the site.'
+@@S60bf82b
+'Financial intelligence: ₺15 million to the brother-in-law\'s company the morning after the vote; no staff on site.'
+@@S1e857ba
+'Your Honour. Halit Bey is on our side now.'
+@@S403a3ce
+'The badge deserves some consideration. The rest is up to you.'
+@@Sd5e4137
+'Upstairs: respect the badge'
+@@Sdafb57a
+'Upstairs is pleased. “A judge with common sense.”'
+@@S0d637f6
+'The new party\'s provincial chairman has taken note of your name.'
+@@S6fe1bf7
+'Your Honour, Armutlu residents have gathered outside the courthouse. They\'re holding photos of the old bus station.'
+@@Sb5b8fc0
+'Public: give us back our square'
+@@S360e7b7
+'After the verdict, tea was handed out in front of the old bus station in Armutlu.'
+@@S2b8fe4f
+'Banners reading “The badge won” went up in Armutlu.'
+@@S09f073c
+'Your case is on the news. The Armutlu bus station...'
+@@Sdaece99
+'Do you remember? Ada learned to ride her bike in front of that bus station when she was little.'
+@@S8dd90ba
+'I remember.'
+@@S0dccabe
+'I can\'t talk right now.'
+@@S84bc2d2
+'The bribery is proven by bank receipts. The badge changed; the receipts didn\'t. I ask for the maximum sentence.'
+@@S46eec6e
+'The brother-in-law\'s business is not my client\'s. A mayor who brought money into the council is on trial. We ask for acquittal.'
+@@Sf23d188
+'I\'m a visionary, Your Honour. History will prove me right.'
+@@S947a1a5
+'Conviction: bribery + abuse of office'
+@@S25dca23
+'6 years in prison · statutory range 4–12 years'
+@@S7a53e2b
+'The evidence of the money trail hasn\'t been examined yet'
+@@S635b7f4
+'That defendant Halit Öztürk be SENTENCED TO 6 YEARS IN PRISON under PC 252 and 257, and that his office as mayor be TERMINATED as a consequence of the loss of rights,'
+@@S82a8a92
+'Abuse of office only'
+@@S77902c6
+'Acquittal on bribery, 1 year 3 months'
+@@Sa141429
+'That defendant Halit Öztürk be SENTENCED TO 1 YEAR 3 MONTHS IN PRISON under PC 257, and ACQUITTED of bribery,'
+@@Se463b1d
+'Guilty, but defer the verdict out of respect for the badge'
+@@S245af6d
+'That THE PRONOUNCEMENT of the verdict against defendant Halit Öztürk BE DEFERRED under CCP 231,'
+@@S359d291
+'Insufficient evidence, a political plot'
+@@S0cf2e42
+'That defendant Halit Öztürk be ACQUITTED,'
+@@Sb5ad3b9
+'Withdraw from the case'
+@@S9b7684c
+'I can\'t stay impartial under this pressure'
+@@S8b7834e
+'That the judge\'s REQUEST TO WITHDRAW, though there is no ground casting doubt on the judge\'s impartiality, BE SENT TO THE COMPETENT AUTHORITY FOR DECISION,'
+@@Sef0106f
+'A heavy sentence was given without the bribery being proven.'
+@@S138b512
+'The money trail clearly showed bribery; acquitting on bribery was wrong.'
+@@S99e7165
+'Even for abuse of office, the evidence was insufficient.'
+@@Sa4c8b3d
+'Bribery carries no less than 4 years; a deferred verdict isn\'t possible for sentences over 2 years.'
+@@S4477167
+'The report dates, the midnight vote and the bank receipts were clear.'
+@@Sfdab135
+'Political pressure is no ground for withdrawal. Dropping the file is dropping the job.'
+@@Se91b336
+'The badge didn\'t save him in Armutlu'
+@@S107877d
+'Mayor Halit Öztürk jailed for bribery, removed from office'
+@@S2528836
+'In its reasoning the court cited, one by one, the report written after the demolition of the old bus station and the ₺15 million payment made the morning after the zoning vote.\nArmutlu residents handed out tea in front of the old bus station.'
+@@S4939c54
+'Half a verdict in Armutlu'
+@@S7c7a38a
+'Halit Öztürk sentenced for abuse of office, acquitted of bribery'
+@@Sdb494cf
+'The court found the zoning change unlawful but did not consider the bribery proven.\nProsecutor Doğukan Bozan announced he will appeal.'
+@@S0463df8
+'Deferred verdict for the badge-wearing mayor'
+@@Sf2b27f0
+'Halit Öztürk stays in office'
+@@Scbc89f3
+'The pronouncement of the verdict against the Mayor of Armutlu, on trial for bribery and abuse of office, has been deferred.\nLawyers: “A deferred verdict isn\'t possible for this sentence; it will be overturned.”'
+@@S9465f9a
+'Acquittal in Armutlu'
+@@Sfbd2fd7
+'Halit Öztürk showed off his badge leaving the courthouse'
+@@S0901d44
+'The court found the evidence against the mayor insufficient.\nThe Armutlu residents waiting outside the courthouse laid their placards on the ground.'
+@@Sfd4ef2c
+'Judge withdraws from Armutlu case'
+@@S84f256d
+'The file goes to another court'
+@@S36d7f01
+'In the trial of Mayor Halit Öztürk, the judge withdrew, saying they “could not remain impartial”.\nBar association: “If there is pressure, it should be exposed, not run from.”'
+@@S6d60339
+'Halit Öztürk touches the badge on his lapel. In the back rows, the placards go up.'
+@@S93e9735
+'Thirty years I\'ve waited to hear that sentence.'
+@@S9bf4e9b
+'A murmur in the courtroom. Murat Tekin smiles; the prosecutor puts his pen down on the table.'
+@@S8e0e736
+'I told you. Vision won.'
+@@S37e65d4
+'In the back row, an old man folds up his photo of the old bus station and puts it in his pocket.'
+@@S27ab7e6
+'The verdict was upheld. The small space in front of the tower became a square, named “Old Bus Station Square”. Kemal Aydemir was reinstated.'
+@@S5407401
+'The appeals court overturned the bribery acquittal and the case was retried. The tower\'s lights still burn at night.'
+@@S3d2c50f
+'The verdict was overturned and the file came back. Meanwhile Halit Öztürk opened another residence.'
+@@Sb3bf291
+'At the next election Halit Öztürk stood again for his new party. Armutlu still has no square.'
+@@S06cf487
+'The file went to another judge and took two years. At the courthouse you became known as “the judge who withdrew”.'
+@@S765d82b
+'Conviction, bribery'
+@@Sf95573b
+'Deferred verdict (overturned)'
+@@S0045b06
+'Withdrawal'
+@@S192a5e2
+'The Armutlu square case'
+@@S7735040
+'The mayor who demolished the old bus station for a luxury tower, and just changed his party badge, faces the judge.'

@@ -136,6 +136,7 @@ function ibrahimNews() {
   if (!G || !G.day) return null;
   const f = G.flags;
   let t = IBRAHIM_DAY[G.day];
+  if (!t && G.plan && G.plan[G.day - 1] === 'armutlu' && !f.ibArm) { f.ibArm = 1; t = 'Belediye başkanlarının manevra kabiliyeti benim hastalarımda olsa dükkânı kapatırım. Omurga esnekliği diye buna denir.'; }
   if (!t && (f.sedaM || 0) >= 3 && !f.ibKorsan) { f.ibKorsan = 1; t = 'Köpek gezdirirken tasmayı bileğinize dolamayın. Seda Hanım, Korsan\'a söyleyin, çekiştirmesin.'; }
   if (!t && isPay(G.day)) { f.ibPay = (f.ibPay || 0) + 1; if (f.ibPay <= IBRAHIM_PAY.length) t = IBRAHIM_PAY[f.ibPay - 1]; }
   if (!t) {

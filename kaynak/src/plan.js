@@ -91,6 +91,7 @@ function buildPlan() {
   const recent = store.get('hk_recent') || [];
   let pool = shuffle(['mama', 'vitrin', 'cete', 'mesru', 'atolye'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : []));
   pool = [...pool.filter(x => !recent.includes(x)), ...pool.filter(x => recent.includes(x))];
+  if (pool.includes('armutlu') && !recent.includes('armutlu')) { pool.splice(pool.indexOf('armutlu'), 1); pool.splice(3, 0, 'armutlu'); }
   if (Math.random() < .25) pool.splice(2, 0, 'kan');
   store.set('hk_recent', pool.slice(0, POOLDAYS.length));
   const plan = [];

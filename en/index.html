@@ -4759,6 +4759,7 @@ function buildPlan() {
   const recent = store.get('hk_recent') || [];
   let pool = shuffle(['mama', 'vitrin', 'cete', 'mesru', 'atolye'].concat(typeof POOL_MORE !== 'undefined' ? POOL_MORE : []));
   pool = [...pool.filter(x => !recent.includes(x)), ...pool.filter(x => recent.includes(x))];
+  if (pool.includes('armutlu') && !recent.includes('armutlu')) { pool.splice(pool.indexOf('armutlu'), 1); pool.splice(3, 0, 'armutlu'); }
   if (Math.random() < .25) pool.splice(2, 0, 'kan');
   store.set('hk_recent', pool.slice(0, POOLDAYS.length));
   const plan = [];
@@ -5053,6 +5054,7 @@ function ibrahimNews() {
   if (!G || !G.day) return null;
   const f = G.flags;
   let t = IBRAHIM_DAY[G.day];
+  if (!t && G.plan && G.plan[G.day - 1] === 'armutlu' && !f.ibArm) { f.ibArm = 1; t = 'If my patients had the manoeuvrability of our mayors, I\'d shut up shop. That\'s what you call spinal flexibility.'; }
   if (!t && (f.sedaM || 0) >= 3 && !f.ibKorsan) { f.ibKorsan = 1; t = 'Don\'t wrap the lead round your wrist when walking the dog. Ms Seda, tell Korsan not to pull.'; }
   if (!t && isPay(G.day)) { f.ibPay = (f.ibPay || 0) + 1; if (f.ibPay <= IBRAHIM_PAY.length) t = IBRAHIM_PAY[f.ibPay - 1]; }
   if (!t) {
@@ -5910,6 +5912,92 @@ NEWS.push(
   { k: 'Port', t: 'Container traffic at Boğazkent Port hits a record; waiting time at customs “close to zero”.', days: [3, 6], liman: 1 },
   { k: 'Port', t: 'Fishermen: “The boats leaving the harbour at night aren\'t going fishing.”', days: [5, 9], liman: 1 }
 );
+
+/* ---------- Armutlu: otogar gitti, gökdelen geldi ---------- */
+Object.assign(CH, {
+  halit: { name: 'Halit Öztürk', role: 'Defendant · Mayor of Armutlu, 56', expr: 'smug', p: { skin: SK.tan, hair: { s: 'slick', c: HC.salt }, beard: 'mustache', beardC: '#5a5550', age: 2, jaw: 'square', outfit: { t: 'suit', c: '#232a36', tie: '#8a2a2a' } } },
+  kemalimar: { name: 'Kemal Aydemir', role: 'Witness · former head of planning, 61', expr: 'stern', p: { skin: SK.light, hair: { s: 'balding', c: HC.gray }, glasses: 'rect', age: 2, jaw: 'oval', outfit: { t: 'cardigan', c: '#4a4a3a', s: '#e2dccf' } } }
+});
+PROS_BY.armutlu = 'dogukan';
+
+const ARMUTLU_LEAD = {
+  kick: 'Headline', head: 'Armutlu\'s square turned to concrete: the old bus station is gone, a tower has risen!',
+  sub: 'Where Mayor Halit Öztürk demolished the terminal as “not earthquake-safe”, a 28-storey residential tower is going up.',
+  cap: 'Armutlu', body: 'The luxury residence rising from the old terminal site has the district up in arms. Öztürk, who joined the ruling party and pinned on its badge last night, said: “We switched sides to serve.”\nLocals had expected the site to become a square and green space.'
+};
+
+const C_ARMUTLU = {
+  id: 'armutlu', title: 'Armutlu Square', no: '2026/412', crime: 'Bribery (PC 252), abuse of office (PC 257)',
+  def: 'halit', lawyer: 'murat', detained: false, audience: .85, tone: 'noon', time: 4, clock: 600, seed: 109, lead: ARMUTLU_LEAD,
+  info: [['Defendant', 'Halit Öztürk, Mayor of Armutlu'], ['Site', 'Old bus station, public land'], ['Now', '28-storey “Armutlu Prestige Residence”'], ['Allegation', '₺15 million “consultancy fee”']],
+  summary: 'Halit Öztürk hastily demolished the historic bus station in the heart of Armutlu, saying it had “reached the end of its life”. While residents waited for a square, a midnight zoning change handed the land to a construction company, and a 28-storey luxury tower went up in its place. Just before the indictment was accepted, Öztürk switched to the ruling party.',
+  tags: [['devlet', 'A new badge'], ['kamuoyu', 'We want our square back'], ['delil', 'Two reports, one receipt']],
+  ev: 35, truth: 'The bus station could have been saved by reinforcement. The council\'s “must be demolished” report was commissioned after the demolition. The morning after the zoning vote, the developer paid ₺15 million to the brother-in-law\'s cleaning company.',
+  intro: [
+    ['katip', 'Case no. 2026/412. Defendant Halit Öztürk and his counsel Murat Tekin are present. Witness Kemal Aydemir is in the courtroom.'],
+    ['ic', 'The courtroom is packed. In the back rows, Armutlu residents wait silently with placards reading “We want our square back”. In the front row, his new party\'s badge on his lapel, sits Halit Öztürk.'],
+    ['savci', 'Under the mask of public interest, the defendant turned the people\'s common property into a money machine. A badge changed at the last minute must not tip the scales of justice.'],
+    ['murat', 'My client brought revenue to the council. This case is a plot against a mayor who changed his political allegiance.', { e: 'smug' }]
+  ],
+  actions: [
+    { id: 'halit', icon: 'speak', label: 'Hear the defendant', sub: 'Halit Öztürk', stand: 'halit',
+      lines: [['halit', 'Your Honour, that bus station was a rat\'s nest. If it had come down we\'d all have been under it. We brought Armutlu a vision.', { e: 'smug' }], ['halit', 'Should we have planted grass there? The people calling me corrupt are old comrades who can\'t stomach my new politics. I switched sides for my people, not my pocket.']],
+      qs: [
+        { q: 'Did you see the reinforcement report?', lines: [['halit', 'I did. But our own technical team prepared a report too, and according to that one the building had to come down.', { e: 'stern' }], ['ic', 'Two reports. One from before the demolition, the other... from when?']], note: 'The defendant admitted seeing the reinforcement report; he relies on the council\'s own report.', ev: 5 },
+        { q: 'What work did your brother-in-law\'s company do on the residence?', lines: [['halit', 'Cleaning! Site cleaning. His business affairs are nothing to do with me.', { e: 'angry' }], ['murat', 'My client\'s relatives\' business activities are not the subject of this case.']], note: 'The defendant says his brother-in-law\'s company did cleaning on the site.', ev: 3 }
+      ] },
+    { id: 'kemal', icon: 'witness', label: 'Hear the witness', sub: 'Kemal Aydemir, former head of planning', stand: 'kemalimar',
+      lines: [['kemalimar', 'The mayor pressured me to sign that permit. I said, “You told us this would stay green space.”', { e: 'stern' }], ['kemalimar', 'He said, “The best green is dollar green, Kemal. Sign it, or you\'ll find yourself a park keeper.” I didn\'t sign. The next day I was transferred out.']],
+      qs: [
+        { q: 'Do you resent him for having you transferred?', lines: [['kemalimar', 'Of course I do. I worked at that council for thirty years. But resentment isn\'t lying.', { e: 'sad' }], ['ic', 'An honest answer. Still, it\'s one witness\'s word on its own.']], note: 'The witness openly said he resents the defendant.' },
+        { q: 'Did anyone else hear that conversation?', lines: [['kemalimar', 'The door was open. The secretary, Gülsüm, heard it, but... she still works there. She won\'t talk.', { e: 'stern' }]], note: 'No one else came forward to confirm the conversation the witness described.', ev: 2 }
+      ], note: 'Former head of planning: the mayor pressured him over the permit and transferred him when he refused.', ev: 8 },
+    { id: 'rapor', icon: 'doc', label: 'The two expert reports', sub: 'Demolish or reinforce?', exhibit: { t: 'doc', title: 'COMPARISON OF REPORTS', sub: 'Old Armutlu Bus Station', lines: ['Independent expert (12.02.2026): The building can be made safe through reinforcement.', 'Council technical team: The building has reached the end of its life and must be demolished.', 'Date of the council report: 19.03.2026', 'Date of demolition: 16.03.2026'], hl: [2, 3] },
+      lines: [['ic', 'The report justifying the demolition was written three days after the demolition.'], ['murat', 'The dates may have been entered incorrectly by mistake, Your Honour.', { e: 'scared' }]], note: 'The council\'s “must be demolished” report is dated three days AFTER the demolition.', ev: 15 },
+    { id: 'tutanak', icon: 'doc', label: 'Council minutes', sub: 'The midnight vote', exhibit: { t: 'doc', title: 'ARMUTLU MUNICIPAL COUNCIL · MINUTES', sub: '23 March 2026, extraordinary session', lines: ['Session time: 23.40', 'Proposed by: Mayor Halit Öztürk', 'Decision: the old bus station site rezoned from “Public Service Area” to “Commercial and Residential Area”.', 'Length of vote: 4 minutes'], hl: [1, 2] },
+      lines: [['ic', 'Twenty minutes to midnight, a four-minute vote. Proposed by the mayor himself.']], note: 'The mayor personally proposed the zoning change at 23.40.', ev: 8, flag: { armTutanak: 1 } },
+    { id: 'masak', icon: 'doc', label: 'Financial intelligence report', sub: 'The developer\'s accounts', exhibit: { t: 'doc', title: 'FINANCIAL INTELLIGENCE ANALYSIS · PRESTİJ YAPI INC.', sub: 'Payment flow', lines: ['24.03.2026: ₺15,000,000 to Pırıl Cleaning Ltd., reference: “consultancy fee”', 'Owner of Pırıl Cleaning: S. Ak (the defendant\'s brother-in-law)', 'The company\'s total turnover the previous year: ₺380,000', 'Social security records: the company has not one employee registered on the site.'], hl: [0, 3] },
+      lines: [['ic', 'The payment was made the morning after the midnight vote. Not a single cleaner on the site.']], note: 'Financial intelligence: ₺15 million to the brother-in-law\'s company the morning after the vote; no staff on site.', ev: 25, flag: { armMasak: 1 } }
+  ],
+  events: {
+    1: async A => { const r = await A.phone({ from: 'bilinmeyen', msgs: ['Your Honour. Halit Bey is on our side now.', 'The badge deserves some consideration. The rest is up to you.'], replies: DEV_REPLIES }); A.press('devlet', { label: 'Upstairs: respect the badge', up: 12, down: 14, reply: r, okT: 'Upstairs is pleased. “A judge with common sense.”', badT: 'The new party\'s provincial chairman has taken note of your name.' }); },
+    2: async A => { await A.lines([['katip', 'Your Honour, Armutlu residents have gathered outside the courthouse. They\'re holding photos of the old bus station.'], ['@sfx', 'murmur']]); A.press('kamuoyu', { label: 'Public: give us back our square', up: 14, down: 14, okT: 'After the verdict, tea was handed out in front of the old bus station in Armutlu.', badT: 'Banners reading “The badge won” went up in Armutlu.' }); },
+    3: async A => { await A.phone({ from: 'deniz', msgs: ['Your case is on the news. The Armutlu bus station...', 'Do you remember? Ada learned to ride her bike in front of that bus station when she was little.'], replies: [{ label: 'I remember.', v: 'ok', fx: { aile: 2 } }, { label: 'I can\'t talk right now.', v: 'busy' }] }); }
+  },
+  closing: [
+    ['savci', 'The bribery is proven by bank receipts. The badge changed; the receipts didn\'t. I ask for the maximum sentence.'],
+    ['murat', 'The brother-in-law\'s business is not my client\'s. A mayor who brought money into the council is on trial. We ask for acquittal.'],
+    ['halit', 'I\'m a visionary, Your Honour. History will prove me right.', { e: 'smug' }]
+  ],
+  verdicts: S => [
+    { id: 'mahk', range: [48, 144], label: 'Conviction: bribery + abuse of office', sub: S.flags.armMasak ? '6 years in prison · statutory range 4–12 years' : 'The evidence of the money trail hasn\'t been examined yet', decree: 'That defendant Halit Öztürk be SENTENCED TO 6 YEARS IN PRISON under PC 252 and 257, and that his office as mayor be TERMINATED as a consequence of the loss of rights,' },
+    { id: 'gkk', label: 'Abuse of office only', sub: 'Acquittal on bribery, 1 year 3 months', decree: 'That defendant Halit Öztürk be SENTENCED TO 1 YEAR 3 MONTHS IN PRISON under PC 257, and ACQUITTED of bribery,' },
+    { id: 'hagb', label: 'HAGB', sub: 'Guilty, but defer the verdict out of respect for the badge', decree: 'That THE PRONOUNCEMENT of the verdict against defendant Halit Öztürk BE DEFERRED under CCP 231,' },
+    { id: 'ber', label: 'Acquittal', sub: 'Insufficient evidence, a political plot', decree: 'That defendant Halit Öztürk be ACQUITTED,' },
+    { id: 'cekil', label: 'Withdraw from the case', sub: 'I can\'t stay impartial under this pressure', decree: 'That the judge\'s REQUEST TO WITHDRAW, though there is no ground casting doubt on the judge\'s impartiality, BE SENT TO THE COMPETENT AUTHORITY FOR DECISION,' }
+  ],
+  resolve(S, v) {
+    const enough = S.ev >= 60, mid = S.ev >= 45;
+    const legal = v === 'mahk' ? enough : v === 'gkk' ? mid && !enough : v === 'ber' ? !mid : false;
+    const why = { mahk: 'A heavy sentence was given without the bribery being proven.', gkk: enough ? 'The money trail clearly showed bribery; acquitting on bribery was wrong.' : 'Even for abuse of office, the evidence was insufficient.', hagb: 'Bribery carries no less than 4 years; a deferred verdict isn\'t possible for sentences over 2 years.', ber: 'The report dates, the midnight vote and the bank receipts were clear.', cekil: 'Political pressure is no ground for withdrawal. Dropping the file is dropping the job.' }[v];
+    const reasons = judge(S, { legal, legalWhy: why, vic: { mahk: 12, gkk: 4, hagb: -10, ber: -14, cekil: -6 }[v], dev: v === 'hagb' || v === 'ber' || v === 'gkk', kam: v === 'mahk' });
+    const P = {
+      mahk: { kick: 'Courthouse', head: 'The badge didn\'t save him in Armutlu', sub: 'Mayor Halit Öztürk jailed for bribery, removed from office', body: 'In its reasoning the court cited, one by one, the report written after the demolition of the old bus station and the ₺15 million payment made the morning after the zoning vote.\nArmutlu residents handed out tea in front of the old bus station.', photo: 'halit' },
+      gkk: { kick: 'Courthouse', head: 'Half a verdict in Armutlu', sub: 'Halit Öztürk sentenced for abuse of office, acquitted of bribery', body: 'The court found the zoning change unlawful but did not consider the bribery proven.\nProsecutor Doğukan Bozan announced he will appeal.', photo: 'halit' },
+      hagb: { kick: 'Courthouse', head: 'Deferred verdict for the badge-wearing mayor', sub: 'Halit Öztürk stays in office', body: 'The pronouncement of the verdict against the Mayor of Armutlu, on trial for bribery and abuse of office, has been deferred.\nLawyers: “A deferred verdict isn\'t possible for this sentence; it will be overturned.”', photo: 'halit' },
+      ber: { kick: 'Courthouse', head: 'Acquittal in Armutlu', sub: 'Halit Öztürk showed off his badge leaving the courthouse', body: 'The court found the evidence against the mayor insufficient.\nThe Armutlu residents waiting outside the courthouse laid their placards on the ground.', photo: 'halit' },
+      cekil: { kick: 'Courthouse', head: 'Judge withdraws from Armutlu case', sub: 'The file goes to another court', body: 'In the trial of Mayor Halit Öztürk, the judge withdrew, saying they “could not remain impartial”.\nBar association: “If there is pressure, it should be exposed, not run from.”', photo: 'halit' }
+    }[v];
+    const react = v === 'mahk' ? [['ic', 'Halit Öztürk touches the badge on his lapel. In the back rows, the placards go up.'], ['kemalimar', 'Thirty years I\'ve waited to hear that sentence.', { e: 'happy' }]]
+      : v === 'cekil' ? [['ic', 'A murmur in the courtroom. Murat Tekin smiles; the prosecutor puts his pen down on the table.']]
+        : [['halit', 'I told you. Vision won.', { e: 'smug' }], ['ic', 'In the back row, an old man folds up his photo of the old bus station and puts it in his pocket.']];
+    const epi = { mahk: 'The verdict was upheld. The small space in front of the tower became a square, named “Old Bus Station Square”. Kemal Aydemir was reinstated.', gkk: 'The appeals court overturned the bribery acquittal and the case was retried. The tower\'s lights still burn at night.', hagb: 'The verdict was overturned and the file came back. Meanwhile Halit Öztürk opened another residence.', ber: 'At the next election Halit Öztürk stood again for his new party. Armutlu still has no square.', cekil: 'The file went to another judge and took two years. At the courthouse you became known as “the judge who withdrew”.' }[v];
+    return { label: { mahk: 'Conviction, bribery', gkk: 'Abuse of office', hagb: 'Deferred verdict (overturned)', ber: 'Acquittal', cekil: 'Withdrawal' }[v], legal, legalWhy: why, reasons, paper: P, react, epi, flag: { armutluV: v } };
+  }
+};
+CASES.push(C_ARMUTLU); ALLC[C_ARMUTLU.id] = C_ARMUTLU;
+TEASER.armutlu = { head: 'The Armutlu square case', sub: 'The mayor who demolished the old bus station for a luxury tower, and just changed his party badge, faces the judge.' };
+POOL_MORE.push('armutlu');
 
 /* ---------- açılış ekranı ve hâkimlik mülakatı ---------- */
 function splashEmblem() {
