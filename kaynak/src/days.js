@@ -128,6 +128,7 @@ function eveningOptions() {
   else o.push({ label: 'Gazeteci Cem\'le meyhane', sub: 'Kulis bilgisi · Kamuoyu +4 · Devlet −4', icon: 'news', value: 'cem' });
   o.push({ label: 'Kafe Kürsü', sub: 'Durmuş\'un yersiz esprileri · Kafa dağıt', icon: 'dinner', value: 'kafe' });
   o.push({ label: 'Lale\'nin alt katı', sub: 'Kaçak kumarhane · Çark dönüyor', icon: 'chip', value: 'cark' });
+  o.forEach(x => { if (FRICTION.includes(x.value)) x.sub += FRICTION_TXT; });
   return o;
 }
 async function lateText() { if (Math.random() < .5) return; await notify({ from: 'deniz', msgs: [pick(['Neredesin? Ada seni bekledi.', 'Yemek soğudu. Yine mi geç?', 'Ada “{ebv} nerede” diye sordu. Ne diyeyim?'])] }); }

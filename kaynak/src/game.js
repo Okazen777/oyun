@@ -14,13 +14,18 @@ const ustOK = () => !S || !S.c || UST_OK.includes(S.c.id);
 function judge(S, cfg) {
   const R = [];
   R.push({ k: 'devlet', d: 0, t: '' });
-  const dp = S.press.devlet;
+  const dp = S.press.devlet, B = typeof caseWeight === 'function' ? caseWeight(S.c) : 10;
   if (dp && cfg.dev !== undefined) {
-    if (cfg.dev) { let d = dp.up; if (dp.reply === 'ok') d += 5; if (dp.reply === 'law') d = Math.round(dp.up / 2); R.push({ k: 'devlet', d, t: dp.okT }); }
-    else { let d = -Math.round(dp.down * .8); if (dp.reply === 'ok') d -= 8; if (dp.reply === 'law') d += 5; R.push({ k: 'devlet', d, t: (dp.reply === 'ok' ? 'Söz verdin ama tutmadın. ' : '') + dp.badT }); }
+    const st = streak('devlet', S, !!cfg.dev);
+    if (cfg.dev) { let d = B, t = dp.okT; if (dp.reply === 'ok') d += 5; if (dp.reply === 'law') d = Math.round(B / 2); if (st >= 3) { d = Math.round(d / 2); t += BAL_TXT.devUp; } R.push({ k: 'devlet', d, t }); }
+    else { let d = -Math.round(B * .8), t = (dp.reply === 'ok' ? 'Söz verdin ama tutmadın. ' : '') + dp.badT; if (dp.reply === 'ok') d -= 8; if (dp.reply === 'law') d += 5; if (st >= 3 && d < 0) { d *= 2; t += BAL_TXT.devDn; } R.push({ k: 'devlet', d, t }); }
   }
   const kp = S.press.kamuoyu;
-  if (kp && cfg.kam !== undefined) R.push(cfg.kam ? { k: 'kamuoyu', d: kp.up, t: kp.okT } : { k: 'kamuoyu', d: -kp.down, t: kp.badT });
+  if (kp && cfg.kam !== undefined) {
+    const st = streak('kamuoyu', S, !!cfg.kam);
+    if (cfg.kam) R.push({ k: 'kamuoyu', d: st >= 3 ? Math.round(B / 2) : B, t: kp.okT + (st >= 3 ? BAL_TXT.kamUp : '') });
+    else R.push({ k: 'kamuoyu', d: st >= 3 ? -2 * B : -B, t: kp.badT + (st >= 3 ? BAL_TXT.kamDn : '') });
+  }
   const bp = S.press.bribe;
   if (bp && bp.taken && cfg.briber === false) { R.push({ k: 'aile', d: -6, t: 'Zarfı alıp aleyhlerine karar verdin. Tehditler başlayacak.' }); G.flags.enemy = 1; }
   if (bp && bp.taken && cfg.briber === true) S.vic -= 6;
@@ -347,6 +352,7 @@ async function evening(prevId) {
     home = where === 'ev';
     if (!home) {
       await eveningOut(where);
+      if (FRICTION.includes(where)) await applyFx({ aile: -2 });
       if (G.flags.promiseHome) { G.flags.promiseHome = 0; await applyFx({ aile: -5 }); toast('Deniz: “Hani erken gelecektin?”', 'home', 'ag'); }
     } else { G.flags.promiseHome = 0; await applyFx({ aile: 3 }); }
   } else { G.flags.promiseHome = 0; await durmusText(); }
@@ -374,6 +380,7 @@ async function evening(prevId) {
   await kurul();
   checkAch();
   z = await eveningChecks(); if (z) return z;
+  await balanceEvening();
   return await lastChance();
 }
 

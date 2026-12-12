@@ -30,11 +30,12 @@ function meterDelta(k, d) {
   const s = el('span', 'dl ' + (d > 0 ? 'up' : 'dn'), (d > 0 ? '+' : '−') + Math.abs(d)); m.appendChild(s); setTimeout(() => s.remove(), 1900);
   m.classList.remove('fu', 'fd'); void m.offsetWidth; m.classList.add(d > 0 ? 'fu' : 'fd');
 }
-async function applyFx(fx) {
+async function applyFx(fx, raw) {
   if (!fx || !G) return;
   let any = false;
   for (const k in fx) {
     let d = fx[k]; if (!d) continue;
+    if (!raw && typeof zoneAdj === 'function') d = zoneAdj(k, d);
     if (d < 0 && G.dm && (k === 'aile' || k === 'devlet' || k === 'kamuoyu')) d = Math.round(d * G.dm);
     if (k === 'vicdan') { G.vicdan = clamp(G.vicdan + d, 0, 100); continue; }
     if (k === 'suphe') { const was = G.suphe || 0; G.suphe = clamp(was + d, 0, 100); G.supheUp = G.supheUp || d > 0; if (d > 0) tip('suphe', 'Üstteki göz şüpheni gösterir. Yükseldikçe müfettişin kapını çalma ihtimali artar.'); if (d >= 5) { const e = $('#eye'); if (e) { e.classList.remove('ping'); void e.offsetWidth; e.classList.add('ping'); } toast(`Şüphe arttı: %${G.suphe}`, 'eye', 'ag'); } renderEye(); continue; }
@@ -353,10 +354,11 @@ async function verdictScreen(c) {
 
 /* ---------- the next morning ---------- */
 async function results(res) {
+  if (typeof zoneAdj === 'function') res.reasons.forEach(r => { if (r.k !== 'vicdan' && !r.z) { r.d = zoneAdj(r.k, r.d); r.z = 1; } });
   const allRows = res.reasons.filter(r => r.k !== 'vicdan' && r.d), rows = allRows.slice().sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 3), rest = allRows.filter(r => !rows.includes(r));
   const d = overlay(`<div class="res" role="dialog" aria-label="Sonuçlar"><h3>Sonuçlar</h3>${res.ist ? `<div class="ist ${res.ist.cls}">${res.ist.cls === 'no' ? ICON.x : res.ist.cls === 'ok' ? ICON.check : ICON.alert}<span>${res.ist.text}</span></div>` : `<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'Karar kesinleşti. Hukuka uygun bir hüküm verdin.') : 'Karar kesinleşti. Hukuki not: ' + (res.legalWhy || '')}</span></div>`}${rows.map((r, i) => `<div class="rr" style="animation-delay:${150 + i * 170}ms">${miniMeter(r.k)}<span>${r.t}</span><span class="d ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '+' : ''}${r.d}</span></div>`).join('')}${res.sicil ? `<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Karar sicil dosyana olumlu işlendi.' : 'Müfettiş notu sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>` : ''}${res.vicLine ? `<p class="vic">${res.vicLine}</p>` : ''}<button class="btn">Devam</button></div>`);
-  for (const r of rows) { await sleep(250); await applyFx({ [r.k]: r.d }); }
-  if (rest.length) { const fx = {}; rest.forEach(r => fx[r.k] = (fx[r.k] || 0) + r.d); await applyFx(fx); }
+  for (const r of rows) { await sleep(250); await applyFx({ [r.k]: r.d }, true); }
+  if (rest.length) { const fx = {}; rest.forEach(r => fx[r.k] = (fx[r.k] || 0) + r.d); await applyFx(fx, true); }
   if (res.sicil) G.sicil = (G.sicil || 0) + res.sicil;
   G.vicdan = clamp(G.vicdan + res.reasons.filter(r => r.k === 'vicdan').reduce((a, b) => a + b.d, 0), 0, 100);
   await waitClick(d.querySelector('.btn')); await closeOv(d);

@@ -274,8 +274,6 @@
 'Dosya başka bir hâkime gitti ve iki yıl sürdü. Adliyede adın “çekilen hâkim” diye anıldı.'
 @@S765d82b
 'Mahkûmiyet, rüşvet'
-@@Sf95573b
-'HAGB (bozulur)'
 @@S0045b06
 'Çekilme'
 @@S192a5e2

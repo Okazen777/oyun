@@ -1150,8 +1150,6 @@
 'Bunu Yargıtay\'da konuşuruz.'
 @@S1696c42
 'Yargıtay kararı “eylem suç değil” diye bozdu. Lojman bu arada hâlâ boşalmamıştı.'
-@@Sbac3545
-'Mahkûmiyet (bozulur)'
 @@S81fe618
 'Sadece beraat'
 @@Sa5695ca
@@ -1952,8 +1950,8 @@
 'Mahkeme sanığı hapis cezasına çarptırdı.\nHukukçular: “Kanunda tedavi yolu zorunlu.”'
 @@S2b79ac4
 'Karar bozuldu. Bora o arada programını kaybetmişti.'
-@@S0354b44
-'Hapis (bozulur)'
+@@S27aa725
+'Hapis'
 @@S3e6bd44
 'Evde madde yok'
 @@Sf612433
@@ -1970,8 +1968,6 @@
 'Gazeteciler aynı anda telefonlarına eğiliyor.'
 @@S48caeee
 'Karar bozuldu; kovuşturmanın ertelenmesine hükmedildi.'
-@@Sc315e47
-'Beraat (bozulur)'
 @@Sf1339d9
 'Ünlü sunucu davası'
 @@Sfd44985

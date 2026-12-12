@@ -1754,11 +1754,12 @@ function meterDelta(k, d) {
   const s = el('span', 'dl ' + (d > 0 ? 'up' : 'dn'), (d > 0 ? '+' : '−') + Math.abs(d)); m.appendChild(s); setTimeout(() => s.remove(), 1900);
   m.classList.remove('fu', 'fd'); void m.offsetWidth; m.classList.add(d > 0 ? 'fu' : 'fd');
 }
-async function applyFx(fx) {
+async function applyFx(fx, raw) {
   if (!fx || !G) return;
   let any = false;
   for (const k in fx) {
     let d = fx[k]; if (!d) continue;
+    if (!raw && typeof zoneAdj === 'function') d = zoneAdj(k, d);
     if (d < 0 && G.dm && (k === 'aile' || k === 'devlet' || k === 'kamuoyu')) d = Math.round(d * G.dm);
     if (k === 'vicdan') { G.vicdan = clamp(G.vicdan + d, 0, 100); continue; }
     if (k === 'suphe') { const was = G.suphe || 0; G.suphe = clamp(was + d, 0, 100); G.supheUp = G.supheUp || d > 0; if (d > 0) tip('suphe', 'Üstteki göz şüpheni gösterir. Yükseldikçe müfettişin kapını çalma ihtimali artar.'); if (d >= 5) { const e = $('#eye'); if (e) { e.classList.remove('ping'); void e.offsetWidth; e.classList.add('ping'); } toast(`Şüphe arttı: %${G.suphe}`, 'eye', 'ag'); } renderEye(); continue; }
@@ -2077,10 +2078,11 @@ async function verdictScreen(c) {
 
 /* ---------- the next morning ---------- */
 async function results(res) {
+  if (typeof zoneAdj === 'function') res.reasons.forEach(r => { if (r.k !== 'vicdan' && !r.z) { r.d = zoneAdj(r.k, r.d); r.z = 1; } });
   const allRows = res.reasons.filter(r => r.k !== 'vicdan' && r.d), rows = allRows.slice().sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 3), rest = allRows.filter(r => !rows.includes(r));
   const d = overlay(`<div class="res" role="dialog" aria-label="Sonuçlar"><h3>Sonuçlar</h3>${res.ist ? `<div class="ist ${res.ist.cls}">${res.ist.cls === 'no' ? ICON.x : res.ist.cls === 'ok' ? ICON.check : ICON.alert}<span>${res.ist.text}</span></div>` : `<div class="ist ${res.legal ? 'ok' : 'no'}">${res.legal ? ICON.check : ICON.x}<span>${res.legal ? (res.legalOk || 'Karar kesinleşti. Hukuka uygun bir hüküm verdin.') : 'Karar kesinleşti. Hukuki not: ' + (res.legalWhy || '')}</span></div>`}${rows.map((r, i) => `<div class="rr" style="animation-delay:${150 + i * 170}ms">${miniMeter(r.k)}<span>${r.t}</span><span class="d ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '+' : ''}${r.d}</span></div>`).join('')}${res.sicil ? `<div class="rr" style="animation-delay:${150 + rows.length * 170}ms"><i class="star">${ICON.star}</i><span>${res.sicil > 0 ? 'Karar sicil dosyana olumlu işlendi.' : 'Müfettiş notu sicil dosyana işlendi.'}</span><span class="d ${res.sicil > 0 ? 'up' : 'dn'}">Sicil ${res.sicil > 0 ? '+' : ''}${res.sicil}</span></div>` : ''}${res.vicLine ? `<p class="vic">${res.vicLine}</p>` : ''}<button class="btn">Devam</button></div>`);
-  for (const r of rows) { await sleep(250); await applyFx({ [r.k]: r.d }); }
-  if (rest.length) { const fx = {}; rest.forEach(r => fx[r.k] = (fx[r.k] || 0) + r.d); await applyFx(fx); }
+  for (const r of rows) { await sleep(250); await applyFx({ [r.k]: r.d }, true); }
+  if (rest.length) { const fx = {}; rest.forEach(r => fx[r.k] = (fx[r.k] || 0) + r.d); await applyFx(fx, true); }
   if (res.sicil) G.sicil = (G.sicil || 0) + res.sicil;
   G.vicdan = clamp(G.vicdan + res.reasons.filter(r => r.k === 'vicdan').reduce((a, b) => a + b.d, 0), 0, 100);
   await waitClick(d.querySelector('.btn')); await closeOv(d);
@@ -4204,6 +4206,7 @@ function eveningOptions() {
   else o.push({ label: 'Gazeteci Cem\'le meyhane', sub: 'Kulis bilgisi · Kamuoyu +4 · Devlet −4', icon: 'news', value: 'cem' });
   o.push({ label: 'Kafe Kürsü', sub: 'Durmuş\'un yersiz esprileri · Kafa dağıt', icon: 'dinner', value: 'kafe' });
   o.push({ label: 'Lale\'nin alt katı', sub: 'Kaçak kumarhane · Çark dönüyor', icon: 'chip', value: 'cark' });
+  o.forEach(x => { if (FRICTION.includes(x.value)) x.sub += FRICTION_TXT; });
   return o;
 }
 async function lateText() { if (Math.random() < .5) return; await notify({ from: 'deniz', msgs: [pick(['Neredesin? Ada seni bekledi.', 'Yemek soğudu. Yine mi geç?', 'Ada “{ebv} nerede” diye sordu. Ne diyeyim?'])] }); }
@@ -6880,6 +6883,77 @@ function unifyVerdicts(c) {
   for (const id in ALLC) { const c = ALLC[id]; if (c && !c.none && c.verdicts && !c.blocks && !c.cblocks) unifyVerdicts(c); }
 })();
 
+/* ---------- balance: how the meters move ----------
+   1. Effect size follows the weight of the case (small 5, medium 10, big/political 18).
+   2. Zone multiplier: below 20 a helping move counts 1.5x, a hurting one 1.2x; above 80 a move back to the middle counts 1.5x.
+   3. Streaks: three times in a row on the same side and power starts expecting it (half the thanks, double the anger at the first "no").
+   4. Above 80: a meter that runs too high starts pulling another one down.
+   5. Crisis cards: two meters critical at once bring a realistic offer, once per game each.
+   6. Friction: a night out costs the family a little; the state's favour slowly drifts back to the middle. */
+const BAL_M = ['aile', 'devlet', 'kamuoyu'];
+function caseWeight(c) {
+  if (!c) return 10;
+  const a = c.audience || 0;
+  if (c.political || c.cblocks || a >= .9) return 18;
+  if (a >= .5) return 10;
+  return 5;
+}
+function zoneAdj(k, d) {
+  if (!d || !G || !BAL_M.includes(k)) return d;
+  const v = G.m[k];
+  if (v < 20) return Math.round(d * (d > 0 ? 1.5 : 1.2));
+  if (v > 80 && d < 0) return Math.round(d * 1.5);
+  return d;
+}
+/* one streak step per meter per case, however many times judge() runs */
+function streak(k, S, comply) {
+  G.chain = G.chain || {}; G.chainSeen = G.chainSeen || {};
+  const prev = G.chain[k] || 0, key = `${G.day}:${S.c && S.c.id}:${k}`;
+  if (!G.chainSeen[key]) { G.chainSeen[key] = 1; G.chain[k] = comply ? prev + 1 : 0; }
+  return prev;
+}
+const BAL_TXT = {
+  devUp: ' Yukarısı artık bunu senden bekliyor; minnet azaldı.',
+  devDn: ' Üç “evet”ten sonra gelen ilk “hayır” daha çok battı.',
+  kamUp: ' Kalabalık alıştı; alkış eskisi kadar gür değil.',
+  kamDn: ' Seni kahraman sanan kalabalık, ilk kararda daha sert döndü.'
+};
+const FRICTION = ['nobet', 'cem', 'kafe', 'cark'], FRICTION_TXT = ' · Aile −2';
+const HIGH_CARDS = {
+  devlet: { who: 'cem', text: 'Yarınki manşet hazır, Başkan: “Kurul\'un hâkimi.” Fazla uyumlu görünmeye başladın. Halk bunu fark eder.', ch: [{ l: 'Anladım' }] },
+  kamuoyu: { who: 'selcuk', text: 'Kurul\'da adın geçiyor. “Kendini halk kahramanı sanıyor” diyorlar. Alkış çok olunca dosyan da kalınlaşır, dikkat et.', ch: [{ l: 'Anladım' }] }
+};
+const CRISES = [
+  { id: 'kredi', when: m => m.aile < 20 && m.para < 0, card: { who: 'necmi', text: 'Duydum, sıkışmışsın Başkanım. Kırk bin. Faiz yok, senet yok. Bir gün küçük bir ricam olursa... o kadar.', ch: [
+    { l: 'Kabul et', fx: { para: 40, suphe: 12 }, set: { necmiBorc: 1 }, after: 'Zarf ertesi sabah kapının önündeydi. İçinde para ve bir kartvizit.' },
+    { l: 'Reddet', fx: { vicdan: 3 } }] } },
+  { id: 'hsk', when: m => m.devlet < 20 && m.kamuoyu > 80, card: { who: 'cem', text: 'Kurul hakkında soruşturma başlattı. Ama baro dün açıklama yaptı, yarınki manşet de senden yana. Ne yapacaksın?', ch: [
+    { l: 'Savunmanı yazıp Kurul\'a gönder', fx: { devlet: 12, kamuoyu: -4 } },
+    { l: 'Cem\'e röportaj ver', fx: { kamuoyu: 6, devlet: -4, suphe: 4 } }] } },
+  { id: 'terfi', when: m => m.devlet > 80 && m.kamuoyu < 20, card: { who: 'selcuk', text: 'Yüksek mahkemede bir kadro boşaldı. Adın listenin başında. Adliye önündeki kalabalığı boş ver; o geçer.', ch: [
+    { l: 'Kabul et', fx: { devlet: 6, kamuoyu: -6, sicil: 2, vicdan: -4 }, set: { terfiKabul: 1 } },
+    { l: 'Şimdilik kürsüde kalayım', fx: { kamuoyu: 10, devlet: -10 } }] } },
+  { id: 'tayin', when: m => m.aile < 20 && m.devlet < 20, card: { who: 'deniz', text: 'Bir tayin iste. Başka bir şehir, küçük bir adliye. Ada okul değiştirir, alışır. Biz de belki birbirimize yeniden alışırız.', ch: [
+    { l: 'Tayin dilekçesi yaz', fx: { aile: 15, devlet: 5, kamuoyu: -5 }, after: 'Dilekçe Kurul\'da. Deniz o gece aylardır ilk kez erken uyudu.' },
+    { l: 'Burada kalmalıyım', fx: { vicdan: 3, aile: -3 } }] } }
+];
+async function balanceEvening() {
+  if (!G || (AUTO && location.hash.includes('god'))) return;
+  const f = G.flags;
+  /* 4. too high pulls another meter down */
+  if (G.m.devlet > 80) { if (!f.highDev && !AUTO) { f.highDev = 1; await eventCard(HIGH_CARDS.devlet); } await applyFx({ kamuoyu: -3 }); }
+  if (G.m.kamuoyu > 80) { if (!f.highKam && !AUTO) { f.highKam = 1; await eventCard(HIGH_CARDS.kamuoyu); } await applyFx({ devlet: -3 }); }
+  /* 5. crisis cards, once each */
+  for (const c of CRISES) if (!f['kriz_' + c.id] && c.when(G.m)) {
+    f['kriz_' + c.id] = 1;
+    const r = await eventCard(c.card); if (r && r.set) Object.assign(f, r.set);
+    break;
+  }
+  /* 6. the state's favour drifts back toward the middle */
+  const dv = G.m.devlet > 55 ? -1 : G.m.devlet < 45 ? 1 : 0;
+  if (dv) { G.m.devlet = clamp(G.m.devlet + dv, 0, 100); renderMeters(); }
+}
+
 /* ---------- açılış ekranı ve hâkimlik mülakatı ---------- */
 function splashEmblem() {
   return `<svg class="spl-em" viewBox="0 0 160 160" aria-hidden="true"><defs><linearGradient id="splg" gradientUnits="userSpaceOnUse" x1="20" y1="10" x2="140" y2="150"><stop offset="0" stop-color="#f6e3a8"/><stop offset=".5" stop-color="#d4ae62"/><stop offset="1" stop-color="#8f6a2c"/></linearGradient></defs>
@@ -7188,13 +7262,18 @@ const ustOK = () => !S || !S.c || UST_OK.includes(S.c.id);
 function judge(S, cfg) {
   const R = [];
   R.push({ k: 'devlet', d: 0, t: '' });
-  const dp = S.press.devlet;
+  const dp = S.press.devlet, B = typeof caseWeight === 'function' ? caseWeight(S.c) : 10;
   if (dp && cfg.dev !== undefined) {
-    if (cfg.dev) { let d = dp.up; if (dp.reply === 'ok') d += 5; if (dp.reply === 'law') d = Math.round(dp.up / 2); R.push({ k: 'devlet', d, t: dp.okT }); }
-    else { let d = -Math.round(dp.down * .8); if (dp.reply === 'ok') d -= 8; if (dp.reply === 'law') d += 5; R.push({ k: 'devlet', d, t: (dp.reply === 'ok' ? 'Söz verdin ama tutmadın. ' : '') + dp.badT }); }
+    const st = streak('devlet', S, !!cfg.dev);
+    if (cfg.dev) { let d = B, t = dp.okT; if (dp.reply === 'ok') d += 5; if (dp.reply === 'law') d = Math.round(B / 2); if (st >= 3) { d = Math.round(d / 2); t += BAL_TXT.devUp; } R.push({ k: 'devlet', d, t }); }
+    else { let d = -Math.round(B * .8), t = (dp.reply === 'ok' ? 'Söz verdin ama tutmadın. ' : '') + dp.badT; if (dp.reply === 'ok') d -= 8; if (dp.reply === 'law') d += 5; if (st >= 3 && d < 0) { d *= 2; t += BAL_TXT.devDn; } R.push({ k: 'devlet', d, t }); }
   }
   const kp = S.press.kamuoyu;
-  if (kp && cfg.kam !== undefined) R.push(cfg.kam ? { k: 'kamuoyu', d: kp.up, t: kp.okT } : { k: 'kamuoyu', d: -kp.down, t: kp.badT });
+  if (kp && cfg.kam !== undefined) {
+    const st = streak('kamuoyu', S, !!cfg.kam);
+    if (cfg.kam) R.push({ k: 'kamuoyu', d: st >= 3 ? Math.round(B / 2) : B, t: kp.okT + (st >= 3 ? BAL_TXT.kamUp : '') });
+    else R.push({ k: 'kamuoyu', d: st >= 3 ? -2 * B : -B, t: kp.badT + (st >= 3 ? BAL_TXT.kamDn : '') });
+  }
   const bp = S.press.bribe;
   if (bp && bp.taken && cfg.briber === false) { R.push({ k: 'aile', d: -6, t: 'Zarfı alıp aleyhlerine karar verdin. Tehditler başlayacak.' }); G.flags.enemy = 1; }
   if (bp && bp.taken && cfg.briber === true) S.vic -= 6;
@@ -7521,6 +7600,7 @@ async function evening(prevId) {
     home = where === 'ev';
     if (!home) {
       await eveningOut(where);
+      if (FRICTION.includes(where)) await applyFx({ aile: -2 });
       if (G.flags.promiseHome) { G.flags.promiseHome = 0; await applyFx({ aile: -5 }); toast('Deniz: “Hani erken gelecektin?”', 'home', 'ag'); }
     } else { G.flags.promiseHome = 0; await applyFx({ aile: 3 }); }
   } else { G.flags.promiseHome = 0; await durmusText(); }
@@ -7548,6 +7628,7 @@ async function evening(prevId) {
   await kurul();
   checkAch();
   z = await eveningChecks(); if (z) return z;
+  await balanceEvening();
   return await lastChance();
 }
 

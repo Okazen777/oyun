@@ -1,7 +1,7 @@
 import pathlib, sys
 sys.path.insert(0, 'i18n')
 src = pathlib.Path('src')
-FILES = ['core.js','art.js','scene.js','ui.js','content.js','daycontent.js','politics.js','pool.js','gen.js','terror.js','trial.js','counts.js','days.js','cark.js','extras.js','plan.js','arcs.js','people.js','shop.js','friends.js','magaza.js','pool2.js','liman.js','armutlu.js','haber.js','basamak.js','unify.js','intro.js','game.js']
+FILES = ['core.js','art.js','scene.js','ui.js','content.js','daycontent.js','politics.js','pool.js','gen.js','terror.js','trial.js','counts.js','days.js','cark.js','extras.js','plan.js','arcs.js','people.js','shop.js','friends.js','magaza.js','pool2.js','liman.js','armutlu.js','haber.js','basamak.js','unify.js','balance.js','intro.js','game.js']
 def build(lang):
     html = (src/'index.html').read_text()
     parts = []
